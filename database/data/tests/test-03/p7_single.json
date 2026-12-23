@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — Elmwood Hotel Breakfast Area Update",
+        "content": "<div class=\"notice-box\"><p><strong>ELMWOOD HOTEL BOSTON — GUEST NOTICE</strong></p><p>To improve your dining experience, new carpeting will be installed in the Ground-Floor Breakfast Room on <strong>Thursday, May 14, from 6:30 A.M. to 10:30 A.M.</strong> During these hours, our complimentary hot breakfast buffet will be served in the <strong>Harbor View Room on the second floor</strong>.</p><p>Guests with early flights may also pick up free coffee, fruit, and muffins at the front desk starting at 5:30 A.M. We apologize for any inconvenience and appreciate your understanding. Please dial 0 if you need assistance with luggage or directions.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Why will the Ground-Floor Breakfast Room be closed on May 14?",
+        "options": {
+          "A": "A private business luncheon is scheduled",
+          "B": "Kitchen equipment is being repaired",
+          "C": "New carpeting is being installed",
+          "D": "The hotel is hosting a staff training session"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo nêu rõ lý do đóng cửa phòng ăn sáng tầng trệt vào ngày 14/5: 'new carpeting will be installed in the Ground-Floor Breakfast Room on Thursday, May 14'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 148,
+        "content": "What is offered at the front desk beginning at 5:30 A.M.?",
+        "options": {
+          "A": "Complimentary coffee and light breakfast items",
+          "B": "Discounted airport shuttle tickets",
+          "C": "Printed maps of downtown Boston",
+          "D": "Express room-cleaning service"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 2 ghi rõ: 'Guests with early flights may also pick up free coffee, fruit, and muffins at the front desk starting at 5:30 A.M.' (cà phê và đồ ăn sáng nhẹ miễn phí).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — Oak Street Bakery Office Catering",
+        "content": "<p><strong>OAK STREET BAKERY — LEEDS MORNING OFFICE SPECIAL</strong></p><p>Hosting a morning staff meeting or client visit? Order our fresh Pastry &amp; Coffee Box and save <strong>20% on your first weekday order</strong> this month!</p><ul><li>Includes 12 assorted croissants and muffins plus a large thermal carafe of freshly brewed coffee</li><li>Free bicycle delivery anywhere in central Leeds for orders placed before 3:00 P.M. the previous day</li><li>Custom labels for dietary options (vegetarian and nut-free) included at no extra charge</li></ul><p>Use promo code <strong>MORNING20</strong> at oakstreetbakery.co.uk or call 0113-555-0194. Offer valid Monday through Friday through June 30.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is required to receive free delivery in central Leeds?",
+        "options": {
+          "A": "Joining the bakery's monthly loyalty club",
+          "B": "Ordering at least three coffee carafes",
+          "C": "Paying in cash upon arrival",
+          "D": "Placing the order before 3:00 P.M. the day before"
+        },
+        "correct_option": "D",
+        "explanation": "Gạch đầu dòng thứ hai nêu điều kiện giao hàng miễn phí: 'Free bicycle delivery anywhere in central Leeds for orders placed before 3:00 P.M. the previous day'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 150,
+        "content": "When can the MORNING20 discount be used?",
+        "options": {
+          "A": "On weekends only",
+          "B": "On weekdays through June 30",
+          "C": "After 3:00 P.M. every day",
+          "D": "During the first week of July"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối ghi rõ thời gian áp dụng ưu đãi: 'Offer valid Monday through Friday through June 30' (các ngày trong tuần đến hết 30/6).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — Meeting Room Setup",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Hannah Miller (8:42 A.M.):</span> Good morning, David. Did the box of whiteboard markers and notepads from BrightDesk Supplies arrive yet?</div><div class=\"chat-msg-alt\"><span class=\"sender\">David Kim (8:44 A.M.):</span> Yes, reception just signed for it five minutes ago. I am carrying it up to Conference Room B right now.</div><div class=\"chat-msg\"><span class=\"sender\">Hannah Miller (8:45 A.M.):</span> Great, thank you! Could you also leave ten pens on the main table? Our new trainees arrive at 9:30 A.M.</div><div class=\"chat-msg-alt\"><span class=\"sender\">David Kim (8:46 A.M.):</span> Sure thing—I'll set everything out before 9:00 A.M.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why did Ms. Miller text Mr. Kim?",
+        "options": {
+          "A": "To ask him to reschedule a training session",
+          "B": "To check whether an office supply order had arrived",
+          "C": "To request directions to Conference Room B",
+          "D": "To confirm the delivery address for BrightDesk Supplies"
+        },
+        "correct_option": "B",
+        "explanation": "Ở tin nhắn đầu tiên lúc 8:42 A.M., Hannah hỏi David: 'Did the box of whiteboard markers and notepads from BrightDesk Supplies arrive yet?' (kiểm tra xem đơn văn phòng phẩm đã tới chưa).",
+        "skill_tags": ["part7_chat_purpose"]
+      },
+      {
+        "question_number": 152,
+        "content": "What will Mr. Kim do before 9:00 A.M.?",
+        "options": {
+          "A": "Meet the new trainees at the front desk",
+          "B": "Order additional markers from BrightDesk Supplies",
+          "C": "Sign for a package at reception",
+          "D": "Arrange the supplies in Conference Room B"
+        },
+        "correct_option": "D",
+        "explanation": "David cho biết anh đang mang thùng đồ lên phòng họp B ('carrying it up to Conference Room B') và hẹn lúc 8:46 A.M.: 'I'll set everything out before 9:00 A.M.' (sắp xếp xong toàn bộ đồ dùng trước 9 giờ sáng).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Updated Group Room Reservation",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Sofia Reyes &lt;s.reyes@elmwoodhotel.com&gt;<br><strong>To:</strong> Tom Baker &lt;tbaker@sunviewtravel.com&gt;<br><strong>Date:</strong> October 12<br><strong>Subject:</strong> Confirmation #EH-4821 — Denver Sales Group</div><p>Dear Mr. Baker,</p><p>Thank you for booking twelve standard rooms at Elmwood Hotel Denver for the Sunview Travel group arriving on <strong>November 4</strong> and departing on <strong>November 7</strong>. As requested, we have placed all twelve rooms on the fifth floor near the elevator.</p><p>Per your phone call this morning, we have also added a complimentary late check-out of 1:00 P.M. for your team on November 7. Please send us the final list of guest names by <strong>October 28</strong> so our front desk team can prepare key cards in advance and make check-in faster.</p><p>If you need to reserve our small meeting lounge during your stay, just reply to this e-mail and I will gladly hold it for you.</p><p>Best regards,<br>Sofia Reyes<br>Group Reservations Coordinator, Elmwood Hotel</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "What is the main purpose of the e-mail?",
+        "options": {
+          "A": "To confirm details of a group hotel reservation",
+          "B": "To advertise weekend discounts in Denver",
+          "C": "To apologize for a missing key card",
+          "D": "To cancel a meeting lounge booking"
+        },
+        "correct_option": "A",
+        "explanation": "Tiêu đề 'Confirmation #EH-4821 — Denver Sales Group' cùng nội dung cảm ơn và xác nhận 12 phòng, vị trí tầng 5 và giờ trả phòng muộn cho thấy mục đích chính là xác nhận đặt phòng theo đoàn.",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 154,
+        "content": "What special arrangement was added after Mr. Baker's phone call?",
+        "options": {
+          "A": "Free airport pickup on November 4",
+          "B": "Upgraded suites on the top floor",
+          "C": "A free late check-out on November 7",
+          "D": "Reserved seating in the hotel restaurant"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2 nêu rõ: 'Per your phone call this morning, we have also added a complimentary late check-out of 1:00 P.M. for your team on November 7.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 155,
+        "content": "What is Mr. Baker asked to send by October 28?",
+        "options": {
+          "A": "A deposit payment for twelve rooms",
+          "B": "Flight arrival times for each traveler",
+          "C": "The final list of guest names",
+          "D": "A schedule for the meeting lounge"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2 yêu cầu rõ: 'Please send us the final list of guest names by October 28 so our front desk team can prepare key cards in advance'.",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Maple Rail Weekday Morning Schedule",
+        "content": "<p><strong>MAPLE RAIL — TORONTO LAKESHORE EXPRESS (WEEKDAY MORNINGS)</strong></p><table class=\"toeic-table\"><thead><tr><th>Train No.</th><th>Departs Oakville</th><th>Arrives Toronto Union</th><th>Stops</th><th>Quiet Car</th></tr></thead><tbody><tr><td>MR-102</td><td>6:45 A.M.</td><td>7:22 A.M.</td><td>All local stops</td><td>Car 4</td></tr><tr><td>MR-104</td><td>7:10 A.M.</td><td>7:38 A.M.</td><td>Express (Nonstop)</td><td>Car 4</td></tr><tr><td>MR-106</td><td>7:35 A.M.</td><td>8:12 A.M.</td><td>All local stops</td><td>Car 5</td></tr><tr><td>MR-108</td><td>8:00 A.M.</td><td>8:28 A.M.</td><td>Express (Nonstop)</td><td>Car 5</td></tr></tbody></table><p><strong>Passenger Information:</strong> Monthly commuter pass holders may board any morning train without a seat reservation. Single-ride tickets can be purchased at station kiosks or through the Maple Rail mobile app. Please note that bicycles are not permitted on Express trains between 7:00 A.M. and 9:00 A.M.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which train offers nonstop service with a Quiet Car in Car 5?",
+        "options": {
+          "A": "MR-102",
+          "B": "MR-104",
+          "C": "MR-106",
+          "D": "MR-108"
+        },
+        "correct_option": "D",
+        "explanation": "Tra bảng: chuyến MR-108 có cột Stops là 'Express (Nonstop)' và cột Quiet Car là 'Car 5' (MR-104 tuy chạy thẳng nhưng toa yên tĩnh là Car 4).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 157,
+        "content": "What is stated about monthly commuter pass holders?",
+        "options": {
+          "A": "They do not need to reserve seats for morning trains.",
+          "B": "They receive free bicycle storage at Oakville Station.",
+          "C": "They must buy paper tickets at station kiosks.",
+          "D": "They are only allowed to ride in the Quiet Car."
+        },
+        "correct_option": "A",
+        "explanation": "Phần Passenger Information ghi: 'Monthly commuter pass holders may board any morning train without a seat reservation.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "According to the schedule, when are bicycles restricted on Maple Rail?",
+        "options": {
+          "A": "On all local trains before 7:00 A.M.",
+          "B": "On Express trains between 7:00 A.M. and 9:00 A.M.",
+          "C": "On every train arriving at Toronto Union",
+          "D": "On weekend morning trains only"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối ghi rõ: 'bicycles are not permitted on Express trains between 7:00 A.M. and 9:00 A.M.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — New Office Supply Ordering Procedure",
+        "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>To:</strong> All Brisbane Office Staff<br><strong>From:</strong> Mei Lin, Office Manager<br><strong>Date:</strong> March 9<br><strong>Subject:</strong> Streamlined Supply Requests</div><p>Beginning next Monday, March 16, our office will switch to a weekly schedule for ordering routine stationery and printer supplies through BrightDesk Supplies. [1] Previously, each department placed separate orders whenever items ran low, which led to extra shipping charges and duplicate deliveries. [2]</p><p>Under the new system, team leads should enter all needed items into the shared Supply Form on our company intranet by <strong>2:00 P.M. every Wednesday</strong>. [3] Standard orders placed before the cutoff will arrive at the reception desk every Friday morning before 10:00 A.M. [4] If your team faces an urgent shortage of toner or paper outside the regular schedule, please contact me directly for quick approval.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "Why is the Brisbane office changing how it orders supplies?",
+        "options": {
+          "A": "BrightDesk Supplies stopped offering Friday delivery.",
+          "B": "The intranet Supply Form is being retired.",
+          "C": "Separate departmental orders caused extra delivery fees and duplicate shipments.",
+          "D": "The office plans to switch to a different stationery vendor."
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 1 giải thích nguyên nhân thay đổi: 'Previously, each department placed separate orders whenever items ran low, which led to extra shipping charges and duplicate deliveries.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 160,
+        "content": "What should staff do if they urgently run out of printer toner?",
+        "options": {
+          "A": "Contact Ms. Lin directly for approval",
+          "B": "Wait until the following Wednesday afternoon",
+          "C": "Buy toner locally and keep the receipt",
+          "D": "Call BrightDesk Supplies from the reception desk"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối ghi rõ: 'If your team faces an urgent shortage of toner or paper outside the regular schedule, please contact me directly for quick approval.' (người gửi memo là Mei Lin).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Consolidating these requests into one weekly order will save the branch roughly $250 per month in delivery fees.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "B",
+        "explanation": "Câu ngay trước [2] nhắc việc các phòng ban đặt riêng lẻ gây tốn 'extra shipping charges and duplicate deliveries'. Câu cần chèn dùng 'Consolidating these requests' (gộp các yêu cầu này) và 'save ... in delivery fees' nối mạch trực tiếp ngay tại vị trí [2].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — Preparing for the Client Workshop",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Lucas Green (10:11 A.M.):</span> Hi team, quick update—the clients from Toronto just called to say their morning train is delayed by 30 minutes, so our 11:00 A.M. kickoff meeting will start at 11:30 A.M. instead.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Rachel Patel (10:13 A.M.):</span> Thanks for letting us know, Lucas. Should I ask Oak Street Bakery to delay the sandwich delivery until 12:30 P.M.? Also, Ben, is the projector in Room 302 working now?</div><div class=\"chat-msg\"><span class=\"sender\">Ben Morris (10:15 A.M.):</span> That actually works in my favor. The HDMI cable kept cutting out during my test, so I'm grabbing a spare from IT right now.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Rachel Patel (10:17 A.M.):</span> Perfect. I'll call the bakery to move delivery to 12:30 P.M. Lucas, did you finish copying the welcome packets?</div><div class=\"chat-msg\"><span class=\"sender\">Lucas Green (10:18 A.M.):</span> All set! I placed twenty folders on the counter in Room 302.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "Why was the kickoff meeting moved to 11:30 A.M.?",
+        "options": {
+          "A": "Room 302 was double-booked until 11:15 A.M.",
+          "B": "The welcome packets had not finished printing.",
+          "C": "Oak Street Bakery could not deliver food on time.",
+          "D": "The visiting clients' train is running late."
+        },
+        "correct_option": "D",
+        "explanation": "Lúc 10:11 A.M., Lucas thông báo: 'the clients from Toronto just called to say their morning train is delayed by 30 minutes, so our 11:00 A.M. kickoff meeting will start at 11:30 A.M. instead.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. Morris most likely mean when he writes, \"That actually works in my favor\"?",
+        "options": {
+          "A": "The later start time gives him extra time to fix the projector issue.",
+          "B": "He prefers eating sandwiches at 12:30 P.M. rather than noon.",
+          "C": "He wants to join the clients on the train from Toronto.",
+          "D": "He is glad the meeting has been moved to a different room."
+        },
+        "correct_option": "A",
+        "explanation": "Ngay sau câu 'That actually works in my favor', Ben giải thích cáp HDMI máy chiếu bị chập chờn và anh đang đi lấy dây dự phòng từ bộ phận IT ('The HDMI cable kept cutting out... grabbing a spare from IT right now') → việc họp lùi 30 phút giúp anh có thêm thời gian sửa máy chiếu.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What has Mr. Green already completed?",
+        "options": {
+          "A": "Calling Oak Street Bakery about the lunch order",
+          "B": "Picking up a replacement HDMI cable from IT",
+          "C": "Placing the printed folders in Room 302",
+          "D": "Greeting the Toronto clients at the train station"
+        },
+        "correct_option": "C",
+        "explanation": "Lúc 10:18 A.M., Lucas trả lời đã chuẩn bị xong tài liệu: 'All set! I placed twenty folders on the counter in Room 302.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — BrightDesk Supplies Order #BD-7740",
+        "content": "<div class=\"doc-header\"><strong>BRIGHTDESK SUPPLIES — CUSTOMER INVOICE</strong><br><strong>Invoice #:</strong> BD-7740 | <strong>Date:</strong> August 6<br><strong>Bill To:</strong> Sunview Travel (Attn: Hannah Miller), 410 Pine Ave, Denver</div><table class=\"toeic-table\"><thead><tr><th>Item Code</th><th>Description</th><th>Qty</th><th>Unit Price</th><th>Subtotal</th></tr></thead><tbody><tr><td>PP-100</td><td>Recycled Copy Paper (5-ream box)</td><td>6</td><td>$32.00</td><td>$192.00</td></tr><tr><td>NB-205</td><td>Spiral Meeting Notebooks (10-pack)</td><td>4</td><td>$18.50</td><td>$74.00</td></tr><tr><td>MK-310</td><td>Dry-Erase Markers (Box of 12)</td><td>3</td><td>$12.00</td><td>$36.00</td></tr><tr><td>DS-450</td><td>Mesh Desk Organizer</td><td>2</td><td>$24.00</td><td>$48.00</td></tr></tbody></table><p><strong>Subtotal:</strong> $350.00<br><strong>Corporate Account Discount (10%):</strong> -$35.00<br><strong>Standard Shipping:</strong> $0.00 (Free on orders over $200)<br><strong>Total Due:</strong> <strong>$315.00</strong></p><p><strong>Payment Terms:</strong> Net 30 days (due by September 5). Unopened items may be returned within 30 days of delivery for a full refund by calling Customer Care at 303-555-0182.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How many packs of spiral notebooks were ordered?",
+        "options": {
+          "A": "2",
+          "B": "4",
+          "C": "6",
+          "D": "10"
+        },
+        "correct_option": "B",
+        "explanation": "Tra dòng mã NB-205 'Spiral Meeting Notebooks (10-pack)', cột số lượng (Qty) ghi rõ là 4.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "Why was Sunview Travel not charged for shipping?",
+        "options": {
+          "A": "Ms. Miller picked up the order at the warehouse.",
+          "B": "The delivery arrived later than promised.",
+          "C": "A promotional coupon was applied at checkout.",
+          "D": "The order value exceeded $200."
+        },
+        "correct_option": "D",
+        "explanation": "Dòng phí vận chuyển ghi rõ: 'Standard Shipping: $0.00 (Free on orders over $200)' (miễn phí giao hàng cho đơn trên $200).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 167,
+        "content": "When is payment for Invoice #BD-7740 due?",
+        "options": {
+          "A": "By September 5",
+          "B": "By August 6",
+          "C": "Within ten days of delivery",
+          "D": "At the time of checkout"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Payment Terms nêu rõ hạn thanh toán: 'Net 30 days (due by September 5).'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Maple Rail Introduces New Commuter App",
+        "content": "<p><strong>MAPLE RAIL LAUNCHES UPGRADED MOBILE APP FOR TORONTO COMMUTERS</strong></p><p>TORONTO, April 18 — Maple Rail announced today the release of its redesigned mobile application, aimed at making daily train travel faster and easier for passengers across the Greater Toronto Area. The free app allows riders to purchase digital tickets, view live platform numbers, and receive instant alerts if a train is delayed.</p><p>In addition to ticket booking, the update introduces a flexible ten-ride pass designed for hybrid office workers who commute only two or three days a week. Riders can also connect their company travel accounts directly to the app to download monthly expense receipts automatically.</p><p>\"Our business travelers often spend too much time waiting in ticket lines during the morning rush,\" said Tom Baker of Sunview Travel, an early corporate partner testing the new software. \"Having live schedules and automatic receipts in one place is a huge help.\" Maple Rail plans to install larger digital boarding screens at twelve suburban stations later this summer to support the rollout.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "A fare increase on Toronto commuter trains",
+          "B": "The opening of twelve new train stations",
+          "C": "New features in Maple Rail's updated mobile app",
+          "D": "A merger between Maple Rail and Sunview Travel"
+        },
+        "correct_option": "C",
+        "explanation": "Tiêu đề và toàn bài thông cáo giới thiệu ứng dụng di động phiên bản mới của Maple Rail cùng các tính năng dành cho hành khách đi tàu ở Toronto.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "In paragraph 1, the word \"instant\" is closest in meaning to",
+        "options": {
+          "A": "immediate",
+          "B": "optional",
+          "C": "monthly",
+          "D": "separate"
+        },
+        "correct_option": "A",
+        "explanation": "Trong ngữ cảnh 'receive instant alerts if a train is delayed' (nhận thông báo tức thì nếu tàu trễ), 'instant' đồng nghĩa gần nhất với 'immediate' (ngay lập tức).",
+        "skill_tags": ["part7_vocab_in_context"]
+      },
+      {
+        "question_number": 170,
+        "content": "Which of the following is NOT mentioned as a feature of the upgraded app?",
+        "options": {
+          "A": "Buying digital train tickets",
+          "B": "Checking live platform numbers",
+          "C": "Downloading monthly expense receipts",
+          "D": "Reserving parking spaces at stations"
+        },
+        "correct_option": "D",
+        "explanation": "Bài liệt kê mua vé điện tử ('purchase digital tickets'), xem số sân ga trực tiếp ('view live platform numbers') và tải hóa đơn chi phí hàng tháng ('download monthly expense receipts'), nhưng không đề cập đặt chỗ đỗ xe tại ga.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 171,
+        "content": "Who is the new ten-ride pass especially intended for?",
+        "options": {
+          "A": "Tourists visiting Toronto on weekends",
+          "B": "Hybrid employees who commute part of the week",
+          "C": "Students traveling between suburban schools",
+          "D": "Full-time drivers who buy monthly parking passes"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 nêu rõ: 'a flexible ten-ride pass designed for hybrid office workers who commute only two or three days a week.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Newsletter — Small Steps That Build Everyday Customer Loyalty",
+        "content": "<p><strong>HOSPITALITY &amp; RETAIL WEEKLY — CUSTOMER CARE SPOTLIGHT</strong></p><p><strong>Why Small Details Keep Customers Coming Back</strong></p><p>In busy cities like Boston and Leeds, cafés, hotels, and local shops face growing competition every year. [1] While large advertising campaigns can attract first-time visitors, managers across the service industry agree that simple daily habits are what turn new guests into loyal regulars. [2]</p><p>At Oak Street Bakery in Leeds, staff members focus on making morning visits quick and friendly for neighborhood office workers. Last spring, the shop added a dedicated pickup shelf near the front door for mobile pre-orders and began writing short thank-you notes on catering boxes. Within four months, repeat weekday orders rose by nearly 30 percent, and morning lines moved noticeably faster during the 8:00 A.M. rush.</p><p>A similar approach has worked well at Elmwood Hotel in Boston, where front-desk staff record simple guest preferences—such as extra pillows, quiet rooms away from elevators, or early wake-up calls—in their booking profiles. [3] According to Group Reservations Coordinator Sofia Reyes, remembering these details costs almost nothing yet makes travelers feel genuinely welcome. [4] Whether serving a cup of coffee or checking in a tired commuter, thoughtful follow-through remains one of the most reliable ways for local businesses to stand out.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "What is the main topic of the article?",
+        "options": {
+          "A": "Reducing food waste in neighborhood bakeries",
+          "B": "Comparing hotel room prices in Boston and Leeds",
+          "C": "How everyday service habits build customer loyalty",
+          "D": "Training new employees to use mobile payment apps"
+        },
+        "correct_option": "C",
+        "explanation": "Tiêu đề 'Why Small Details Keep Customers Coming Back' và đoạn 1 ('simple daily habits are what turn new guests into loyal regulars') khẳng định chủ đề chính là cách thói quen chăm sóc khách hàng hằng ngày tạo nên sự trung thành.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 173,
+        "content": "What change helped Oak Street Bakery increase repeat weekday orders?",
+        "options": {
+          "A": "Lowering the price of morning coffee",
+          "B": "Adding a pickup shelf for mobile pre-orders and writing thank-you notes",
+          "C": "Opening a second location near Elmwood Hotel",
+          "D": "Extending evening hours for neighborhood workers"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 nêu rõ: 'added a dedicated pickup shelf near the front door for mobile pre-orders and began writing short thank-you notes on catering boxes. Within four months, repeat weekday orders rose by nearly 30 percent'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 174,
+        "content": "According to Ms. Reyes, what is an advantage of remembering small guest requests?",
+        "options": {
+          "A": "It allows the hotel to charge higher room rates.",
+          "B": "It reduces the need for front-desk staff at night.",
+          "C": "It shortens the time required to clean each room.",
+          "D": "It costs very little while making guests feel welcome."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 3 trích lời Sofia Reyes: 'remembering these details costs almost nothing yet makes travelers feel genuinely welcome.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That way, returning visitors do not have to repeat the same requests every time they check in.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Câu ngay trước [3] nói lễ tân Elmwood Hotel ghi nhận sở thích của khách vào hồ sơ đặt phòng ('record simple guest preferences... in their booking profiles'). Câu cần chèn dùng 'That way' nêu trực tiếp lợi ích của việc ghi nhận này ('returning visitors do not have to repeat the same requests every time they check in') và dẫn sang câu trích dẫn của Sofia Reyes về 'remembering these details' ngay sau [3].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

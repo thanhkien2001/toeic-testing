@@ -1,0 +1,505 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-09-q01.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "B",
+      "transcript": "(A) He is leaning over a wooden railing to inspect the street below.\n(B) He is kneeling on a rooftop while holding a camera mounted on a tripod.\n(C) Several photographers are setting up lighting equipment indoors.\n(D) Camera cases are being unpacked beside a brick wall.",
+      "explanation": "Trong ảnh, người đàn ông mặc áo khoác xanh rêu đang quỳ một chân trên sân thượng lát gạch và dùng hai tay giữ/điều chỉnh chiếc máy ảnh gắn trên chân máy ('kneeling on a rooftop while holding a camera mounted on a tripod') → chọn (B). (A) sai vì lan can bằng kim loại và anh ấy không cúi qua lan can nhìn xuống đường, (C) sai vì chỉ có một người ở ngoài trời trên sân thượng và không có thiết bị đèn, (D) dùng bẫy bị động tiếp diễn 'are being unpacked' và không có hộp máy ảnh hay tường gạch.",
+      "skill_tags": [
+        "part1_person_action"
+      ]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-09-q02.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "D",
+      "transcript": "(A) A sound technician is testing a microphone in a recording booth.\n(B) Musical instruments are being hung along a brick wall.\n(C) Cardboard boxes are stacked neatly on a tiled floor.\n(D) Microphones and audio accessories are stored inside lined compartments.",
+      "explanation": "Trong ảnh là hệ thống kệ tủ gỗ chia ô vuông có lót lớp nhung xanh dương bên trong, chứa nhiều micro, dây cáp cuộn và phụ kiện âm thanh ('Microphones and audio accessories are stored inside lined compartments') → chọn (D). (A) sai vì không có người trong ảnh, (B) dùng bẫy bị động tiếp diễn 'are being hung' và không có nhạc cụ hay tường gạch, (C) sai vì không có thùng carton hay sàn gạch.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-09-q03.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "A",
+      "transcript": "(A) A computer monitor and keyboards sit on a desk next to a tripod.\n(B) An editor is typing on a wireless keyboard in a bright studio.\n(C) Studio lights are being adjusted behind a wooden desk.\n(D) A framed painting hangs directly above the tripod.",
+      "explanation": "Ảnh chụp góc làm việc tối với màn hình máy tính, hai bàn phím và một chiếc đèn đứng phát sáng đặt trên bàn gỗ, bên cạnh bàn có một chân máy ba chân dựng trên sàn ('A computer monitor and keyboards sit on a desk next to a tripod') → chọn (A). (B) sai vì không có người trong ảnh, (C) dùng bẫy bị động tiếp diễn 'are being adjusted' dù không có người thao tác, (D) sai vì bức tường phía trên chân máy hoàn toàn trống, không có tranh treo.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-09-q04.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "C",
+      "transcript": "(A) A filmmaker is dismantling a tripod inside an empty studio.\n(B) A street sign is being painted by a city maintenance worker.\n(C) A video camera with an attached microphone is raised on a pole above a crowd.\n(D) Musicians are performing together on a covered outdoor stage.",
+      "explanation": "Trong ảnh ngoài trời, một máy quay phim gắn micro định hướng phía trên được nâng cao trên cây gậy/chân đơn vượt lên trên đám đông bên dưới ('A video camera with an attached microphone is raised on a pole above a crowd') → chọn (C). (A) sai vì cảnh ở ngoài trời có đông người chứ không phải phòng thu trống, (B) dùng bẫy bị động tiếp diễn 'is being painted' và không có công nhân sơn biển báo, (D) sai vì không có nhạc công hay sân khấu có mái che.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-09-q05.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "B",
+      "transcript": "(A) A librarian is stacking magazines onto a wooden bookshelf.\n(B) A row of hardcover books stands upright on a red metal table.\n(C) Boxes of flyers are being unpacked on the lower shelves.\n(D) Framed posters are mounted on the wall above the desk.",
+      "explanation": "Trong ảnh là chiếc bàn kim loại màu đỏ đặt sát tường; trên mặt bàn có một hàng sách bìa cứng xếp thẳng đứng cạnh một tờ giấy trắng ('A row of hardcover books stands upright on a red metal table') → chọn (B). (A) sai vì không có người trong ảnh và đây là bàn kim loại đỏ chứ không phải giá sách gỗ, (C) dùng bẫy bị động tiếp diễn 'are being unpacked' và hai tầng kệ bên dưới đều trống, (D) sai vì tường phía trên bàn không treo áp phích.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-09-q06.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "A",
+      "transcript": "(A) A person is plucking the strings of a musical instrument.\n(B) A technician is tuning a grand piano in a concert hall.\n(C) Guitar strings are being packaged into plastic sleeves.\n(D) Both hands are resting flat on a wooden tabletop.",
+      "explanation": "Ảnh cận cảnh đen trắng chụp bàn tay một người (có đeo móng gảy ở ngón cái) đang gảy các dây kim loại của một cây đàn dây ('A person is plucking the strings of a musical instrument') → chọn (A). (B) sai vì đây là nhạc cụ dây dạng đàn guitar cộng hưởng chứ không phải đại dương cầm, (C) dùng bẫy bị động tiếp diễn 'are being packaged' sai ngữ cảnh, (D) sai vì bàn tay đang gảy dây đàn chứ không đặt úp trên mặt bàn.",
+      "skill_tags": [
+        "part1_person_action"
+      ]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Who is directing the documentary commercial for CopperLens Productions in London?\n(A) Yes, the camera crew arrived yesterday.\n(B) Julian Vance flew in from Toronto to lead the shoot.\n(C) Every Tuesday at our London office.",
+      "explanation": "Câu hỏi 'Who' hỏi ai đang đạo diễn quảng cáo tài liệu cho CopperLens Productions tại London → chọn (B) nêu rõ Julian Vance đã bay từ Toronto sang để chỉ đạo buổi quay. (A) là bẫy Yes/No, (C) trả lời tần suất và lặp từ 'London'.",
+      "skill_tags": [
+        "part2_wh_who",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Where did Folio Press Publishing move the advance review copies for the autumn catalog?\n(A) Actually, the editor revised the foreword.\n(B) No, the book launch is next Friday.\n(C) To the secure storage room behind reception.",
+      "explanation": "Câu hỏi 'Where' hỏi Folio Press Publishing đã chuyển các bản sách đọc thử cho danh mục mùa thu đi đâu → chọn (C) chỉ địa điểm cụ thể 'To the secure storage room behind reception'. (A) nói về việc sửa lời tựa không liên quan, (B) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_where"
+      ]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: When will Prism Creative Agency unveil the rebranding campaign for the airline account?\n(A) The client hasn't signed off on the final slogan yet.\n(B) In the main conference room on the fourth floor.\n(C) Yes, the billboards look striking.",
+      "explanation": "Câu hỏi 'When' hỏi khi nào Prism Creative Agency ra mắt chiến dịch tái định vị thương hiệu → chọn (A) trả lời gián tiếp rằng khách hàng vẫn chưa phê duyệt khẩu hiệu cuối cùng (hàm ý chưa có thời điểm công bố). (B) trả lời nơi chốn, (C) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_when",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Did Naomi Takahashi confirm the acoustic guitar shipment from Stradivari Music House?\n(A) About thirty vintage amplifiers.\n(B) At the Toronto showroom.\n(C) She's been in a recording session all morning.",
+      "explanation": "Câu hỏi Yes/No hỏi Naomi Takahashi đã xác nhận lô đàn guitar thùng từ Stradivari Music House chưa → chọn (C) trả lời gián tiếp rằng cô ấy bận thu âm suốt cả buổi sáng (nên chưa thể xác nhận hoặc người nói chưa hỏi được cô ấy). (A) trả lời số lượng thiết bị khác, (B) trả lời nơi chốn.",
+      "skill_tags": [
+        "part2_yes_no",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Should we book Studio B or Studio C at Wavelength Studios for the podcast interview?\n(A) Yes, the microphone stands are adjustable.\n(B) Every Wednesday morning at nine.\n(C) Whichever room has better soundproofing.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi nên đặt phòng Studio B hay Studio C ở Wavelength Studios → chọn (C) đưa ra tiêu chí chọn gián tiếp: phòng nào cách âm tốt hơn thì chọn. (A) là bẫy Yes/No cho câu hỏi lựa chọn, (B) trả lời thời gian định kỳ.",
+      "skill_tags": [
+        "part2_choice_question",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Why was the press briefing for the Sydney film festival postponed until Thursday?\n(A) Because the editing suite is on the second floor.\n(B) The keynote speaker's flight from Los Angeles was delayed.\n(C) About two hundred journalists attended.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do buổi họp báo cho liên hoan phim Sydney bị hoãn sang thứ Năm → chọn (B) nêu nguyên nhân hợp lý: chuyến bay của diễn giả chính từ Los Angeles bị trễ. (A) dùng từ 'Because' làm bẫy nhưng nội dung phi lý, (C) nêu số lượng người tham dự ở quá khứ.",
+      "skill_tags": [
+        "part2_wh_why"
+      ]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Didn't Sebastien Moreau already send the high-resolution typography files to the printer?\n(A) No, he noticed a kerning error on the cover page.\n(B) A set of wireless headphones.\n(C) At the Amsterdam design expo.",
+      "explanation": "Câu hỏi phủ định hỏi chẳng phải Sebastien Moreau đã gửi tệp phông chữ độ phân giải cao cho nhà in rồi sao → chọn (A) giải thích lý do chưa gửi vì anh ấy phát hiện lỗi giãn cách chữ trên trang bìa. (B) là đồ vật không liên quan, (C) trả lời địa điểm.",
+      "skill_tags": [
+        "part2_negative_question"
+      ]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: The acoustic panels in booth four still aren't blocking out street traffic noise.\n(A) Turn left at the next traffic light.\n(B) Let's reschedule the voiceover session for tonight.\n(C) Yes, the podcast episode was downloaded twice.",
+      "explanation": "Câu trần thuật phàn nàn các tấm tiêu âm trong buồng thu số bốn vẫn không chặn được tiếng ồn xe cộ ngoài phố → chọn (B) đề xuất giải pháp thực tế: dời buổi thu lồng tiếng sang tối nay. (A) bẫy lặp từ 'traffic', (C) là bẫy Yes/No không hợp ngữ cảnh.",
+      "skill_tags": [
+        "part2_statement",
+        "part2_indirect_response",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: How are we transporting the grand piano from Stradivari Music House to the concert hall?\n(A) It costs four thousand dollars to tune.\n(B) A specialized moving company has been hired.\n(C) No, the recital starts at seven.",
+      "explanation": "Câu hỏi 'How' hỏi cách vận chuyển cây đại dương cầm từ Stradivari Music House tới phòng hòa nhạc → chọn (B) nêu phương án: đã thuê một công ty vận chuyển chuyên dụng. (A) trả lời chi phí lên dây đàn, (C) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_how"
+      ]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: What did the focus group say about the new packaging design for the skincare line?\n(A) Zoe Campbell is still compiling their feedback.\n(B) On recycled cardboard stock.\n(C) Sure, I'll pack those boxes right away.",
+      "explanation": "Câu hỏi 'What' hỏi nhóm khảo sát nhận xét gì về thiết kế bao bì mới → chọn (A) trả lời gián tiếp rằng Zoe Campbell vẫn đang tổng hợp ý kiến phản hồi (chưa có kết quả). (B) nêu chất liệu giấy, (C) bẫy âm gần giống 'packaging' và 'pack'.",
+      "skill_tags": [
+        "part2_wh_what",
+        "part2_indirect_response",
+        "trap_similar_sound"
+      ]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Could you proofread the press release before Evelyn Cho distributes it to the media outlets?\n(A) The media kit was printed in Amsterdam.\n(B) Around fifteen pages long.\n(C) Of course, send the draft over to my desk.",
+      "explanation": "Câu đề nghị lịch sự nhờ hiệu đính thông cáo báo chí trước khi Evelyn Cho phát hành → chọn (C) đồng ý thực hiện 'Of course, send the draft over to my desk'. (A) bẫy lặp từ 'media', (B) trả lời độ dài.",
+      "skill_tags": [
+        "part2_request",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Which color palette did Arjun Mehta select for the Folio Press Publishing website redesign?\n(A) The muted navy and warm ivory option.\n(B) They publish mostly architectural monographs.\n(C) By the end of the third quarter.",
+      "explanation": "Câu hỏi 'Which' hỏi Arjun Mehta chọn bảng màu nào cho việc thiết kế lại trang web của Folio Press Publishing → chọn (A) chỉ rõ lựa chọn màu xanh hải quân trầm và ngà ấm. (B) nói về dòng sách xuất bản, (C) trả lời thời hạn.",
+      "skill_tags": [
+        "part2_wh_which"
+      ]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Tessa Van Dijk is moderating the panel on independent radio broadcasting, isn't she?\n(A) On ninety-eight point five FM.\n(B) Yes, I bought a new radio yesterday.\n(C) Actually, Marcus Cole stepped in to host it.",
+      "explanation": "Câu hỏi đuôi xác nhận xem Tessa Van Dijk có điều phối buổi tọa đàm về phát thanh độc lập không → chọn (C) đính chính gián tiếp rằng Marcus Cole đã thay cô ấy dẫn chương trình. (A) nêu tần số đài, (B) bẫy lặp từ 'radio'.",
+      "skill_tags": [
+        "part2_tag_question",
+        "part2_indirect_response",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Would you prefer to shoot the lifestyle portraits on location or against a studio backdrop?\n(A) At CopperLens Productions in Los Angeles.\n(B) Shooting on location will give us much better natural light.\n(C) Yes, please bring an extra tripod.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi muốn chụp chân dung ngoài thực địa hay phông nền trong studio → chọn (B) chọn phương án đầu kèm lý do ánh sáng tự nhiên đẹp hơn. (A) nêu tên công ty và thành phố, (C) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_choice_question"
+      ]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: How much time is left before Wavelength Studios needs the mastered audio tracks?\n(A) Three tracks on the debut album.\n(B) In the mixing booth downstairs.\n(C) We have until five o'clock this afternoon.",
+      "explanation": "Câu hỏi 'How much time' hỏi còn bao lâu trước hạn Wavelength Studios cần các bản âm thanh hoàn chỉnh → chọn (C) nêu mốc thời gian còn lại đến 5 giờ chiều nay. (A) bẫy lặp từ 'tracks', (B) trả lời nơi chốn.",
+      "skill_tags": [
+        "part2_wh_how",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: I didn't realize the print run for the hardcover edition had already sold out.\n(A) Folio Press is ordering a second printing right away.\n(B) He ran out to get some coffee.\n(C) The cover illustration won an award.",
+      "explanation": "Câu trần thuật bày tỏ sự ngạc nhiên khi đợt in ấn bản bìa cứng đã bán hết → chọn (A) phản hồi hợp lý rằng Folio Press đang đặt tái bản ngay lập tức. (B) bẫy âm gần giống 'print run' và 'ran out', (C) lệch trọng tâm.",
+      "skill_tags": [
+        "part2_statement",
+        "part2_indirect_response",
+        "trap_similar_sound"
+      ]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Are the violin bows at Stradivari Music House available for short-term rental?\n(A) The concert lasts about ninety minutes.\n(B) Yes, we offer weekly and monthly rates.\n(C) In the display case near the entrance.",
+      "explanation": "Câu hỏi Yes/No hỏi vĩ kéo đàn violin tại Stradivari Music House có cho thuê ngắn hạn không → chọn (B) xác nhận có và nêu gói giá theo tuần, theo tháng. (A) trả lời thời lượng buổi hòa nhạc, (C) trả lời vị trí trưng bày.",
+      "skill_tags": [
+        "part2_yes_no"
+      ]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Where can I find the updated brand guidelines for Prism Creative Agency?\n(A) Prism Creative opened a branch in Sydney.\n(B) Try checking the shared folder under Client Assets.\n(C) No, the logo wasn't changed.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi tìm tài liệu hướng dẫn thương hiệu mới cập nhật của Prism Creative Agency → chọn (B) gợi ý gián tiếp kiểm tra thư mục dùng chung trong mục Client Assets. (A) bẫy lặp tên công ty, (C) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_where",
+        "part2_indirect_response",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Would you like me to calibrate the studio monitors before the sound engineer arrives?\n(A) That'd be a huge help, thanks.\n(B) The computer screen is on the desk.\n(C) At two-thirty this afternoon.",
+      "explanation": "Câu đề nghị giúp đỡ hỏi có muốn người nói cân chỉnh loa kiểm âm phòng thu trước khi kỹ sư âm thanh tới không → chọn (A) vui vẻ nhận lời cảm ơn. (B) bẫy đa nghĩa của từ 'monitors' (hiểu nhầm sang màn hình máy tính), (C) trả lời giờ giấc.",
+      "skill_tags": [
+        "part2_offer",
+        "trap_similar_sound"
+      ]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Who approved the overtime budget for the overnight film shoot in Toronto?\n(A) Only about three hours of footage.\n(B) Yes, the lighting rig was expensive.\n(C) You'd have to ask someone in the finance department.",
+      "explanation": "Câu hỏi 'Who' hỏi ai đã duyệt ngân sách làm thêm giờ cho buổi quay đêm ở Toronto → chọn (C) trả lời gián tiếp bằng cách hướng dẫn hỏi bộ phận tài chính (vì người nói không biết). (A) trả lời thời lượng cảnh quay, (B) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_who",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Aren't the graphic designers presenting the billboard mockups to the client today?\n(A) Didn't you get the calendar update?\n(B) On a glossy matte finish.\n(C) Yes, the client's office is downtown.",
+      "explanation": "Câu hỏi phủ định hỏi chẳng phải hôm nay các nhà thiết kế đồ họa sẽ trình bày mẫu biển quảng cáo cho khách hàng sao → chọn (A) đáp lại bằng một câu hỏi tu từ gián tiếp ('Bạn chưa nhận được thông báo cập nhật lịch à?', hàm ý lịch đã thay đổi). (B) mô tả chất liệu in không hợp lý, (C) bẫy lặp từ 'client'.",
+      "skill_tags": [
+        "part2_negative_question",
+        "part2_indirect_response",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: What caused the static interference during yesterday's live broadcast?\n(A) Almost forty thousand listeners tuned in.\n(B) A loose cable on the main mixing console.\n(C) Every morning from six to nine.",
+      "explanation": "Câu hỏi 'What' hỏi nguyên nhân gây nhiễu tĩnh điện trong buổi phát sóng trực tiếp hôm qua → chọn (B) nêu rõ nguyên nhân là một sợi cáp bị lỏng trên bàn trộn âm thanh chính. (A) nêu số lượng thính giả, (C) nêu khung giờ phát sóng.",
+      "skill_tags": [
+        "part2_wh_what"
+      ]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Did Evelyn Cho want the podcast transcripts formatted as plain text or Word documents?\n(A) She recorded the interview in London.\n(B) No, the audio quality was crystal clear.\n(C) She said Word documents are easier to annotate.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi Evelyn Cho muốn bản chép lời podcast ở định dạng văn bản thuần hay tài liệu Word → chọn (C) xác nhận chọn tài liệu Word vì dễ chú thích hơn. (A) nói nơi thu phỏng vấn, (B) là bẫy Yes/No cho câu hỏi lựa chọn.",
+      "skill_tags": [
+        "part2_choice_question"
+      ]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: I still haven't heard back from the literary agent about our revised manuscript.\n(A) She's probably swamped after the book fair in Amsterdam.\n(B) The bookstore closes at eight.\n(C) Yes, I read the first chapter.",
+      "explanation": "Câu trần thuật nói người nói vẫn chưa nhận được hồi âm từ người đại diện văn học về bản thảo đã chỉnh sửa → chọn (A) phản hồi hợp lý giải thích có thể cô ấy đang quá tải sau hội chợ sách ở Amsterdam. (B) nói giờ đóng cửa hiệu sách, (C) là bẫy Yes/No.",
+      "skill_tags": [
+        "part2_statement",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Why hasn't Arjun Mehta uploaded the retouched campaign photos to the client portal yet?\n(A) He took them with a telephoto lens.\n(B) In the photography studio on the fifth floor.\n(C) The server has been down since noon.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do Arjun Mehta chưa tải ảnh chiến dịch đã chỉnh sửa lên cổng thông tin khách hàng → chọn (C) nêu nguyên nhân gián tiếp: máy chủ bị sập từ trưa. (A) nói về ống kính chụp ảnh, (B) trả lời nơi chốn.",
+      "skill_tags": [
+        "part2_wh_why",
+        "part2_indirect_response"
+      ]
+    }
+  ]
+}

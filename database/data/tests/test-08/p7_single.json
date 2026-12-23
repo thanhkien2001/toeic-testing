@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — MetroLine Transit Elmwood Station & Park Trail Upgrade",
+        "content": "<div class=\"notice-box\"><p><strong>METROLINE TRANSIT &amp; GREENPATH LANDSCAPING — PUBLIC WORKS NOTICE</strong><br><em>Elmwood Light-Rail Station &amp; Cedar Creek Park Trail Improvements (Manchester)</em></p><p>Beginning <strong>Monday, May 11, through Friday, May 22</strong>, MetroLine Transit will resurface the eastbound boarding platform at Elmwood Station while GreenPath Landscaping installs permeable stone walkways and native shade trees along the adjacent Cedar Creek Park Trail. During this twelve-day work window, the eastbound rail entrance on Oakridge Avenue will remain closed to all pedestrians, and passengers must board eastbound trains from the temporary wooden ramp on the west side of the station.</p><p><strong>Bicycle &amp; Footbridge Access:</strong> Cyclists commuting between downtown Manchester and the Riverside Business District may continue using the Cedar Creek timber footbridge on weekdays from <strong>6:00 A.M. to 9:30 A.M.</strong> and <strong>4:00 P.M. to 7:00 P.M.</strong> Outside those peak commuting hours, the footbridge will be closed for crane deliveries and heavy soil grading.</p><p>Standard MetroLine day passes remain valid on shuttle bus Route 14, which will run every ten minutes between Elmwood Station and Maple Park Station throughout the upgrade. Residents with accessibility questions may contact MetroLine Field Coordinator Rebecca Shaw at 555-0148.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "How should eastbound passengers board trains at Elmwood Station from May 11 to May 22?",
+        "options": {
+          "A": "By entering through the Oakridge Avenue gate before 9:30 A.M.",
+          "B": "By riding shuttle bus Route 14 directly to Riverside Business District",
+          "C": "By using a temporary wooden ramp located on the station's west side",
+          "D": "By crossing the Cedar Creek timber footbridge behind the east platform"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 1 của thông báo nêu rõ lối vào phía đông trên đường Oakridge Avenue sẽ đóng cửa và hành khách phải lên tàu hướng đông từ dốc gỗ tạm thời ở phía tây nhà ga ('passengers must board eastbound trains from the temporary wooden ramp on the west side of the station').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 148,
+        "content": "When is the Cedar Creek timber footbridge open to cyclists on weekdays during the project?",
+        "options": {
+          "A": "During designated morning and evening rush periods",
+          "B": "Throughout the entire day except on Mondays and Fridays",
+          "C": "Only between 9:30 A.M. and 4:00 P.M. for crane safety",
+          "D": "Continuously during all twelve days of the landscaping upgrade"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Bicycle & Footbridge Access quy định cầu đi bộ bằng gỗ chỉ mở cho người đi xe đạp vào các ngày trong tuần từ 6:00 A.M.–9:30 A.M. và 4:00 P.M.–7:00 P.M., tức các khung giờ cao điểm sáng và chiều ('Outside those peak commuting hours, the footbridge will be closed').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — Solis Energy Systems Commercial Rooftop Solar Package",
+        "content": "<p><strong>CUT COMMERCIAL POWER COSTS WITH SOLIS ENERGY SYSTEMS</strong></p><p>Operating a warehouse, workshop, or retail building in <strong>Austin</strong> or <strong>Calgary</strong>? Solis Energy Systems now offers its <strong>SunDeck Commercial 40</strong> rooftop solar package—engineered for flat and low-slope commercial roofs with high-efficiency bifacial panels, weather-sealed aluminum racking, and real-time inverter monitoring.</p><ul><li><strong>Turnkey Engineering &amp; Permits:</strong> Our licensed crews handle structural roof load checks, municipal electrical filings, and utility interconnection paperwork.</li><li><strong>Spring Installation Bonus:</strong> Businesses that sign a turnkey installation contract by <strong>April 30</strong> using promo code <strong>SOLIS-25</strong> receive a <strong>$3,500 rebate</strong> on panel hardware plus a <strong>complimentary five-year roof-sealant inspection plan</strong>.</li><li><strong>Free Site Assessment:</strong> Request a custom shade and output estimate at solisenergysystems.com/commercial (valid commercial utility bill required).</li></ul><p><em>Promotion Terms: The $3,500 hardware rebate is deducted directly from the final installation invoice once utility interconnection is approved and cannot be applied toward standalone battery backups or routine maintenance visits. Offer is restricted to commercial properties in the Austin and Calgary service areas and excludes residential single-family homes.</em></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is stated about the $3,500 rebate offered by Solis Energy Systems?",
+        "options": {
+          "A": "It is issued immediately as a cash payment when a business books a free site assessment.",
+          "B": "It may be used to discount standalone battery backup systems for workshops.",
+          "C": "It applies to both residential homes and commercial warehouses across North America.",
+          "D": "It is subtracted from the final bill after utility interconnection receives approval."
+        },
+        "correct_option": "D",
+        "explanation": "Phần Promotion Terms nêu rõ: 'The $3,500 hardware rebate is deducted directly from the final installation invoice once utility interconnection is approved and cannot be applied toward standalone battery backups or routine maintenance visits.' Ngoài ra ưu đãi chỉ áp dụng cho bất động sản thương mại tại Austin và Calgary, loại trừ nhà ở dân dụng.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 150,
+        "content": "What must a business submit when requesting a free shade and output estimate?",
+        "options": {
+          "A": "A signed structural roof load check from a local inspector",
+          "B": "A current commercial electricity or utility bill",
+          "C": "Promo code SOLIS-25 along with a deposit payment",
+          "D": "A municipal electrical permit issued before April 30"
+        },
+        "correct_option": "B",
+        "explanation": "Mục Free Site Assessment ghi chú rõ điều kiện nhận ước tính bóng râm và sản lượng điện miễn phí tại trang web là: '(valid commercial utility bill required)' — cần cung cấp hóa đơn tiện ích thương mại hợp lệ.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — TimberCraft Builders Custom Oak Paneling Delivery",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Anders Lind (8:14 A.M.):</span> Brianna, the delivery truck carrying our custom white-oak wall panels from the Gothenburg mill just broke an axle outside Copenhagen. The freight dispatcher says a replacement flatbed won't reach the Harborview Lobby site until 2:30 P.M.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Brianna Hayes (8:18 A.M.):</span> That's tight—CivicArch Studio's lead architect, Keiko Mori, scheduled her finish inspection for 4:00 P.M. tomorrow, and those panels still need two hours to acclimate indoors before we mount them. Can our carpentry crew shift to the reception desk trim this morning instead?</div><div class=\"chat-msg\"><span class=\"sender\">Anders Lind (8:22 A.M.):</span> Already checked with the foreman. The brass inlays for the reception desk are in storage, so the crew can fit the maple countertop and trim until noon. Once the oak panels arrive at 2:30, we'll stack them inside the climate-controlled mezzanine overnight so they are ready for mounting at 7:00 A.M. tomorrow.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Brianna Hayes (8:25 A.M.):</span> Smart plan. I'll call Keiko right now and ask if she can push tomorrow's finish inspection from 4:00 P.M. to 5:30 P.M. just to give the crew an extra buffer.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why will the white-oak wall panels arrive later than expected at the Harborview Lobby site?",
+        "options": {
+          "A": "The Gothenburg mill failed to finish sealing the wood before departure.",
+          "B": "The transport vehicle experienced a mechanical breakdown on the road.",
+          "C": "CivicArch Studio requested a last-minute design change to the lobby trim.",
+          "D": "Traffic delays inside downtown Copenhagen closed the main loading dock."
+        },
+        "correct_option": "B",
+        "explanation": "Lúc 8:14 A.M., Anders nhắn tin báo: 'the delivery truck carrying our custom white-oak wall panels from the Gothenburg mill just broke an axle outside Copenhagen' — xe tải chở hàng bị gãy trục (hỏng hóc cơ khí) trên đường đến công trường.",
+        "skill_tags": ["part7_chat_purpose", "part7_paraphrase"]
+      },
+      {
+        "question_number": 152,
+        "content": "What will Ms. Hayes most likely do next?",
+        "options": {
+          "A": "Retrieve the brass inlays for the reception desk from storage",
+          "B": "Arrange for a replacement flatbed truck from the Gothenburg mill",
+          "C": "Contact Ms. Mori to request a slightly later inspection time tomorrow",
+          "D": "Instruct the carpentry crew to mount the oak panels at 2:30 P.M. today"
+        },
+        "correct_option": "C",
+        "explanation": "Ở tin nhắn cuối lúc 8:25 A.M., Brianna Hayes nói: 'I'll call Keiko right now and ask if she can push tomorrow's finish inspection from 4:00 P.M. to 5:30 P.M.' — liên hệ với Keiko Mori để xin lùi giờ kiểm tra hoàn thiện vào ngày mai muộn hơn một chút.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — CivicArch Studio Timber Canopy Permit & Engineering Revision",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Keiko Mori &lt;k.mori@civicarchstudio.com&gt;<br><strong>To:</strong> Tariq Haddad &lt;t.haddad@metroline.example&gt;; Anders Lind &lt;a.lind@timbercraft.example&gt;<br><strong>Cc:</strong> Diego Navarro &lt;d.navarro@solisenergysystems.com&gt;<br><strong>Date:</strong> August 12<br><strong>Subject:</strong> Revised Structural Drawings — Northgate Transit Pavilion Canopy</div><p>Dear Tariq and Anders,</p><p>Yesterday afternoon, the Copenhagen Municipal Building Department completed its review of our structural submission for the Northgate Transit Pavilion. While the city engineers approved our laminated spruce roof beams and foundation footings, they requested one modification before issuing the final construction permit: the overhang along the south passenger plaza must be shortened by <strong>0.6 meters</strong> to maintain clearance for city maintenance ladder trucks.</p><p>Because shortening the south overhang reduces the usable roof surface by approximately 18 square meters, Diego Navarro's team at Solis Energy Systems has adjusted the photovoltaic array layout from 48 panels to 44 higher-wattage modules so the station's projected daily electricity output remains unchanged. Please note that the updated steel bracket drawings will not affect the subterranean drainage pipes that GreenPath Landscaping installed last month.</p><p>TimberCraft Builders should hold off on cutting the south-side fascia boards until we upload Revision C of the shop blueprints to the shared project portal by <strong>Thursday, August 14 at 1:00 P.M.</strong> In the meantime, your millwork crew may proceed with sanding and weather-treating the interior acoustic ceiling slats, whose dimensions remain identical. Once Revision C is signed off by the municipal inspector next Tuesday, Tariq's transit operations staff can schedule the overnight crane closure for the final week of August.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "Why did the Copenhagen Municipal Building Department delay issuing the final construction permit?",
+        "options": {
+          "A": "The south roof overhang needed to be shortened to allow access for maintenance vehicles.",
+          "B": "The laminated spruce roof beams failed to meet city wind-load standards.",
+          "C": "Subterranean drainage pipes interfered with the pavilion's foundation footings.",
+          "D": "The station's daily solar electricity output fell below municipal requirements."
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 1 nêu lý do cơ quan xây dựng thành phố yêu cầu chỉnh sửa trước khi cấp phép cuối cùng: 'the overhang along the south passenger plaza must be shortened by 0.6 meters to maintain clearance for city maintenance ladder trucks' (cần rút ngắn phần mái hiên phía nam 0,6 m để chừa khoảng trống cho xe thang bảo trì của thành phố).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 154,
+        "content": "How did Solis Energy Systems respond to the smaller roof surface?",
+        "options": {
+          "A": "By relocating four solar panels onto the interior acoustic ceiling",
+          "B": "By canceling the photovoltaic installation along the south plaza",
+          "C": "By reducing the transit station's projected daily electricity target",
+          "D": "By installing fewer panels with higher individual power ratings"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 2 giải thích: 'adjusted the photovoltaic array layout from 48 panels to 44 higher-wattage modules so the station's projected daily electricity output remains unchanged' — giảm số lượng tấm pin từ 48 xuống 44 nhưng dùng loại công suất cao hơn để giữ nguyên sản lượng điện dự kiến.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 155,
+        "content": "What is TimberCraft Builders advised to do before Thursday, August 14 at 1:00 P.M.?",
+        "options": {
+          "A": "Begin cutting the south-side fascia boards to the shorter 0.6-meter length",
+          "B": "Continue preparing the interior ceiling slats while waiting for Revision C blueprints",
+          "C": "Schedule the overnight crane closure with MetroLine Transit operations",
+          "D": "Coordinate with GreenPath Landscaping to inspect the drainage pipes"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 3 dặn TimberCraft Builders tạm dừng cắt ván diềm mái phía nam đến khi bản vẽ Revision C được tải lên vào thứ Năm 14/8 lúc 1:00 P.M., và trong lúc đó: 'your millwork crew may proceed with sanding and weather-treating the interior acoustic ceiling slats, whose dimensions remain identical.'",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — GreenPath Landscaping Autumn Urban Canopy & Stormwater Schedule",
+        "content": "<p><strong>GREENPATH LANDSCAPING — AUTUMN MUNICIPAL PROJECT DISPATCH SCHEDULE</strong></p><table class=\"toeic-table\"><thead><tr><th>Project Code &amp; Site</th><th>City</th><th>Material Staging Cutoff</th><th>On-Site Work Window</th><th>Scope &amp; Crew Requirements</th></tr></thead><tbody><tr><td>GP-108 (Harbor Esplanade Planters)</td><td>Gothenburg</td><td>Oct 5 · 16:00 CET</td><td>Oct 7 – Oct 9</td><td>24 cedar planter boxes; TimberCraft joinery crew; street lane closure</td></tr><tr><td>GP-214 (Oakridge Rain Gardens)</td><td>Manchester</td><td>Oct 8 · 12:00 GMT</td><td>Oct 10 – Oct 13</td><td>Bioswale excavation &amp; 180 native shrubs; hydro-vac truck required</td></tr><tr><td>GP-302 (Westside Solar Plaza)</td><td>Austin</td><td>Oct 12 · 17:00 CDT</td><td>Oct 14 – Oct 16</td><td>Permeable pavers &amp; shade canopy; utility line locate clearance mandatory</td></tr><tr><td>GP-419 (Bow River Terrace)</td><td>Calgary</td><td>Oct 15 · 15:00 MDT</td><td>Oct 18 – Oct 21</td><td>Retaining wall stonework &amp; 40 birch trees; heated tarp protection</td></tr></tbody></table><p><strong>Site Coordination &amp; Dispatch Rules:</strong></p><ul><li>Subcontractors supplying custom woodwork or stonework must deliver all pre-finished units to the municipal staging yard at least <strong>24 hours before the Material Staging Cutoff</strong> to pass moisture and dimension checks.</li><li>Projects requiring a <strong>street lane closure</strong> must have reflective barricade permits posted on-site prior to 7:00 A.M. on the first day of the On-Site Work Window; late postings incur a $450 municipal re-inspection fee.</li><li>Sites involving deep excavation or subsurface paving must receive written <strong>utility line locate clearance</strong> before any mechanized digging or compacting begins.</li><li>Due to early autumn frost risks in Calgary, heated tarp protection is provided exclusively for <strong>GP-419</strong> and must be reserved through GreenPath's equipment depot no later than October 14.</li></ul>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which project requires reflective barricade permits to be posted before 7:00 A.M. on the first workday?",
+        "options": {
+          "A": "GP-214 (Oakridge Rain Gardens)",
+          "B": "GP-302 (Westside Solar Plaza)",
+          "C": "GP-108 (Harbor Esplanade Planters)",
+          "D": "GP-419 (Bow River Terrace)"
+        },
+        "correct_option": "C",
+        "explanation": "Quy tắc 2 nêu dự án nào cần đóng làn đường ('street lane closure') phải niêm yết giấy phép rào chắn phản quang trước 7:00 A.M. ngày làm việc đầu tiên. Đối chiếu cột Scope & Crew Requirements trong bảng: chỉ có GP-108 (Harbor Esplanade Planters) ghi 'street lane closure'.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      },
+      {
+        "question_number": 157,
+        "content": "By what deadline must TimberCraft joinery units for GP-108 reach the municipal staging yard?",
+        "options": {
+          "A": "October 4 at 16:00 CET",
+          "B": "October 5 at 16:00 CET",
+          "C": "October 6 at 16:00 CET",
+          "D": "October 7 at 07:00 CET"
+        },
+        "correct_option": "A",
+        "explanation": "Quy tắc 1 yêu cầu nhà thầu phụ cung cấp đồ gỗ hoàn thiện sẵn phải giao hàng tới bãi tập kết ít nhất 24 giờ trước mốc Material Staging Cutoff ('at least 24 hours before the Material Staging Cutoff'). Tra hàng 1 của GP-108: Material Staging Cutoff là Oct 5 · 16:00 CET → trừ đi 24 giờ là October 4 at 16:00 CET.",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "What is indicated about heated tarp protection?",
+        "options": {
+          "A": "It is available as an optional add-on for Oakridge Rain Gardens in Manchester.",
+          "B": "It must be inspected at the municipal staging yard along with custom stonework.",
+          "C": "Subcontractors must reserve it at least twenty-four hours after work begins.",
+          "D": "It is restricted to a single project in Calgary and must be booked by October 14."
+        },
+        "correct_option": "D",
+        "explanation": "Quy tắc cuối nêu rõ: 'heated tarp protection is provided exclusively for GP-419 and must be reserved through GreenPath's equipment depot no later than October 14' (chỉ cung cấp riêng cho dự án GP-419 tại Calgary và phải đặt trước muộn nhất ngày 14/10).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — TimberCraft Builders Kiln-Drying & Millwork Moisture Standard",
+        "content": "<div class=\"doc-header\"><strong>INTERNAL MEMORANDUM</strong><br><strong>To:</strong> Shop Supervisors, Site Foremen, and Procurement Leads — TimberCraft Builders<br><strong>From:</strong> Jonas Berg, Director of Fabrication Quality<br><strong>Date:</strong> June 9<br><strong>Subject:</strong> Updated Hardwood Moisture Testing and Job-Site Storage Protocol</div><p>During our spring commercial fit-outs in Gothenburg and Copenhagen, field teams reported minor edge cupping on solid ash reception counters and lobby benches installed inside newly poured concrete buildings. [1] Post-installation audits confirmed that fresh concrete slabs released residual humidity into unfinished wood panels that had been delivered before building HVAC dehumidifiers were commissioned. [2] To eliminate costly rework and warranty replacements, TimberCraft Builders is adopting a revised moisture-verification policy effective <strong>July 1</strong>.</p><p>Under the updated standard, all architectural hardwood—including white oak, European ash, and Douglas fir—must register between <strong>6% and 8% internal moisture content</strong> on a calibrated pinless meter before leaving our fabrication shop. Once pallets arrive at a client construction site, site foremen must verify that ambient relative humidity inside the enclosed room stays between 35% and 50% for at least seventy-two consecutive hours prior to unwrapping protective vapor barriers. [3] If site conditions fall outside that target range, foremen must log a temporary climate hold in the FieldSync app and notify CivicArch Studio's project manager before any mounting brackets are anchored.</p><p>Additionally, all custom-milled ceiling beams destined for transit stations or semi-covered outdoor pavilions must receive two factory coats of UV-resistant marine sealer rather than standard interior lacquer. [4] Shop supervisors should update crate inspection tags this month and review the new meter-calibration checklist with apprentices during Friday's safety briefing.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "What caused the edge cupping reported on ash counters and benches during the spring?",
+        "options": {
+          "A": "The fabrication shop applied interior lacquer instead of UV-resistant marine sealer.",
+          "B": "Moisture escaping from newly poured concrete affected panels delivered before dehumidifiers were running.",
+          "C": "Carpenters used uncalibrated pinless meters while inspecting European ash pallets.",
+          "D": "Protective vapor barriers tore during overnight transit between Gothenburg and Copenhagen."
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1 nêu kết quả kiểm tra sau lắp đặt: 'fresh concrete slabs released residual humidity into unfinished wood panels that had been delivered before building HVAC dehumidifiers were commissioned' — độ ẩm dư từ sàn bê tông mới đổ thoát ra tác động lên các tấm gỗ được giao trước khi hệ thống hút ẩm HVAC đi vào hoạt động.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 160,
+        "content": "What must site foremen do if a room's humidity falls outside the 35%–50% range?",
+        "options": {
+          "A": "Return the hardwood pallets immediately to the fabrication shop for re-drying",
+          "B": "Unwrap the vapor barriers for seventy-two hours so the wood can adjust",
+          "C": "Apply a second coat of marine sealer before anchoring mounting brackets",
+          "D": "Record a climate hold in FieldSync and alert CivicArch Studio's project manager"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối đoạn 2 quy định rõ: 'If site conditions fall outside that target range, foremen must log a temporary climate hold in the FieldSync app and notify CivicArch Studio's project manager before any mounting brackets are anchored.'",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Only after three consecutive daily readings confirm stable humidity may installers open the crates and begin acclimation.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cần chèn nhắc tới 'three consecutive daily readings confirm stable humidity' nối tiếp trực tiếp ý 'at least seventy-two consecutive hours prior to unwrapping protective vapor barriers' (72 giờ liên tiếp = 3 ngày) ngay trước vị trí [3], đồng thời dẫn sang câu xử lý ngoại lệ 'If site conditions fall outside that target range...' ngay sau [3].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — Solis Energy Systems Rooftop Inverter Commissioning",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Diego Navarro (10:02 A.M.):</span> Morning, everyone. My electrical crew finished mounting the three commercial inverters on the Southbank Library roof in Manchester, and we're ready to run the final grid-tie synchronization test before lunch.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Fiona Cho (10:06 A.M.):</span> Before you energize the array, check the breaker schedule CivicArch Studio sent over yesterday. The library's backup diesel generator shares the main distribution bus, and Tariq wanted a mechanical lockout tag placed on Panel B during testing.</div><div class=\"chat-msg\"><span class=\"sender\">Diego Navarro (10:10 A.M.):</span> Good catch—Panel B's lockout tag is already in place, and I confirmed with the library facilities engineer that the generator is switched to manual off. We'll just need twenty minutes to verify voltage phase matching across all three phases.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Tariq Haddad (10:15 A.M.):</span> Hold on—city power inspectors just pulled into the loading bay for a surprise walkthrough of our MetroLine transit substation next door, and they asked to see the Southbank Library electrical room right after. Let's not jump the gun until they're in the room with us.</div><div class=\"chat-msg\"><span class=\"sender\">Fiona Cho (10:19 A.M.):</span> Makes total sense. Diego, keep the inverters powered down for now. Once Tariq brings the inspectors up at 10:45 A.M., you can run the synchronization check live so they can sign off on the commissioning certificate on the spot.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Diego Navarro (10:22 A.M.):</span> Will do. My crew will spend the next twenty-five minutes labeling the rooftop conduit junction boxes while we wait for Tariq's group.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "What did Ms. Cho remind Mr. Navarro to verify before energizing the solar array?",
+        "options": {
+          "A": "Whether a mechanical lockout tag had been installed on Panel B",
+          "B": "Whether the library's backup generator had been disconnected permanently",
+          "C": "Whether the rooftop conduit junction boxes had already been labeled",
+          "D": "Whether MetroLine Transit had scheduled a substation shutdown"
+        },
+        "correct_option": "A",
+        "explanation": "Lúc 10:06 A.M., Fiona Cho nhắc Diego: 'Before you energize the array, check the breaker schedule CivicArch Studio sent over yesterday. The library's backup diesel generator shares the main distribution bus, and Tariq wanted a mechanical lockout tag placed on Panel B during testing.'",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. Haddad most likely mean when he writes, \"Let's not jump the gun until they're in the room with us\"?",
+        "options": {
+          "A": "The crew should dismantle the inverters before the city inspectors enter the building.",
+          "B": "The inspectors should evaluate the MetroLine substation instead of the library roof.",
+          "C": "Mr. Navarro should wait to conduct the synchronization test until the inspectors arrive to watch.",
+          "D": "Ms. Cho should ask the library facilities engineer to restart the diesel generator early."
+        },
+        "correct_option": "C",
+        "explanation": "Lúc 10:15 A.M., Tariq báo thanh tra điện lực thành phố vừa tới và muốn xem phòng điện Thư viện Southbank ngay sau đó; Fiona đáp lại ngay lúc 10:19 A.M.: 'keep the inverters powered down for now. Once Tariq brings the inspectors up at 10:45 A.M., you can run the synchronization check live so they can sign off... on the spot.' → Ý Tariq là đừng vội chạy kiểm tra hòa lưới trước mà hãy chờ thanh tra có mặt rồi làm trực tiếp.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What will Mr. Navarro's crew do until 10:45 A.M.?",
+        "options": {
+          "A": "Assist city inspectors at the MetroLine transit substation",
+          "B": "Check voltage phase matching across the three commercial inverters",
+          "C": "File the signed commissioning certificate with CivicArch Studio",
+          "D": "Attach identification labels to rooftop conduit junction boxes"
+        },
+        "correct_option": "D",
+        "explanation": "Tin nhắn cuối lúc 10:22 A.M. của Diego viết: 'My crew will spend the next twenty-five minutes labeling the rooftop conduit junction boxes while we wait for Tariq's group.' (Dán nhãn các hộp đấu nối ống dẫn trên mái trong 25 phút chờ nhóm Tariq lên lúc 10:45 A.M.).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — TimberCraft Builders Commercial Carpentry & Fit-Out Statement",
+        "content": "<div class=\"doc-header\"><strong>TIMBERCRAFT BUILDERS LTD. — COMMERCIAL MILLWORK &amp; SITE CONTRACTING</strong><br><strong>Invoice #:</strong> TC-2026-3109 · <strong>Project #:</strong> CA-442 (Calgary Civic Pavilion)<br><strong>Issue Date:</strong> November 2 · <strong>Payment Due:</strong> December 2 (Net 30)<br><strong>Bill To:</strong> CivicArch Studio — Western Operations (Attn: Brianna Hayes)</div><table class=\"toeic-table\"><thead><tr><th>Item Code</th><th>Work &amp; Material Description</th><th>Quantity</th><th>Unit Rate</th><th>Amount (CAD)</th></tr></thead><tbody><tr><td>MIL-110</td><td>Custom White-Oak Acoustic Wall Panels (Fabricated)</td><td>80 panels</td><td>$140.00</td><td>$11,200.00</td></tr><tr><td>MIL-204</td><td>Laminated Spruce Canopy Fascia Trim (Marine Sealed)</td><td>1 lot</td><td>$3,400.00</td><td>$3,400.00</td></tr><tr><td>INS-305</td><td>On-Site Carpentry Mounting &amp; Laser Alignment</td><td>60 hours</td><td>$90.00</td><td>$5,400.00</td></tr><tr><td>EQP-412</td><td>Weekend Scissor-Lift Rental &amp; Operator</td><td>2 days</td><td>$650.00</td><td>$1,300.00</td></tr><tr><td>FEE-901</td><td>Municipal Curb-Lane Staging Permit (Pass-Through)</td><td>1 permit</td><td>$700.00</td><td>$700.00</td></tr></tbody></table><p><strong>Total Balance Due: $22,000.00 CAD</strong></p><p><strong>Billing &amp; Adjustment Notes:</strong> Electronic bank transfers settled in full by <strong>November 12</strong> qualify for a <strong>5% prompt-payment discount</strong>, calculated solely on TimberCraft's in-house fabrication and installation charges (codes <strong>MIL-110</strong>, <strong>MIL-204</strong>, and <strong>INS-305</strong>). Third-party equipment rentals (EQP-412) and municipal pass-through permits (FEE-901) are excluded from all discounts. Charge EQP-412 was incurred when CivicArch Studio requested Saturday access to complete ceiling trim ahead of the city's solar inspection. Billing inquiries must be submitted in writing within <strong>10 business days</strong> of the issue date. If the city later refunds any portion of permit FEE-901, TimberCraft Builders will credit that amount toward CivicArch Studio's December phase invoice rather than issuing a cash reimbursement.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How much would CivicArch Studio pay if it settled the invoice in full by electronic transfer on November 10?",
+        "options": {
+          "A": "$20,900.00 CAD",
+          "B": "$21,000.00 CAD",
+          "C": "$20,000.00 CAD",
+          "D": "$22,000.00 CAD"
+        },
+        "correct_option": "B",
+        "explanation": "Thanh toán vào ngày 10/11 (trước hạn 12/11) được hưởng chiết khấu 5%, nhưng chỉ tính trên ba mã MIL-110 ($11,200) + MIL-204 ($3,400) + INS-305 ($5,400) = $20,000.00 CAD (không tính EQP-412 và FEE-901). Mức giảm 5% của $20,000 là $1,000 → Tổng thanh toán: $22,000.00 − $1,000.00 = $21,000.00 CAD. (Phương án A $20,900 là bẫy tính 5% trên cả $22,000).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "Why was charge EQP-412 added to the invoice?",
+        "options": {
+          "A": "CivicArch Studio asked to perform weekend ceiling trim work before an upcoming solar inspection.",
+          "B": "TimberCraft Builders needed an extra lift to unload white-oak panels from the delivery truck.",
+          "C": "The Calgary municipal permit office required two extra days of curb-lane staging.",
+          "D": "Weather delays prevented carpenters from finishing laser alignment during regular weekday hours."
+        },
+        "correct_option": "A",
+        "explanation": "Phần ghi chú nêu rõ nguyên nhân khoản phí EQP-412: 'Charge EQP-412 was incurred when CivicArch Studio requested Saturday access to complete ceiling trim ahead of the city's solar inspection.' (CivicArch Studio yêu cầu thi công cuối tuần để kịp hoàn tất nẹp trần trước đợt kiểm tra điện mặt trời).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 167,
+        "content": "What will TimberCraft Builders do if the city issues a partial refund for permit FEE-901?",
+        "options": {
+          "A": "Send an electronic bank transfer to CivicArch Studio within ten business days",
+          "B": "Apply an additional five-percent discount to the scissor-lift rental fee",
+          "C": "Deduct the refunded amount from CivicArch Studio's invoice for the next phase",
+          "D": "Waive future municipal curb-lane staging fees on all Calgary projects"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối hóa đơn quy định: 'If the city later refunds any portion of permit FEE-901, TimberCraft Builders will credit that amount toward CivicArch Studio's December phase invoice rather than issuing a cash reimbursement.' (Khấu trừ số tiền hoàn lại vào hóa đơn giai đoạn tháng 12 thay vì hoàn tiền mặt).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — MetroLine Transit & CivicArch Studio Solar-Timber Station Initiative",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — METROLINE TRANSIT &amp; CIVICARCH STUDIO</strong><br><em>September 15 · Gothenburg &amp; Copenhagen</em></div><p>MetroLine Transit and architecture firm CivicArch Studio unveiled a $42 million regional program yesterday to retrofit eighteen commuter rail stations across Gothenburg and Copenhagen with solar-generating timber canopies and landscaped rainwater plazas. Scheduled for phased completion over the next twenty-four months, the initiative aims to supply nearly 40 percent of station lighting and ticket-kiosk electricity from rooftop solar arrays while lowering stormwater runoff into municipal sewers.</p><p>Central to the design is a modular cross-laminated timber frame fabricated off-site by TimberCraft Builders, allowing crews to hoist pre-assembled roof sections onto station piers during brief overnight rail closures. Rather than pouring massive steel-and-concrete overhangs that disrupt commuter platforms for weeks, engineers bolt lightweight wooden trusses directly onto existing concrete footings. According to MetroLine Transit Director Tariq Haddad, prefabrication lets project teams weather intense autumn storms without falling behind municipal opening deadlines.</p><p>Urban planning analysts point to two features distinguishing the project from earlier transit upgrades. First, GreenPath Landscaping will replace asphalt station forecourts with drought-tolerant native grasses and permeable granite pavers that filter rainwater naturally into underground cisterns. Second, Solis Energy Systems is installing bidirectional inverter banks capable of feeding surplus midday solar power back into MetroLine's electric bus charging depots. Both partners noted, however, that Gothenburg's Harbor Central Station—originally planned for Phase One—will defer its canopy installation until next spring while utility crews relocate an aging high-voltage feeder line beneath the west plaza.</p><p>\"Public transit stations should function as productive neighborhood infrastructure, not sterile concrete corridors,\" said CivicArch Studio Principal Keiko Mori. \"By pairing sustainable Nordic carpentry with clean solar generation and living green spaces, these hubs lower operating costs while welcoming daily riders.\" Construction on the first three pilot stations in Copenhagen begins this November, with full eighteen-station completion projected for autumn 2028.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "A municipal dispute over relocating high-voltage power lines in Copenhagen",
+          "B": "A new electric bus fleet ordered by MetroLine Transit for Gothenburg",
+          "C": "A commercial warranty program launched by TimberCraft Builders",
+          "D": "A joint program to upgrade transit stations with solar timber canopies and green plazas"
+        },
+        "correct_option": "D",
+        "explanation": "Toàn bài thông cáo đưa tin về chương trình hợp tác trị giá 42 triệu USD giữa MetroLine Transit và CivicArch Studio nhằm cải tạo 18 nhà ga tàu điện tại Gothenburg và Copenhagen bằng mái vòm gỗ tích hợp điện mặt trời và quảng trường cây xanh thấm nước.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "The word \"weather\" in paragraph 2, sentence 3, is closest in meaning to",
+        "options": {
+          "A": "forecast",
+          "B": "withstand",
+          "C": "suspend",
+          "D": "measure"
+        },
+        "correct_option": "B",
+        "explanation": "Trong ngữ cảnh câu 3 đoạn 2 ('prefabrication lets project teams weather intense autumn storms without falling behind municipal opening deadlines'), động từ 'weather' mang nghĩa chịu đựng, vượt qua (các cơn bão mùa thu dữ dội) mà không bị trễ tiến độ → đồng nghĩa gần nhất với 'withstand'.",
+        "skill_tags": ["part7_vocabulary_in_context"]
+      },
+      {
+        "question_number": 170,
+        "content": "Which of the following is NOT mentioned as a feature of the station upgrade program?",
+        "options": {
+          "A": "Demolishing existing concrete station footings to pour new steel foundations",
+          "B": "Routing surplus daytime solar power to electric bus charging depots",
+          "C": "Replacing asphalt forecourts with permeable pavers and native plants",
+          "D": "Hoisting pre-assembled timber roof sections during overnight rail closures"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 2 nêu ngược lại với A: kỹ sư bắt bu-lông khung giàn gỗ nhẹ trực tiếp lên móng bê tông sẵn có thay vì đổ mái bê tông cốt thép đồ sộ ('engineers bolt lightweight wooden trusses directly onto existing concrete footings'). Trong khi đó, B (đoạn 3: feeding surplus midday solar power back into MetroLine's electric bus charging depots), C (đoạn 3: replace asphalt station forecourts with drought-tolerant native grasses and permeable granite pavers) và D (đoạn 2: hoist pre-assembled roof sections onto station piers during brief overnight rail closures) đều có trong bài.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 171,
+        "content": "Why has Harbor Central Station in Gothenburg been postponed from Phase One?",
+        "options": {
+          "A": "TimberCraft Builders lacked sufficient cross-laminated timber panels for its roof.",
+          "B": "GreenPath Landscaping could not source enough permeable granite pavers before November.",
+          "C": "Utility workers must first move an old underground power cable beneath the west plaza.",
+          "D": "Commuter groups objected to overnight rail closures during the autumn storm season."
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối đoạn 3 giải thích rõ: 'Gothenburg's Harbor Central Station—originally planned for Phase One—will defer its canopy installation until next spring while utility crews relocate an aging high-voltage feeder line beneath the west plaza.' (Phải chờ đội tiện ích di dời đường cáp điện cao thế cũ bên dưới quảng trường phía tây).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "newsletter",
+        "title": "Industry Newsletter — Integrated Timber, Solar, and Landscape Design in Urban Builds",
+        "content": "<div class=\"doc-header\"><strong>URBAN ARCHITECTURE &amp; SUSTAINABLE BUILDING QUARTERLY · ISSUE 14</strong><br><em>Feature Report: Coordinated Digital Twins Bridge Carpentry, Solar Engineering, and Park Design</em></div><p>For decades, commercial building developers managed structural carpentry, rooftop renewable power, and exterior park landscaping as sequential, isolated contracts. [1] Today, however, tight municipal carbon mandates and compressed urban construction schedules have made disconnected handoffs prohibitively expensive. Across cities such as Austin, Calgary, and Copenhagen, architectural firms are adopting shared 3-D building models that coordinate timber joinery, solar conduit routing, and subsurface tree-root zones months before ground is broken.</p><p>At CivicArch Studio, senior project coordinator Fiona Cho leads interdisciplinary coordination reviews bringing carpenters, solar engineers, and landscape architects around a single digital blueprint. \"In traditional builds, a carpenter mounts custom roof fascia only to discover weeks later that solar installers need to drill through those exact beams for inverter conduits,\" Ms. Cho explains. \"By modeling every bracket, cable tray, and drainage pipe in advance, TimberCraft Builders can pre-cut concealed channels in its Gothenburg workshop rather than improvising on ladders at the job site.\" [2] Crucially, the shared model also locks material tolerances early, preventing field change orders when two subcontractors specify incompatible fasteners or waterproof membranes.</p><p>Coordination across trades is equally critical below ground level, where urban streetscapes compete with utility lines and stormwater vaults. Rebecca Shaw, urban landscape planner at GreenPath Landscaping, observes that nearly one-third of municipal park tree failures result not from poor nursery stock, but from compacted construction soil and unmapped electrical trenches installed during building erection. [3] Whenever heavy equipment compresses planting beds or severs irrigation sleeves without updating site drawings, newly planted street trees struggle to establish deep root systems during their first summer.</p><p>To prevent those costly post-occupancy repairs, Solis Energy Systems and GreenPath Landscaping recently tested an integrated commissioning checklist on two municipal transit plazas in Austin and Manchester. The joint inspection verified roof solar anchorage, timber drip-edge flashing, and soil-aeration grates together before final contractor payments were released, cutting punch-list defects by 45 percent. [4] Industry observers note, however, that smaller family-run woodworking shops and local paving crews often lack dedicated BIM software specialists—suggesting that universal adoption of shared digital models will unfold gradually across the commercial building sector.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "According to Ms. Cho, what advantage does shared 3-D modeling offer TimberCraft Builders?",
+        "options": {
+          "A": "It eliminates the need to hire licensed solar engineers for rooftop installations.",
+          "B": "It allows carpenters to adjust beam dimensions on ladders during site assembly.",
+          "C": "It replaces municipal building inspections with automated workshop approvals.",
+          "D": "It enables concealed cable channels to be milled indoors before delivery to the site."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 2 trích lời Fiona Cho: 'By modeling every bracket, cable tray, and drainage pipe in advance, TimberCraft Builders can pre-cut concealed channels in its Gothenburg workshop rather than improvising on ladders at the job site.' — giúp cắt sẵn các rãnh đi dây ngầm ngay tại xưởng ở Gothenburg trước khi giao ra công trường thay vì xử lý bị động trên thang.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 173,
+        "content": "According to Ms. Shaw, what causes nearly one-third of urban park tree failures?",
+        "options": {
+          "A": "Compacted soil and unrecorded utility trenching created during construction",
+          "B": "Low-quality young trees delivered from regional landscaping nurseries",
+          "C": "Excessive shade cast by oversized rooftop solar panels on nearby buildings",
+          "D": "Incompatible fasteners used to secure wooden planter boxes"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 3 trích lời Rebecca Shaw: gần 1/3 số cây công viên đô thị chết/kém phát triển bắt nguồn 'not from poor nursery stock, but from compacted construction soil and unmapped electrical trenches installed during building erection' — do đất bị nén chặt khi thi công và rãnh điện không được cập nhật trên bản vẽ.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 174,
+        "content": "What requirement was part of the integrated commissioning checklist tested in Austin and Manchester?",
+        "options": {
+          "A": "Requiring small woodworking shops to hire full-time BIM software specialists",
+          "B": "Inspecting solar mounts, timber flashing, and soil grates together prior to final payment",
+          "C": "Replacing municipal stormwater vaults with permeable granite walkways",
+          "D": "Allowing contractors to skip subsurface soil testing on transit plazas"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 4 mô tả quy trình kiểm tra tích hợp được thử nghiệm tại Austin và Manchester: 'The joint inspection verified roof solar anchorage, timber drip-edge flashing, and soil-aeration grates together before final contractor payments were released' — nghiệm thu đồng thời giá đỡ điện mặt trời, nẹp chống thấm gỗ và ghi thoát khí đất trước khi giải ngân khoản thanh toán cuối.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Encouraged by that drop in defects, municipal procurement officers in both cities plan to include the joint checklist in next year's public tenders.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "D",
+        "explanation": "Cụm 'that drop in defects' và 'in both cities' tham chiếu trực tiếp đến mức giảm 45% lỗi hoàn thiện ('cutting punch-list defects by 45 percent') tại hai thành phố Austin và Manchester ngay trước vị trí [4], đồng thời tạo chuyển ý tự nhiên sang nhận xét thận trọng 'Industry observers note, however...' ngay sau [4].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

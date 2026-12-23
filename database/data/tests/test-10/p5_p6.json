@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "AutoCare Motors will offer _______ brake inspections to all fleet customers throughout October.",
+      "options": {
+        "A": "compliment",
+        "B": "compliments",
+        "C": "complimentary",
+        "D": "complimented"
+      },
+      "correct_option": "C",
+      "explanation": "Trước cụm danh từ 'brake inspections' cần một tính từ bổ nghĩa cho danh từ → chọn 'complimentary' (miễn phí). 'compliment' là động từ/danh từ, 'compliments' là danh từ số nhiều/động từ chia ngôi thứ 3, và 'complimented' là dạng quá khứ/phân từ mang nghĩa 'được khen ngợi' không hợp nghĩa.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "Passengers traveling to the airport on Pacific Civic Transit Route 40 must _______ their fare cards upon boarding.",
+      "options": {
+        "A": "validate",
+        "B": "hesitate",
+        "C": "decorate",
+        "D": "postpone"
+      },
+      "correct_option": "A",
+      "explanation": "Ngữ cảnh đi xe buýt công cộng: hành khách phải quẹt/xác nhận hợp lệ thẻ vé ('validate their fare cards') khi lên xe → chọn 'validate'. 'hesitate' (do dự), 'decorate' (trang trí), và 'postpone' (trì hoãn) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 103,
+      "content": "The summer classical concert series at SilverLake Resort will begin promptly _______ 7:30 P.M. on Saturday.",
+      "options": {
+        "A": "on",
+        "B": "in",
+        "C": "among",
+        "D": "at"
+      },
+      "correct_option": "D",
+      "explanation": "Trước mốc giờ cụ thể ('7:30 P.M.') luôn dùng giới từ 'at'. 'on' dùng với ngày/thứ, 'in' dùng với tháng/năm/buổi, còn 'among' mang nghĩa 'trong số'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 104,
+      "content": "Vanguard Telecom engineers tested the backup fiber line _______ the primary switch in Seoul underwent maintenance.",
+      "options": {
+        "A": "during",
+        "B": "while",
+        "C": "because of",
+        "D": "despite"
+      },
+      "correct_option": "B",
+      "explanation": "Theo sau chỗ trống là một mệnh đề hoàn chỉnh ('the primary switch in Seoul underwent maintenance'), nên cần một liên từ → chọn 'while' (trong khi). 'during', 'because of', và 'despite' đều là giới từ chỉ đi với cụm danh từ hoặc V-ing.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 105,
+      "content": "Priya Deshmukh spoke _______ about Halcyon Legal Group's recent expansion into corporate arbitration in Ottawa.",
+      "options": {
+        "A": "enthusiastically",
+        "B": "enthusiasm",
+        "C": "enthusiastic",
+        "D": "enthusiast"
+      },
+      "correct_option": "A",
+      "explanation": "Sau động từ thường 'spoke' cần một trạng từ bổ nghĩa chỉ cách thức → chọn 'enthusiastically' (một cách hào hứng/nhiệt tình). 'enthusiasm' là danh từ, 'enthusiastic' là tính từ, và 'enthusiast' là danh từ chỉ người.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 106,
+      "content": "Since opening its Munich workshop in 2019, AutoCare Motors _______ more than 12,000 hybrid vehicles.",
+      "options": {
+        "A": "services",
+        "B": "will service",
+        "C": "has serviced",
+        "D": "is servicing"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm thời gian 'Since + mốc quá khứ' ('Since opening its Munich workshop in 2019') là dấu hiệu đặc trưng của thì hiện tại hoàn thành diễn tả hành động kéo dài từ quá khứ đến hiện tại → chọn 'has serviced'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 107,
+      "content": "Every guest suite at SilverLake Resort features a private balcony overlooking the _______ waterfront.",
+      "options": {
+        "A": "expired",
+        "B": "urgent",
+        "C": "reluctant",
+        "D": "scenic"
+      },
+      "correct_option": "D",
+      "explanation": "Ngữ cảnh khu nghỉ dưỡng ven hồ: ban công riêng nhìn ra bờ hồ có cảnh quan đẹp → chọn 'scenic' (đẹp như tranh, nên thơ). 'expired' (hết hạn), 'urgent' (khẩn cấp), và 'reluctant' (miễn cưỡng) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 108,
+      "content": "Colin Fraser drafted the client confidentiality agreement himself and sent _______ to the senior partners for review.",
+      "options": {
+        "A": "its",
+        "B": "it",
+        "C": "itself",
+        "D": "they"
+      },
+      "correct_option": "B",
+      "explanation": "Sau ngoại động từ 'sent' cần một đại từ tân ngữ thay thế cho danh từ số ít 'the client confidentiality agreement' đã nhắc ở vế trước → chọn 'it'. 'its' là tính từ sở hữu, 'itself' là đại từ phản thân, còn 'they' là đại từ chủ ngữ số nhiều.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 109,
+      "content": "Precision tolerances on our Perth assembly line require regular _______ of all optical measurement sensors.",
+      "options": {
+        "A": "calibrate",
+        "B": "calibrated",
+        "C": "calibration",
+        "D": "calibrates"
+      },
+      "correct_option": "C",
+      "explanation": "Sau tính từ 'regular' và trước cụm giới từ 'of all optical measurement sensors' cần một danh từ làm tân ngữ cho động từ 'require' → chọn 'calibration' (sự hiệu chuẩn).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 110,
+      "content": "The symphony hall's acoustic panels _______ by a specialized acoustics firm before last Friday's opening gala.",
+      "options": {
+        "A": "were adjusted",
+        "B": "adjusted",
+        "C": "are adjusting",
+        "D": "have adjusted"
+      },
+      "correct_option": "A",
+      "explanation": "Chủ ngữ chỉ vật 'The symphony hall's acoustic panels' đi với tác nhân 'by a specialized acoustics firm' và mốc quá khứ 'before last Friday's opening gala' → cần thể bị động thì quá khứ đơn: 'were adjusted'.",
+      "skill_tags": ["part5_verb_voice"]
+    },
+    {
+      "question_number": 111,
+      "content": "All shuttle buses departing from Terminal 2 operate _______ fifteen-minute intervals during peak morning hours.",
+      "options": {
+        "A": "between",
+        "B": "among",
+        "C": "against",
+        "D": "at"
+      },
+      "correct_option": "D",
+      "explanation": "Cụm giới từ chuẩn chỉ tần suất lặp lại đều đặn trong giao thông: 'at [time] intervals' (cách nhau mỗi ... phút) → chọn 'at'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 112,
+      "content": "Before signing the municipal bus procurement contract, Halcyon Legal Group carefully reviewed each _______ regarding warranty coverage.",
+      "options": {
+        "A": "passenger",
+        "B": "clause",
+        "C": "luggage",
+        "D": "rehearsal"
+      },
+      "correct_option": "B",
+      "explanation": "Ngữ cảnh pháp lý khi rà soát hợp đồng mua sắm xe buýt ('procurement contract ... regarding warranty coverage'): công ty luật xem xét kỹ từng điều khoản → chọn 'clause' (điều khoản hợp đồng). 'passenger' (hành khách), 'luggage' (hành lý), và 'rehearsal' (buổi tổng duyệt) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 113,
+      "content": "Lukas Brandt received formal _______ from the Munich Chamber Orchestra for organizing its annual fundraising concert.",
+      "options": {
+        "A": "recognize",
+        "B": "recognizable",
+        "C": "recognition",
+        "D": "recognized"
+      },
+      "correct_option": "C",
+      "explanation": "Sau ngoại động từ 'received' và tính từ 'formal' cần một danh từ → chọn 'recognition' (sự công nhận / vinh danh chính thức).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 114,
+      "content": "Vanguard Telecom will waive the router installation fee _______ business subscribers sign a two-year service agreement.",
+      "options": {
+        "A": "provided that",
+        "B": "in spite of",
+        "C": "prior to",
+        "D": "regardless of"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là một mệnh đề hoàn chỉnh ('business subscribers sign a two-year service agreement'), nên cần liên từ điều kiện 'provided that' (với điều kiện là / miễn là). 'in spite of', 'prior to', và 'regardless of' đều là cụm giới từ không đi trực tiếp với mệnh đề.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 115,
+      "content": "By the time Stephanie Ortiz arrives at the San Francisco depot tomorrow morning, mechanics _______ the diagnostic tests.",
+      "options": {
+        "A": "completed",
+        "B": "are completing",
+        "C": "have completed",
+        "D": "will have completed"
+      },
+      "correct_option": "D",
+      "explanation": "Cấu trúc 'By the time + S + V (hiện tại đơn chỉ tương lai)' diễn tả một hành động sẽ hoàn tất trước một thời điểm trong tương lai ('tomorrow morning') → dùng thì tương lai hoàn thành 'will have completed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 116,
+      "content": "Because demand for lakeside cabins peaks in July, SilverLake Resort advises guests to reserve rooms well in _______.",
+      "options": {
+        "A": "delay",
+        "B": "advance",
+        "C": "margin",
+        "D": "surface"
+      },
+      "correct_option": "B",
+      "explanation": "Thành ngữ cố định trong ngành khách sạn/du lịch: 'well in advance' = đặt trước từ rất sớm. 'delay' (sự trì hoãn), 'margin' (biên độ), và 'surface' (bề mặt) không kết hợp với 'in' để chỉ việc đặt phòng sớm.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 117,
+      "content": "The new automated lathe produces stainless-steel turbine shafts with _______ consistency across large production runs.",
+      "options": {
+        "A": "remarkable",
+        "B": "remarkably",
+        "C": "remark",
+        "D": "remarks"
+      },
+      "correct_option": "A",
+      "explanation": "Sau giới từ 'with' và trước danh từ 'consistency' cần một tính từ bổ nghĩa cho danh từ → chọn 'remarkable' (đáng kinh ngạc / vượt trội).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 118,
+      "content": "Camille Dubois met with the Ottawa transit commissioners, several of _______ expressed strong support for electrifying downtown bus routes.",
+      "options": {
+        "A": "who",
+        "B": "whose",
+        "C": "whom",
+        "D": "which"
+      },
+      "correct_option": "C",
+      "explanation": "Trong mệnh đề quan hệ không xác định có lượng từ + giới từ ('several of _______') thay thế cho danh từ chỉ người ('transit commissioners'), sau giới từ 'of' bắt buộc dùng đại từ quan hệ tân ngữ 'whom'.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 119,
+      "content": "_______ the heavy snowfall in Ottawa last night, Pacific Civic Transit kept all airport express routes running on schedule.",
+      "options": {
+        "A": "Although",
+        "B": "Unless",
+        "C": "Because",
+        "D": "Despite"
+      },
+      "correct_option": "D",
+      "explanation": "Theo sau chỗ trống là cụm danh từ 'the heavy snowfall in Ottawa last night' và ý nghĩa nhượng bộ tương phản (tuyết rơi dày nhưng xe buýt vẫn chạy đúng giờ) → chọn giới từ 'Despite'. 'Although', 'Unless', và 'Because' đều là liên từ cần mệnh đề theo sau.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 120,
+      "content": "Mei-Ling Zhou noted that installing noise-dampening barriers along the highway will _______ traffic sounds near the concert hall.",
+      "options": {
+        "A": "mitigate",
+        "B": "imitate",
+        "C": "escalate",
+        "D": "compile"
+      },
+      "correct_option": "A",
+      "explanation": "Tường cách âm dọc đường cao tốc có tác dụng làm dịu, giảm nhẹ tiếng ồn giao thông gần phòng hòa nhạc → chọn 'mitigate' (làm giảm nhẹ). 'imitate' (bắt chước), 'escalate' (leo thang), và 'compile' (biên soạn) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "Halcyon Legal Group requires all paralegals to handle client records with the utmost _______.",
+      "options": {
+        "A": "discreet",
+        "B": "discreetly",
+        "C": "discretion",
+        "D": "discretionary"
+      },
+      "correct_option": "C",
+      "explanation": "Sau giới từ 'with' và tính từ so sánh nhất 'the utmost' cần một danh từ → chọn 'discretion' ('with the utmost discretion' = với sự thận trọng và bảo mật cao nhất). 'discreet' và 'discretionary' là tính từ, 'discreetly' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 122,
+      "content": "Not only did AutoCare Motors replace the worn brake rotors, _______ its technicians also recalibrated the stability sensors.",
+      "options": {
+        "A": "and",
+        "B": "but",
+        "C": "yet",
+        "D": "nor"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc liên từ tương quan chuẩn với đảo ngữ ở vế đầu: 'Not only + trợ động từ + S + V, but ... also ...' (Không những ... mà còn ...) → chọn 'but'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 123,
+      "content": "_______ in Munich for over three decades, the chamber ensemble attracts soloists from across Europe each autumn.",
+      "options": {
+        "A": "Establish",
+        "B": "Establishing",
+        "C": "To establish",
+        "D": "Established"
+      },
+      "correct_option": "D",
+      "explanation": "Mệnh đề phân từ rút gọn đứng đầu câu bổ nghĩa cho chủ ngữ 'the chamber ensemble' (mang nghĩa bị động: được thành lập tại Munich hơn ba thập kỷ) → dùng quá khứ phân từ 'Established'.",
+      "skill_tags": ["part5_participle"]
+    },
+    {
+      "question_number": 124,
+      "content": "Min-Jae Han warned that even a minor voltage fluctuation could _______ the calibration of the laser cutting machines.",
+      "options": {
+        "A": "compromise",
+        "B": "accommodate",
+        "C": "reimburse",
+        "D": "congratulate"
+      },
+      "correct_option": "A",
+      "explanation": "Động từ 'compromise' trong ngữ cảnh kỹ thuật mang nghĩa làm tổn hại, ảnh hưởng xấu đến độ chính xác ('compromise the calibration') → chọn 'compromise'. 'accommodate' (đáp ứng/chứa), 'reimburse' (hoàn tiền), và 'congratulate' (chúc mừng) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 125,
+      "content": "Andre Williams presented a _______ argument during the contract dispute mediation in San Francisco.",
+      "options": {
+        "A": "compel",
+        "B": "compelling",
+        "C": "compelled",
+        "D": "compulsion"
+      },
+      "correct_option": "B",
+      "explanation": "Trước danh từ 'argument' (lập luận) cần một tính từ phân từ mang nghĩa chủ động miêu tả bản chất gây thuyết phục của lập luận → chọn 'compelling' (đầy sức thuyết phục). 'compelled' mang nghĩa bị ép buộc, không dùng để mô tả 'argument'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 126,
+      "content": "_______ the revised municipal ordinance, all tour buses must switch off their engines while parked outside SilverLake Resort.",
+      "options": {
+        "A": "On behalf of",
+        "B": "In addition to",
+        "C": "Pursuant to",
+        "D": "Regardless of"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm giới từ pháp lý chuẩn 'Pursuant to + quy định/sắc lệnh' mang nghĩa 'Chiếu theo / Theo đúng quy định của...' → chọn 'Pursuant to'. 'On behalf of' (thay mặt cho), 'In addition to' (ngoài ra), và 'Regardless of' (bất kể) đều sai nghĩa.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 127,
+      "content": "Following extensive road trials in Ottawa, Pacific Civic Transit found the electric commuter coaches remarkably _______ in subzero weather.",
+      "options": {
+        "A": "hesitant",
+        "B": "negligible",
+        "C": "tentative",
+        "D": "dependable"
+      },
+      "correct_option": "D",
+      "explanation": "Cấu trúc 'find + object + adjective': sau thử nghiệm đường trường, công ty vận tải nhận thấy xe buýt điện hoạt động cực kỳ đáng tin cậy trong thời tiết dưới 0 độ → chọn 'dependable'. 'hesitant' (do dự), 'negligible' (không đáng kể), và 'tentative' (tạm thời/dè dặt) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "Vanguard Telecom's satellite link maintains uninterrupted coverage _______ severe coastal storms disrupt terrestrial cables.",
+      "options": {
+        "A": "even when",
+        "B": "in case of",
+        "C": "owing to",
+        "D": "as well as"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là một mệnh đề hoàn chỉnh ('severe coastal storms disrupt terrestrial cables'), nên cần liên từ 'even when' (ngay cả khi). 'in case of', 'owing to', và 'as well as' đều không dùng để nối trực tiếp mệnh đề S + V ở đây.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 129,
+      "content": "Before certifying any aircraft bracket, the Perth plant conducts _______ stress testing under simulated flight loads.",
+      "options": {
+        "A": "rigor",
+        "B": "rigorous",
+        "C": "rigorously",
+        "D": "rigors"
+      },
+      "correct_option": "B",
+      "explanation": "Trước cụm danh từ 'stress testing' cần một tính từ bổ nghĩa → chọn 'rigorous' (nghiêm ngặt, khắt khe). 'rigor' và 'rigors' là danh từ, còn 'rigorously' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "Halcyon Legal Group expects its senior associates to _______ strict confidentiality throughout every corporate merger negotiation.",
+      "options": {
+        "A": "disclose",
+        "B": "abandon",
+        "C": "uphold",
+        "D": "provoke"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm động từ trang trọng trong môi trường luật: 'uphold strict confidentiality' = duy trì/tuân thủ nghiêm ngặt tính bảo mật. 'disclose' (tiết lộ), 'abandon' (từ bỏ), và 'provoke' (khiêu khích) đều trái nghĩa hoặc sai ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Fleet Maintenance Update at AutoCare Motors",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Lukas Brandt &lt;l.brandt@autocaremotors.de&gt;<br><strong>To:</strong> Stephanie Ortiz &lt;s.ortiz@halcyonlegal.com&gt;<br><strong>Date:</strong> September 12<br><strong>Subject:</strong> Fleet Maintenance Update — Munich Diagnostic Center</div><p>Dear Ms. Ortiz,</p><p>Thank you for entrusting AutoCare Motors with the quarterly servicing of Halcyon Legal Group's Munich executive fleet. Our technicians have [[131]] completed battery-health diagnostics and suspension alignments on all six hybrid sedans ahead of next week's regional summit.</p><p>During routine undercarriage inspections, however, we noted uneven tread wear on the rear tires of Vehicle #4. Although the brake pads remain in good condition, replacing those two rear tires before winter rains arrive will ensure [[132]] traction on wet cobblestones. [[133]]</p><p>Please reply to this message by Thursday at 3:00 P.M. if you authorize the tire replacement, so we can order the matching all-season set from our warehouse. Once the work is finalized, our service advisor [[134]] the updated inspection certificates to your office.</p><p>Best regards,<br>Lukas Brandt<br>Lead Service Manager, AutoCare Motors (Munich)</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "prompt",
+            "B": "prompted",
+            "C": "promptness",
+            "D": "promptly"
+          },
+          "correct_option": "D",
+          "explanation": "Giữa trợ động từ 'have' và quá khứ phân từ 'completed' cần một trạng từ bổ nghĩa cho động từ → chọn 'promptly' (nhanh chóng, kịp thời). 'prompt' là động từ/tính từ, 'prompted' là quá khứ/phân từ, và 'promptness' là danh từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "optimal",
+            "B": "vacant",
+            "C": "fragile",
+            "D": "casual"
+          },
+          "correct_option": "A",
+          "explanation": "Thay hai lốp sau trước mùa mưa giúp đảm bảo độ bám đường tối ưu ('optimal traction') trên mặt đường đá cuội ướt → chọn 'optimal'. 'vacant' (trống), 'fragile' (dễ vỡ), và 'casual' (thông thường) đều không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "AutoCare Motors recently relocated its administrative headquarters from Perth to Ottawa.",
+            "B": "We have attached a photographic tread-depth report and an itemized cost estimate for your approval.",
+            "C": "Executive sedans no longer require periodic suspension checks after their first year of operation.",
+            "D": "Winter tire laws in Munich were permanently repealed by the city council last spring."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) nối tiếp tự nhiên lời đề xuất thay lốp cho Xe số 4 bằng việc đính kèm báo cáo hình ảnh độ sâu gai lốp và bảng dự toán chi phí để khách hàng phê duyệt, dẫn thẳng sang lời đề nghị xác nhận ('if you authorize the tire replacement') ở đoạn 3. Các phương án (A), (C), và (D) đều sai thực tế hoặc mâu thuẫn với nội dung email.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "forwarded",
+            "B": "was forwarding",
+            "C": "will forward",
+            "D": "has been forwarding"
+          },
+          "correct_option": "C",
+          "explanation": "Mệnh đề trạng ngữ chỉ thời gian 'Once the work is finalized' (một khi công việc hoàn tất — hiện tại đơn mang nghĩa tương lai) đi với mệnh đề chính chia ở thì tương lai đơn → chọn 'will forward'.",
+          "skill_tags": ["part6_verb_tense"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memo — Fiber-Optic Node Migration Schedule",
+          "content": "<div class=\"doc-header\"><strong>TO:</strong> All Network Field Engineers<br><strong>FROM:</strong> Min-Jae Han, VP of Infrastructure, Vanguard Telecom<br><strong>DATE:</strong> October 3<br><strong>SUBJECT:</strong> Fiber-Optic Node Migration Schedule</div><p>Over the next four weeks, Vanguard Telecom will migrate regional enterprise traffic onto our newly installed high-capacity optical switches in Seoul and San Francisco. This upgrade is designed to eliminate peak-hour latency for corporate subscribers [[135]] cloud-based legal and manufacturing platforms.</p><p>[[136]] To prevent accidental packet loss during cutover windows, field engineers must verify signal attenuation on every trunk line before transferring live traffic. Detailed splicing diagrams and safety checklists are now posted on the Engineering Intranet.</p><p>[[137]], please keep your handheld optical power meters calibrated at all times during overnight shifts. Supervisors will review regional performance metrics at the end of the month to [[138]] whether additional bandwidth capacity is needed before year-end.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "operating",
+            "B": "operate",
+            "C": "operated",
+            "D": "operation"
+          },
+          "correct_option": "A",
+          "explanation": "Cụm danh từ 'corporate subscribers' là chủ thể thực hiện hành động vận hành các nền tảng đám mây ('who operate cloud-based...'), nên khi rút gọn mệnh đề quan hệ chủ động ta dùng hiện tại phân từ → chọn 'operating'.",
+          "skill_tags": ["part6_participle"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Most corporate subscribers have already canceled their fiber leases in favor of analog copper lines.",
+            "B": "Vanguard Telecom will discontinue all overnight maintenance shifts across Asia starting tomorrow.",
+            "C": "The San Francisco office handles residential cable television billing rather than enterprise networks.",
+            "D": "Because each optical switch carries thousands of simultaneous client connections, strict testing protocols remain essential."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) nhắc lại 'each optical switch' ở đoạn 1 và giải thích lý do vì sao quy trình kiểm tra nghiêm ngặt là bắt buộc, dẫn trực tiếp vào yêu cầu kỹ thuật ở câu liền sau ('To prevent accidental packet loss... field engineers must verify...'). Các phương án (A), (B), và (C) đều mâu thuẫn với nội dung bản ghi nhớ.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "Nevertheless",
+            "B": "Additionally",
+            "C": "Otherwise",
+            "D": "Conversely"
+          },
+          "correct_option": "B",
+          "explanation": "Đoạn 3 bổ sung thêm một yêu cầu vận hành nữa (giữ máy đo công suất quang cầm tay luôn được hiệu chuẩn trong ca đêm) bên cạnh các quy trình đã nêu ở đoạn 2 → chọn trạng từ liên kết bổ sung 'Additionally' (Ngoài ra).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "postpone",
+            "B": "imitate",
+            "C": "determine",
+            "D": "compliment"
+          },
+          "correct_option": "C",
+          "explanation": "Giám sát viên xem xét các chỉ số hiệu năng khu vực vào cuối tháng để xác định xem liệu có cần bổ sung dung lượng băng thông trước cuối năm hay không → chọn 'determine' ('determine whether...'). 'postpone' (trì hoãn), 'imitate' (bắt chước), và 'compliment' (khen ngợi) sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Public Transit Notice — Airport Express Terminal Relocation",
+          "content": "<div class=\"notice-box\"><h3>PUBLIC TRANSIT SERVICE NOTICE — AIRPORT EXPRESS TERMINAL</h3><p><strong>Issued by:</strong> Pacific Civic Transit | <strong>Location:</strong> Ottawa Central Bus Terminal<br><strong>Effective Date:</strong> November 1</p><p>Beginning November 1, Pacific Civic Transit will relocate all Route 900 Airport Express departures from Bay 3 to the newly expanded Bay 12 on the west concourse. This adjustment is part of an ongoing initiative to reduce curb congestion [[139]] peak weekday travel periods.</p><p>The upgraded Bay 12 platform offers heated waiting shelters, real-time digital departure boards, and step-free boarding ramps for passengers with wheeled luggage. Automated ticket kiosks have also been installed near the west concourse doors to [[140]] morning wait times.</p><p>[[141]] All Route 900 buses will continue operating every twenty minutes from 4:40 A.M. until midnight, seven days a week. Riders seeking [[142]] with oversized baggage or mobility accommodations may speak with uniformed transit ambassadors stationed near Bay 12.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "between",
+            "B": "during",
+            "C": "until",
+            "D": "without"
+          },
+          "correct_option": "B",
+          "explanation": "Trước cụm danh từ chỉ khoảng thời gian 'peak weekday travel periods' (các khung giờ cao điểm ngày thường) dùng giới từ 'during' (trong suốt).",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "overlook",
+            "B": "complicate",
+            "C": "minimize",
+            "D": "postpone"
+          },
+          "correct_option": "C",
+          "explanation": "Lắp đặt ki-ốt bán vé tự động gần cửa hành lang phía tây nhằm mục đích giảm thiểu thời gian chờ buổi sáng → chọn 'minimize' ('minimize morning wait times'). 'overlook' (bỏ sót), 'complicate' (làm phức tạp), và 'postpone' (trì hoãn) đều sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Although the boarding bay is changing, the departure frequency and operating hours remain unaffected.",
+            "B": "Pacific Civic Transit has permanently suspended all bus routes serving Ottawa International Airport.",
+            "C": "Heated waiting shelters at Bay 12 will remain closed to travelers until next summer.",
+            "D": "Passengers must purchase paper bus passes at AutoCare Motors garages prior to arrival."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) đóng vai trò câu chuyển ý hoàn hảo ở đầu đoạn 3: khẳng định dù cửa đón khách thay đổi từ Bay 3 sang Bay 12, tần suất và giờ hoạt động vẫn không đổi, liên kết trực tiếp với thông tin chi tiết ở câu sau ('All Route 900 buses will continue operating every twenty minutes...'). Các phương án (B), (C), và (D) đều sai sự thật hoặc mâu thuẫn với thông báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "assist",
+            "B": "assistant",
+            "C": "assisted",
+            "D": "assistance"
+          },
+          "correct_option": "D",
+          "explanation": "Sau phân từ 'seeking' (tìm kiếm) và trước 'with oversized baggage' cần một danh từ chỉ sự trợ giúp → chọn 'assistance'. 'assist' là động từ, 'assistant' là danh từ chỉ người (trợ lý), và 'assisted' là quá khứ/phân từ.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — SilverLake Resort Lakeside Acoustic Pavilion",
+          "content": "<h3>SilverLake Resort Unveils Lakeside Acoustic Pavilion for Summer Symphony Series</h3><p class=\"lead\"><em>PERTH — Arts &amp; Hospitality Chronicle</em></p><p>SilverLake Resort has officially opened its open-air Concert Pavilion on the eastern shore of Lake Claremont in Perth, launching a twelve-week classical music festival that pairs international soloists with regional orchestras. Engineered with curved cedar-and-brass acoustic reflectors, the lakeside stage projects crisp orchestral sound across the terraced lawn without [[143]] intrusive amplification towers.</p><p>During Friday's inaugural performance, acclaimed violinist Camille Dubois led the Perth Philharmonic through an evening of Beethoven and Dvořák concertos before a sold-out audience of 1,400 guests. \"Performing beside the water with such natural acoustic warmth was unforgettable,\" Dubois remarked following the concert. [[144]], resort hospitality director Andre Williams noted that weekend hotel bookings have risen by nearly forty percent since festival tickets went on sale in May.</p><p>[[145]] In addition to evening symphonies, the pavilion will host Saturday morning chamber recitals and youth masterclasses throughout July and August. Visitors traveling from downtown Perth can take dedicated shuttle coaches directly to the resort gates, making the summer series [[146]] to both local music enthusiasts and international tourists.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "requiring",
+            "B": "require",
+            "C": "requires",
+            "D": "required"
+          },
+          "correct_option": "A",
+          "explanation": "Sau giới từ 'without' cần một danh động từ (V-ing) làm tân ngữ cho giới từ và nhận cụm danh từ 'intrusive amplification towers' làm tân ngữ trực tiếp → chọn 'requiring'.",
+          "skill_tags": ["part6_verb_form"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "Otherwise",
+            "B": "Nevertheless",
+            "C": "Meanwhile",
+            "D": "Instead"
+          },
+          "correct_option": "C",
+          "explanation": "Câu trước trích lời nghệ sĩ Camille Dubois về chất lượng âm học buổi diễn; câu sau nêu nhận xét song song của giám đốc lưu trú Andre Williams về mức tăng đặt phòng khách sạn → chọn trạng từ liên kết 'Meanwhile' (Trong khi đó / Đồng thời).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Consequently, SilverLake Resort has decided to cancel all classical performances for the remainder of the year.",
+            "B": "The curved cedar reflectors were dismantled immediately after Friday's opening concert.",
+            "C": "Lake Claremont remains closed to public boat traffic and visitors throughout the summer season.",
+            "D": "Encouraged by strong early attendance, SilverLake Resort plans to expand the pavilion's daytime cultural programming."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) kết nối trực tiếp thành công lượng khán giả và đặt phòng ở đoạn 2 sang kế hoạch mở rộng chương trình văn hóa ban ngày, dẫn thẳng vào câu kế tiếp ('In addition to evening symphonies, the pavilion will host Saturday morning chamber recitals and youth masterclasses...'). Các phương án (A), (B), và (C) đều mâu thuẫn với bài báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "access",
+            "B": "accessible",
+            "C": "accessibly",
+            "D": "accessibility"
+          },
+          "correct_option": "B",
+          "explanation": "Cấu trúc 'making + O + Adj': làm cho chuỗi hòa nhạc mùa hè trở nên dễ tiếp cận đối với cả người yêu nhạc địa phương lẫn du khách quốc tế → chọn tính từ 'accessible'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    }
+  ]
+}

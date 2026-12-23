@@ -52,8 +52,8 @@ function resetFilters() {
     <PublicLayout>
         <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-12">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C84B28]">
-                    THƯ VIỆN HỒ SƠ THI
+                <span class="text-xs font-extrabold text-[#C84B28]">
+                    Thư viện đề thi
                 </span>
                 <h1 class="font-serif text-3xl sm:text-4xl font-bold text-[#14231F] mt-2">
                     Kho Đề Thi Thử TOEIC 2026
@@ -77,7 +77,7 @@ function resetFilters() {
                                 class="w-full pl-9 pr-3 py-2 text-sm bg-[#F7F4EE] border border-[#DBD3C5] rounded-[4px] focus:outline-none focus:border-[#14231F]"
                             />
                         </div>
-                        <button type="submit" class="btn-stamp btn-stamp-ink px-4 py-2 text-xs font-mono uppercase">
+                        <button type="submit" class="btn-stamp btn-stamp-ink px-4 py-2 text-xs">
                             Lọc
                         </button>
                     </form>
@@ -88,7 +88,7 @@ function resetFilters() {
                             v-for="diff in difficulties"
                             :key="diff.value"
                             type="button"
-                            class="px-3 py-1.5 text-xs font-mono font-semibold rounded-[3px] border transition-colors cursor-pointer"
+                            class="px-3 py-1.5 text-xs font-bold rounded-[3px] border transition-colors cursor-pointer"
                             :class="
                                 selectedDifficulty === diff.value
                                     ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
@@ -113,9 +113,9 @@ function resetFilters() {
         </section>
 
         <section class="mx-auto max-w-7xl px-4 sm:px-6 pt-10">
-            <div class="flex items-center justify-between mb-6 font-mono text-xs text-[#34443E]">
-                <span>HIỂN THỊ {{ tests.length }} BỘ ĐỀ</span>
-                <span>SẮP XẾP: MỚI NHẤT</span>
+            <div class="flex items-center justify-between mb-6 text-xs font-bold text-[#34443E]">
+                <span class="tabular-nums">Hiển thị {{ tests.length }} bộ đề</span>
+                <span>Sắp xếp: Mới nhất</span>
             </div>
 
             <div v-if="tests.length" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -133,7 +133,7 @@ function resetFilters() {
             >
                 <p class="font-serif text-xl font-bold">Không tìm thấy bộ đề phù hợp</p>
                 <p class="text-sm text-[#34443E]">Thử đổi từ khóa tìm kiếm hoặc chọn lại mức độ khó.</p>
-                <button type="button" class="btn-stamp btn-stamp-paper px-4 py-2 text-xs font-mono" @click="resetFilters">
+                <button type="button" class="btn-stamp btn-stamp-paper px-4 py-2 text-xs" @click="resetFilters">
                     Đặt lại bộ lọc
                 </button>
             </div>

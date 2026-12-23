@@ -47,23 +47,23 @@ function toggleEliminate(key: string) {
         <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2.5">
                 <span
-                    class="px-2.5 py-0.5 rounded-[3px] font-mono text-xs font-bold border"
+                    class="px-2.5 py-0.5 rounded-[3px] text-xs font-extrabold tabular-nums border"
                     :class="
                         answer.selected_option
                             ? 'bg-[#156153] text-[#FFFDF9] border-[#156153]'
                             : 'bg-[#EFEAE0] text-[#14231F] border-[#14231F]'
                     "
                 >
-                    CÂU {{ String(question.question_number).padStart(3, '0') }}
+                    Câu {{ String(question.question_number).padStart(3, '0') }}
                 </span>
-                <span class="font-mono text-xs font-semibold uppercase text-[#34443E]">Part {{ question.part }}</span>
+                <span class="text-xs font-bold text-[#34443E]">Part {{ question.part }}</span>
             </div>
 
             <div class="flex items-center gap-1.5">
                 <button
                     v-if="canPlayAudio && question.part <= 4"
                     type="button"
-                    class="px-2 py-1 rounded-[3px] border border-[#DBD3C5] bg-[#F7F4EE] hover:border-[#156153] text-[#156153] font-mono text-xs font-semibold flex items-center gap-1 cursor-pointer"
+                    class="px-2.5 py-1 rounded-[3px] border border-[#DBD3C5] bg-[#F7F4EE] hover:border-[#156153] text-[#156153] text-xs font-bold flex items-center gap-1 cursor-pointer"
                     @click="emit('playAudio', question)"
                 >
                     <Volume2 class="w-3.5 h-3.5" />
@@ -71,7 +71,7 @@ function toggleEliminate(key: string) {
                 </button>
                 <button
                     type="button"
-                    class="px-2 py-1 rounded-[3px] border font-mono text-xs font-semibold flex items-center gap-1 cursor-pointer transition-colors"
+                    class="px-2.5 py-1 rounded-[3px] border text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors"
                     :class="
                         answer.is_flagged
                             ? 'bg-[#FBF2DE] border-[#C98A1A] text-[#A06A0C] font-bold'
@@ -99,8 +99,8 @@ function toggleEliminate(key: string) {
         <p v-if="question.content" class="text-[15px] font-semibold leading-relaxed text-[#14231F]">
             {{ question.content }}
         </p>
-        <p v-else class="font-mono text-xs text-[#34443E] italic">
-            Nghe audio và tô đáp án đúng vào phiếu trả lời bên dưới.
+        <p v-else class="text-sm font-medium text-[#34443E]">
+            Nghe audio và chọn đáp án đúng bên dưới.
         </p>
 
         <!-- OMR Option Rows with Pencil Strike-out -->

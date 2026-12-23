@@ -1,0 +1,753 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hi, I'm here to pick up the silver hatchback registered under Elena Vance. AutoCare Motors sent a text saying my maintenance was complete.\nM (UK): Let me grab the keys for you. We completed the oil change, rotated all four tires, and ran a full brake inspection.\nW (US): How did the brake pads look? I noticed a slight squeak when stopping in heavy traffic this week.\nM (UK): Actually, the rear pads still have plenty of thickness, though the front rotors are worn unevenly. Lukas Brandt recommended resurfacing them, so we reserved a service bay for Friday morning if that works for you.\nW (US): Friday at nine is fine. Could you print the inspection sheet so I can review the measurements tonight?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Where does the conversation most likely take place?",
+        "options": {
+          "A": "At a new-car showroom",
+          "B": "At an automotive repair shop",
+          "C": "At a vehicle licensing office",
+          "D": "At an airport rental counter"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ đến AutoCare Motors để nhận lại xe sau khi thay dầu, đảo lốp và kiểm tra phanh ('completed the oil change, rotated all four tires, and ran a full brake inspection'), cho thấy đây là xưởng sửa chữa và bảo dưỡng ô tô.",
+        "skill_tags": [
+          "part3_main_topic",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 33,
+        "content": "What does the man say about the vehicle's braking system?",
+        "options": {
+          "A": "The brake fluid line needs immediate replacement.",
+          "B": "The rear pads were replaced earlier in the day.",
+          "C": "All four tires were rubbing against the brake calipers.",
+          "D": "The front rotors have uneven wear."
+        },
+        "correct_option": "D",
+        "explanation": "Khi người nữ hỏi về má phanh, người nam giải thích rằng má phanh sau vẫn còn dày nhưng đĩa phanh trước bị mòn không đều ('the front rotors are worn unevenly').",
+        "skill_tags": [
+          "part3_detail",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 34,
+        "content": "What does the woman ask the man to provide?",
+        "options": {
+          "A": "A printed inspection report",
+          "B": "A loaner car for Friday morning",
+          "C": "A written discount on the oil change",
+          "D": "Lukas Brandt's direct phone number"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ đề nghị người nam in phiếu kiểm tra để cô xem lại các thông số đo vào tối nay ('Could you print the inspection sheet so I can review the measurements tonight?').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Morning, Priya. Did you see the dispatch log for Pacific Civic Transit's Route 400 to Perth Airport? Three morning shuttles ran more than twelve minutes behind schedule.\nW (CA): I did, and several passengers missed their check-in windows. Adding two extra coaches won't fix anything while the Riverview Bridge lane closure is active.\nM (AU): True—every bus gets stuck at the same merge point. Have city traffic engineers given us a reopening date?\nW (CA): Not yet, though they cleared us to use the dedicated transit shoulder along Harbor Boulevard starting tomorrow.\nM (AU): That will bypass the bottleneck. I'll send an updated route advisory to our drivers before the afternoon shift.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What problem are the speakers discussing?",
+        "options": {
+          "A": "A shortage of licensed bus drivers in Perth",
+          "B": "Mechanical breakdowns on new transit coaches",
+          "C": "Delays on an express airport bus route",
+          "D": "Passenger complaints about weekend ticket prices"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam mở đầu bằng việc báo cáo ba chuyến xe buýt sáng trên tuyến Route 400 của Pacific Civic Transit đi sân bay Perth bị trễ hơn 12 phút ('ran more than twelve minutes behind schedule').",
+        "skill_tags": [
+          "part3_main_topic",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the woman imply when she says, \"Adding two extra coaches won't fix anything while the Riverview Bridge lane closure is active.\"?",
+        "options": {
+          "A": "A road bottleneck is the primary cause of the delays.",
+          "B": "The transit agency lacks space to store more buses.",
+          "C": "Passenger demand to the airport has fallen sharply.",
+          "D": "Drivers have refused to work additional morning routes."
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ nhấn mạnh việc tăng thêm xe cũng không giải quyết được vấn đề khi làn đường cầu Riverview vẫn đang đóng, ngụ ý điểm nghẽn giao thông trên tuyến đường mới là nguyên nhân chính; người nam đồng tình ngay sau đó ('every bus gets stuck at the same merge point').",
+        "skill_tags": [
+          "part3_speaker_intent",
+          "part3_reason"
+        ]
+      },
+      {
+        "question_number": 37,
+        "content": "What will the man do before the afternoon shift?",
+        "options": {
+          "A": "Meet with city traffic engineers on Harbor Boulevard",
+          "B": "Cancel three shuttle departures to Perth Airport",
+          "C": "Reassign drivers to the Riverview Bridge maintenance crew",
+          "D": "Distribute updated routing instructions to drivers"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam nói sẽ gửi thông báo điều chỉnh lộ trình cho các tài xế trước ca chiều ('send an updated route advisory to our drivers before the afternoon shift').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for getting here early, everyone. Tonight's Munich Chamber Series concert sold out all nine hundred seats, so let's finalize the stage setup before Camille Dubois arrives for soundcheck.\nM (UK): The overhead canopy microphones are balanced, though I heard a faint hum from the left stage monitor during rehearsal.\nW2 (US): Will that interfere with the live radio broadcast at eight?\nM (UK): The broadcast feed runs on an isolated digital mixer, and I'm swapping out the faulty monitor cable right now.\nW1 (US): Great. Once that cable is replaced, could you check the stage lighting warmth, Hannah?\nW2 (US): Already on my list—I'll dim the balcony spots right after the ensemble warm-up.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "Who is Camille Dubois?",
+        "options": {
+          "A": "The director of the radio broadcast",
+          "B": "A featured musician for tonight's concert",
+          "C": "The contractor who installed the canopy microphones",
+          "D": "A ticket coordinator at the Munich hall"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ thứ nhất nhắc cần hoàn tất dàn dựng sân khấu trước khi Camille Dubois đến kiểm tra âm thanh ('arrives for soundcheck') cho buổi hòa nhạc tối nay ở Munich.",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 39,
+        "content": "What does the man indicate about the live radio broadcast?",
+        "options": {
+          "A": "It has been postponed until nine o'clock.",
+          "B": "It requires extra microphones over the balcony.",
+          "C": "It will not be affected by the monitor hum.",
+          "D": "It is being recorded from the left stage monitor."
+        },
+        "correct_option": "C",
+        "explanation": "Khi Hannah (W2) hỏi tiếng ù có làm nhiễu sóng phát thanh trực tiếp lúc 8 giờ không, người nam trả lời gián tiếp rằng đường truyền phát thanh chạy trên bộ trộn kỹ thuật số tách biệt và anh đang thay dây cáp hỏng ('runs on an isolated digital mixer').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 40,
+        "content": "What will Hannah do after the ensemble warm-up?",
+        "options": {
+          "A": "Reduce the brightness of the balcony lights",
+          "B": "Help Camille Dubois carry instruments onstage",
+          "C": "Replace the cables on the overhead microphones",
+          "D": "Open the auditorium doors for ticket holders"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, Hannah (W2) cho biết cô sẽ giảm độ sáng của dàn đèn ban công ngay sau phần khởi động của dàn nhạc ('dim the balcony spots right after the ensemble warm-up').",
+        "skill_tags": [
+          "part3_next_action",
+          "part3_three_speakers"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Tessa, the weather office just issued a wind advisory for the Ottawa valley tomorrow afternoon. That puts our lakeside terrace reception at SilverLake Resort in jeopardy.\nW (AU): How many guests is the consulting firm expecting for dinner?\nM (CA): Sixty-five, including several executives flying in from Montreal.\nW (AU): Then moving everyone indoors to the Cedar Pavilion is our safest option. I'll call the florist to redirect the table centerpieces there, and I can shift two banquet servers from the lunch buffet to help reset the room.\nM (CA): Appreciate the quick pivot. I'll email Stephanie Ortiz at the consulting firm so her team knows the entrance has changed.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why does the man want to move tomorrow's reception indoors?",
+        "options": {
+          "A": "The lakeside terrace is undergoing floor repairs.",
+          "B": "More executives registered than originally planned.",
+          "C": "Noise from a nearby boat dock disrupted guests.",
+          "D": "High winds are forecast for the afternoon."
+        },
+        "correct_option": "D",
+        "explanation": "Người nam thông báo cơ quan khí tượng vừa phát cảnh báo gió mạnh cho thung lũng Ottawa vào chiều mai nên tiệc ngoài trời ở sân hiên ven hồ gặp rủi ro ('issued a wind advisory... puts our lakeside terrace reception... in jeopardy').",
+        "skill_tags": [
+          "part3_reason",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 42,
+        "content": "What will the woman instruct the florist to do?",
+        "options": {
+          "A": "Prepare additional bouquets for executive tables",
+          "B": "Deliver the floral centerpieces to the Cedar Pavilion",
+          "C": "Set up flower arches near the Montreal shuttle drop-off",
+          "D": "Cancel the floral order until next weekend"
+        },
+        "correct_option": "B",
+        "explanation": "Sau khi chọn phương án chuyển vào Cedar Pavilion, người nữ nói sẽ gọi cho bên bán hoa để chuyển hướng các bình hoa trang trí bàn sang khu vực đó ('call the florist to redirect the table centerpieces there').",
+        "skill_tags": [
+          "part3_next_action",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the man plan to do next?",
+        "options": {
+          "A": "Help two servers clear the lunch buffet",
+          "B": "Reserve extra hotel rooms at SilverLake Resort",
+          "C": "Notify the client about the updated venue entrance",
+          "D": "Confirm flight arrival times from Montreal"
+        },
+        "correct_option": "C",
+        "explanation": "Cuối hội thoại, người nam nói sẽ gửi email cho đầu mối của công ty tư vấn để nhóm của họ biết cổng vào đã thay đổi ('email... so their team knows the entrance has changed').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (UK): Hello, I'm calling from a San Francisco architecture studio about upgrading our office internet with Vanguard Telecom.\nM (US): Glad to help. Are you looking at our Business Fiber comparison chart on the website?\nW (UK): Yes, I have it open. Our rendering servers require at least six static IP addresses, though our finance director capped monthly connectivity costs at four hundred dollars.\nM (US): Only one tier fits both criteria, and we can waive the installation fee if your studio signs a two-year agreement.\nW (UK): That sounds reasonable. Please send the service agreement to my email so our finance director can sign off before Friday.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Vanguard Telecom — Business Fiber Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan</th><th>Download Speed</th><th>Included Static IPs</th><th>Monthly Rate</th></tr></thead><tbody><tr><td>Fiber Core 250</td><td>250 Mbps</td><td>1</td><td>$180</td></tr><tr><td>Fiber Plus 500</td><td>500 Mbps</td><td>4</td><td>$265</td></tr><tr><td>Fiber Pro 1G</td><td>1 Gbps</td><td>8</td><td>$390</td></tr><tr><td>Fiber Enterprise 2G</td><td>2 Gbps</td><td>16</td><td>$540</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Look at the graphic. Which fiber plan meets the woman's requirements?",
+        "options": {
+          "A": "Fiber Pro 1G",
+          "B": "Fiber Core 250",
+          "C": "Fiber Plus 500",
+          "D": "Fiber Enterprise 2G"
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ cần gói có tối thiểu 6 địa chỉ IP tĩnh ('at least six static IP addresses') nhưng giá tháng không quá 400 đô-la ('capped monthly connectivity costs at four hundred dollars'). Đối chiếu bảng: Fiber Core 250 (1 IP) và Fiber Plus 500 (4 IP) đều thiếu IP; Fiber Enterprise 2G giá $540 vượt ngân sách; chỉ có Fiber Pro 1G (8 IP, $390/tháng) thỏa mãn cả hai điều kiện.",
+        "skill_tags": [
+          "part3_graphic_lookup",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 45,
+        "content": "What incentive does the man offer?",
+        "options": {
+          "A": "A free router upgrade for the rendering servers",
+          "B": "Two additional static IP addresses at no cost",
+          "C": "A first-month billing credit for San Francisco offices",
+          "D": "Waiving the setup fee with a two-year contract"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam đề xuất miễn phí lắp đặt nếu văn phòng của người nữ ký hợp đồng hai năm ('waive the installation fee if your studio signs a two-year agreement').",
+        "skill_tags": [
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 46,
+        "content": "What does the woman ask the man to do?",
+        "options": {
+          "A": "Schedule a technician visit for Friday",
+          "B": "Email the contract for management approval",
+          "C": "Verify the current upload speed at her studio",
+          "D": "Speak directly with her finance director"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ đề nghị người nam gửi hợp đồng dịch vụ qua email để giám đốc tài chính của cô phê duyệt trước thứ Sáu ('send the service agreement to my email so our finance director can sign off before Friday').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (UK): Mei-Ling Zhou, the patent licensing agreement for our biotech client has to be filed with the registry by four o'clock today, and I'm still waiting on the signed appendix from their board secretary.\nW (AU): Did you follow up with her assistant this morning?\nM (UK): Twice already—each time I got voicemail.\nW (AU): Let me call their general counsel directly; he never misses an urgent call from Halcyon Legal Group. Meanwhile, ask our compliance clerk to verify the filing-fee wire receipt so nothing holds up submission once the signature arrives.\nM (UK): Good idea. I'll pull up the banking confirmation right away.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What are the speakers trying to submit by four o'clock?",
+        "options": {
+          "A": "An annual corporate tax return",
+          "B": "A new employment contract",
+          "C": "A patent licensing filing",
+          "D": "A commercial lease amendment"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nêu rõ thỏa thuận cấp phép bằng sáng chế cho khách hàng công nghệ sinh học phải được nộp cho cơ quan đăng ký trước 4 giờ chiều nay ('patent licensing agreement... has to be filed with the registry by four o'clock today').",
+        "skill_tags": [
+          "part3_main_topic",
+          "part3_purpose"
+        ]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the man imply when he says, \"Twice already—each time I got voicemail.\"?",
+        "options": {
+          "A": "The client's assistant is out on sick leave.",
+          "B": "He has been unable to reach the client's office by phone.",
+          "C": "The phone system at Halcyon Legal Group is malfunctioning.",
+          "D": "He prefers sending documents by courier instead."
+        },
+        "correct_option": "B",
+        "explanation": "Khi người nữ hỏi anh đã liên hệ lại với trợ lý bên khách hàng sáng nay chưa, người nam đáp đã gọi hai lần nhưng đều vào hộp thư thoại, ngụ ý anh chưa thể liên lạc được với phía khách hàng nên người nữ đề nghị gọi thẳng cho cố vấn pháp lý của họ.",
+        "skill_tags": [
+          "part3_speaker_intent",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 49,
+        "content": "What does Mei-Ling Zhou tell the man to have a clerk do?",
+        "options": {
+          "A": "Deliver the signed appendix to the registry office",
+          "B": "Draft a follow-up letter to the board secretary",
+          "C": "Scan the biotech client's corporate seal",
+          "D": "Confirm the payment transfer for the filing fee"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ dặn người nam nhờ nhân viên phụ trách tuân thủ kiểm tra chứng từ chuyển khoản lệ phí nộp hồ sơ ('ask our compliance clerk to verify the filing-fee wire receipt').",
+        "skill_tags": [
+          "part3_next_action",
+          "part3_detail"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (UK): Andre Williams and Rachel, I just finished inspecting the first thirty aluminum sensor housings from CNC Line 4 for our Seoul robotics client.\nM2 (CA): Did the bore tolerances stay within five microns?\nM1 (UK): Mostly yes, though four units showed slight chatter marks near the threaded collar.\nW (AU): Could that be tool wear on the finishing bit? Min-Jae Han logged nearly ninety cutting hours on that carbide insert.\nM2 (CA): That would explain the vibration. Swap out the insert before running the remaining batch, and I'll re-measure those four housings on the optical comparator.\nM1 (UK): Will do—I'll install a fresh bit after lunch and update the calibration log.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What problem did the first speaker find during inspection?",
+        "options": {
+          "A": "Minor surface marks on four machined parts",
+          "B": "Incorrectly threaded collars on thirty housings",
+          "C": "A power outage on CNC Line 4",
+          "D": "Missing shipment labels for a Seoul client"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam thứ nhất cho biết bốn sản phẩm đầu tiên xuất hiện vết xước rung nhẹ gần phần cổ ren ('four units showed slight chatter marks near the threaded collar').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 51,
+        "content": "According to Rachel, what likely caused the defect?",
+        "options": {
+          "A": "Defective raw aluminum from a supplier",
+          "B": "An improperly calibrated optical comparator",
+          "C": "An overused carbide cutting insert",
+          "D": "Excessive temperature inside the workshop"
+        },
+        "correct_option": "C",
+        "explanation": "Rachel (W) đặt câu hỏi liệu có phải do mòn dao tinh không vì Min-Jae Han đã chạy gần 90 giờ cắt trên đầu dao cacbua đó ('logged nearly ninety cutting hours on that carbide insert').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_reason"
+        ]
+      },
+      {
+        "question_number": 52,
+        "content": "What does Andre Williams offer to do?",
+        "options": {
+          "A": "Order replacement aluminum housings",
+          "B": "Re-measure the four affected units",
+          "C": "Operate CNC Line 4 after lunch",
+          "D": "Email the Seoul robotics client about a delay"
+        },
+        "correct_option": "B",
+        "explanation": "Andre Williams (M2) bảo thay đầu dao mới trước khi chạy lô còn lại và anh sẽ đo kiểm lại bốn vỏ cảm biến bị lỗi trên máy so quang học ('re-measure those four housings on the optical comparator').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Colin Fraser, the restoration contractor just told me the scaffolding over Balcony Section B won't come down until Monday, which affects forty subscribers holding tickets for Sunday's violin concerto.\nM (CA): We still have forty-six unclaimed seats in rows D and E of the dress circle.\nW (US): Those seats actually have clearer sightlines. Will our ticketing portal let us batch-reassign subscribers without charging an exchange fee?\nM (CA): Yes, if I run the venue-override script tonight. Should we also attach complimentary intermission coffee vouchers?\nW (US): Definitely—include a digital voucher with each updated pass when you email the new seat numbers.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "Why must forty concertgoers be moved to different seats?",
+        "options": {
+          "A": "The violin soloist requested a stage extension.",
+          "B": "A computer error double-booked Balcony Section B.",
+          "C": "Audio speakers are blocking the upper rows.",
+          "D": "Restoration scaffolding will still be in place on Sunday."
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ báo nhà thầu tu bổ cho biết giàn giáo phía trên khu B ban công sẽ chưa tháo dỡ cho đến thứ Hai, ảnh hưởng 40 khán giả đặt vé dài hạn cho buổi hòa nhạc Chủ nhật ('scaffolding over Balcony Section B won't come down until Monday').",
+        "skill_tags": [
+          "part3_reason",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 54,
+        "content": "What does Colin Fraser suggest doing for the affected subscribers?",
+        "options": {
+          "A": "Relocating them to open dress-circle seats",
+          "B": "Refunding their tickets for Sunday's performance",
+          "C": "Inviting them to Monday's open dress rehearsal",
+          "D": "Adding extra folding chairs near the orchestra pit"
+        },
+        "correct_option": "A",
+        "explanation": "Khi nghe tin có 40 người bị ảnh hưởng, Colin đáp gián tiếp rằng khu tầng trệt cao (dress circle) vẫn còn 46 ghế trống ở hàng D và E ('forty-six unclaimed seats in rows D and E of the dress circle'), gợi ý chuyển họ sang đó.",
+        "skill_tags": [
+          "part3_detail",
+          "part3_next_action"
+        ]
+      },
+      {
+        "question_number": 55,
+        "content": "What will be sent along with the updated digital passes?",
+        "options": {
+          "A": "A printed program for the violin concerto",
+          "B": "A discount code for next season's subscriptions",
+          "C": "Vouchers for complimentary intermission coffee",
+          "D": "Instructions on how to pay an exchange fee"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ đồng ý đính kèm phiếu uống cà phê miễn phí giờ nghỉ giải lao vào từng vé cập nhật khi gửi email báo số ghế mới ('include a digital voucher with each updated pass').",
+        "skill_tags": [
+          "part3_detail"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (US): Clara, commuters on the morning regional train have been complaining that their weekend transfer to the island ferry is too tight.\nW (UK): Let's check the Pacific Civic Transit timetable. Since the regional train pulls in at eight-twenty and the ferry departs at nine-oh-five, passengers need a shuttle arriving with at least a ten-minute buffer to clear the pier turnstiles.\nM (US): Looking at the schedule, only one shuttle leaves after eight-twenty and arrives early enough for that walk.\nW (UK): Right, and that bay is currently shared with tour coaches, which slows boarding down. Let's move the tour coaches to Bay 9 starting this Saturday.\nM (US): Good call—I'll update the electronic departure boards today.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Pacific Civic Transit — Weekend Shuttle Timetable",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Route</th><th>Departure</th><th>Ferry Terminal Arrival</th><th>Platform</th></tr></thead><tbody><tr><td>Route 12</td><td>8:15 A.M.</td><td>8:40 A.M.</td><td>Bay 2</td></tr><tr><td>Route 18</td><td>8:30 A.M.</td><td>8:55 A.M.</td><td>Bay 4</td></tr><tr><td>Route 24</td><td>8:45 A.M.</td><td>9:10 A.M.</td><td>Bay 6</td></tr><tr><td>Route 31</td><td>9:00 A.M.</td><td>9:25 A.M.</td><td>Bay 8</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Look at the graphic. Where does the recommended shuttle arrive at the Ferry Terminal?",
+        "options": {
+          "A": "Bay 2",
+          "B": "Bay 4",
+          "C": "Bay 6",
+          "D": "Bay 8"
+        },
+        "correct_option": "B",
+        "explanation": "Tàu vùng đến lúc 8:20 sáng nên hành khách không kịp đi Route 12 (khởi hành 8:15). Phà rời bến lúc 9:05 và cần ít nhất 10 phút đệm (tức phải đến bến chậm nhất lúc 8:55 sáng), nên Route 24 (đến 9:10) và Route 31 (đến 9:25) đều quá muộn. Chỉ còn Route 18 (khởi hành 8:30, đến 8:55) và tuyến này đỗ tại Bay 4.",
+        "skill_tags": [
+          "part3_graphic_lookup",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 57,
+        "content": "What problem at the terminal does the woman mention?",
+        "options": {
+          "A": "Pier turnstiles frequently jam on Saturday mornings.",
+          "B": "Weekend shuttles leave before the regional train arrives.",
+          "C": "Construction crews closed the walkway to Bay 9.",
+          "D": "Tour buses are sharing the same boarding bay."
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ lưu ý cửa đỗ xe đó hiện đang dùng chung với xe du lịch nên làm chậm quá trình lên xe ('that bay is currently shared with tour coaches, which slows boarding down').",
+        "skill_tags": [
+          "part3_problem",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 58,
+        "content": "What will the man do today?",
+        "options": {
+          "A": "Revise the electronic departure displays",
+          "B": "Add an earlier Route 12 bus on Saturdays",
+          "C": "Delay the island ferry departure by ten minutes",
+          "D": "Post staff at the pier turnstiles"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nam cho biết hôm nay sẽ cập nhật các bảng hiển thị giờ khởi hành điện tử ('I'll update the electronic departure boards today').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Trevor, three of the courier company's electric vans came back into AutoCare Motors with the same thermal-management warning code.\nM (AU): I pulled the telemetry logs this morning. Every fault occurred right after high-speed DC charging when outside temperatures dropped below freezing.\nW (CA): Could the coolant pump firmware be throttling too early?\nM (AU): That's what Lukas Brandt suspected, so he ran a bench test on Van 14. The pump kept up fine, though the secondary three-way valve is sticking when cold.\nW (CA): Good thing we tested before ordering twelve new pumps. Let's replace the sticky valves under warranty and send a service bulletin to the depot manager.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What issue are the speakers investigating?",
+        "options": {
+          "A": "Slow charging speeds at a courier depot",
+          "B": "Software crashes on diagnostic tablets",
+          "C": "Recurring warning codes in electric delivery vans",
+          "D": "Coolant leaks inside Lukas Brandt's workshop"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ mở đầu bằng việc ba xe tải điện của công ty chuyển phát quay lại xưởng AutoCare Motors với cùng một mã cảnh báo quản lý nhiệt ('came back into AutoCare Motors with the same thermal-management warning code').",
+        "skill_tags": [
+          "part3_main_topic",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"Good thing we tested before ordering twelve new pumps.\"?",
+        "options": {
+          "A": "The bench test prevented an unnecessary parts purchase.",
+          "B": "The courier company wants to buy twelve additional vans.",
+          "C": "Coolant pumps are currently backordered until spring.",
+          "D": "Van 14 requires both a new pump and a three-way valve."
+        },
+        "correct_option": "A",
+        "explanation": "Khi biết máy bơm làm mát vẫn chạy tốt và lỗi chỉ nằm ở van ba ngả bị kẹt khi trời lạnh, người nữ nói câu trên để ngụ ý việc thử nghiệm trước đã giúp xưởng tránh đặt mua nhầm lô 12 máy bơm không cần thiết.",
+        "skill_tags": [
+          "part3_speaker_intent"
+        ]
+      },
+      {
+        "question_number": 61,
+        "content": "How will the repair work be handled financially?",
+        "options": {
+          "A": "The depot manager will pay a diagnostic surcharge.",
+          "B": "AutoCare Motors will split the cost with the courier.",
+          "C": "The vans will be billed at standard winter service rates.",
+          "D": "It will be covered under the warranty."
+        },
+        "correct_option": "D",
+        "explanation": "Cuối hội thoại, người nữ đề xuất thay các van bị kẹt theo diện bảo hành ('replace the sticky valves under warranty').",
+        "skill_tags": [
+          "part3_detail",
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Before we send the draft energy audit to Ottawa Power Cooperative, let's verify that every section meets Halcyon Legal Group's review standards.\nW2 (AU): I finished cross-checking the provincial emissions filings. The substation records match, though two municipal permit dates in Appendix C still show last year's renewal numbers.\nM (CA): I spotted that while exporting the spreadsheet—Priya Deshmukh emailed the updated municipal table an hour ago, so I'm merging those dates now.\nW1 (UK): Thanks, Kevin. Once Appendix C is updated, will the executive summary metrics change?\nM (CA): Not at all; the summary figures come strictly from metered output logs.\nW2 (AU): Then I'll proofread the final PDF once Kevin uploads it so we can transmit it before five.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What error did the second woman find in the draft audit?",
+        "options": {
+          "A": "Missing substation records from provincial filings",
+          "B": "Outdated municipal permit dates in an appendix",
+          "C": "Incorrect emissions totals in the executive summary",
+          "D": "An unsigned cover letter for Ottawa Power Cooperative"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ thứ hai báo cáo hồ sơ trạm biến áp đã khớp, nhưng hai ngày cấp phép thành phố trong Phụ lục C vẫn hiển thị số gia hạn năm ngoái ('two municipal permit dates in Appendix C still show last year's renewal numbers').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_problem"
+        ]
+      },
+      {
+        "question_number": 63,
+        "content": "According to Kevin, why will the executive summary remain unchanged?",
+        "options": {
+          "A": "Priya Deshmukh already approved the summary table.",
+          "B": "Ottawa Power Cooperative requested no edits to page one.",
+          "C": "Its metrics are calculated from separate output logs.",
+          "D": "Appendix C is excluded from the final PDF upload."
+        },
+        "correct_option": "C",
+        "explanation": "Khi người nữ thứ nhất hỏi số liệu tóm tắt điều hành có đổi không sau khi sửa Phụ lục C, Kevin (M) giải thích các con số tóm tắt chỉ lấy từ nhật ký sản lượng đo đếm ('the summary figures come strictly from metered output logs').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_reason"
+        ]
+      },
+      {
+        "question_number": 64,
+        "content": "What will the second woman do after the updated file is uploaded?",
+        "options": {
+          "A": "Send an invoice to Ottawa Power Cooperative",
+          "B": "Re-export the provincial emissions spreadsheet",
+          "C": "Ask Priya Deshmukh for additional permit numbers",
+          "D": "Proofread the final PDF document"
+        },
+        "correct_option": "D",
+        "explanation": "Ở lượt cuối, người nữ thứ hai nói sẽ rà soát lỗi bản PDF cuối cùng ngay khi Kevin tải lên để kịp gửi đi trước 5 giờ ('proofread the final PDF once Kevin uploads it').",
+        "skill_tags": [
+          "part3_three_speakers",
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Nadine, Vanguard Telecom just moved up the delivery deadline for the optical transceiver batch bound for their Munich data center by five days.\nW (US): Are all four hundred units already through burn-in testing?\nM (AU): Our cleanroom technicians finished testing half the lot yesterday, and the remaining trays are scheduled on the thermal racks overnight.\nW (US): That leaves very little margin if a tray flags a signal-loss error. Have you cleared weekend overtime with Min-Jae Han in case we need a re-test crew?\nM (AU): He approved a four-person contingency shift this morning, and I've already booked air freight out of Singapore rather than ocean transit.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What change did Vanguard Telecom request?",
+        "options": {
+          "A": "An earlier delivery date for a hardware order",
+          "B": "Additional optical transceivers for a second data center",
+          "C": "Stricter signal-loss standards for cleanroom testing",
+          "D": "Direct ocean shipping from Singapore to Munich"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam thông báo Vanguard Telecom vừa đẩy sớm hạn giao lô bộ thu phát quang cho trung tâm dữ liệu ở Munich lên 5 ngày ('moved up the delivery deadline... by five days').",
+        "skill_tags": [
+          "part3_main_topic",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the man indicate about the four hundred transceiver units?",
+        "options": {
+          "A": "Several trays failed overnight thermal testing.",
+          "B": "They were already packed for air freight.",
+          "C": "Min-Jae Han ordered a second cleanroom batch.",
+          "D": "Half of them still need to undergo burn-in testing."
+        },
+        "correct_option": "D",
+        "explanation": "Khi người nữ hỏi cả 400 thiết bị đã qua kiểm tra chạy rà (burn-in testing) chưa, người nam đáp gián tiếp rằng kỹ thuật viên mới kiểm tra xong một nửa lô hôm qua và các khay còn lại được xếp lịch chạy thử qua đêm ('finished testing half the lot yesterday, and the remaining trays are scheduled... overnight').",
+        "skill_tags": [
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 67,
+        "content": "How has the man prepared for the tighter schedule?",
+        "options": {
+          "A": "By hiring external testing contractors in Munich",
+          "B": "By arranging contingency staff and faster shipping",
+          "C": "By renting extra thermal racks from another plant",
+          "D": "By splitting the shipment into two ocean containers"
+        },
+        "correct_option": "B",
+        "explanation": "Ở lượt cuối, người nam cho biết Min-Jae Han đã duyệt ca dự phòng 4 người cuối tuần và anh đã đặt vận chuyển đường hàng không thay vì đường biển ('approved a four-person contingency shift... booked air freight out of Singapore rather than ocean transit').",
+        "skill_tags": [
+          "part3_detail",
+          "part3_next_action"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Good afternoon. I'm organizing a half-day executive strategy session at SilverLake Resort next Thursday for thirty-two board members and regional directors.\nW (US): Welcome! Do you have our Conference Suites chart open? Both Maple Lounge and Aspen Hall accommodate a group that size.\nM (CA): Yes, I'm looking at it. Our keynote slides have dense financial charts, and bright morning glare off the lake tends to wash out ceiling projectors.\nW (US): Understood—that makes the selection straightforward. Would you like wireless microphone pods set up along the U-shaped tables as well?\nM (CA): Please do, and could you send an updated itemized quote to my assistant, Camille Dubois, by five?\nW (US): Certainly. I'll email the revised quote to her right after we finish.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "SilverLake Resort — Conference Suites",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Suite</th><th>Max Capacity</th><th>Audio/Video Setup</th><th>Half-Day Rate</th></tr></thead><tbody><tr><td>Birch Room</td><td>24 guests</td><td>Dual 75-inch displays</td><td>$480</td></tr><tr><td>Maple Lounge</td><td>36 guests</td><td>Ceiling projector &amp; screen</td><td>$620</td></tr><tr><td>Aspen Hall</td><td>50 guests</td><td>Dual 75-inch displays</td><td>$790</td></tr><tr><td>Summit Boardroom</td><td>18 guests</td><td>Built-in teleconferencing</td><td>$410</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why does the man prefer not to use a ceiling projector?",
+        "options": {
+          "A": "His presentation consists solely of audio clips.",
+          "B": "The resort charges extra for projector bulbs.",
+          "C": "Morning sunlight glare reduces screen visibility.",
+          "D": "Thirty-two attendees cannot sit in front of one screen."
+        },
+        "correct_option": "C",
+        "explanation": "Người nam giải thích các trang trình chiếu có biểu đồ tài chính dày đặc, còn ánh nắng sáng phản chiếu từ mặt hồ thường làm mờ hình ảnh từ máy chiếu trần ('bright morning glare off the lake tends to wash out ceiling projectors').",
+        "skill_tags": [
+          "part3_reason"
+        ]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which conference suite will the man most likely reserve?",
+        "options": {
+          "A": "Aspen Hall",
+          "B": "Birch Room",
+          "C": "Maple Lounge",
+          "D": "Summit Boardroom"
+        },
+        "correct_option": "A",
+        "explanation": "Đoàn có 32 người nên loại Birch Room (tối đa 24) và Summit Boardroom (tối đa 18). Còn lại Maple Lounge (36 khách) dùng máy chiếu trần (Ceiling projector & screen) mà người nam muốn tránh do lóa nắng, nên lựa chọn phù hợp duy nhất là Aspen Hall (50 khách, trang bị màn hình kép 75 inch).",
+        "skill_tags": [
+          "part3_graphic_lookup",
+          "part3_detail"
+        ]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman do right after the phone call?",
+        "options": {
+          "A": "Test the U-shaped table microphone pods",
+          "B": "Email a revised price quote to Camille Dubois",
+          "C": "Block off lakeside suites for regional directors",
+          "D": "Install glare-blocking shades in Maple Lounge"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, người nữ xác nhận sẽ gửi email báo giá chi tiết đã cập nhật cho trợ lý của người nam là Camille Dubois ngay sau khi kết thúc cuộc gọi ('email the revised quote to her right after we finish').",
+        "skill_tags": [
+          "part3_next_action"
+        ]
+      }
+    ]
+  }
+]

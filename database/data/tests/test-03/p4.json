@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, this is a message for David Kim. I'm Hannah Miller calling from BrightDesk Supplies in Boston about the office order you placed yesterday morning. Good news, your boxes of copy paper and color ink cartridges are packed and ready for delivery tomorrow. However, the blue file folders you requested are currently out of stock at our main warehouse until next Tuesday. We can either replace them with green folders at the same price, or send the blue ones separately next week at no extra shipping charge. Please call our order desk before four o'clock today to let us know which option you prefer. Thanks!",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is the speaker calling Mr. Kim?",
+        "options": {
+          "A": "To confirm a job interview time",
+          "B": "To ask for payment on an overdue bill",
+          "C": "To update him about an office supply order",
+          "D": "To invite him to a store grand opening"
+        },
+        "correct_option": "C",
+        "explanation": "Hannah Miller từ BrightDesk Supplies gọi để thông báo tình trạng đơn đặt văn phòng phẩm sáng hôm qua ('calling from BrightDesk Supplies in Boston about the office order you placed yesterday morning') → chọn (C).",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "Which item is currently unavailable?",
+        "options": {
+          "A": "Blue file folders",
+          "B": "Copy paper",
+          "C": "Color ink cartridges",
+          "D": "Green file folders"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói nêu rõ tập hồ sơ màu xanh dương đang hết hàng ở kho chính đến thứ Ba tuần sau ('the blue file folders you requested are currently out of stock at our main warehouse until next Tuesday') → chọn (A).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 73,
+        "content": "What is Mr. Kim asked to do before 4:00 P.M.?",
+        "options": {
+          "A": "Visit the Boston warehouse",
+          "B": "Call the order desk with his choice",
+          "C": "Cancel the paper delivery",
+          "D": "Pay an additional shipping fee"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối yêu cầu ông Kim gọi lại bộ phận đặt hàng trước 4 giờ chiều hôm nay để báo lựa chọn ('Please call our order desk before four o'clock today to let us know which option you prefer') → chọn (B).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Good morning, Maple Rail commuters. Welcome to Northgate Station here in Toronto. Please note that the eight-twenty local train heading downtown is running about ten minutes behind schedule this morning due to heavy rain along the northern line. To make your ride more comfortable during the morning rush, we have added two extra passenger cars to the back of the train. Also, the ticket machines beside the main entrance are currently being updated by technicians, so passengers needing single-ride passes should purchase them at the customer service counter or through the Maple Rail mobile app. Thank you for your patience.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Why is the 8:20 train delayed?",
+        "options": {
+          "A": "A door on the train is broken",
+          "B": "A track inspection is underway",
+          "C": "A crew member arrived late",
+          "D": "There is heavy rain on the route"
+        },
+        "correct_option": "D",
+        "explanation": "Thông báo nêu rõ chuyến tàu 8 giờ 20 chậm khoảng 10 phút do mưa lớn dọc tuyến phía bắc ('running about ten minutes behind schedule this morning due to heavy rain along the northern line') → chọn (D).",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 75,
+        "content": "What change has Maple Rail made to the train?",
+        "options": {
+          "A": "It removed the quiet car",
+          "B": "It added an express stop downtown",
+          "C": "It lowered ticket prices for commuters",
+          "D": "It attached two extra passenger cars"
+        },
+        "correct_option": "D",
+        "explanation": "Hãng đã gắn thêm hai toa hành khách ở phía sau tàu cho giờ cao điểm sáng ('we have added two extra passenger cars to the back of the train') → chọn (D).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 76,
+        "content": "Where can passengers buy single-ride passes right now?",
+        "options": {
+          "A": "At the customer service counter or on the mobile app",
+          "B": "At the machines near the main entrance",
+          "C": "From the conductor after boarding",
+          "D": "At the station coffee stand"
+        },
+        "correct_option": "A",
+        "explanation": "Do máy bán vé gần cửa chính đang được cập nhật, hành khách cần mua vé lượt tại quầy dịch vụ khách hàng hoặc qua ứng dụng di động Maple Rail ('purchase them at the customer service counter or through the Maple Rail mobile app') → chọn (A).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (UK): Good morning, front desk team. Before the lobby gets busy here at Elmwood Hotel in Leeds, let's review today's group bookings together. All four groups have already confirmed their arrival times. Please pay special attention to the largest group arriving today, as their coordinator, Sofia Reyes, just called to request early check-in keys and extra welcome packets at the main counter. Housekeeping finished preparing those rooms twenty minutes ago, so everything is ready for them. Also, remember that the elevator nearest the café is closed until noon for routine cleaning, so please direct morning guests to the main elevators by the lobby lounge.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Elmwood Hotel — Today's Group Bookings",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Group Name</th><th>Arrival Time</th><th>Rooms Reserved</th><th>Floor</th></tr></thead><tbody><tr><td>Northern Design Association</td><td>11:00 A.M.</td><td>12 rooms</td><td>3rd Floor</td></tr><tr><td>Riverbank Book Club</td><td>1:30 P.M.</td><td>8 rooms</td><td>4th Floor</td></tr><tr><td>Leeds Medical Forum</td><td>2:00 P.M.</td><td>18 rooms</td><td>5th Floor</td></tr><tr><td>City Youth Orchestra</td><td>4:00 P.M.</td><td>15 rooms</td><td>6th Floor</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely are the listeners?",
+        "options": {
+          "A": "Hotel kitchen staff",
+          "B": "Front desk employees",
+          "C": "Event photographers",
+          "D": "Maintenance technicians"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói mở đầu bằng lời chào đội lễ tân khách sạn ('Good morning, front desk team. Before the lobby gets busy here at Elmwood Hotel') → chọn (B).",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. On which floor will Sofia Reyes's group stay?",
+        "options": {
+          "A": "The 3rd floor",
+          "B": "The 4th floor",
+          "C": "The 5th floor",
+          "D": "The 6th floor"
+        },
+        "correct_option": "C",
+        "explanation": "Trong bài nói, Sofia Reyes là điều phối viên của đoàn lớn nhất đến hôm nay ('the largest group arriving today, as their coordinator, Sofia Reyes'). Đối chiếu bảng đặt phòng, đoàn có nhiều phòng nhất là Leeds Medical Forum (18 rooms) ở tầng 5 ('5th Floor') → chọn (C).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What should staff tell morning guests to do?",
+        "options": {
+          "A": "Pick up luggage tags from housekeeping",
+          "B": "Wait in the café until noon",
+          "C": "Confirm their checkout times online",
+          "D": "Use the main elevators near the lobby lounge"
+        },
+        "correct_option": "D",
+        "explanation": "Vì thang máy gần quán cà phê đóng cửa vệ sinh đến trưa, nhân viên được dặn hướng dẫn khách buổi sáng dùng thang máy chính cạnh khu sảnh chờ ('please direct morning guests to the main elevators by the lobby lounge') → chọn (D).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (US): Good morning, Denver! This is Tom Baker with your seven-thirty commuter update on City Wave Radio. If you're planning to head downtown this morning, be aware that two lanes on Pine Avenue are closed while city crews repave the road near the convention center. Traffic is already backed up for three miles. You might want to leave the car at home today. Fortunately, Maple Rail has increased train service every ten minutes from the west suburbs until nine o'clock, and parking at the suburban stations is completely free on weekdays. Coming up next, we'll check today's sunny afternoon forecast.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "Why are two lanes on Pine Avenue closed?",
+        "options": {
+          "A": "Workers are repaving the street",
+          "B": "A parade is taking place downtown",
+          "C": "A delivery truck broke down",
+          "D": "Water pipes are being replaced"
+        },
+        "correct_option": "A",
+        "explanation": "Bản tin giao thông cho biết hai làn trên đại lộ Pine đang đóng để công nhân thành phố trải lại mặt đường ('two lanes on Pine Avenue are closed while city crews repave the road') → chọn (A).",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"You might want to leave the car at home today\"?",
+        "options": {
+          "A": "Car washes are offering a discount today",
+          "B": "Downtown garages are closed for repairs",
+          "C": "Commuters should avoid driving downtown",
+          "D": "Drivers should leave work early this afternoon"
+        },
+        "correct_option": "C",
+        "explanation": "Sau khi thông báo kẹt xe kéo dài ba dặm và nhắc tới tuyến tàu Maple Rail, câu 'You might want to leave the car at home today' khuyên người đi làm nên tránh lái ô tô vào trung tâm → chọn (C).",
+        "skill_tags": ["part4_implied_meaning"]
+      },
+      {
+        "question_number": 82,
+        "content": "What does the speaker mention about the suburban rail stations?",
+        "options": {
+          "A": "New ticket booths opened there",
+          "B": "Weekday parking is free of charge",
+          "C": "Trains run only once an hour",
+          "D": "Shuttle buses connect to the airport"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói cho biết đỗ xe tại các ga ngoại ô hoàn toàn miễn phí vào ngày thường ('parking at the suburban stations is completely free on weekdays') → chọn (B).",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Welcome everyone to the Oak Street Bakery kitchen tour here in Brisbane! I'm Mei Lin, the head baker, and I'll be showing you around our newly expanded baking space today. First, we'll walk past our glass-walled mixing room, where our team prepares fresh dough starting at four o'clock each morning. Because the ovens are running right now, please keep your bags zipped and remain behind the yellow floor line at all times. After our twenty-minute walk-through, everyone is invited into the upstairs café lounge for complimentary warm croissants and freshly brewed coffee. Feel free to ask questions along the way.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Who is the speaker?",
+        "options": {
+          "A": "A coffee supplier",
+          "B": "A kitchen equipment inspector",
+          "C": "The bakery's head baker",
+          "D": "A hotel dining manager"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói tự giới thiệu mình là Mei Lin, bếp trưởng bánh của Oak Street Bakery ('I'm Mei Lin, the head baker') → chọn (C).",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 84,
+        "content": "What are visitors asked to do during the tour?",
+        "options": {
+          "A": "Stay behind a yellow line on the floor",
+          "B": "Put on hairnets and aprons",
+          "C": "Turn off their mobile phones",
+          "D": "Sign in at the upstairs café"
+        },
+        "correct_option": "A",
+        "explanation": "Vì các lò nướng đang hoạt động, khách tham quan được yêu cầu kéo khóa túi và luôn đứng sau vạch vàng trên sàn ('please keep your bags zipped and remain behind the yellow floor line at all times') → chọn (A).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will happen after the tour ends?",
+        "options": {
+          "A": "Guests will receive a recipe booklet",
+          "B": "A bread-making class will begin",
+          "C": "A store discount coupon will be emailed",
+          "D": "Refreshments will be served upstairs"
+        },
+        "correct_option": "D",
+        "explanation": "Sau chuyến tham quan 20 phút, mọi người được mời lên phòng cà phê tầng trên thưởng thức bánh sừng bò nóng và cà phê miễn phí ('invited into the upstairs café lounge for complimentary warm croissants and freshly brewed coffee') → chọn (D).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (CA): Ready for a relaxing weekend away without the stress of planning? Sunview Travel in Toronto is excited to announce our annual spring sale on four popular getaway packages! Every booking includes flexible date changes up to forty-eight hours before departure at no extra fee. Best of all, anyone who books our package that includes museum tickets during this sale will also receive a free airport shuttle pass for a future trip. Visit our website or stop by our downtown booking office on King Street to speak with an advisor today. Don't miss out, because our spring discounts end next Sunday evening!",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "price_list",
+        "title": "Sunview Travel — Weekend Getaway Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Includes</th><th>Regular Price</th><th>Spring Sale Price</th></tr></thead><tbody><tr><td>City Escape</td><td>1 hotel night + rail pass</td><td>$180</td><td>$145</td></tr><tr><td>Harbor Retreat</td><td>2 hotel nights + breakfast</td><td>$290</td><td>$240</td></tr><tr><td>Coastal Comfort</td><td>2 hotel nights + dinner voucher</td><td>$340</td><td>$285</td></tr><tr><td>Family Explorer</td><td>3 hotel nights + museum tickets</td><td>$420</td><td>$360</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "What benefit is included with every weekend booking?",
+        "options": {
+          "A": "Complimentary luggage delivery",
+          "B": "Free date changes up to 48 hours ahead",
+          "C": "Free breakfast at the hotel",
+          "D": "Guaranteed first-class train seats"
+        },
+        "correct_option": "B",
+        "explanation": "Quảng cáo nêu mọi lượt đặt gói đều được đổi ngày linh hoạt miễn phí tối đa 48 giờ trước giờ khởi hành ('Every booking includes flexible date changes up to forty-eight hours before departure at no extra fee') → chọn (B).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the spring sale price of the package that comes with a free airport shuttle pass?",
+        "options": {
+          "A": "$145",
+          "B": "$240",
+          "C": "$285",
+          "D": "$360"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói cho biết khách đặt gói kèm vé bảo tàng ('our package that includes museum tickets') sẽ nhận thêm vé xe đưa đón sân bay miễn phí. Tra bảng, gói kèm 'museum tickets' là Family Explorer với giá ưu đãi mùa xuân ('Spring Sale Price') là $360 → chọn (D).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "When does the spring promotion end?",
+        "options": {
+          "A": "This Friday afternoon",
+          "B": "Saturday morning",
+          "C": "Next Sunday evening",
+          "D": "At the end of next month"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối thông báo chương trình giảm giá mùa xuân kết thúc vào tối Chủ nhật tuần sau ('our spring discounts end next Sunday evening') → chọn (C).",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Good evening, everyone, and thank you for joining us for Elmwood Hotel's annual staff appreciation dinner here in Boston. Tonight, it is my great pleasure to present our Customer Care Award to Lucas Green from our front desk team. Over the past year, Lucas has helped redesign our check-in checklist, cutting average guest waiting times in half during busy weekends. Guests frequently mention his calm, friendly attitude in their online reviews. Following his short remarks, our general manager, Rachel Patel, will share photos from this year's staff volunteer events. Please join me in giving Lucas a warm round of applause!",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the main purpose of the talk?",
+        "options": {
+          "A": "To present an award to an employee",
+          "B": "To announce a new hotel location",
+          "C": "To welcome newly hired receptionists",
+          "D": "To explain a new guest survey policy"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói phát biểu tại tiệc tri ân nhân viên để trao giải thưởng Chăm sóc Khách hàng cho Lucas Green ('present our Customer Care Award to Lucas Green from our front desk team') → chọn (A).",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "According to the speaker, what did Lucas Green accomplish this year?",
+        "options": {
+          "A": "He helped reduce guest check-in wait times",
+          "B": "He organized the annual appreciation dinner",
+          "C": "He trained kitchen staff on food safety",
+          "D": "He launched the hotel's social media page"
+        },
+        "correct_option": "A",
+        "explanation": "Lucas đã giúp thiết kế lại bảng kiểm nhận phòng, giảm một nửa thời gian chờ trung bình của khách vào cuối tuần đông đúc ('helped redesign our check-in checklist, cutting average guest waiting times in half') → chọn (A).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will happen after Lucas Green speaks?",
+        "options": {
+          "A": "Dinner will be served to the guests",
+          "B": "Rachel Patel will show event photographs",
+          "C": "Staff will receive bonus vouchers",
+          "D": "Weekend schedules will be handed out"
+        },
+        "correct_option": "B",
+        "explanation": "Sau bài phát biểu ngắn của Lucas, tổng quản lý Rachel Patel sẽ chia sẻ ảnh từ các sự kiện tình nguyện của nhân viên năm nay ('Following his short remarks, our general manager, Rachel Patel, will share photos from this year's staff volunteer events') → chọn (B).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Thank you for calling BrightDesk Supplies customer care in Leeds. All of our representatives are currently assisting other customers, so your wait time may be around ten minutes. If you are calling to track a delivery, please press one and enter your six-digit order number. To open a business account or request a printed catalog, press two. If your question is not urgent, you might try calling back later today. Our phone lines are usually very quiet after two o'clock. You can also message a support agent anytime using the live chat on our website. Thank you for holding.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why should a caller press two?",
+        "options": {
+          "A": "To report a damaged shipment",
+          "B": "To speak with a store manager",
+          "C": "To check a six-digit order number",
+          "D": "To open a business account or ask for a catalog"
+        },
+        "correct_option": "D",
+        "explanation": "Lời nhắn tự động hướng dẫn nhấn phím 2 để mở tài khoản doanh nghiệp hoặc yêu cầu danh mục sản phẩm bản in ('To open a business account or request a printed catalog, press two') → chọn (D).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when she says, \"Our phone lines are usually very quiet after two o'clock\"?",
+        "options": {
+          "A": "The office stops taking calls at 2:00 P.M.",
+          "B": "Orders cannot be placed in the afternoon",
+          "C": "Callers will likely wait less time after 2:00 P.M.",
+          "D": "The website live chat opens at 2:00 P.M."
+        },
+        "correct_option": "C",
+        "explanation": "Sau khi báo thời gian chờ hiện khoảng 10 phút và khuyên gọi lại sau nếu không gấp, câu 'Our phone lines are usually very quiet after two o'clock' ngụ ý đường dây ít bận hơn sau 2 giờ chiều nên khách sẽ phải chờ ít hơn → chọn (C).",
+        "skill_tags": ["part4_implied_meaning"]
+      },
+      {
+        "question_number": 94,
+        "content": "How else can customers contact a support agent?",
+        "options": {
+          "A": "By using live chat on the company website",
+          "B": "By visiting the Leeds warehouse",
+          "C": "By sending a text message",
+          "D": "By mailing a paper feedback form"
+        },
+        "correct_option": "A",
+        "explanation": "Khách hàng cũng có thể nhắn tin cho nhân viên hỗ trợ bất cứ lúc nào qua tính năng trò chuyện trực tuyến trên trang web ('message a support agent anytime using the live chat on our website') → chọn (A).",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (AU): Welcome to our Friday staff training day at Sunview Travel in Brisbane. I'm Ben Morris, your office operations lead. Before we start our first session, please check the workshop schedule on the handout in front of you. Note one quick room update: the projector in Room 204 stopped working this morning, so we've moved that workshop across the hall to the Main Conference Room. All other sessions will stay in their listed rooms. Please bring your company laptops to every workshop so you can follow along with the practice exercises. Coffee and pastries from Oak Street Bakery will be set up in the break room at ten o'clock.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Sunview Travel — Staff Training Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Topic</th><th>Room</th></tr></thead><tbody><tr><td>9:00 – 10:00 A.M.</td><td>Booking Calendar Basics</td><td>Room 201</td></tr><tr><td>10:15 – 11:15 A.M.</td><td>Customer Email Skills</td><td>Room 204</td></tr><tr><td>11:30 A.M. – 12:30 P.M.</td><td>Invoice and Receipt Entry</td><td>Room 208</td></tr><tr><td>1:30 – 2:30 P.M.</td><td>Group Travel Planning</td><td>Room 210</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why was a workshop relocated?",
+        "options": {
+          "A": "More staff registered than planned",
+          "B": "The air conditioner was too noisy",
+          "C": "A projector in the original room broke",
+          "D": "Another team booked the room by mistake"
+        },
+        "correct_option": "C",
+        "explanation": "Ben Morris thông báo máy chiếu ở phòng 204 ngừng hoạt động sáng nay nên buổi tập huấn đó phải chuyển phòng ('the projector in Room 204 stopped working this morning, so we've moved that workshop') → chọn (C).",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop has been moved to the Main Conference Room?",
+        "options": {
+          "A": "Booking Calendar Basics",
+          "B": "Customer Email Skills",
+          "C": "Invoice and Receipt Entry",
+          "D": "Group Travel Planning"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói thông báo buổi học tại Room 204 đã chuyển sang Main Conference Room. Tra bảng lịch tập huấn, buổi học ở Room 204 là Customer Email Skills → chọn (B).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What are participants reminded to bring to each workshop?",
+        "options": {
+          "A": "Printed customer emails",
+          "B": "Employee ID badges",
+          "C": "Notebooks and pens",
+          "D": "Their company laptops"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói nhắc nhân viên mang theo máy tính xách tay của công ty đến mọi buổi tập huấn để thực hành ('Please bring your company laptops to every workshop so you can follow along with the practice exercises') → chọn (D).",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (CA): Good morning, everyone, and welcome to the annual Toronto Local Business Networking Breakfast! We are delighted to host more than eighty neighborhood shop owners, café managers, and office coordinators right here at the Oak Street Bakery event hall. This morning's program focuses on simple ways small teams can improve daily customer care and streamline supply orders. At nine-fifteen, our guest panel will discuss practical tips for managing busy weekday mornings. Before the panel begins, please pick up a printed name badge and event folder at the registration table by the entrance. Thank you all for being part of our local business community!",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What is the main topic of this morning's event?",
+        "options": {
+          "A": "Improving customer care and supply ordering",
+          "B": "Opening new international store branches",
+          "C": "Hiring seasonal bakery workers",
+          "D": "Designing neighborhood street signs"
+        },
+        "correct_option": "A",
+        "explanation": "Diễn giả nêu trọng tâm chương trình sáng nay là những cách đơn giản giúp nhóm nhỏ cải thiện chăm sóc khách hàng hằng ngày và tinh gọn quy trình đặt vật tư ('improve daily customer care and streamline supply orders') → chọn (A).",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 99,
+        "content": "What is scheduled to start at 9:15 A.M.?",
+        "options": {
+          "A": "A guided bakery tour",
+          "B": "A guest panel discussion",
+          "C": "A breakfast buffet",
+          "D": "A local awards presentation"
+        },
+        "correct_option": "B",
+        "explanation": "Vào 9 giờ 15, nhóm diễn giả khách mời sẽ thảo luận mẹo thực tế cho các buổi sáng ngày thường bận rộn ('At nine-fifteen, our guest panel will discuss practical tips for managing busy weekday mornings') → chọn (B).",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "What are attendees asked to do before 9:15 A.M.?",
+        "options": {
+          "A": "Submit questions on an app",
+          "B": "Move their cars to a side lot",
+          "C": "Collect a name badge and folder",
+          "D": "Sign up for next month's meeting"
+        },
+        "correct_option": "C",
+        "explanation": "Trước khi phiên thảo luận bắt đầu, khách tham dự được nhắc lấy thẻ tên bản in và bìa tài liệu tại bàn đăng ký gần lối vào ('please pick up a printed name badge and event folder at the registration table by the entrance') → chọn (C).",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  }
+]

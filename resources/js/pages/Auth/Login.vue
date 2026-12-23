@@ -19,7 +19,7 @@ function submit() {
         <section class="mx-auto max-w-md px-4 py-16">
             <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[6px_6px_0_#14231F] p-6 sm:p-8 space-y-6">
                 <div class="space-y-1">
-                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C84B28]">HỒ SƠ THÍ SINH</span>
+                    <span class="text-xs font-extrabold text-[#C84B28]">Hồ sơ thí sinh</span>
                     <h1 class="font-serif text-3xl font-bold">Đăng nhập Lexis TOEIC</h1>
                     <p class="text-sm text-[#34443E]">
                         Mọi bài làm khách vãng lai gần đây sẽ tự động gộp vào tài khoản của bạn.
@@ -28,7 +28,7 @@ function submit() {
 
                 <form class="space-y-4" @submit.prevent="submit">
                     <div>
-                        <label class="block font-mono text-xs font-bold uppercase mb-1.5">Email</label>
+                        <label class="block text-xs font-bold mb-1.5">Email</label>
                         <input
                             v-model="form.email"
                             type="email"
@@ -42,7 +42,7 @@ function submit() {
                     </div>
 
                     <div>
-                        <label class="block font-mono text-xs font-bold uppercase mb-1.5">Mật khẩu</label>
+                        <label class="block text-xs font-bold mb-1.5">Mật khẩu</label>
                         <input
                             v-model="form.password"
                             type="password"

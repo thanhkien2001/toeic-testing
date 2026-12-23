@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, this message is for Henrik Lindholm. This is Nadia Okafor calling from the customs compliance desk at Veltro Freight in Rotterdam. I'm reaching out about your company's temperature-controlled shipment of diagnostic sensors that arrived from Busan earlier this morning. During port inspection, Dutch customs flagged a mismatch between the tariff classification on the commercial invoice and the packing manifest. Until we submit an amended declaration, the containers will remain sealed in bonded storage, and daily demurrage charges will begin accruing after six o'clock tomorrow evening. I've uploaded the discrepancy notice to our client portal. Please authorize the revised paperwork by noon tomorrow so we can clear your freight without penalty.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why has the shipment been delayed at the port?",
+        "options": {
+          "A": "The cargo vessel suffered a mechanical fault en route from Busan.",
+          "B": "The refrigeration units failed to maintain the required temperature.",
+          "C": "Two sets of shipping documents contain conflicting classification details.",
+          "D": "The containers exceeded the weight limit for bonded storage facilities."
+        },
+        "correct_option": "C",
+        "explanation": "Người nói giải thích hải quan Hà Lan phát hiện sự sai lệch giữa hóa đơn thương mại và bảng kê đóng gói ('flagged a mismatch between the tariff classification on the commercial invoice and the packing manifest').",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 72,
+        "content": "What will happen if the issue is not resolved by tomorrow evening?",
+        "options": {
+          "A": "Extra storage penalties will start being billed each day.",
+          "B": "The diagnostic equipment will be shipped back to Busan.",
+          "C": "Access to the online client portal will be temporarily suspended.",
+          "D": "A second physical port inspection will be scheduled next week."
+        },
+        "correct_option": "A",
+        "explanation": "Lời nhắn cảnh báo phí lưu bãi/lưu container theo ngày sẽ bắt đầu phát sinh sau 6 giờ tối mai ('daily demurrage charges will begin accruing after six o'clock tomorrow evening').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does the speaker ask Mr. Lindholm to do by noon tomorrow?",
+        "options": {
+          "A": "Transfer a customs security deposit to Rotterdam authorities",
+          "B": "Dispatch a refrigerated truck for immediate cargo pickup",
+          "C": "Send replacement commercial invoices via express courier",
+          "D": "Approve the corrected customs documentation online"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói đã tải thông báo lên cổng khách hàng và đề nghị phê duyệt hồ sơ sửa đổi trước trưa mai ('uploaded the discrepancy notice to our client portal. Please authorize the revised paperwork by noon tomorrow').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Attention all passengers and commercial crew members at Busan International Maritime Terminal. Due to sustained gale-force gusts across the outer harbor, port authorities have temporarily halted gantry crane operations along Pier Four, and the connecting pedestrian skybridge to Gate Twelve is closed until further notice. Travelers booked on Crestline Marine's afternoon hydrofoil to Fukuoka should not proceed to the East Concourse. Instead, dedicated electric shuttles are departing every ten minutes from the Lower Plaza curb to transfer you directly to Berth Seven. Please have your boarding credentials and customs slip ready prior to boarding, as security checks will be conducted at the pier entrance.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Why has access to Gate Twelve been restricted?",
+        "options": {
+          "A": "Routine structural maintenance is underway on the skybridge.",
+          "B": "Severe winds have forced a temporary pause in nearby port operations.",
+          "C": "An incoming container vessel is blocking the main terminal berth.",
+          "D": "Security officers are conducting an unscheduled safety drill."
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo nêu rõ do gió giật mạnh kéo dài ngoài cảng nên nhà chức trách tạm dừng vận hành cần cẩu giàn và đóng cầu đi bộ nối ra cổng 12 ('Due to sustained gale-force gusts across the outer harbor, port authorities have temporarily halted gantry crane operations along Pier Four, and the connecting pedestrian skybridge to Gate Twelve is closed').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 75,
+        "content": "How will affected Crestline Marine travelers reach their departure point?",
+        "options": {
+          "A": "By walking through the East Concourse corridor",
+          "B": "By boarding a harbor water taxi from Pier Four",
+          "C": "By taking the automated rail link to the outer harbor",
+          "D": "By riding an electric shuttle from the Lower Plaza"
+        },
+        "correct_option": "D",
+        "explanation": "Hành khách được hướng dẫn không đi tới East Concourse mà lên xe trung chuyển điện khởi hành mỗi 10 phút từ Lower Plaza để tới Bến số 7 ('dedicated electric shuttles are departing every ten minutes from the Lower Plaza curb to transfer you directly to Berth Seven').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 76,
+        "content": "What are passengers advised to have prepared before boarding the transfer?",
+        "options": {
+          "A": "Their boarding pass and customs form",
+          "B": "Exact fare for the terminal shuttle service",
+          "C": "Baggage claim receipts from the freight desk",
+          "D": "Proof of maritime crew certification"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối nhắc hành khách chuẩn bị sẵn giấy tờ lên tàu và phiếu hải quan ('Please have your boarding credentials and customs slip ready prior to boarding').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Good morning, everyone. Before we sign off on this weekend's cloud migration at NorthGrid Cloud, let's examine the readiness table Priya Nair compiled from last night's stress tests. Remember, our service-level agreements mandate replication latency strictly below thirty-five milliseconds before live enterprise traffic can switch over. Looking at the figures, one regional cluster still exceeds that threshold because of outdated fiber routing in the local colocation hall. We've decided to postpone that cluster's cutover by forty-eight hours while field engineers install redundant optical switches. All remaining nodes are cleared as planned. Right after this briefing, please open the deployment workspace to sign off on the revised failover scripts.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "NorthGrid Cloud — Q3 Migration Readiness Audit",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Cluster ID</th><th>Primary Workload</th><th>Avg. Latency</th><th>Cutover Window</th></tr></thead><tbody><tr><td>Seattle-West</td><td>Billing ERP</td><td>18 ms</td><td>Friday, 11:00 P.M.</td></tr><tr><td>Rotterdam-Core</td><td>Customs Gateway</td><td>42 ms</td><td>Saturday, 2:00 A.M.</td></tr><tr><td>Singapore-Edge</td><td>Fleet Telemetry</td><td>31 ms</td><td>Saturday, 5:00 A.M.</td></tr><tr><td>Hamburg-North</td><td>Cold-Chain Analytics</td><td>24 ms</td><td>Sunday, 1:00 A.M.</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely are the listeners?",
+        "options": {
+          "A": "Commercial real estate leasing agents",
+          "B": "Cloud infrastructure and deployment engineers",
+          "C": "Maritime customs inspection officers",
+          "D": "Corporate financial compliance auditors"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói trao đổi về việc chuyển đổi hệ thống đám mây ('cloud migration'), kiểm thử tải ('stress tests'), độ trễ nhân bản ('replication latency') và kịch bản chuyển dự phòng ('failover scripts') → người nghe là kỹ sư hạ tầng và triển khai đám mây.",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which workload's cutover is being postponed?",
+        "options": {
+          "A": "Billing ERP",
+          "B": "Fleet Telemetry",
+          "C": "Customs Gateway",
+          "D": "Cold-Chain Analytics"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói nêu ngưỡng độ trễ bắt buộc phải dưới 35 ms ('strictly below thirty-five milliseconds') và cụm duy nhất vượt ngưỡng này sẽ bị hoãn chuyển đổi 48 giờ. Đối chiếu bảng: chỉ Rotterdam-Core vượt ngưỡng với 42 ms, tương ứng với hệ thống Customs Gateway.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What does the speaker instruct listeners to do after the briefing?",
+        "options": {
+          "A": "Approve updated emergency recovery scripts",
+          "B": "Repeat the stress tests alongside Priya Nair",
+          "C": "Order redundant switches for all four clusters",
+          "D": "Notify enterprise clients that every weekend migration is canceled"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối yêu cầu mở không gian triển khai để ký duyệt kịch bản chuyển dự phòng đã sửa đổi ('open the deployment workspace to sign off on the revised failover scripts').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Welcome back to Global Trade Dispatch, the weekly podcast examining how technology is reshaping international freight. Today we look at northern Germany, where dense winter fog and surging e-commerce volumes have strained berth capacity across the Port of Hamburg. A two-hour delay at the port never stays at the port. Joining me right after a brief sponsor message is Kenzo Sato, chief operations officer at HarborLink Logistics. He'll explain how his company's predictive scheduling platform reduced vessel turnaround times by fourteen percent last year without constructing a single new dockside crane. Listeners can also download our complimentary European shipping report from the show's Web site.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the main purpose of this broadcast segment?",
+        "options": {
+          "A": "To announce a weather closure at the Port of Hamburg",
+          "B": "To evaluate newly installed automated dockside cranes",
+          "C": "To report annual earnings for an e-commerce retailer",
+          "D": "To preview an upcoming interview with a logistics executive"
+        },
+        "correct_option": "D",
+        "explanation": "Người dẫn podcast giới thiệu khách mời sắp lên sóng sau đoạn quảng cáo ngắn là Giám đốc vận hành của HarborLink Logistics ('Joining me right after a brief sponsor message is Kenzo Sato, chief operations officer at HarborLink Logistics').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"A two-hour delay at the port never stays at the port\"?",
+        "options": {
+          "A": "Vessels are prohibited from anchoring in Hamburg for more than two hours.",
+          "B": "Even brief maritime holdups trigger wider disruptions across the supply chain.",
+          "C": "Port crews must work extended shifts whenever winter fog rolls in.",
+          "D": "Delayed cargo ships are usually diverted to inland river terminals."
+        },
+        "correct_option": "B",
+        "explanation": "Khi nói 'A two-hour delay at the port never stays at the port', người nói hàm ý ngay cả một sự chậm trễ ngắn tại cảng cũng nhanh chóng gây hiệu ứng dây chuyền sang các khâu tiếp theo trong toàn bộ chuỗi cung ứng.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "According to the speaker, what did HarborLink Logistics achieve last year?",
+        "options": {
+          "A": "It expanded its container vessel fleet by fourteen percent.",
+          "B": "It opened an automated freight hub in northern Germany.",
+          "C": "It sped up ship turnaround using software rather than new hardware.",
+          "D": "It published a complimentary report on European e-commerce."
+        },
+        "correct_option": "C",
+        "explanation": "Nền tảng lập lịch dự đoán của công ty giúp giảm 14% thời gian quay vòng tàu mà không cần xây thêm cần cẩu mới ('predictive scheduling platform reduced vessel turnaround times by fourteen percent last year without constructing a single new dockside crane').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome to Kova Robotics' precision manufacturing complex here in Singapore. Before I lead you onto the assembly floor, please fasten the electrostatic-discharge wristbands issued at reception—even minor static can damage the optical guidance modules we assemble here. Inside the main hall, you'll notice yellow perimeter lanes reserved strictly for autonomous pallet carriers; kindly step back whenever their amber beacons flash. Our first stop will be the torque-calibration cleanroom, where robotic arms undergo seventy-two-hour endurance cycles. Afterward, lead industrial engineer Mateo Delgado will host a live palletizing demonstration in Testing Bay Three, where photography is permitted once the protective glass partition is lowered.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why must visitors wear the wristbands issued at reception?",
+        "options": {
+          "A": "To protect delicate electronic modules from static electricity",
+          "B": "To unlock automatic doors along the assembly corridor",
+          "C": "To signal their presence to autonomous warehouse vehicles",
+          "D": "To log attendance for a technical certification tour"
+        },
+        "correct_option": "A",
+        "explanation": "Hướng dẫn viên giải thích vòng tay chống tĩnh điện nhằm ngăn tia tĩnh điện nhỏ làm hỏng mô-đun dẫn hướng quang học ('even minor static can damage the optical guidance modules we assemble here').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "What are visitors instructed to do inside the main assembly hall?",
+        "options": {
+          "A": "Keep voices low near the endurance-testing chambers",
+          "B": "Put on safety goggles behind the glass viewing screen",
+          "C": "Move clear of marked vehicle lanes when warning lights blink",
+          "D": "Avoid handling prototype robotic arms on display tables"
+        },
+        "correct_option": "C",
+        "explanation": "Trong khu xưởng chính có làn màu vàng dành riêng cho xe nâng tự hành, khách tham quan được dặn lùi lại khi đèn báo màu hổ phách nhấp nháy ('yellow perimeter lanes reserved strictly for autonomous pallet carriers; kindly step back whenever their amber beacons flash').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will take place during the later portion of the visit?",
+        "options": {
+          "A": "Visitors will test-assemble an optical sensor under supervision.",
+          "B": "Technicians will calibrate a new shipment of torque wrenches.",
+          "C": "Reception staff will collect all visitor wristbands and cameras.",
+          "D": "An engineer will demonstrate automated cargo-stacking robotics."
+        },
+        "correct_option": "D",
+        "explanation": "Sau phòng sạch hiệu chuẩn, kỹ sư trưởng công nghiệp Mateo Delgado sẽ trình diễn trực tiếp robot xếp pallet ('lead industrial engineer Mateo Delgado will host a live palletizing demonstration in Testing Bay Three').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Is your supply-chain operation hampered by fragmented legacy software and costly unplanned outages? Switch to NorthGrid Cloud, the enterprise software platform engineered for global logistics networks. Every subscription includes automated customs-data connectors and continuous security monitoring backed by our Seattle engineering desk. Best of all, through October thirty-first, companies signing an annual agreement receive complimentary on-site migration consulting—normally billed separately—specifically when selecting the lowest-priced plan offering at least three sandbox environments. Our deployment architects complete full enterprise resource planning transitions in under six weeks without halting warehouse shipments. Visit northgridcloud.com today to request a tailored architecture assessment at no charge.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "NorthGrid Cloud — Enterprise SaaS Migration Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Tier</th><th>Monthly Rate</th><th>Guaranteed Uptime</th><th>Sandbox Environments</th></tr></thead><tbody><tr><td>Core</td><td>$1,800</td><td>99.5%</td><td>None</td></tr><tr><td>Growth</td><td>$3,400</td><td>99.9%</td><td>1</td></tr><tr><td>Enterprise</td><td>$5,900</td><td>99.95%</td><td>3</td></tr><tr><td>Sovereign</td><td>$8,500</td><td>99.99%</td><td>6</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "What type of business is this advertisement primarily targeting?",
+        "options": {
+          "A": "Consumer software studios developing mobile applications",
+          "B": "Commercial construction firms managing regional job sites",
+          "C": "International logistics companies running outdated software systems",
+          "D": "Financial institutions upgrading physical branch security"
+        },
+        "correct_option": "C",
+        "explanation": "Quảng cáo mở đầu bằng câu hỏi nhắm vào các đơn vị chuỗi cung ứng gặp khó khăn vì phần mềm cũ phân mảnh và nhấn mạnh nền tảng dành cho mạng lưới logistics toàn cầu ('supply-chain operation hampered by fragmented legacy software... engineered for global logistics networks').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the monthly rate of the plan that qualifies for complimentary on-site migration consulting?",
+        "options": {
+          "A": "$5,900",
+          "B": "$1,800",
+          "C": "$3,400",
+          "D": "$8,500"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói áp dụng ưu đãi tư vấn chuyển đổi trực tiếp miễn phí cho gói có giá thấp nhất trong số các gói cung cấp tối thiểu 3 môi trường sandbox ('lowest-priced plan offering at least three sandbox environments'). Tra bảng: các gói có từ 3 sandbox trở lên là Enterprise (3 sandbox, $5,900) và Sovereign (6 sandbox, $8,500) → gói thấp giá hơn là $5,900.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What is offered to prospective clients on the company's Web site?",
+        "options": {
+          "A": "A six-week free trial of the Sovereign subscription tier",
+          "B": "A free customized system architecture evaluation",
+          "C": "In-person onboarding seminars held in Seattle",
+          "D": "Discounted warehouse inventory scanning devices"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối mời khách truy cập trang web để yêu cầu đánh giá kiến trúc hệ thống thiết kế riêng hoàn toàn miễn phí ('request a tailored architecture assessment at no charge').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Good evening, distinguished colleagues. It is my privilege to present this year's Maritime Sustainability Engineering Award to Claire Vance, Vice President of Naval Engineering at Crestline Marine. Over the past decade, Claire has transformed how commercial shipping lines approach fuel efficiency. Rather than waiting for entirely new vessels to be commissioned, she pioneered a modular retrofit program in Rotterdam that equips existing bulk carriers with automated rotor sails and shore-power battery banks—cutting port-side emissions by nearly a third across fourteen ships. Before she delivers tonight's keynote on next-generation marine propulsion, please join me in congratulating Claire and welcoming her to the podium.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the primary purpose of the talk?",
+        "options": {
+          "A": "To unveil fourteen newly constructed commercial bulk carriers",
+          "B": "To recruit marine engineers for a shipyard in Rotterdam",
+          "C": "To explain upcoming emissions rules for European ports",
+          "D": "To recognize an engineering leader and introduce her speech"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói trao giải thưởng Kỹ thuật Hàng hải Bền vững cho Claire Vance và mời bà lên bục trình bày bài diễn văn chính ('present this year's Maritime Sustainability Engineering Award to Claire Vance... Before she delivers tonight's keynote... welcoming her to the podium').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "How did Ms. Vance's program cut port-side emissions?",
+        "options": {
+          "A": "By replacing ocean freighters with smaller coastal barges",
+          "B": "By upgrading existing cargo ships with modular energy-saving hardware",
+          "C": "By rerouting commercial ships away from congested European harbors",
+          "D": "By commissioning fourteen battery-only vessels from a new shipyard"
+        },
+        "correct_option": "B",
+        "explanation": "Thay vì chờ đóng tàu mới, chương trình cải hoán theo mô-đun của bà trang bị cánh buồm rô-to tự động và hệ thống pin điện bờ cho các tàu chở hàng rời hiện có ('modular retrofit program... equips existing bulk carriers with automated rotor sails and shore-power battery banks').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will most likely happen immediately after the speaker finishes?",
+        "options": {
+          "A": "Ms. Vance will deliver an address on future marine propulsion.",
+          "B": "Crestline Marine executives will host a harbor tour.",
+          "C": "Ceremony organizers will announce additional engineering grants.",
+          "D": "Audience members will submit questions on battery regulations."
+        },
+        "correct_option": "A",
+        "explanation": "Câu kết dẫn trực tiếp sang bài phát biểu của Claire Vance về công nghệ đẩy hàng hải thế hệ mới ('Before she delivers tonight's keynote on next-generation marine propulsion, please join me in congratulating Claire and welcoming her to the podium').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling Veltro Freight's Asia-Pacific Customs Support Desk, serving shipments moving through Busan and Singapore. Because regional customs agencies introduced revised electronic manifest rules this morning, we are handling an unusually heavy volume of calls. Wait times on our general brokerage line are currently running well past forty minutes. For instant container release statuses or to upload corrected certificates of origin, log into the Veltro Trade Portal with your twelve-digit consignment number. If your cargo contains perishable pharmaceuticals facing an imminent port deadline, press three now to reach our priority cold-chain specialist directly. Otherwise, please remain on the line.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why is the support desk experiencing an unusually high call volume?",
+        "options": {
+          "A": "An unplanned outage disabled the Veltro Trade Portal earlier today.",
+          "B": "Updated digital customs manifest rules took effect this morning.",
+          "C": "Severe storms delayed cargo sailings between Busan and Singapore.",
+          "D": "Several customs brokers are away at a compliance training session."
+        },
+        "correct_option": "B",
+        "explanation": "Lời nhắn tự động nêu nguyên nhân lượng cuộc gọi tăng đột biến là do các cơ quan hải quan khu vực áp dụng quy định khai báo điện tử sửa đổi từ sáng nay ('Because regional customs agencies introduced revised electronic manifest rules this morning, we are handling an unusually heavy volume of calls').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"Wait times on our general brokerage line are currently running well past forty minutes\"?",
+        "options": {
+          "A": "The customs helpline will close forty minutes earlier than scheduled.",
+          "B": "Physical port inspections now take longer than forty minutes per container.",
+          "C": "Callers are billed a surcharge after remaining on hold for forty minutes.",
+          "D": "Callers are encouraged to use the online portal instead of waiting on hold."
+        },
+        "correct_option": "D",
+        "explanation": "Ngay sau khi cảnh báo thời gian chờ đường dây chung vượt quá 40 phút ('Wait times on our general brokerage line are currently running well past forty minutes'), hệ thống lập tức hướng dẫn cách tự tra cứu và tải chứng từ trên Veltro Trade Portal → hàm ý khuyên người gọi dùng cổng trực tuyến thay vì chờ máy.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "Who is instructed to press three?",
+        "options": {
+          "A": "Clients who misplaced their twelve-digit consignment number",
+          "B": "Shippers checking routine container release statuses",
+          "C": "Customers transporting urgent temperature-sensitive medical cargo",
+          "D": "New importers seeking to register a Veltro Trade Portal account"
+        },
+        "correct_option": "C",
+        "explanation": "Người gọi có lô hàng dược phẩm dễ hỏng sát hạn cảng được hướng dẫn nhấn phím 3 để gặp trực tiếp chuyên viên chuỗi lạnh ưu tiên ('If your cargo contains perishable pharmaceuticals facing an imminent port deadline, press three now to reach our priority cold-chain specialist directly').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Welcome back from lunch for the afternoon track of Kova Robotics' automation workshop here in Seattle. Before we disperse, please note one room adjustment on your agenda. Building electricians are upgrading power conduits in Lab 204 until three-fifteen, so the first afternoon session scheduled there has been relocated across the hall to Lab 218. The later session assigned to Lab 204 will remain in its original room once the upgrade wraps up. Also, please submit your digital safety waiver through the trainee portal before entering any robotics bay—lanyard badges alone will not unlock the doors. Finally, Owen Gallagher will gather curriculum feedback during the closing session.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Kova Robotics — Industrial Automation Workshop (Afternoon Track)",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Session Title</th><th>Instructor</th><th>Lab Room</th></tr></thead><tbody><tr><td>1:00 – 2:00 P.M.</td><td>Fleet Telemetry API Setup</td><td>O. Gallagher</td><td>Lab 204</td></tr><tr><td>2:15 – 3:15 P.M.</td><td>Predictive Maintenance Modeling</td><td>R. Cho</td><td>Lab 210</td></tr><tr><td>3:30 – 4:30 P.M.</td><td>Warehouse Sensor Calibration</td><td>M. Delgado</td><td>Lab 204</td></tr><tr><td>4:45 – 5:30 P.M.</td><td>Safety Compliance Q&amp;A</td><td>O. Gallagher</td><td>Auditorium B</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has a room adjustment been announced?",
+        "options": {
+          "A": "Attendance for the afternoon track exceeded Lab 204's seating limit.",
+          "B": "Diagnostic robotics hardware failed to arrive at the Seattle facility.",
+          "C": "Electrical upgrade work is underway inside one of the training labs.",
+          "D": "Catering staff are still clearing lunch equipment from the hall."
+        },
+        "correct_option": "C",
+        "explanation": "Lý do đổi phòng là đội thợ điện của tòa nhà đang nâng cấp ống dẫn nguồn điện trong Lab 204 đến 3 giờ 15 ('Building electricians are upgrading power conduits in Lab 204 until three-fifteen').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which session has been relocated to Lab 218?",
+        "options": {
+          "A": "Warehouse Sensor Calibration",
+          "B": "Fleet Telemetry API Setup",
+          "C": "Predictive Maintenance Modeling",
+          "D": "Safety Compliance Q&A"
+        },
+        "correct_option": "B",
+        "explanation": "Chỉ phiên buổi chiều ĐẦU TIÊN xếp lịch tại Lab 204 bị chuyển sang Lab 218 do việc nâng cấp kết thúc lúc 3:15 ('the first afternoon session scheduled there has been relocated across the hall to Lab 218', còn phiên sau lúc 3:30 giữ nguyên). Đối chiếu bảng: phiên đầu ở Lab 204 lúc 1:00 – 2:00 P.M. là Fleet Telemetry API Setup.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What is required to gain entry into the robotics bays?",
+        "options": {
+          "A": "A printed lanyard badge obtained at morning registration",
+          "B": "Direct sign-off from instructor Owen Gallagher",
+          "C": "Completion of a preliminary software troubleshooting quiz",
+          "D": "Submission of an electronic safety acknowledgment form"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói nhấn mạnh thẻ đeo cổ thôi sẽ không mở được cửa mà học viên phải nộp bản cam kết an toàn điện tử qua cổng học viên ('submit your digital safety waiver through the trainee portal before entering any robotics bay—lanyard badges alone will not unlock the doors').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, ladies and gentlemen, and welcome to the ninth annual Global Supply Chain and Port Innovation Summit here in Singapore, proudly co-hosted by HarborLink Logistics. We had to open two overflow halls just to accommodate this year's turnout. Over the next three days, port directors, customs attorneys, and industrial engineers from thirty countries will examine resilient trade corridors and automated freight clearing. In just a moment, summit chair Farah Mansour will open our first plenary panel on cross-border tariff harmonization. Before we begin, please note that simultaneous translation headsets can be borrowed at the atrium concierge desk in exchange for a photo ID, and tonight's harbor reception begins promptly at seven.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"We had to open two overflow halls just to accommodate this year's turnout\"?",
+        "options": {
+          "A": "Conference attendance was much larger than originally planned.",
+          "B": "Two main auditoriums are undergoing emergency acoustic repairs.",
+          "C": "Delegates must reserve seats in advance for every panel session.",
+          "D": "Organizers relocated the entire summit to a larger Singapore venue."
+        },
+        "correct_option": "A",
+        "explanation": "Câu nói 'We had to open two overflow halls just to accommodate this year's turnout' (chúng tôi phải mở thêm hai hội trường phụ chỉ để đủ chỗ cho lượng người tham dự năm nay) hàm ý số lượng đại biểu tham gia hội nghị vượt xa dự kiến ban đầu.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What topic will Farah Mansour's opening panel address?",
+        "options": {
+          "A": "Automated crane maintenance at Southeast Asian ports",
+          "B": "Emergency storm routing for commercial shipping fleets",
+          "C": "Aligning customs duties across international borders",
+          "D": "Recruiting industrial engineers for global freight firms"
+        },
+        "correct_option": "C",
+        "explanation": "Chủ tịch hội nghị Farah Mansour sẽ khai mạc phiên toàn thể đầu tiên về việc hài hòa hóa biểu thuế quan xuyên biên giới ('open our first plenary panel on cross-border tariff harmonization').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "How can attendees obtain simultaneous translation equipment?",
+        "options": {
+          "A": "By asking an usher inside the main plenary hall",
+          "B": "By leaving a photo identification card at the atrium desk",
+          "C": "By paying a refundable cash deposit at tonight's reception",
+          "D": "By activating an audio stream through the conference app"
+        },
+        "correct_option": "B",
+        "explanation": "Tai nghe phiên dịch song song được cho mượn tại quầy lễ tân sảnh trung tâm bằng cách xuất trình/để lại giấy tờ tùy thân có ảnh ('borrowed at the atrium concierge desk in exchange for a photo ID').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  }
+]

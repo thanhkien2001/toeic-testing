@@ -1,0 +1,494 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Studio Schedule & Policies — Wavelength Studios (Los Angeles)",
+        "content": "<p><strong>WAVELENGTH STUDIOS (LOS ANGELES) — SOUNDSTAGE &amp; ADR SUITE BOOKING SCHEDULE</strong><br><strong>Production Week:</strong> May 11–15, 2026 · <strong>Facility Director:</strong> Marcus Cole</p><table class=\"toeic-table\"><thead><tr><th>Client / Production</th><th>Studio Suite</th><th>Reserved Window (PDT)</th><th>Engineering Tier</th><th>Deposit Status</th></tr></thead><tbody><tr><td>Folio Press Publishing (Audiobook Narration)</td><td>Vocal Booth B</td><td>Mon, May 11 · 09:00–13:00</td><td>Standard Mix</td><td>Paid in Full</td></tr><tr><td>Prism Creative Agency (Radio Spot Mastering)</td><td>Foley &amp; Mastering Room 1</td><td>Tue, May 12 · 10:00–14:00</td><td>Lead Engineer</td><td>Paid in Full</td></tr><tr><td>CopperLens Productions (Documentary ADR)</td><td>Dolby Atmos Stage A</td><td>Wed, May 13 · 13:00–17:00</td><td>Lead Engineer</td><td>Pending ($1,800)</td></tr><tr><td>Stradivari Music House (Acoustic Session)</td><td>Live Tracking Hall</td><td>Thu, May 14 · 14:00–18:00</td><td>Standard Mix</td><td>Paid in Full</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Studio Booking, Cutoff &amp; Remote Feed Policies:</strong></p><ul><li><strong>Final Confirmation Cutoff:</strong> For all bookings in <em>Dolby Atmos Stage A</em>, both the signed sound-cue sheet and the full remaining deposit balance must be uploaded to the Wavelength Client Portal <strong>at least 36 hours prior to the session start time</strong>. Bookings missing either item at the cutoff are automatically moved to the <strong>Friday Holdover Window (May 15 · 08:30–12:30)</strong> and assessed a <strong>$275 Late-Rescheduling Surcharge</strong>.</li><li><strong>Satellite Director Link:</strong> Clients needing an encrypted live audio-and-video feed to an overseas agency office may add a <em>Satellite Director Link</em> for <strong>$190 per 4-hour block</strong>. This add-on fee is <strong>waived</strong> for studios holding active status in Wavelength's <em>Preferred Agency Roster</em> on the session date.</li><li><strong>Engineer Coverage Notice:</strong> Senior Mastering Engineer <strong>Marcus Cole</strong> is speaking on a broadcast acoustics panel off site until <strong>11:30 A.M. PDT on Tuesday, May 12</strong>. Staff Engineer <strong>Evelyn Cho</strong> will handle setup and initial signal checks for Tuesday's booking until Mr. Cole returns.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Documentary ADR Session & Satellite Link Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Naomi Takahashi &lt;n.takahashi@copperlens.com&gt;<br><strong>To:</strong> Marcus Cole &lt;m.cole@wavelengthstudios.com&gt;<br><strong>Date:</strong> Tuesday, May 12, 2026 · 09:15 A.M. PDT<br><strong>Subject:</strong> Tomorrow Afternoon's Documentary ADR Session &amp; Satellite Link</div><p>Dear Mr. Cole,</p><p>I am writing regarding the <strong>Documentary ADR session</strong> scheduled for tomorrow afternoon, <strong>Wednesday, May 13</strong>. Yesterday afternoon, Prism Creative Agency's creative director, <strong>Julian Vance</strong>, asked us to modify two voice-over timing cues after reviewing the rough picture lock. Because of those last-minute editorial revisions, our signed sound-cue sheet and our pending <strong>$1,800 deposit</strong> were not uploaded to the Wavelength Client Portal until <strong>08:40 A.M. PDT this morning (May 12)</strong>.</p><p>Since that upload missed the 36-hour cutoff, could your desk confirm whether our booking will automatically move to the Friday holdover window? In addition, Mr. Vance will supervise the mix remotely from Prism Creative Agency's London office, so we need to add <strong>one 4-hour Satellite Director Link</strong> whenever the session takes place.</p><p>Please note that while CopperLens Productions has been approved for Wavelength's <em>Preferred Agency Roster</em> effective <strong>June 1, 2026</strong>, our active roster status does not start until next month. Thank you for confirming our revised session slot and total remaining balance due.</p><p>Best regards,<br><strong>Naomi Takahashi</strong><br>Line Producer, CopperLens Productions (Los Angeles)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the studio schedule notice, what will happen on Tuesday morning, May 12?",
+        "options": {
+          "A": "All sessions in Foley & Mastering Room 1 will be postponed until Friday.",
+          "B": "Staff Engineer Evelyn Cho will handle setup and initial signal checks for Tuesday's booking.",
+          "C": "Marcus Cole will host a broadcast acoustics panel inside Dolby Atmos Stage A.",
+          "D": "Folio Press Publishing will record an audiobook narration in Vocal Booth B."
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo ở văn bản 1 nêu rõ kỹ sư trưởng Marcus Cole bận tham gia hội thảo âm học bên ngoài đến 11:30 A.M. PDT thứ Ba 12/5, nên kỹ sư Evelyn Cho sẽ phụ trách lắp đặt và kiểm tra tín hiệu ban đầu cho lịch đặt phòng ngày thứ Ba cho đến khi ông Cole quay lại → chọn (B).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 177,
+        "content": "Which studio suite was originally reserved for the session Ms. Takahashi is writing about?",
+        "options": {
+          "A": "Vocal Booth B",
+          "B": "Live Tracking Hall",
+          "C": "Foley & Mastering Room 1",
+          "D": "Dolby Atmos Stage A"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), Naomi Takahashi đại diện cho CopperLens Productions viết về buổi thu Documentary ADR xếp lịch vào chiều thứ Tư 13/5. Tra bảng lịch ở văn bản 1, lịch đặt của CopperLens Productions (Documentary ADR) vào thứ Tư 13/5 là phòng Dolby Atmos Stage A → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 178,
+        "content": "Why were the signed sound-cue sheet and deposit uploaded later than scheduled?",
+        "options": {
+          "A": "Julian Vance requested revisions to two voice-over timing cues.",
+          "B": "The Wavelength Client Portal rejected the studio's initial transfer.",
+          "C": "CopperLens Productions had not yet received approval for the Preferred Agency Roster.",
+          "D": "Evelyn Cho had not finished initial signal checks for the room."
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 1 của email giải thích giám đốc sáng tạo Julian Vance của Prism Creative Agency đã yêu cầu điều chỉnh hai điểm canh thời gian lồng tiếng (modify two voice-over timing cues) sau khi xem bản dựng thô, khiến bảng tín hiệu và tiền đặt cọc bị tải lên muộn → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 179,
+        "content": "Under Wavelength Studios' policy, when will CopperLens Productions' ADR session most likely take place?",
+        "options": {
+          "A": "Wednesday, May 13, from 1:00 P.M. to 5:00 P.M.",
+          "B": "Thursday, May 14, from 2:00 P.M. to 6:00 P.M.",
+          "C": "Friday, May 15, from 8:30 A.M. to 12:30 P.M.",
+          "D": "Monday, June 1, when its roster membership begins"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Bảng lịch (văn bản 1) xếp CopperLens Productions vào phòng Dolby Atmos Stage A lúc 13:00 thứ Tư 13/5. Chính sách yêu cầu nộp hồ sơ và tiền cọc trước ít nhất 36 giờ (tức hạn chót là 01:00 sáng thứ Ba 12/5). Email cho biết hồ sơ mới tải lên lúc 08:40 sáng 12/5 (quá hạn), nên lịch tự động chuyển sang khung giờ dự phòng thứ Sáu (Friday Holdover Window: May 15 · 08:30–12:30) → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 180,
+        "content": "What is the total remaining amount CopperLens Productions must pay Wavelength Studios, including all applicable surcharges and add-on fees?",
+        "options": {
+          "A": "$1,990",
+          "B": "$2,265",
+          "C": "$2,075",
+          "D": "$1,800"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 2 văn bản: (1) Tiền đặt cọc còn thiếu là $1,800. (2) Do nộp trễ hạn 36 giờ, công ty chịu phụ phí dời lịch $275 (Late-Rescheduling Surcharge). (3) Thuê 1 gói Satellite Director Link 4 giờ giá $190 (không được miễn vì tư cách Preferred Agency Roster đến 1/6/2026 mới có hiệu lực). Tổng cộng: $1,800 + $275 + $190 = $2,265 → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Service & Pricing Guide — Folio Press Publishing (Amsterdam Custom Print & Bindery)",
+        "content": "<div class=\"notice-box\"><p><strong>FOLIO PRESS PUBLISHING (AMSTERDAM) — CUSTOM PRINT &amp; BINDERY RATES</strong><br><strong>Effective Date:</strong> July 1, 2026</p><p>Folio Press Publishing's Amsterdam bindery produces art monographs, museum exhibition catalogs, and limited-run hardcover books for creative agencies and cultural institutions.</p></div><table class=\"toeic-table\"><thead><tr><th>Print &amp; Binding Tier</th><th>Setup &amp; Plate Fee</th><th>Production Turnaround</th><th>Per-Copy Print Rate</th></tr></thead><tbody><tr><td>Standard Trade Edition</td><td>€320</td><td>14 business days</td><td>€14 / copy</td></tr><tr><td>Rush Exhibition Edition</td><td>€540</td><td>6 business days</td><td>€19 / copy</td></tr><tr><td>Archival Collector Edition</td><td>€780</td><td>20 business days</td><td>€26 / copy</td></tr></tbody></table><p><strong>Production &amp; Delivery Terms:</strong></p><ul><li><strong>Press-Proof Cutoff:</strong> Digital press proofs approved before <strong>1:00 P.M. CEST</strong> enter offset plate imaging the next business morning; approvals received after 1:00 P.M. begin plate imaging two business days later.</li><li><strong>Bulk Print-Run Rebate:</strong> Single print orders of <strong>400 copies or more</strong> receive an automatic <strong>15% discount on the per-copy print rate</strong> (setup and plate fees as well as delivery charges are not discounted).</li><li><strong>Courier &amp; Handling Options:</strong> Standard palletized ground delivery within Amsterdam is <strong>€110</strong>. Climate-controlled gallery crating with inside white-glove placement is <strong>€260</strong>, and is <strong>waived</strong> for <em>Archival Collector Edition</em> orders.</li><li><strong>Summer Foil-Stamping Offer:</strong> Agency clients approving a custom print order before <strong>July 31</strong> receive complimentary copper-foil cover embossing (valued at <strong>€450</strong>).</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Client Portal Chat — Prism Creative Agency & Folio Press Publishing (July 14, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Sebastien Moreau [Prism Creative Agency] (10:35 A.M. CEST):</span> Hi Tessa! Prism Creative Agency is producing an exhibition monograph for a museum retrospective opening in Amsterdam, and we need <strong>500 hardcover copies</strong> on a tight deadline. We'd like to book your <em>Rush Exhibition Edition</em> tier (6 business days).</div><div class=\"chat-msg-alt\"><span class=\"sender\">Tessa Van Dijk [Folio Press Publishing] (10:42 A.M. CEST):</span> Good morning, Sebastien! Since you contacted us ahead of our 1:00 P.M. CEST daily cutoff, if your team approves the final digital press proof today, offset plate imaging will start tomorrow morning, <strong>Wednesday, July 15</strong>. Would you prefer standard palletized ground delivery or climate-controlled gallery crating with inside placement?</div><div class=\"chat-msg\"><span class=\"sender\">Zoe Campbell [Prism Creative Agency] (10:48 A.M. CEST):</span> Definitely <strong>climate-controlled gallery crating with inside placement</strong>, because the museum's loading dock is currently under renovation. Also, Sebastien, should we upgrade to the <em>Archival Collector Edition</em> tier just so the €260 crating and placement fee is waived?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Tessa Van Dijk [Folio Press Publishing] (10:53 A.M. CEST):</span> I wouldn't advise switching tiers solely for that waiver. <em>Archival Collector Edition</em> carries a 20-business-day turnaround that would miss your retrospective opening, and its higher setup fee and per-copy rate would add thousands of euros far exceeding €260.</div><div class=\"chat-msg\"><span class=\"sender\">Sebastien Moreau [Prism Creative Agency] (10:58 A.M. CEST):</span> Good point, Tessa. Please lock us in under <em>Rush Exhibition Edition</em> with climate-controlled gallery crating and inside placement. I am clicking approve on the digital press proof right now so plate imaging begins tomorrow and we secure the complimentary copper-foil cover embossing ahead of July 31.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the Folio Press Publishing document?",
+        "options": {
+          "A": "To present print service tiers, pricing, and production policies",
+          "B": "To announce the relocation of the Amsterdam bindery workshop",
+          "C": "To recruit offset press operators for summer book projects",
+          "D": "To warn agency clients about a shortage of copper foil"
+        },
+        "correct_option": "A",
+        "explanation": "Văn bản 1 cung cấp bảng giá 3 gói in ấn và đóng sách (Standard Trade, Rush Exhibition, Archival Collector) cùng phí chế bản, thời gian hoàn thành, đơn giá mỗi cuốn và các điều khoản chiết khấu, giao hàng → chọn (A).",
+        "skill_tags": [
+          "part7_main_purpose"
+        ]
+      },
+      {
+        "question_number": 182,
+        "content": "Why does Ms. Van Dijk advise Prism Creative Agency NOT to switch to the Archival Collector Edition tier?",
+        "options": {
+          "A": "Orders of 500 copies are ineligible for the 15% bulk print-run rebate under that tier.",
+          "B": "It does not include climate-controlled gallery crating in Amsterdam.",
+          "C": "Its turnaround is too long, and its higher rates add costs far exceeding €260.",
+          "D": "Digital press proofs cannot be approved before 1:00 P.M. CEST for archival runs."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Trong đoạn chat (10:53 A.M.), Tessa Van Dijk giải thích gói Archival Collector Edition mất 20 ngày làm việc (trễ lễ khai mạc triển lãm), đồng thời phí thiết lập (€780 so với €540) và đơn giá (€26 so với €19/cuốn ở bảng văn bản 1) đội chi phí lên hàng nghìn euro, vượt xa khoản €260 được miễn → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 183,
+        "content": "When will offset plate imaging begin on Prism Creative Agency's monograph order?",
+        "options": {
+          "A": "Tuesday, July 14",
+          "B": "Friday, July 31",
+          "C": "Thursday, July 16",
+          "D": "Wednesday, July 15"
+        },
+        "correct_option": "D",
+        "explanation": "Trong đoạn chat ngày 14/7, Tessa cho biết nếu duyệt bản in thử kỹ thuật số trước hạn chót 1:00 P.M. CEST hôm nay, việc chế bản offset sẽ bắt đầu vào sáng hôm sau, thứ Tư 15/7; Sebastien bấm duyệt ngay lúc 10:58 A.M. → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 184,
+        "content": "What complimentary promotional feature will Prism Creative Agency receive for approving its proof on July 14?",
+        "options": {
+          "A": "Waived setup and plate fees",
+          "B": "Copper-foil cover embossing valued at €450",
+          "C": "Free palletized ground delivery within Amsterdam",
+          "D": "An extra 15% discount on future exhibition catalogs"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Cuối đoạn chat, Sebastien bấm duyệt vào ngày 14/7 để kịp nhận ưu đãi ép nhũ đồng bìa sách miễn phí trước hạn chót 31/7 ('complimentary copper-foil cover embossing ahead of July 31'). Văn bản 1 xác nhận ưu đãi này trị giá €450 → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 185,
+        "content": "What will be the total cost of Prism Creative Agency's 500-copy order, including the setup fee and gallery crating?",
+        "options": {
+          "A": "€8,875",
+          "B": "€8,615",
+          "C": "€8,725",
+          "D": "€10,300"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 2 văn bản: (1) Gói Rush Exhibition Edition có đơn giá €19/cuốn và phí thiết lập/chế bản €540. (2) Đặt 500 cuốn (từ 400 cuốn trở lên) được giảm 15% đơn giá in: €19 × 0,85 = €16,15/cuốn → 500 × €16,15 = €8,075. (3) Phí thiết lập (€540) và phí đóng kiện bảo quản giao tận phòng trưng bày (€260, không được miễn ở gói Rush) không được chiết khấu. Tổng cộng: €8,075 + €540 + €260 = €8,875 → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Web Page — Stradivari Music House (Toronto Pro Audio & Acoustic Catalog)",
+        "content": "<div class=\"doc-header\"><strong>STRADIVARI MUSIC HOUSE (TORONTO SHOWROOM) — PRO AUDIO &amp; ACOUSTIC CATALOG</strong><br><em>Q3 2026 Studio &amp; Institutional Pricing (Prices in CAD)</em></div><table class=\"toeic-table\"><thead><tr><th>Product Name</th><th>SKU</th><th>Unit Price</th><th>Specification</th></tr></thead><tbody><tr><td>Aurelia Concert Acoustic Violin (4/4)</td><td>VN-400</td><td>$1,200 / unit</td><td>Hand-Carved Spruce Top</td></tr><tr><td>Helios Studio Ribbon Microphone Pair</td><td>RM-250</td><td>$850 / pair</td><td>Matched Figure-8 Capsule</td></tr><tr><td>Cremona Upright Studio Piano</td><td>UP-900</td><td>$4,600 / unit</td><td>Silent Practice MIDI Rail</td></tr><tr><td>Acoustic Maple Isolation Screen</td><td>IS-120</td><td>$300 / unit</td><td>Foldable 5-Panel Shield</td></tr></tbody></table><p><strong>Institutional Purchasing &amp; Freight Policy:</strong></p><ul><li><strong>Studio Bundle Discount:</strong> Orders with a pre-discount merchandise total of <strong>$8,000 CAD or more</strong> receive a <strong>10% discount</strong> on all catalog items <em>except Cremona Upright Studio Pianos (SKU: UP-900)</em>, which are net-priced.</li><li><strong>Climate-Controlled Van Delivery:</strong> Insured climate-controlled van delivery within the Greater Toronto Area is <strong>$280 per shipment</strong>, but is <strong>waived completely</strong> when the post-discount merchandise subtotal equals or exceeds <strong>$9,500 CAD</strong>.</li><li><strong>Extended Calibration Coverage:</strong> All <em>VN-400</em> violins and <em>RM-250</em> microphone pairs include a 3-year complimentary acoustic calibration plan, provided serial numbers are registered online within <strong>14 calendar days of delivery</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Commercial Invoice — Stradivari Music House (#SMH-2026-4419)",
+        "content": "<div class=\"doc-header\"><strong>STRADIVARI MUSIC HOUSE — TORONTO SHOWROOM</strong><br><strong>Invoice #:</strong> SMH-2026-4419 · <strong>Order Date:</strong> August 3, 2026 · <strong>Delivered:</strong> August 10, 2026<br><strong>Bill To:</strong> Wavelength Studios (Toronto Recording Branch) · Attn: Arjun Mehta, Studio Procurement Lead</div><table class=\"toeic-table\"><thead><tr><th>Item Description (SKU)</th><th>Qty</th><th>Unit Price</th><th>Line Total</th></tr></thead><tbody><tr><td>Aurelia Concert Acoustic Violin (VN-400)</td><td>3</td><td>$1,200</td><td>$3,600</td></tr><tr><td>Helios Studio Ribbon Microphone Pair (RM-250)</td><td>4</td><td>$850</td><td>$3,400</td></tr><tr><td>Cremona Upright Studio Piano (UP-900)</td><td>1</td><td>$4,600</td><td>$4,600</td></tr></tbody></table><p><strong>Summary of Charges (CAD):</strong><br>Pre-Discount Merchandise Total: $11,600<br>Studio Bundle Discount (10% on VN-400 &amp; RM-250): −$700<br>Post-Discount Merchandise Subtotal: $10,900<br>Climate-Controlled Van Delivery: $280<br><strong>Total Billed: $11,180</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Account Support Chat — Stradivari Music House & Wavelength Studios (August 14, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Arjun Mehta [Wavelength Studios] (11:15 A.M. EDT):</span> Hi Evelyn! Our August 10 delivery for Invoice #SMH-2026-4419 arrived at our Toronto studio, and we spotted two issues. First, one of the three <em>Aurelia Concert Acoustic Violins</em> (Serial #VN-8841) arrived with a hairline crack near the chinrest clamp—we'd like to return that single damaged violin for a credit rather than waiting for a backordered replacement.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Evelyn Cho [Stradivari Music House] (11:21 A.M. EDT):</span> I sincerely apologize for the damaged violin, Arjun! I'll schedule a van pickup for Serial #VN-8841 tomorrow and credit your account for its discounted unit price. What was the second issue?</div><div class=\"chat-msg\"><span class=\"sender\">Arjun Mehta (11:26 A.M. EDT):</span> Our invoice includes a $280 climate-controlled van delivery fee, even though our post-discount merchandise subtotal topped $9,500. Also, if we return one violin, will that drop our order below the free-delivery threshold?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Evelyn Cho (11:32 A.M. EDT):</span> Good catch on the billing error—our portal failed to trigger the freight waiver! And rest assured: deducting the discounted price of one <em>VN-400</em> violin still leaves your post-discount merchandise subtotal above $9,500, so you remain fully eligible for free delivery. I will issue a combined credit memo today removing both the returned violin and the $280 delivery charge.</div><div class=\"chat-msg\"><span class=\"sender\">Arjun Mehta (11:37 A.M. EDT):</span> Appreciate the quick fix! Our studio technician will register the serial numbers for our 2 intact violins and 4 ribbon microphone pairs on <strong>August 21</strong>, well ahead of the calibration deadline.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog Web page, which item is excluded from the 10% studio bundle discount?",
+        "options": {
+          "A": "Aurelia Concert Acoustic Violin",
+          "B": "Helios Studio Ribbon Microphone Pair",
+          "C": "Cremona Upright Studio Piano",
+          "D": "Acoustic Maple Isolation Screen"
+        },
+        "correct_option": "C",
+        "explanation": "Trang web danh mục (văn bản 1) quy định chiết khấu 10% áp dụng cho toàn bộ mặt hàng 'except Cremona Upright Studio Pianos (SKU: UP-900), which are net-priced' → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 187,
+        "content": "Why was the $280 delivery fee on Invoice #SMH-2026-4419 a billing mistake?",
+        "options": {
+          "A": "Recording studios in Toronto never pay van delivery fees.",
+          "B": "Orders containing upright pianos always qualify for complimentary shipping.",
+          "C": "The invoice failed to apply a 10% discount to the isolation screens.",
+          "D": "The post-discount merchandise subtotal exceeded the $9,500 threshold."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 2: Trang web (văn bản 1) nêu phí giao hàng bằng xe tải điều hòa nhiệt độ $280 được miễn hoàn toàn khi tổng tiền hàng sau chiết khấu đạt từ $9,500 CAD trở lên. Hóa đơn (văn bản 2) ghi tổng tiền hàng sau chiết khấu là $10,900 (vượt $9,500), nên khoản phí $280 đã bị tính nhầm → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 188,
+        "content": "What is the latest date by which Wavelength Studios must register the serial numbers of its intact violins and microphone pairs to receive the calibration plan?",
+        "options": {
+          "A": "August 21, 2026",
+          "B": "August 24, 2026",
+          "C": "August 17, 2026",
+          "D": "August 28, 2026"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Trang web (văn bản 1) yêu cầu đăng ký số sê-ri trực tuyến trong vòng 14 ngày lịch kể từ ngày giao hàng ('within 14 calendar days of delivery'). Hóa đơn (văn bản 2) ghi ngày giao hàng là 10/8/2026 (Delivered: August 10, 2026). Vậy hạn chót là 10 + 14 = ngày 24/8/2026 (kỹ thuật viên dự kiến đăng ký ngày 21/8, sớm hơn hạn chót 24/8) → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 189,
+        "content": "After the damaged violin is credited and the delivery fee is removed, what will Wavelength Studios' final adjusted balance be for Invoice #SMH-2026-4419?",
+        "options": {
+          "A": "$9,820",
+          "B": "$9,700",
+          "C": "$10,100",
+          "D": "$10,900"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: (1) Tổng tiền hàng sau chiết khấu trên hóa đơn là $10,900 (chưa tính phí giao hàng $280 bị thu nhầm). (2) Một cây đàn violin Aurelia Concert Acoustic (VN-400) giá gốc $1,200; sau chiết khấu 10% còn $1,200 × 0,90 = $1,080. Trả lại 1 cây đàn làm tổng tiền hàng sau chiết khấu còn: $10,900 − $1,080 = $9,820. (3) Vì $9,820 vẫn >= $9,500 nên đơn hàng vẫn được miễn hoàn toàn phí giao hàng $280 (tổng tiền trừ trên hóa đơn $11,180 là $1,080 + $280 = $1,360 → còn lại $9,820) → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 190,
+        "content": "What does Ms. Cho assure Mr. Mehta of during the chat?",
+        "options": {
+          "A": "A replacement violin will be delivered on August 15.",
+          "B": "The upright piano will receive a retroactive 10% studio discount.",
+          "C": "Returning one violin will not disqualify the order from free delivery.",
+          "D": "Serial numbers must be submitted before the van pickup occurs."
+        },
+        "correct_option": "C",
+        "explanation": "Trong đoạn chat (11:32 A.M.), Evelyn Cho khẳng định việc trừ tiền 1 cây đàn VN-400 vẫn giữ tổng tiền hàng sau chiết khấu trên ngưỡng $9,500, nên Wavelength Studios vẫn đủ điều kiện giao hàng miễn phí ('still leaves your post-discount merchandise subtotal above $9,500, so you remain fully eligible for free delivery') → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Summit Program — 6th European Creative Media & Publishing Summit (London)",
+        "content": "<div class=\"doc-header\"><strong>THAMES MEDIA CENTER, LONDON — SEPTEMBER 17–18, 2026</strong><br><em>Continuing Education Workshops (BST)</em></div><table class=\"toeic-table\"><thead><tr><th>Session</th><th>Lead Speaker</th><th>Date &amp; Time (BST)</th><th>Assigned Room</th><th>Capacity</th></tr></thead><tbody><tr><td>Session 1: Brand Storytelling in Multi-Platform Campaigns</td><td>Julian Vance</td><td>Thu, Sep 17 · 09:00–11:30</td><td>Aldwych Hall (Floor 1)</td><td>120 attendees</td></tr><tr><td>Session 2: Color Grading &amp; Cinematics for Commercial Film</td><td>Naomi Takahashi</td><td>Thu, Sep 17 · 13:30–16:00</td><td>Studio Room 204 (Floor 2)</td><td>45 attendees</td></tr><tr><td>Session 3: Spatial Audio Mixing for Narrative Podcasts</td><td>Marcus Cole</td><td>Fri, Sep 18 · 09:30–12:00</td><td>Studio Room 208 (Floor 2)</td><td>45 attendees</td></tr><tr><td>Session 4: Art-Book Packaging &amp; Tactile Print Production</td><td>Tessa Van Dijk</td><td>Fri, Sep 18 · 14:00–16:30</td><td>Aldwych Hall (Floor 1)</td><td>120 attendees</td></tr></tbody></table><p><strong>Accreditation &amp; Materials Policy:</strong></p><ul><li>Each completed 2.5-hour workshop awards <strong>3.0 Creative Guild Continuing Education (CE) credits</strong>.</li><li>Digital slide decks are posted in the summit app; <strong>printed production folios are supplied only for workshops capped at 45 attendees</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memorandum — Summit Room Reassignments & Speaker Updates",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Summit Speakers &amp; Registration Desk<br><strong>FROM:</strong> Sebastien Moreau, Program Chair (Prism Creative Agency, London)<br><strong>DATE:</strong> Monday, September 14, 2026<br><strong>SUBJECT:</strong> Room Relocation, Speaker Substitution &amp; Bonus Credit Update</div><p>Please update your coordination sheets with three operational changes before Thursday's opening:</p><ul><li><strong>Session 2 Relocation:</strong> Advance registrations for <em>Color Grading &amp; Cinematics for Commercial Film</em> reached 78 delegates, exceeding the 45-seat limit on Floor 2. Session 2 will move to <strong>Soho Auditorium 310 (Floor 3, capacity 150)</strong>. Because Session 2's room cap now exceeds 45 attendees, printed production folios will <strong>no longer</strong> be distributed for that workshop; attendees should download the digital slide deck in the summit app.</li><li><strong>Friday Speaker Substitution:</strong> Due to rail disruptions on the Eurostar line from Amsterdam, <strong>Marcus Cole</strong> cannot reach London until Friday at 12:45 P.M. <strong>Arjun Mehta</strong> has agreed to step in and lead <em>Session 3</em> on Friday morning in Studio Room 208, while Mr. Cole will join Tessa Van Dijk as a guest panelist on audio-companion book editions during <em>Session 4</em> on Friday afternoon.</li><li><strong>Multi-Workshop Bonus Credit:</strong> Delegates whose summit badges record check-in at <strong>three or more workshops</strong> over the two days will automatically earn an additional <strong>2.0 Cross-Media bonus CE credits</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Delegate Itinerary & Production Folio Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Zoe Campbell &lt;z.campbell@prismcreative.com&gt;<br><strong>To:</strong> Sebastien Moreau &lt;s.moreau@prismcreative.com&gt;<br><strong>Date:</strong> Tuesday, September 15, 2026<br><strong>Subject:</strong> Re: London Summit Schedule &amp; Workshop Materials</div><p>Hi Sebastien,</p><p>Thanks for forwarding Monday's operational memo. I am flying in from Toronto tomorrow evening to attend the summit and have registered for three workshops: <strong>Session 1</strong> on Thursday morning, <strong>Naomi Takahashi's color-grading workshop</strong> on Thursday afternoon, and <strong>Session 3</strong> on Friday morning. Unfortunately, my return flight to Toronto departs Heathrow Airport at 16:00 on Friday, so I have to leave for the airport at 13:00 and will miss Friday afternoon's closing session.</p><p>I was hoping to meet <strong>Marcus Cole</strong> in person to discuss licensing spatial-audio tracks for our holiday retail ads. While I'm glad he will still make it in time for Friday afternoon's panel, my early departure prevents me from catching him—could you forward my creative brief to him? Also, because I prefer annotating printed framing diagrams during smaller seminars, I plan to pick up printed production folios at both <strong>Session 2</strong> and <strong>Session 3</strong>.</p><p>See you on Thursday,<br><strong>Zoe Campbell</strong><br>Account Director, Prism Creative Agency (Toronto)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the memorandum, why will Mr. Cole miss Session 3 on Friday morning?",
+        "options": {
+          "A": "He is preparing digital slide decks for Soho Auditorium 310.",
+          "B": "He opted to co-lead Session 1 with Julian Vance.",
+          "C": "He is taking an afternoon flight back to Toronto.",
+          "D": "Rail disruptions will delay his arrival in London until 12:45 P.M."
+        },
+        "correct_option": "D",
+        "explanation": "Bản ghi nhớ (văn bản 2) nêu rõ: 'Due to rail disruptions on the Eurostar line from Amsterdam, Marcus Cole cannot reach London until Friday at 12:45 P.M.' (sự cố đường sắt khiến ông không thể đến London trước 12:45 trưa thứ Sáu) → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will Ms. Campbell attend Ms. Takahashi's workshop on Thursday afternoon?",
+        "options": {
+          "A": "Studio Room 204",
+          "B": "Soho Auditorium 310",
+          "C": "Aldwych Hall",
+          "D": "Studio Room 208"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Zoe Campbell dự hội thảo chỉnh màu của Naomi Takahashi chiều thứ Năm. Tra bảng chương trình (văn bản 1), đó là Session 2 (vốn xếp ở Studio Room 204). Bản ghi nhớ (văn bản 2) thông báo Session 2 được chuyển sang Soho Auditorium 310 (Floor 3) vì số đăng ký đạt 78 người → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 193,
+        "content": "What is Ms. Campbell mistaken about in her e-mail?",
+        "options": {
+          "A": "Which workshop Mr. Cole will join on Friday afternoon",
+          "B": "Receiving a printed production folio at Session 3",
+          "C": "Receiving a printed production folio at Session 2",
+          "D": "The time she needs to depart for Heathrow Airport"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Trong email (văn bản 3), Zoe viết cô dự định nhận tập tài liệu in (printed production folios) ở cả Session 2 và Session 3. Tuy nhiên, văn bản 1 quy định tài liệu in chỉ cấp cho hội thảo tối đa 45 người, và văn bản 2 nêu rõ do Session 2 chuyển sang phòng 150 chỗ (Soho Auditorium 310) nên tài liệu in sẽ KHÔNG còn được phát ở Session 2 nữa (chỉ Session 3 vẫn giữ mức 45 chỗ) → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 194,
+        "content": "How many total CE credits will Ms. Campbell earn by following her stated itinerary?",
+        "options": {
+          "A": "11.0",
+          "B": "9.0",
+          "C": "6.0",
+          "D": "14.0"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Zoe tham dự 3 hội thảo: Session 1, Session 2 (hội thảo của Naomi) và Session 3 (bỏ lỡ Session 4). Theo bảng chương trình (văn bản 1), mỗi hội thảo được 3,0 tín chỉ CE → 3 × 3,0 = 9,0 tín chỉ. Theo bản ghi nhớ (văn bản 2), người dự từ 3 hội thảo trở lên được thưởng thêm 2,0 tín chỉ CE → 9,0 + 2,0 = 11,0 tín chỉ → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 195,
+        "content": "Who will lead the Friday morning workshop that Ms. Campbell plans to attend?",
+        "options": {
+          "A": "Tessa Van Dijk",
+          "B": "Sebastien Moreau",
+          "C": "Julian Vance",
+          "D": "Arjun Mehta"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) nêu Zoe sẽ dự Session 3 vào sáng thứ Sáu. Bảng lịch (văn bản 1) vốn ghi Marcus Cole chủ trì Session 3, nhưng bản ghi nhớ (văn bản 2) thông báo Arjun Mehta sẽ thay thế điều phối Session 3 sáng thứ Sáu tại Studio Room 208 → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Trade Article — Australasian Media & Publishing Review (October 6, 2026)",
+        "content": "<p><strong>WAVELENGTH STUDIOS DEBUTS \"AUDIOPRESS PRO\" PUBLISHING SUITE</strong></p><p><strong>SYDNEY (October 6)</strong> — Audio production firm <strong>Wavelength Studios</strong> has introduced <em>AudioPress Pro</em>, a turnkey broadcasting and audiobook syndication package that outfits independent publishing offices and flagship bookshops with modular acoustic recording booths, AI-assisted noise-gating consoles, and multi-platform listener analytics dashboards. During a four-month trial across six partner locations, <em>AudioPress Pro</em> trimmed post-production editing time by <strong>58%</strong> while boosting monthly audiobook-stream revenue across participating imprints.</p><p>Currently open to publishers and specialty retailers in <strong>Sydney, London, and Amsterdam</strong>, the program waives all quarterly cloud-hosting fees for partners operating <strong>10 or more active podcast or audiobook feeds</strong> within a single launch phase. Furthermore, to <strong>bolster</strong> early adoption during its inaugural year, Wavelength Studios has committed to absorbing all studio acoustic-certification inspection fees through <strong>August 31, 2027</strong>.</p><p>\"Publishers want broadcast-grade audio storytelling without hiring full-time studio engineers at every branch,\" said <strong>Marcus Cole</strong>, Director of Syndication Partnerships at Wavelength Studios. \"Once North American licensing clearances are finalized, we plan to roll out <em>AudioPress Pro</em> to <strong>Los Angeles and Toronto in Q3 2027</strong>.\"</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Wavelength Studios Partner Account Review",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Marcus Cole &lt;m.cole@wavelengthstudios.com&gt;<br><strong>To:</strong> Evelyn Cho &lt;e.cho@wavelengthstudios.com&gt;<br><strong>Date:</strong> Monday, November 16, 2026<br><strong>Subject:</strong> Action Needed — Folio Press Publishing (Sydney Branch)</div><p>Evelyn,</p><p>Folio Press Publishing's Sydney Branch enrolled in <em>AudioPress Pro</em> on October 12 and just wrapped up its first 30-day launch milestone with <strong>12 active podcast and audiobook feeds</strong>. Their Regional Publishing Director, <strong>Tessa Van Dijk</strong>, submitted a 30-day evaluation on Friday, and while she praised our workflow speed, two billing and technical items require immediate follow-up.</p><p>First, our automated invoicing system mistakenly charged <strong>A$1,950 in studio acoustic-certification inspection fees</strong> on Folio Press's November 12 invoice (<strong>#AP-7740</strong>). Please issue a full credit memo before 5:00 P.M. today—as we publicly promised in <em>Australasian Media &amp; Publishing Review</em>, Wavelength absorbs all acoustic-certification inspection fees for partners through August 31, 2027. (I verified that quarterly cloud-hosting fees were accurately waived given their active feed count.) Second, the analytics dashboard for Booth 2 went offline for three hours on November 5 because Folio Press's local media hub was still running <strong>console firmware v3.1 instead of v3.4</strong>. Please check back with Ms. Van Dijk after their IT contractor installs the patch next Wednesday.</p><p>Folio Press's parent media group also operates literary bookstores and music-sheet lounges in <strong>Toronto</strong> and intends to migrate <strong>40% of its North American audio titles</strong> onto <em>AudioPress Pro</em> once our North American rollout begins, so keeping this flagship partner satisfied is critical.</p><p>Best,<br><strong>Marcus</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Partner Deployment Evaluation — AudioPress Pro (30-Day Review)",
+        "content": "<div class=\"doc-header\"><strong>Partner Organization:</strong> Folio Press Publishing — Sydney Branch<br><strong>Evaluator:</strong> Tessa Van Dijk, Regional Publishing Director · <strong>Submitted:</strong> Friday, November 13, 2026<br><strong>Launch Scope:</strong> 12 active podcast and audiobook feeds (October 12 – November 12, 2026)</div><table class=\"toeic-table\"><thead><tr><th>Evaluation Metric</th><th>Rating</th><th>Technical &amp; Billing Notes</th></tr></thead><tbody><tr><td>Post-Production Editing Speed</td><td>5 / 5</td><td>Achieved a <strong>64%</strong> average reduction in post-production editing time across all 12 feeds, surpassing published trial figures.</td></tr><tr><td>Cloud-Hosting Billing</td><td>5 / 5</td><td>Quarterly cloud-hosting fees were waived accurately (launch exceeded the 10-feed minimum).</td></tr><tr><td>Certification &amp; Invoice Accuracy</td><td>2 / 5</td><td>Invoice <strong>#AP-7740</strong> (Nov 12) erroneously billed A$1,950 in studio acoustic-certification inspection fees.</td></tr><tr><td>Dashboard Uptime</td><td>3 / 5</td><td>Booth 2 analytics dashboard lost live telemetry for 3 hours on November 5 due to a firmware mismatch; restored remotely by Sydney support.</td></tr></tbody></table><p><strong>Additional Comments:</strong> <em>AudioPress Pro</em> has dramatically accelerated our Sydney editorial calendar. Once Invoice #AP-7740 is credited and our IT contractor installs console firmware v3.4 next Wednesday, we expect to add 6 additional author-interview feeds in Sydney—and transition our Toronto bookstore audio titles onto the platform as soon as North American service launches.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the article, the word \"bolster\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "delay",
+          "B": "strengthen",
+          "C": "inspect",
+          "D": "replace"
+        },
+        "correct_option": "B",
+        "explanation": "Trong ngữ cảnh thúc đẩy việc đón nhận ban đầu ('to bolster early adoption during its inaugural year, Wavelength Studios has committed to absorbing all studio acoustic-certification inspection fees'), 'bolster' mang nghĩa củng cố, thúc đẩy, tăng cường (= strengthen) → chọn (B).",
+        "skill_tags": [
+          "part7_vocab_in_context"
+        ]
+      },
+      {
+        "question_number": 197,
+        "content": "According to the article, which of the following is NOT included in the AudioPress Pro package?",
+        "options": {
+          "A": "Modular acoustic recording booths",
+          "B": "AI-assisted noise-gating consoles",
+          "C": "Print-on-demand binding machines",
+          "D": "Multi-platform listener analytics dashboards"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 1 bài báo liệt kê 3 thành phần của gói AudioPress Pro: (A) modular acoustic recording booths, (B) AI-assisted noise-gating consoles, và (D) multi-platform listener analytics dashboards. Máy đóng sách theo yêu cầu (C) không được nhắc đến → chọn (C).",
+        "skill_tags": [
+          "part7_not_true"
+        ]
+      },
+      {
+        "question_number": 198,
+        "content": "Why does Mr. Cole ask Ms. Cho to issue a credit memo for Invoice #AP-7740?",
+        "options": {
+          "A": "Wavelength Studios pledged to absorb acoustic-certification inspection fees through August 31, 2027.",
+          "B": "Booth 2's analytics dashboard went offline for three hours on November 5.",
+          "C": "Sydney publishing branches are exempt from all console firmware charges.",
+          "D": "Folio Press operated fewer than 10 active audio feeds during its launch month."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Bảng đánh giá (văn bản 3) báo hóa đơn #AP-7740 ngày 12/11 tính nhầm A$1,950 phí kiểm định chứng nhận âm học phòng thu. Email (văn bản 2) yêu cầu Evelyn Cho xuất giấy báo có trước 5:00 P.M. vì theo cam kết công bố trên Australasian Media & Publishing Review (văn bản 1), Wavelength chịu toàn bộ phí kiểm định chứng nhận âm học đến hết ngày 31/8/2027 → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 199,
+        "content": "What is indicated about Folio Press Publishing's first 12 active feeds?",
+        "options": {
+          "A": "They incurred quarterly cloud-hosting fees on Invoice #AP-7740.",
+          "B": "They were all disabled for three hours due to console firmware v3.4.",
+          "C": "They were launched in Toronto ahead of North American licensing clearances.",
+          "D": "Their editing-time savings exceeded the 58% trial average reported in the article."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 3: Bài báo (văn bản 1) cho biết giai đoạn thử nghiệm giúp rút ngắn trung bình 58% thời gian biên tập hậu kỳ. Bảng đánh giá (văn bản 3) ghi nhận 12 kênh đầu tiên của Folio Press đạt mức giảm trung bình 64% ('Achieved a 64% average reduction... surpassing published trial figures'), vượt mốc thử nghiệm 58% → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 200,
+        "content": "When will Folio Press Publishing's parent group most likely begin moving its Toronto bookstore audio titles onto AudioPress Pro?",
+        "options": {
+          "A": "Next Wednesday, once console firmware v3.4 is installed",
+          "B": "In the third quarter of 2027",
+          "C": "Before August 31, 2027, to secure waived cloud-hosting fees",
+          "D": "Immediately after Invoice #AP-7740 is credited"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp cả 3 văn bản: Văn bản 3 viết Folio Press sẽ chuyển các đầu sách âm thanh tại hiệu sách Toronto lên nền tảng ngay khi dịch vụ tại Bắc Mỹ khai trương ('as soon as North American service launches'); văn bản 2 nhắc tập đoàn mẹ dự định chuyển 40% đầu sách Bắc Mỹ khi đợt triển khai Bắc Mỹ bắt đầu; và bài báo (văn bản 1) nêu rõ Wavelength dự kiến triển khai AudioPress Pro tại Los Angeles và Toronto vào quý 3 năm 2027 ('Los Angeles and Toronto in Q3 2027') → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  }
+]

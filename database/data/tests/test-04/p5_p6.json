@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Passengers traveling on international SkyBridge Airlines flights are advised to arrive at the departure terminal at least three hours _______ their scheduled takeoff.",
+      "options": {
+        "A": "during",
+        "B": "before",
+        "C": "among",
+        "D": "until"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm chỉ mốc thời gian trước giờ khởi hành dùng giới từ 'before' ('at least three hours before their scheduled takeoff' = ít nhất ba tiếng trước giờ cất cánh) → chọn (B). 'during' đi với khoảng thời gian diễn ra sự việc, 'among' dùng cho nhiều đối tượng, còn 'until' không đi sau cụm khoảng cách 'three hours'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 102,
+      "content": "Chef Elena Rossi redesigned the autumn dinner menu at Aurelia Bistro to feature _______ sourced seafood and heirloom vegetables.",
+      "options": {
+        "A": "local",
+        "B": "locality",
+        "C": "locally",
+        "D": "localize"
+      },
+      "correct_option": "C",
+      "explanation": "Trước quá khứ phân từ đóng vai trò tính từ 'sourced' (có nguồn gốc) cần một trạng từ bổ nghĩa → chọn (C) 'locally' ('locally sourced' = có nguồn gốc tại địa phương). 'local' là tính từ, 'locality' là danh từ và 'localize' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 103,
+      "content": "_______ the orchestra completed its final sound check, ushers opened the main lobby doors to ticket holders.",
+      "options": {
+        "A": "Once",
+        "B": "Because of",
+        "C": "Despite",
+        "D": "During"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là mệnh đề đầy đủ 'the orchestra completed its final sound check' nên cần liên từ phụ thuộc chỉ thời gian → chọn (A) 'Once' (ngay khi / một khi). 'Because of', 'Despite' và 'During' đều là giới từ chỉ đi với cụm danh từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 104,
+      "content": "Harbor Roasters imports single-origin coffee beans directly from small farms in Colombia to ensure consistent flavor and _______ quality.",
+      "options": {
+        "A": "vacant",
+        "B": "mutual",
+        "C": "gradual",
+        "D": "superior"
+      },
+      "correct_option": "D",
+      "explanation": "Cụm kết hợp chuẩn về nghĩa trong bối cảnh rang xay cà phê đặc sản là 'superior quality' (chất lượng vượt trội) → chọn (D). 'vacant' (bỏ trống), 'mutual' (lẫn nhau) và 'gradual' (dần dần) không phù hợp ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 105,
+      "content": "The restored eighteenth-century tapestries _______ in the south wing of the Veranda Museum starting next Friday.",
+      "options": {
+        "A": "displayed",
+        "B": "will be displayed",
+        "C": "are displaying",
+        "D": "have displayed"
+      },
+      "correct_option": "B",
+      "explanation": "Chủ ngữ chỉ vật 'The restored eighteenth-century tapestries' cần chia thể bị động, kết hợp mốc tương lai 'starting next Friday' → chọn (B) 'will be displayed' (sẽ được trưng bày).",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 106,
+      "content": "Because of the enthusiastic _______ from audiences in Vienna, the theater company added four extra matinee shows.",
+      "options": {
+        "A": "response",
+        "B": "respond",
+        "C": "responsive",
+        "D": "responsively"
+      },
+      "correct_option": "A",
+      "explanation": "Sau mạo từ 'the' và tính từ 'enthusiastic' cần một danh từ làm tân ngữ của cụm giới từ 'Because of' → chọn (A) 'response' (sự hưởng ứng, phản hồi).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "Although catering coordinator Marco Silva hired two extra servers for the gala, he still inspected every banquet table _______.",
+      "options": {
+        "A": "him",
+        "B": "his",
+        "C": "himself",
+        "D": "he"
+      },
+      "correct_option": "C",
+      "explanation": "Cần đại từ phản thân để nhấn mạnh chủ ngữ 'he' (Marco Silva tự mình kiểm tra từng bàn tiệc) → chọn (C) 'himself'.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 108,
+      "content": "SkyBridge Airlines plans to _______ its direct route network by adding daily nonstop service between Kyoto and Melbourne.",
+      "options": {
+        "A": "resign",
+        "B": "persuade",
+        "C": "hesitate",
+        "D": "expand"
+      },
+      "correct_option": "D",
+      "explanation": "Động từ phù hợp ngữ cảnh mở thêm chuyến bay thẳng hằng ngày giữa Kyoto và Melbourne là 'expand' (mở rộng mạng lưới đường bay) → chọn (D). 'resign' (từ chức), 'persuade' (thuyết phục) và 'hesitate' (do dự) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 109,
+      "content": "Guided audio tours of the modern photography exhibit are available in six languages _______ the front admissions desk.",
+      "options": {
+        "A": "at",
+        "B": "into",
+        "C": "onto",
+        "D": "between"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ chỉ vị trí cố định tại một quầy dịch vụ là 'at' ('at the front admissions desk' = tại quầy bán vé phía trước) → chọn (A). 'into' và 'onto' diễn tả hướng chuyển động, còn 'between' cần hai đối tượng.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 110,
+      "content": "Head buyer Chloe Bennett carefully monitors moisture levels during shipment to protect the _______ of each green coffee batch.",
+      "options": {
+        "A": "fresh",
+        "B": "freshness",
+        "C": "freshly",
+        "D": "freshen"
+      },
+      "correct_option": "B",
+      "explanation": "Giữa mạo từ 'the' và giới từ 'of' cần một danh từ → chọn (B) 'freshness' (độ tươi mới của từng lô cà phê nhân xanh).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 111,
+      "content": "Aurelia Bistro's patio seating remains open throughout October _______ temperatures stay above fifteen degrees Celsius.",
+      "options": {
+        "A": "instead of",
+        "B": "owing to",
+        "C": "as long as",
+        "D": "even so"
+      },
+      "correct_option": "C",
+      "explanation": "Theo sau là mệnh đề điều kiện 'temperatures stay above fifteen degrees Celsius' nên cần liên từ mang nghĩa 'miễn là' → chọn (C) 'as long as'. 'instead of' và 'owing to' là giới từ đi với cụm danh từ, còn 'even so' là trạng từ nối chỉ sự tương phản.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 112,
+      "content": "Event organizers wishing to book Grandview Banquet Hall for a corporate awards dinner must pay a twenty-percent _______ upon signing the contract.",
+      "options": {
+        "A": "deposit",
+        "B": "itinerary",
+        "C": "appliance",
+        "D": "credential"
+      },
+      "correct_option": "A",
+      "explanation": "Trong hợp đồng thuê sảnh tiệc, khoản thanh toán trước 20% khi ký hợp đồng là 'deposit' (tiền đặt cọc) → chọn (A). 'itinerary' (lịch trình), 'appliance' (thiết bị gia dụng) và 'credential' (chứng chỉ/giấy tờ) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 113,
+      "content": "Curator Amara Diallo published an illustrated catalog _______ more than sixty ceramic sculptures from the museum's permanent collection.",
+      "options": {
+        "A": "feature",
+        "B": "features",
+        "C": "featured",
+        "D": "featuring"
+      },
+      "correct_option": "D",
+      "explanation": "Câu đã có động từ chính 'published', theo sau danh từ 'an illustrated catalog' là mệnh đề quan hệ rút gọn dạng chủ động có tân ngữ 'more than sixty ceramic sculptures' → chọn (D) 'featuring' (giới thiệu/gồm có).",
+      "skill_tags": ["part5_verb_form"]
+    },
+    {
+      "question_number": 114,
+      "content": "Haruto Sato earned praise from SkyBridge Airlines passengers for his _______ service during the winter storm delay.",
+      "options": {
+        "A": "attend",
+        "B": "attention",
+        "C": "attentive",
+        "D": "attentively"
+      },
+      "correct_option": "C",
+      "explanation": "Giữa tính từ sở hữu 'his' và danh từ 'service' cần một tính từ bổ nghĩa → chọn (C) 'attentive' (chu đáo, tận tâm). 'attend' là động từ, 'attention' là danh từ và 'attentively' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Stage director Liam O'Connor thanked the lighting designers _______ creative work transformed the historic Lisbon theater.",
+      "options": {
+        "A": "who",
+        "B": "whose",
+        "C": "whom",
+        "D": "which"
+      },
+      "correct_option": "B",
+      "explanation": "Trước cụm danh từ 'creative work' cần đại từ quan hệ chỉ sở hữu quy chiếu tới 'the lighting designers' (tác phẩm sáng tạo của các nhà thiết kế ánh sáng) → chọn (B) 'whose'.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 116,
+      "content": "Because the private dining room seats only twenty-four people, guests are strongly advised to make reservations well in _______.",
+      "options": {
+        "A": "advance",
+        "B": "outline",
+        "C": "transit",
+        "D": "balance"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm từ cố định 'well in advance' nghĩa là đặt chỗ trước thật sớm → chọn (A). 'outline' (đề cương), 'transit' (quá cảnh/vận chuyển) và 'balance' (số dư) không tạo thành cụm này.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 117,
+      "content": "In addition to whole-bean blends, Harbor Roasters supplies espresso grinders and ceramic mugs to cafés _______ Montreal.",
+      "options": {
+        "A": "upon",
+        "B": "toward",
+        "C": "beside",
+        "D": "throughout"
+      },
+      "correct_option": "D",
+      "explanation": "Giới từ 'throughout' nghĩa là 'khắp nơi trong một khu vực/thành phố' ('cafés throughout Montreal' = các quán cà phê khắp Montreal) → chọn (D).",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Donated paintings by emerging Kyoto artists will be displayed _______ in the museum's sunlit central atrium.",
+      "options": {
+        "A": "prominent",
+        "B": "prominently",
+        "C": "prominence",
+        "D": "prominences"
+      },
+      "correct_option": "B",
+      "explanation": "Cần một trạng từ bổ nghĩa cho cụm động từ bị động 'will be displayed' (được trưng bày ở vị trí nổi bật) → chọn (B) 'prominently'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 119,
+      "content": "_______ the morning flight from Vienna departed twenty minutes late, tailwinds allowed the aircraft to land ahead of schedule.",
+      "options": {
+        "A": "Despite",
+        "B": "Unless",
+        "C": "Therefore",
+        "D": "Although"
+      },
+      "correct_option": "D",
+      "explanation": "Cần liên từ nhượng bộ nối hai mệnh đề có nghĩa tương phản (cất cánh muộn 20 phút nhưng vẫn hạ cánh sớm hơn lịch) → chọn (D) 'Although'. 'Despite' là giới từ đi với cụm danh từ, 'Unless' mang nghĩa điều kiện phủ định, còn 'Therefore' là trạng từ chỉ kết quả.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 120,
+      "content": "Banquet manager Yuna Park met with the florist yesterday to _______ the table centerpieces and stage arrangements for Saturday's wedding.",
+      "options": {
+        "A": "confine",
+        "B": "persist",
+        "C": "finalize",
+        "D": "comply"
+      },
+      "correct_option": "C",
+      "explanation": "Ngoại động từ phù hợp với ngữ cảnh chốt các chi tiết cuối cùng cho hoa bàn tiệc và trang trí sân khấu là 'finalize' (hoàn tất, chốt lại) → chọn (C). 'confine' (giới hạn/giam giữ), 'persist' (kiên trì - nội động từ) và 'comply' (tuân thủ - phải đi với 'with') đều không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "Since joining Harbor Roasters five years ago, quality specialist Victor Chen _______ roasting workshops for more than three hundred baristas.",
+      "options": {
+        "A": "has led",
+        "B": "is leading",
+        "C": "will lead",
+        "D": "leads"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm thời gian 'Since joining Harbor Roasters five years ago' (kể từ khi gia nhập cách đây 5 năm) đi với thì hiện tại hoàn thành diễn tả trải nghiệm/thành tích kéo dài đến hiện tại → chọn (A) 'has led'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 122,
+      "content": "The acoustic engineers were hired to _______ the sound system inside the century-old Melbourne Playhouse before its autumn season opens.",
+      "options": {
+        "A": "modern",
+        "B": "modernity",
+        "C": "modernize",
+        "D": "modernization"
+      },
+      "correct_option": "C",
+      "explanation": "Sau 'to' chỉ mục đích và trước tân ngữ 'the sound system' cần một động từ nguyên mẫu → chọn (C) 'modernize' (hiện đại hóa).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "Once the pastry kitchen completes its renovation next month, Aurelia Bistro _______ a dedicated weekday afternoon tea service.",
+      "options": {
+        "A": "introduced",
+        "B": "will introduce",
+        "C": "was introducing",
+        "D": "has been introduced"
+      },
+      "correct_option": "B",
+      "explanation": "Mệnh đề trạng ngữ chỉ thời gian trong tương lai ('Once the pastry kitchen completes... next month') chia hiện tại đơn, nên mệnh đề chính chia tương lai đơn chủ động (có tân ngữ đi sau) → chọn (B) 'will introduce'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 124,
+      "content": "Membership in the Friends of Veranda Museum circle grants _______ admission to all special exhibitions and curator lectures throughout the year.",
+      "options": {
+        "A": "hesitant",
+        "B": "adjacent",
+        "C": "fragile",
+        "D": "complimentary"
+      },
+      "correct_option": "D",
+      "explanation": "Từ vựng TOEIC kinh điển ngành dịch vụ và bảo tàng: 'complimentary admission' (vé vào cửa miễn phí) → chọn (D). 'hesitant' (do dự), 'adjacent' (liền kề) và 'fragile' (dễ vỡ) không đúng nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 125,
+      "content": "All catering delivery vans must enter Grandview Banquet Hall _______ the service alley on Pine Street rather than the main courtyard.",
+      "options": {
+        "A": "among",
+        "B": "since",
+        "C": "via",
+        "D": "within"
+      },
+      "correct_option": "C",
+      "explanation": "Giới từ 'via' có nghĩa là 'đi qua / thông qua lối...' ('enter ... via the service alley' = đi vào qua ngõ dịch vụ) → chọn (C). 'among' (giữa nhiều đối tượng), 'since' (từ khi) và 'within' (trong vòng) đều không phù hợp.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 126,
+      "content": "Harbor Roasters' limited-edition Kyoto roast has been _______ praised by food critics for its delicate citrus aroma.",
+      "options": {
+        "A": "widely",
+        "B": "wide",
+        "C": "widen",
+        "D": "width"
+      },
+      "correct_option": "A",
+      "explanation": "Giữa trợ động từ 'has been' và quá khứ phân từ 'praised' cần một trạng từ bổ nghĩa → chọn (A) 'widely' ('widely praised' = được khen ngợi rộng rãi).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 127,
+      "content": "Passengers with tight connecting flights at the Lisbon hub may request a gate escort to _______ the transfer between terminals.",
+      "options": {
+        "A": "occupy",
+        "B": "expedite",
+        "C": "resemble",
+        "D": "withhold"
+      },
+      "correct_option": "B",
+      "explanation": "Động từ 'expedite' nghĩa là 'đẩy nhanh tiến độ / xúc tiến' ('expedite the transfer' = đẩy nhanh quá trình chuyển tiếp giữa các nhà ga cho hành khách nối chuyến gấp) → chọn (B). 'occupy' (chiếm chỗ), 'resemble' (giống với) và 'withhold' (giữ lại) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "The acoustic rehearsal ran forty minutes over schedule; _______, the box office delayed opening the balcony entrance.",
+      "options": {
+        "A": "otherwise",
+        "B": "instead",
+        "C": "nevertheless",
+        "D": "consequently"
+      },
+      "correct_option": "D",
+      "explanation": "Hai mệnh đề nối bằng dấu chấm phẩy có quan hệ nguyên nhân – kết quả (buổi tổng duyệt kéo dài thêm 40 phút dẫn đến việc phòng vé lùi giờ mở cửa khu ban công) → chọn trạng từ nối (D) 'consequently' (do đó, kết quả là).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 129,
+      "content": "With its warm candlelight and seasonal tasting courses, Aurelia Bistro offers guests a truly _______ dining experience.",
+      "options": {
+        "A": "memory",
+        "B": "memorize",
+        "C": "memorable",
+        "D": "memorably"
+      },
+      "correct_option": "C",
+      "explanation": "Sau trạng từ 'truly' và trước cụm danh từ 'dining experience' cần một tính từ bổ nghĩa → chọn (C) 'memorable' (đáng nhớ).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "To preserve delicate nineteenth-century watercolors, Veranda Museum enforces strict gallery climate controls that _______ international conservation standards.",
+      "options": {
+        "A": "meet",
+        "B": "comply",
+        "C": "adhere",
+        "D": "conform"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là tân ngữ trực tiếp 'international conservation standards' (không có giới từ) nên cần ngoại động từ kết hợp đúng nghĩa là 'meet standards' (đáp ứng tiêu chuẩn) → chọn (A). 'comply' phải đi với 'with', còn 'adhere' và 'conform' đều cần 'to'.",
+      "skill_tags": ["part5_vocabulary"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Autumn Gala Catering Arrangements",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Elena Rossi &lt;erossi@aureliabistro.com&gt;<br><strong>To:</strong> Yuna Park &lt;ypark@grandviewbanquet.com&gt;<br><strong>Date:</strong> September 18<br><strong>Subject:</strong> Autumn Gala Catering Arrangements</div><p>Dear Ms. Park,</p><p>Thank you for choosing Aurelia Bistro to cater the International Architecture Awards dinner at Grandview Banquet Hall next month. Our culinary team has created a three-course seasonal menu tailored to the dietary [[131]] you shared during our Tuesday meeting.</p><p>We have included vegetarian and gluten-free entrees alongside our signature roasted sea bass so that every guest enjoys a [[132]] meal. [[133]] Please let me know by Friday afternoon if you would like to adjust any pairings before we place our produce orders.</p><p>Our head sommelier will also bring sample wines to the tasting session scheduled [[134]] September 26 at 2:00 P.M. I look forward to collaborating with your staff on a successful evening.</p><p>Warm regards,<br>Elena Rossi<br>Executive Chef, Aurelia Bistro</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "departures",
+            "B": "preferences",
+            "C": "inventories",
+            "D": "subscriptions"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm từ cố định trong ngành ẩm thực và tổ chức tiệc là 'dietary preferences' (nhu cầu/sở thích ăn uống đặc biệt) → chọn (B). 'departures' (chuyến khởi hành), 'inventories' (hàng tồn kho) và 'subscriptions' (gói đăng ký) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "satisfy",
+            "B": "satisfaction",
+            "C": "satisfactorily",
+            "D": "satisfying"
+          },
+          "correct_option": "D",
+          "explanation": "Giữa mạo từ 'a' và danh từ 'meal' cần một tính từ bổ nghĩa mô tả bữa ăn mang lại sự hài lòng → chọn (D) 'satisfying' (ngon miệng, làm hài lòng).",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "A complete breakdown of the proposed courses and portion pricing is attached to this message.",
+            "B": "Unfortunately, our Vienna dining room will remain closed for plumbing repairs until November.",
+            "C": "Your flight itinerary for the Melbourne culinary summit was approved yesterday.",
+            "D": "All banquet guests must check their coats at the theater box office upon arrival."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) thông báo đã đính kèm bảng chi tiết các món ăn đề xuất và giá khẩu phần, nối mạch trực tiếp từ phần giới thiệu thực đơn sang lời đề nghị phản hồi điều chỉnh trước chiều thứ Sáu ở câu liền sau → chọn (A).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "at",
+            "B": "into",
+            "C": "for",
+            "D": "among"
+          },
+          "correct_option": "C",
+          "explanation": "Cụm từ chuẩn chỉ thời điểm đã ấn định cho một sự kiện là 'scheduled for + ngày/giờ' ('scheduled for September 26 at 2:00 P.M.') → chọn (C). 'at' không đi trước ngày tháng, còn 'into' và 'among' sai nghĩa.",
+          "skill_tags": ["part6_preposition"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memorandum — Express Baggage Kiosks",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> All Terminal Gate Agents and Ground Crew<br><strong>FROM:</strong> Haruto Sato, Director of Airport Operations<br><strong>DATE:</strong> April 7<br><strong>SUBJECT:</strong> New Express Baggage Kiosks at Concourse B</div><p>Starting Monday, April 14, SkyBridge Airlines will launch twelve self-service baggage tagging kiosks near the Concourse B check-in counters. Over the past three months, our engineering team [[135]] the touch-screen terminals during off-peak departure windows to ensure smooth performance.</p><p>[[136]] To prevent congestion during the first week of operation, two floor ambassadors will be stationed beside the kiosks throughout morning rush hours. [[137]], check-in agents at desks 1 through 6 will continue assisting families and passengers with oversized luggage.</p><p>All shift supervisors must review the quick-reference troubleshooting guide distributed earlier today so they can respond [[138]] to any printer jams or barcode errors.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "tests",
+            "B": "will test",
+            "C": "has tested",
+            "D": "was tested"
+          },
+          "correct_option": "C",
+          "explanation": "Cụm thời gian 'Over the past three months' (trong suốt ba tháng qua) đi với thì hiện tại hoàn thành dạng chủ động (có tân ngữ 'the touch-screen terminals') → chọn (C) 'has tested'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "In-flight meal selections for business-class travelers will also change in May.",
+            "B": "These machines allow travelers to print luggage tags and weigh bags in under two minutes.",
+            "C": "Passengers arriving from Vienna must pass through customs on the lower level.",
+            "D": "The employee cafeteria near Gate 18 has been closed for routine maintenance."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) dùng 'These machines' quy chiếu trực tiếp tới 12 ki-ốt tự dán thẻ hành lý ở đoạn trước, giải thích công dụng của máy và dẫn sang phương án bố trí nhân viên hỗ trợ tránh ùn tắc trong tuần đầu → chọn (B).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "Therefore",
+            "B": "Otherwise",
+            "C": "Previously",
+            "D": "Meanwhile"
+          },
+          "correct_option": "D",
+          "explanation": "Hai hoạt động hỗ trợ hành khách diễn ra song song trong cùng khung giờ (nhân viên đứng cạnh ki-ốt tự động, đồng thời quầy 1–6 tiếp tục hỗ trợ gia đình và hành lý quá khổ) → chọn trạng từ nối (D) 'Meanwhile' (trong khi đó).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "effectively",
+            "B": "effective",
+            "C": "effect",
+            "D": "effectiveness"
+          },
+          "correct_option": "A",
+          "explanation": "Cần một trạng từ bổ nghĩa cho động từ 'respond' (xử lý/phản ứng một cách hiệu quả) → chọn (A) 'effectively'. 'effective' là tính từ, còn 'effect' và 'effectiveness' là danh từ.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Visitor Notice — East Wing Restoration & Extended Hours",
+          "content": "<div class=\"notice-box\"><h3>VERANDA MUSEUM — VISITOR NOTICE</h3><p>To preserve our nineteenth-century skylights and upgrade climate controls, the East Wing galleries will close temporarily for restoration [[139]] October 10 to November 2. All other exhibition halls, including the rooftop sculpture terrace and the museum café, will remain open on their regular schedule.</p><p>During this period, several [[140]] paintings from the East Wing will be relocated to the Central Rotunda so visitors can still view them without interruption. [[141]]</p><p>In addition, the museum will extend Friday evening hours until 9:00 P.M. throughout October, with timed-entry passes [[142]] online or at the main lobby kiosk. We thank all patrons for their patience as we invest in the future of our Lisbon landmark.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "between",
+            "B": "from",
+            "C": "until",
+            "D": "since"
+          },
+          "correct_option": "B",
+          "explanation": "Cấu trúc cặp giới từ chuẩn chỉ khoảng thời gian bắt đầu và kết thúc là 'from ... to ...' ('from October 10 to November 2') → chọn (B). 'between' phải đi với 'and', còn 'until' và 'since' không đi kèm 'to'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "notable",
+            "B": "payable",
+            "C": "audible",
+            "D": "vacant"
+          },
+          "correct_option": "A",
+          "explanation": "Tính từ phù hợp để mô tả các bức tranh tiêu biểu được chuyển tạm sang khu vực trung tâm cho khách tham quan chiêm ngưỡng là 'notable' (nổi bật, đáng chú ý) → chọn (A). 'payable' (phải thanh toán), 'audible' (nghe thấy được) và 'vacant' (bỏ trống) không hợp nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Photography with flash equipment is strictly prohibited near the ceramic artifacts.",
+            "B": "The museum gift shop recently introduced a new line of holiday greeting cards.",
+            "C": "Ticket refunds for canceled concerts are processed within ten business days.",
+            "D": "Updated gallery floor maps showing their temporary locations are available at the information desk."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) dùng cụm 'their temporary locations' quy chiếu trực tiếp tới những bức tranh vừa được di dời tạm thời ở câu trước, đồng thời chỉ dẫn nơi khách có thể lấy sơ đồ cập nhật → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "distribute",
+            "B": "distributing",
+            "C": "distributed",
+            "D": "distribution"
+          },
+          "correct_option": "C",
+          "explanation": "Cấu trúc 'with + danh từ + phân từ' mang nghĩa bị động (vé vào cửa theo khung giờ được phát hành trực tuyến hoặc tại quầy sảnh chính) → chọn quá khứ phân từ (C) 'distributed'.",
+          "skill_tags": ["part6_participle"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — Harbor Roasters Opens Melbourne Flagship",
+          "content": "<h3>Harbor Roasters Expands Specialty Coffee Operations in Melbourne</h3><p class=\"lead\"><em>By Claire Moreau, Business Desk</em></p><p>MELBOURNE — Harbor Roasters officially opened its new waterfront roasting facility and public tasting bar on Tuesday, marking the company's largest [[143]] in the Asia-Pacific region to date. Founded twelve years ago in Montreal, the independent roaster has built a loyal wholesale network supplying boutique hotels, art museum cafés, and theater lounges.</p><p>The converted brick warehouse houses two energy-efficient drum roasters capable of producing four metric tons of specialty beans each week. Before selecting the final site, co-founder Chloe Bennett [[144]] nearly two dozen industrial properties across the metropolitan area. [[145]]</p><p>Visitors to the tasting bar can sample single-origin pour-overs and attend weekend brewing demonstrations led by certified coffee trainers. Company executives noted that wholesale inquiries from restaurants across Melbourne have already [[146]] initial projections for the fourth quarter.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "investment",
+            "B": "invest",
+            "C": "investor",
+            "D": "invested"
+          },
+          "correct_option": "A",
+          "explanation": "Sau tính từ so sánh nhất 'largest' cần một danh từ chỉ khoản đầu tư phù hợp với việc khai trương cơ sở rang xay mới → chọn (A) 'investment' (khoản đầu tư). 'investor' là danh từ chỉ người (nhà đầu tư) nên sai ngữ cảnh.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "inspects",
+            "B": "is inspecting",
+            "C": "will inspect",
+            "D": "inspected"
+          },
+          "correct_option": "D",
+          "explanation": "Cơ sở đã chính thức khai trương vào thứ Ba (mốc quá khứ), nên hành động khảo sát gần hai chục mặt bằng trước khi chốt địa điểm phải chia quá khứ đơn → chọn (D) 'inspected'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Severe winter storms delayed several domestic airline flights last weekend.",
+            "B": "Most local customers still purchase instant coffee exclusively from neighborhood supermarkets.",
+            "C": "She ultimately chose the dockside building for its natural light and proximity to public transit.",
+            "D": "The Montreal headquarters will reduce its weekday delivery routes next spring."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) dùng đại từ 'She' quy chiếu tới nhà đồng sáng lập Chloe Bennett ở câu trước, giải thích lý do bà chọn tòa nhà ven cảng sau khi khảo sát hàng loạt địa điểm → chọn (C).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "declined",
+            "B": "exceeded",
+            "C": "postponed",
+            "D": "resumed"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm động từ – danh từ kinh điển trong văn bản kinh doanh là 'exceed initial projections' (vượt qua dự báo ban đầu) → chọn (B). 'declined' (từ chối/giảm), 'postponed' (trì hoãn) và 'resumed' (tiếp tục lại) không phù hợp ngữ cảnh.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

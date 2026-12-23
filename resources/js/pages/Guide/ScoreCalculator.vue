@@ -30,8 +30,8 @@ const cefrBand = computed(() => {
     <PublicLayout>
         <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
             <div class="mx-auto max-w-5xl px-4 sm:px-6 py-12">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C84B28]">
-                    CÔNG CỤ QUY ĐỔI CHUẨN ETS
+                <span class="text-xs font-extrabold text-[#C84B28]">
+                    Công cụ quy đổi chuẩn ETS
                 </span>
                 <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2">
                     Bảng Quy Đổi Điểm TOEIC (10–990)
@@ -52,7 +52,7 @@ const cefrBand = computed(() => {
                                     <Headphones class="w-4 h-4 text-[#156153]" />
                                     Listening đúng (0–100 câu)
                                 </label>
-                                <span class="font-mono text-lg font-bold text-[#156153]">
+                                <span class="text-lg font-extrabold tabular-nums text-[#156153]">
                                     {{ listeningCorrect }} câu → {{ listeningScore }} điểm
                                 </span>
                             </div>
@@ -71,7 +71,7 @@ const cefrBand = computed(() => {
                                     <BookOpen class="w-4 h-4 text-[#C84B28]" />
                                     Reading đúng (0–100 câu)
                                 </label>
-                                <span class="font-mono text-lg font-bold text-[#C84B28]">
+                                <span class="text-lg font-extrabold tabular-nums text-[#C84B28]">
                                     {{ readingCorrect }} câu → {{ readingScore }} điểm
                                 </span>
                             </div>
@@ -85,10 +85,10 @@ const cefrBand = computed(() => {
                         </div>
 
                         <div class="pt-4 border-t border-[#DBD3C5] flex flex-wrap items-center justify-between gap-3">
-                            <div class="text-xs text-[#34443E]">
-                                Tổng số câu đúng: <strong class="font-mono text-[#14231F]">{{ listeningCorrect + readingCorrect }} / 200</strong>
+                            <div class="text-xs font-semibold text-[#34443E]">
+                                Tổng số câu đúng: <strong class="font-extrabold tabular-nums text-[#14231F]">{{ listeningCorrect + readingCorrect }} / 200</strong>
                             </div>
-                            <Link href="/de-thi-toeic" class="btn-stamp btn-stamp-primary px-4 py-2 text-xs font-mono uppercase">
+                            <Link href="/de-thi-toeic" class="btn-stamp btn-stamp-primary px-4 py-2 text-xs">
                                 Thi thử đo điểm thật
                                 <ArrowRight class="w-3.5 h-3.5" />
                             </Link>
@@ -98,21 +98,21 @@ const cefrBand = computed(() => {
                     <div
                         class="lg:col-span-5 bg-[#14231F] text-[#F7F4EE] p-6 sm:p-8 flex flex-col justify-between gap-6"
                     >
-                        <div class="flex items-center justify-between font-mono text-xs text-[#C9C1B2]">
-                            <span>TỔNG ĐIỂM DỰ KIẾN</span>
+                        <div class="flex items-center justify-between text-xs font-bold text-[#C9C1B2]">
+                            <span>Tổng điểm dự kiến</span>
                             <Award class="w-4 h-4 text-[#C98A1A]" />
                         </div>
 
                         <div>
-                            <div class="font-mono text-6xl font-bold tracking-tight text-[#FFFDF9] tabular-nums">
+                            <div class="font-serif text-6xl font-extrabold tracking-tight text-[#FFFDF9] tabular-nums">
                                 {{ totalScore }}
                             </div>
-                            <div class="font-mono text-xs text-[#C9C1B2] mt-1">TRÊN THANG TỐI ĐA 990 ĐIỂM</div>
+                            <div class="text-xs font-semibold text-[#C9C1B2] mt-1">Trên thang tối đa 990 điểm</div>
                         </div>
 
                         <div class="p-3.5 rounded-[4px] bg-white/8 border border-white/15 space-y-1">
-                            <div class="font-mono text-xs font-bold text-[#FBF2DE]">
-                                TƯƠNG ĐƯƠNG CEFR {{ cefrBand.code }}
+                            <div class="text-xs font-extrabold text-[#FBF2DE]">
+                                Tương đương CEFR {{ cefrBand.code }}
                             </div>
                             <div class="text-xs text-[#D8D1C4]">{{ cefrBand.label }}</div>
                         </div>
@@ -126,7 +126,7 @@ const cefrBand = computed(() => {
             <h2 class="font-serif text-2xl font-bold mb-4">Bảng tra cứu chi tiết từng mốc câu đúng</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] overflow-hidden">
-                    <table class="w-full text-xs font-mono">
+                    <table class="w-full text-xs tabular-nums">
                         <thead class="bg-[#14231F] text-[#FFFDF9]">
                             <tr>
                                 <th class="py-2.5 px-3 text-left">Số câu đúng</th>
@@ -144,7 +144,7 @@ const cefrBand = computed(() => {
                     </table>
                 </div>
                 <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] overflow-hidden">
-                    <table class="w-full text-xs font-mono">
+                    <table class="w-full text-xs tabular-nums">
                         <thead class="bg-[#14231F] text-[#FFFDF9]">
                             <tr>
                                 <th class="py-2.5 px-3 text-left">Số câu đúng</th>

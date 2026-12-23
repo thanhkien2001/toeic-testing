@@ -26,31 +26,31 @@ const progressToTarget = computed(() => {
     <PublicLayout>
         <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
             <div class="mx-auto max-w-6xl px-4 sm:px-6 py-10">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#156153]">SỔ THEO DÕI TIẾN ĐỘ</span>
+                <span class="text-xs font-extrabold text-[#156153]">Theo dõi tiến độ</span>
                 <h1 class="font-serif text-3xl font-bold mt-1">Lịch sử thi thử &amp; Điểm số</h1>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6">
                     <div class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px]">
-                        <div class="font-mono text-xs text-[#34443E] flex items-center gap-1.5">
-                            <Trophy class="w-4 h-4 text-[#C84B28]" /> ĐIỂM FULL TEST CAO NHẤT
+                        <div class="text-xs font-bold text-[#34443E] flex items-center gap-1.5">
+                            <Trophy class="w-4 h-4 text-[#C84B28]" /> Điểm Full Test cao nhất
                         </div>
-                        <div class="font-mono text-4xl font-bold mt-2">
-                            {{ bestScore ?? '—' }} <span class="text-sm text-[#34443E] font-medium">/ 990</span>
+                        <div class="font-serif text-4xl font-extrabold tabular-nums mt-2">
+                            {{ bestScore ?? '—' }} <span class="text-sm font-sans text-[#34443E] font-semibold">/ 990</span>
                         </div>
                     </div>
 
                     <div class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] md:col-span-2 space-y-3">
-                        <div class="flex items-center justify-between font-mono text-xs">
+                        <div class="flex items-center justify-between text-xs tabular-nums">
                             <span class="flex items-center gap-1.5 font-bold">
-                                <Target class="w-4 h-4 text-[#156153]" /> MỤC TIÊU CÁ NHÂN: {{ targetScore }} ĐIỂM
+                                <Target class="w-4 h-4 text-[#156153]" /> Mục tiêu cá nhân: {{ targetScore }} điểm
                             </span>
-                            <span class="font-bold text-[#156153]">{{ progressToTarget }}%</span>
+                            <span class="font-extrabold text-[#156153]">{{ progressToTarget }}%</span>
                         </div>
                         <div class="h-3 bg-[#EFEAE0] border border-[#14231F] rounded-[2px] overflow-hidden">
                             <div class="h-full bg-[#156153] transition-all" :style="{ width: `${progressToTarget}%` }" />
                         </div>
-                        <p class="text-xs text-[#34443E]">
-                            Tổng số lượt làm bài đã lưu: <strong class="font-mono text-[#14231F]">{{ attempts.length }}</strong>
+                        <p class="text-xs font-medium text-[#34443E]">
+                            Tổng số lượt làm bài đã lưu: <strong class="font-extrabold tabular-nums text-[#14231F]">{{ attempts.length }}</strong>
                         </p>
                     </div>
                 </div>
@@ -60,7 +60,7 @@ const progressToTarget = computed(() => {
         <section class="mx-auto max-w-6xl px-4 sm:px-6 pt-10 space-y-6">
             <div v-if="attempts.length" class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] overflow-x-auto">
                 <table class="w-full text-sm">
-                    <thead class="bg-[#14231F] text-[#FFFDF9] font-mono text-xs uppercase">
+                    <thead class="bg-[#14231F] text-[#FFFDF9] text-xs font-bold">
                         <tr>
                             <th class="py-3 px-4 text-left">Đề thi</th>
                             <th class="py-3 px-4 text-left">Chế độ</th>
@@ -71,18 +71,20 @@ const progressToTarget = computed(() => {
                     </thead>
                     <tbody class="divide-y divide-[#DBD3C5]">
                         <tr v-for="att in attempts" :key="att.id" class="hover:bg-[#F7F4EE]">
-                            <td class="py-3 px-4 font-medium">{{ att.test?.title || `Đề #${att.test_id}` }}</td>
-                            <td class="py-3 px-4 font-mono text-xs uppercase">{{ att.mode }}</td>
-                            <td class="py-3 px-4 text-right font-mono font-bold text-[#156153]">
+                            <td class="py-3 px-4 font-semibold">{{ att.test?.title || `Đề #${att.test_id}` }}</td>
+                            <td class="py-3 px-4 text-xs font-bold">{{ att.mode === 'full' ? 'Full Test' : 'Luyện tập' }}</td>
+                            <td class="py-3 px-4 text-right font-extrabold tabular-nums text-[#156153]">
                                 <span v-if="att.total_score !== null">{{ att.total_score }} / 990</span>
                                 <span v-else-if="att.accuracy_percent !== null">{{ att.accuracy_percent }}%</span>
                                 <span v-else>—</span>
                             </td>
-                            <td class="py-3 px-4 text-right font-mono text-xs">{{ att.status }}</td>
+                            <td class="py-3 px-4 text-right text-xs font-bold text-[#34443E]">
+                                {{ att.status === 'completed' ? 'Đã nộp' : 'Đang làm' }}
+                            </td>
                             <td class="py-3 px-4 text-right">
                                 <Link
                                     :href="att.status === 'completed' ? `/ket-qua/${att.id}` : `/attempts/${att.id}`"
-                                    class="inline-flex items-center gap-1 font-mono text-xs font-bold text-[#C84B28] hover:underline"
+                                    class="inline-flex items-center gap-1 text-xs font-extrabold text-[#C84B28] hover:underline"
                                 >
                                     {{ att.status === 'completed' ? 'Xem bài' : 'Làm tiếp' }}
                                     <ArrowUpRight class="w-3.5 h-3.5" />

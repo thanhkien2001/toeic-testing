@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "CivicArch Studio will submit the _______ structural drawings to the Gothenburg municipal planning office by Friday afternoon.",
+      "options": {
+        "A": "revise",
+        "B": "revised",
+        "C": "revision",
+        "D": "revising"
+      },
+      "correct_option": "B",
+      "explanation": "Trước cụm danh từ 'structural drawings' cần một tính từ hoặc phân từ đóng vai trò tính từ mang nghĩa bị động ('đã được chỉnh sửa') → chọn 'revised'. 'revise' là động từ nguyên mẫu, 'revision' là danh từ, còn 'revising' mang nghĩa chủ động không phù hợp với danh từ chỉ vật 'drawings'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "Before installing rooftop photovoltaic panels, Solis Energy Systems engineers must _______ the building's roof load capacity.",
+      "options": {
+        "A": "assemble",
+        "B": "postpone",
+        "C": "decorate",
+        "D": "evaluate"
+      },
+      "correct_option": "D",
+      "explanation": "Ngữ cảnh kỹ thuật trước khi lắp pin mặt trời áp mái: kỹ sư phải đánh giá khả năng chịu tải của mái nhà → chọn 'evaluate' ('evaluate the roof load capacity'). 'assemble' (lắp ráp), 'postpone' (trì hoãn), và 'decorate' (trang trí) không phù hợp ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 103,
+      "content": "_______ heavy rainfall in Manchester last week, GreenPath Landscaping completed the terraced drainage channels ahead of schedule.",
+      "options": {
+        "A": "Despite",
+        "B": "Although",
+        "C": "Because",
+        "D": "Until"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là cụm danh từ 'heavy rainfall in Manchester last week' và hai vế mang nghĩa nhượng bộ tương phản (mưa lớn nhưng vẫn hoàn thành trước tiến độ) → chọn giới từ 'Despite' (mặc dù). 'Although', 'Because', và 'Until' đều là liên từ cần đi với mệnh đề (S + V).",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 104,
+      "content": "MetroLine Transit passengers may board the express shuttle from Platform 4 _______ the east-wing escalator remains under renovation.",
+      "options": {
+        "A": "instead of",
+        "B": "due to",
+        "C": "while",
+        "D": "except"
+      },
+      "correct_option": "C",
+      "explanation": "Theo sau chỗ trống là một mệnh đề hoàn chỉnh ('the east-wing escalator remains under renovation'), nên cần liên từ 'while' (trong khi / trong thời gian mà). 'instead of', 'due to', và 'except' đều là giới từ chỉ đi với cụm danh từ hoặc V-ing.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 105,
+      "content": "TimberCraft Builders guarantees that every custom walnut staircase is crafted to exact _______ provided by the project architect.",
+      "options": {
+        "A": "specify",
+        "B": "specifications",
+        "C": "specific",
+        "D": "specifically"
+      },
+      "correct_option": "B",
+      "explanation": "Sau giới từ 'to' và tính từ 'exact' cần một danh từ làm tân ngữ và làm tiền tố cho cụm phân từ rút gọn 'provided by...' → chọn 'specifications' (các thông số kỹ thuật). 'specify' là động từ, 'specific' là tính từ, 'specifically' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 106,
+      "content": "Since relocating its fabrication workshop to Calgary in 2022, TimberCraft Builders _______ over forty commercial hospitality interiors.",
+      "options": {
+        "A": "completes",
+        "B": "will complete",
+        "C": "was completing",
+        "D": "has completed"
+      },
+      "correct_option": "D",
+      "explanation": "Cụm trạng ngữ thời gian 'Since + mốc quá khứ' ('Since relocating ... in 2022') là dấu hiệu đặc trưng của thì hiện tại hoàn thành diễn tả hành động kéo dài từ quá khứ đến hiện tại → chọn 'has completed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 107,
+      "content": "To prevent moisture damage along the boardwalk, Keiko Mori recommended sealing all cedar decking planks with a _______ finish.",
+      "options": {
+        "A": "durable",
+        "B": "fragile",
+        "C": "vacant",
+        "D": "brief"
+      },
+      "correct_option": "A",
+      "explanation": "Mục đích là chống hư hại do hơi ẩm ngoài trời nên lớp sơn phủ gỗ tuyết tùng phải bền chắc → chọn 'durable' ('a durable finish' = lớp phủ bền bỉ). 'fragile' (dễ vỡ), 'vacant' (trống), và 'brief' (ngắn gọn) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 108,
+      "content": "Architect Diego Navarro reviewed the preliminary lighting layout and suggested several improvements to _______ before the client presentation.",
+      "options": {
+        "A": "its",
+        "B": "itself",
+        "C": "it",
+        "D": "theirs"
+      },
+      "correct_option": "C",
+      "explanation": "Sau giới từ 'to' cần một đại từ tân ngữ thay thế cho danh từ số ít 'the preliminary lighting layout' đã nhắc ở vế trước → chọn 'it'. 'its' là tính từ sở hữu (cần danh từ theo sau), 'itself' chỉ dùng khi chủ ngữ và tân ngữ là cùng một đối tượng, còn 'theirs' là đại từ sở hữu số nhiều.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 109,
+      "content": "Solis Energy Systems offers _______ solar battery storage packages designed to lower peak utility charges for Austin warehouses.",
+      "options": {
+        "A": "afford",
+        "B": "affordably",
+        "C": "affordability",
+        "D": "affordable"
+      },
+      "correct_option": "D",
+      "explanation": "Trước cụm danh từ 'solar battery storage packages' cần một tính từ bổ nghĩa cho danh từ → chọn 'affordable' (có giá cả phải chăng). 'afford' là động từ, 'affordably' là trạng từ, và 'affordability' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 110,
+      "content": "All subcontractors working at the Copenhagen civic plaza site must wear high-visibility vests _______ all times.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "by",
+        "D": "into"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm giới từ cố định trong quy định an toàn lao động: 'at all times' = vào mọi lúc, luôn luôn. Các giới từ 'on', 'by', 'into' không kết hợp với 'all times'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 111,
+      "content": "The reclaimed oak beams _______ from the historic Manchester mill will be refinished for the library's main reading hall.",
+      "options": {
+        "A": "salvaged",
+        "B": "salvaging",
+        "C": "salvage",
+        "D": "to salvage"
+      },
+      "correct_option": "A",
+      "explanation": "Động từ chính của câu là 'will be refinished', nên cụm đứng giữa chủ ngữ 'The reclaimed oak beams' và động từ chính là mệnh đề quan hệ rút gọn mang nghĩa bị động ('which were salvaged from...') → chọn quá khứ phân từ 'salvaged' (được thu hồi/tận dụng lại từ...).",
+      "skill_tags": ["part5_participle"]
+    },
+    {
+      "question_number": 112,
+      "content": "Municipal safety engineers will _______ the newly widened MetroLine Transit pedestrian bridge tomorrow morning before reopening it to commuters.",
+      "options": {
+        "A": "hesitate",
+        "B": "translate",
+        "C": "certify",
+        "D": "advertise"
+      },
+      "correct_option": "C",
+      "explanation": "Ngữ cảnh kỹ sư an toàn đô thị kiểm định và cấp chứng nhận đạt chuẩn cho cây cầu đi bộ trước khi mở lại cho người dân → chọn 'certify' (chứng nhận/nghiệm thu). 'hesitate' (do dự), 'translate' (dịch thuật), và 'advertise' (quảng cáo) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 113,
+      "content": "GreenPath Landscaping will plant drought-tolerant native grasses along the median _______ irrigation costs can be kept minimal throughout summer.",
+      "options": {
+        "A": "even though",
+        "B": "rather than",
+        "C": "as if",
+        "D": "so that"
+      },
+      "correct_option": "D",
+      "explanation": "Mệnh đề sau nêu mục đích của việc trồng cỏ bản địa chịu hạn (để chi phí tưới tiêu được giữ ở mức tối thiểu suốt mùa hè) → chọn liên từ chỉ mục đích 'so that' (để mà). 'even though' (mặc dù), 'rather than' (thay vì), và 'as if' (như thể) sai logic.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 114,
+      "content": "Rebecca Shaw presented the zoning committee with a _______ breakdown of projected material costs for the Austin transit hub.",
+      "options": {
+        "A": "comprehensive",
+        "B": "comprehend",
+        "C": "comprehensively",
+        "D": "comprehension"
+      },
+      "correct_option": "A",
+      "explanation": "Giữa mạo từ 'a' và danh từ 'breakdown' (bảng phân tích chi tiết) cần một tính từ → chọn 'comprehensive' (toàn diện, đầy đủ). 'comprehend' là động từ, 'comprehensively' là trạng từ, và 'comprehension' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Because the downtown Gothenburg site has limited storage space, lumber deliveries must _______ with the crane operator's daily schedule.",
+      "options": {
+        "A": "depart",
+        "B": "coincide",
+        "C": "compete",
+        "D": "interfere"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm động từ kết hợp với giới từ 'with': 'coincide with' = trùng khớp với / diễn ra đồng thời với (lịch vận hành cẩu tháp). 'interfere with' (cản trở) ngược nghĩa; 'depart' và 'compete' không hợp ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 116,
+      "content": "Updated pedestrian route maps _______ at every MetroLine Transit ticket kiosk prior to Monday's service expansion.",
+      "options": {
+        "A": "have posted",
+        "B": "are posting",
+        "C": "will be posted",
+        "D": "post"
+      },
+      "correct_option": "C",
+      "explanation": "Chủ ngữ 'Updated pedestrian route maps' là danh từ chỉ vật (không thể tự dán/đăng), và có mốc thời gian hướng tới tương lai 'prior to Monday's service expansion' → cần động từ bị động thì tương lai 'will be posted'.",
+      "skill_tags": ["part5_verb_voice"]
+    },
+    {
+      "question_number": 117,
+      "content": "In accordance _______ municipal green-building standards, CivicArch Studio incorporated triple-glazed windows across the entire facade.",
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "upon",
+        "D": "with"
+      },
+      "correct_option": "D",
+      "explanation": "Cụm giới từ cố định trong văn bản quy chuẩn xây dựng: 'in accordance with' = tuân theo, phù hợp với. Các giới từ 'for', 'to', 'upon' không đi với 'in accordance'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Regular maintenance of solar inverters helps ensure that commercial rooftops operate _______ even during overcast winter months.",
+      "options": {
+        "A": "efficiency",
+        "B": "efficient",
+        "C": "efficiently",
+        "D": "efficiencies"
+      },
+      "correct_option": "C",
+      "explanation": "Cần một trạng từ bổ nghĩa cho nội động từ 'operate' (vận hành một cách hiệu quả) → chọn 'efficiently'. 'efficiency' và 'efficiencies' là danh từ, còn 'efficient' là tính từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 119,
+      "content": "The acoustic timber ceiling designed by Jonas Berg _______ ambient noise in the main lobby much more effectively than the old fiberglass panels.",
+      "options": {
+        "A": "absorbed",
+        "B": "enlarged",
+        "C": "postponed",
+        "D": "imitated"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm từ chuyên ngành kiến trúc và âm học: 'absorb ambient noise' = hấp thụ/tiêu âm tiếng ồn xung quanh. 'enlarged' (mở rộng), 'postponed' (hoãn lại), và 'imitated' (bắt chước) không phù hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 120,
+      "content": "To avoid delaying the Calgary park pavilion opening, TimberCraft Builders hired two additional finish carpenters to _______ the interior trim work.",
+      "options": {
+        "A": "overlook",
+        "B": "expedite",
+        "C": "withdraw",
+        "D": "restrict"
+      },
+      "correct_option": "B",
+      "explanation": "Để tránh làm chậm lễ khai trương, công ty thuê thêm thợ mộc hoàn thiện nhằm đẩy nhanh tiến độ lắp đặt nẹp/viền nội thất → chọn 'expedite' (xúc tiến, đẩy nhanh). 'overlook' (bỏ sót), 'withdraw' (rút lui), và 'restrict' (hạn chế) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "_______ Brianna Hayes approves the revised landscape grading plan, GreenPath Landscaping crews can begin laying the permeable stone walkways.",
+      "options": {
+        "A": "Once",
+        "B": "Although",
+        "C": "Whereas",
+        "D": "Despite"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là một mệnh đề điều kiện-thời gian ('Brianna Hayes approves...'), và hai vế diễn tả trình tự hành động nối tiếp (ngay khi kế hoạch được duyệt thì đội thi công bắt đầu lát đá) → chọn liên từ 'Once' (ngay khi). 'Although' và 'Whereas' mang nghĩa tương phản; 'Despite' là giới từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 122,
+      "content": "The Calgary transit authority praised Solis Energy Systems for its _______ to completing the bus-shelter solar retrofit ahead of deadline.",
+      "options": {
+        "A": "commit",
+        "B": "committed",
+        "C": "committing",
+        "D": "commitment"
+      },
+      "correct_option": "D",
+      "explanation": "Sau tính từ sở hữu 'its' và trước giới từ 'to + V-ing' ('to completing...') cần một danh từ → chọn 'commitment' ('commitment to doing something' = sự cam kết thực hiện việc gì).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "All architectural blueprints submitted _______ July 15 will be reviewed under the city's updated energy-efficiency guidelines.",
+      "options": {
+        "A": "among",
+        "B": "between",
+        "C": "after",
+        "D": "toward"
+      },
+      "correct_option": "C",
+      "explanation": "Trước một mốc thời gian đơn lẻ ('July 15') để chỉ các bản vẽ nộp sau ngày này → chọn giới từ thời gian 'after'. 'among' (giữa nhiều đối tượng), 'between' (giữa hai mốc), và 'toward' (hướng về) không dùng trước một ngày cụ thể như vậy.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 124,
+      "content": "Had CivicArch Studio received the soil survey earlier, the foundation engineers _______ the retaining wall placement before excavation began.",
+      "options": {
+        "A": "adjust",
+        "B": "would have adjusted",
+        "C": "have adjusted",
+        "D": "will adjust"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc đảo ngữ câu điều kiện loại 3 (giả định trái ngược với quá khứ): 'Had + S + V3/ed, S + would have + V3/ed' → chọn 'would have adjusted'.",
+      "skill_tags": ["part5_conditional", "part5_verb_tense"]
+    },
+    {
+      "question_number": 125,
+      "content": "Tariq Haddad noted that installing automated drip irrigation systems will significantly _______ water waste across Manchester's public gardens.",
+      "options": {
+        "A": "exaggerate",
+        "B": "multiply",
+        "C": "preserve",
+        "D": "curb"
+      },
+      "correct_option": "D",
+      "explanation": "Hệ thống tưới nhỏ giọt tự động giúp kiểm soát và cắt giảm lượng nước lãng phí → chọn 'curb' ('curb water waste' = kiềm chế/giảm thiểu lãng phí nước). Bẫy nghĩa 'preserve' (bảo tồn — không đi với 'water waste'); 'exaggerate' (phóng đại) và 'multiply' (nhân lên) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 126,
+      "content": "The _______ of the custom cedar pergola at Botanical Park took four days longer than anticipated due to high winds.",
+      "options": {
+        "A": "assembly",
+        "B": "assemble",
+        "C": "assembled",
+        "D": "assembling"
+      },
+      "correct_option": "A",
+      "explanation": "Giữa mạo từ 'The' và giới từ 'of' cần một danh từ làm chủ ngữ chính cho câu → chọn 'assembly' (việc lắp dựng). 'assemble' là động từ, 'assembled' là tính từ/V-ed, và 'assembling' không dùng kèm cấu trúc 'The ... of' khi đã có danh từ chuyên biệt 'assembly'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 127,
+      "content": "Under the new municipal contract, GreenPath Landscaping is _______ for pruning street trees and clearing storm drains along Elm Avenue.",
+      "options": {
+        "A": "curious",
+        "B": "reluctant",
+        "C": "responsible",
+        "D": "adjacent"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm tính từ thông dụng trong hợp đồng dịch vụ: 'be responsible for + V-ing' = chịu trách nhiệm làm gì. 'curious' (tò mò), 'reluctant' (miễn cưỡng), và 'adjacent' (liền kề, đi với 'to') không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "Anders Lind met with the structural consultants _______ firm oversaw the steel-and-timber canopy installation in Gothenburg.",
+      "options": {
+        "A": "who",
+        "B": "whose",
+        "C": "whom",
+        "D": "which"
+      },
+      "correct_option": "B",
+      "explanation": "Trước danh từ 'firm' cần một đại từ quan hệ mang nghĩa sở hữu để chỉ công ty của các chuyên gia tư vấn kết cấu ('the structural consultants whose firm...') → chọn 'whose'. 'who', 'whom', và 'which' không bổ nghĩa sở hữu trực tiếp cho danh từ đứng sau.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 129,
+      "content": "The rooftop solar array generated surplus electricity throughout May; _______, the Copenhagen warehouse paid zero net utility fees last month.",
+      "options": {
+        "A": "nevertheless",
+        "B": "otherwise",
+        "C": "meanwhile",
+        "D": "consequently"
+      },
+      "correct_option": "D",
+      "explanation": "Vế đầu nêu nguyên nhân (hệ thống pin mặt trời tạo ra điện dư thừa), vế sau nêu kết quả (nhà kho không phải trả phí điện ròng) → chọn trạng từ liên kết chỉ hệ quả 'consequently' (kết quả là, do đó). 'nevertheless' (tuy nhiên), 'otherwise' (nếu không thì), và 'meanwhile' (trong khi đó) sai quan hệ logic.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 130,
+      "content": "Before signing the final acceptance form, the building owner requested written _______ that all electrical conduits met city fire codes.",
+      "options": {
+        "A": "assure",
+        "B": "assurance",
+        "C": "assured",
+        "D": "assuredly"
+      },
+      "correct_option": "B",
+      "explanation": "Sau tính từ 'written' (bằng văn bản) cần một danh từ làm tân ngữ cho động từ 'requested' → chọn 'assurance' ('written assurance' = văn bản cam kết/bảo đảm). 'assure' là động từ, 'assured' là tính từ/V-ed, và 'assuredly' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Custom Acoustic Millwork Delivery & Installation",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Anders Lind &lt;a.lind@timbercraftbuilders.com&gt;<br><strong>To:</strong> Fiona Cho &lt;f.cho@civicarchstudio.com&gt;<br><strong>Date:</strong> April 14<br><strong>Subject:</strong> Updated Millwork Schedule — Copenhagen Library Atrium</div><p>Dear Fiona,</p><p>TimberCraft Builders has completed kiln-drying and shaping all white-oak acoustic wall slats for CivicArch Studio's Copenhagen Library Atrium renovation. Before our crew packs the panels for freight transit, we will apply a low-VOC matte sealant to protect the timber [[131]] daily humidity fluctuations inside the atrium.</p><p>Delivery to the Copenhagen site is scheduled for Tuesday, April 22, at 07:30 A.M. Please ensure that the ground-floor loading bay remains [[132]] until noon so our flatbed trucks can unload the four-meter crates without blocking adjacent trades. [[133]]</p><p>Should your site supervisor require any bracket adjustments before anchoring starts, please notify me by Friday so we can bring [[134]] mounting hardware from our Gothenburg shop.</p><p>Best regards,<br>Anders Lind<br>Project Manager, TimberCraft Builders</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "among",
+            "B": "against",
+            "C": "toward",
+            "D": "beside"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm động từ kết hợp giới từ chuẩn: 'protect [something] against [something]' = bảo vệ vật liệu khỏi tác động bất lợi (ở đây là sự dao động độ ẩm hằng ngày). 'among', 'toward', và 'beside' không dùng trong cấu trúc 'protect ...' để chỉ tác nhân gây hại.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "obsolete",
+            "B": "hesitant",
+            "C": "unobstructed",
+            "D": "redundant"
+          },
+          "correct_option": "C",
+          "explanation": "Ngữ cảnh xe tải sàn phẳng cần bốc dỡ các kiện hàng dài 4 mét mà không vướng các đội thi công khác, nên khu vực bốc dỡ tầng trệt phải thông thoáng, không bị chắn → chọn 'unobstructed'. 'obsolete' (lỗi thời), 'hesitant' (do dự), và 'redundant' (dư thừa) sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "Once the crates are staged inside the west corridor, our lead finish carpenters will begin anchoring the ceiling baffles.",
+            "B": "Kiln-drying timber typically increases moisture content above municipal safety thresholds.",
+            "C": "CivicArch Studio has since canceled the library atrium project due to zoning delays.",
+            "D": "Our Calgary workshop no longer fabricates custom oak panels for European clients."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) tiếp nối tự nhiên bước dỡ hàng từ xe tải ở câu trước ('unload the four-meter crates'), mô tả bước kế tiếp là tập kết kiện hàng vào hành lang phía tây để thợ mộc bắt đầu neo tấm tiêu âm trần, đồng thời liên kết trực tiếp với cụm 'before anchoring starts' ở đoạn 3. Các phương án (B), (C), (D) đều sai thực tế chuyên môn hoặc mâu thuẫn với nội dung email.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "addition",
+            "B": "additionally",
+            "C": "add",
+            "D": "additional"
+          },
+          "correct_option": "D",
+          "explanation": "Trước cụm danh từ 'mounting hardware' (phụ kiện lắp đặt) cần một tính từ bổ nghĩa → chọn 'additional' (bổ sung, thêm). 'addition' là danh từ, 'additionally' là trạng từ, và 'add' là động từ.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memo — Rooftop Solar Inverter Inspection Protocol",
+          "content": "<div class=\"doc-header\"><strong>TO:</strong> All Field Installation Technicians<br><strong>FROM:</strong> Diego Navarro, Director of Field Operations, Solis Energy Systems<br><strong>DATE:</strong> May 6<br><strong>SUBJECT:</strong> Updated Rooftop Solar Inverter Inspection Protocol</div><p>Following rapid growth in our Austin and Calgary commercial rooftop installations, Solis Energy Systems is standardizing its pre-commissioning checklist across all regional crews. Effective May 15, lead technicians must photograph every rooftop conduit junction and inverter disconnect switch [[135]] activating the grid-tie breaker.</p><p>[[136]] Missing or blurry photos in the digital work order will automatically pause final system sign-off and delay utility interconnection approvals. Therefore, please confirm that tablet uploads sync completely while you are still on site.</p><p>In addition, crews installing high-capacity battery walls must verify that ambient mechanical-room ventilation meets the manufacturer's thermal [[137]]. Updated calibration logs [[138]] in the FieldOps mobile app prior to Friday's regional briefing.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "before",
+            "B": "throughout",
+            "C": "despite",
+            "D": "unless"
+          },
+          "correct_option": "A",
+          "explanation": "Trước danh động từ 'activating the grid-tie breaker' (kích hoạt cầu dao hòa lưới) cần giới từ chỉ trình tự thời gian phù hợp quy trình kiểm tra trước khi vận hành ('pre-commissioning checklist') → chọn 'before' (trước khi). 'throughout' không đi với V-ing; 'despite' và 'unless' sai nghĩa.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Grid-tie inverters have been discontinued across all Austin warehouses since last spring.",
+            "B": "These timestamped images allow our remote compliance engineers to verify weatherproofing and grounding connections without scheduling a second site visit.",
+            "C": "However, commercial building owners prefer diesel generators over rooftop photovoltaic arrays.",
+            "D": "Field technicians are no longer required to carry safety harnesses when accessing flat roofs."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) dùng cụm 'These timestamped images' liên kết trực tiếp với yêu cầu chụp ảnh ở cuối đoạn 1 và giải thích lý do của quy định này, đồng thời dẫn sang hậu quả nếu thiếu ảnh hoặc ảnh mờ ('Missing or blurry photos...') ở câu liền sau. (A), (C), và (D) đều mâu thuẫn với nội dung bản ghi nhớ.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "receipts",
+            "B": "commutes",
+            "C": "requirements",
+            "D": "vacancies"
+          },
+          "correct_option": "C",
+          "explanation": "Ngữ cảnh kỹ thuật lắp đặt pin lưu trữ: hệ thống thông gió phòng máy phải đáp ứng các yêu cầu về nhiệt của nhà sản xuất → chọn 'requirements' ('thermal requirements'). 'receipts' (hóa đơn), 'commutes' (quãng đường đi làm), và 'vacancies' (vị trí trống) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "will publish",
+            "B": "are publishing",
+            "C": "have published",
+            "D": "will be published"
+          },
+          "correct_option": "D",
+          "explanation": "Chủ ngữ 'Updated calibration logs' (nhật ký hiệu chuẩn cập nhật) là danh từ chỉ vật không thể tự thực hiện hành động đăng tải, kết hợp với mốc tương lai 'prior to Friday's regional briefing' → chọn thể bị động thì tương lai 'will be published'.",
+          "skill_tags": ["part6_verb_tense"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Public Notice — MetroLine Transit Station Plaza & Park Landscaping Upgrades",
+          "content": "<div class=\"notice-box\"><h3>PUBLIC SERVICE NOTICE — STATION PLAZA &amp; PARK UPGRADES</h3><p><strong>Issued by:</strong> MetroLine Transit &amp; GreenPath Landscaping | <strong>Location:</strong> Central Junction Station, Manchester<br><strong>Schedule:</strong> June 2 – July 18</p><p>To improve commuter safety and expand urban green space around Central Junction Station in Manchester, MetroLine Transit has partnered with GreenPath Landscaping to modernize the north plaza. Crews will replace cracked concrete walkways with permeable granite pavers, install covered bicycle shelters, and plant forty mature shade trees along the transit [[139]].</p><p>Throughout the six-week construction period, all rail and express bus services will continue operating on their regular timetables. [[140]], the north plaza pedestrian entrance will be closed from 06:00 to 18:00 on weekdays while heavy paving equipment is in use. [[141]]</p><p>Once landscaping finishes in mid-July, automated rainwater basins will irrigate the new flowerbeds [[142]], reducing municipal water usage by nearly thirty-five percent. Riders with accessibility questions may contact MetroLine Transit Customer Care at any time.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "corridor",
+            "B": "invoice",
+            "C": "warranty",
+            "D": "attic"
+          },
+          "correct_option": "A",
+          "explanation": "Thuật ngữ quy hoạch giao thông đô thị: 'transit corridor' = hành lang/tuyến giao thông công cộng (dọc theo nhà ga và đường xe buýt/tàu). 'invoice' (hóa đơn), 'warranty' (bảo hành), và 'attic' (gác mái) không hợp nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "Moreover",
+            "B": "However",
+            "C": "Similarly",
+            "D": "Therefore"
+          },
+          "correct_option": "B",
+          "explanation": "Câu trước thông báo các tuyến tàu và xe buýt tốc hành vẫn hoạt động đúng giờ bình thường; câu sau nêu điểm hạn chế trái ngược (lối đi bộ quảng trường phía bắc sẽ tạm đóng ban ngày các ngày trong tuần) → chọn trạng từ liên kết tương phản 'However' (Tuy nhiên).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "GreenPath Landscaping has permanently closed its Manchester nursery and relocated to Austin.",
+            "B": "Central Junction Station will suspend all weekend rail departures until late October.",
+            "C": "Commuters should instead use the newly resurfaced east concourse walkway, which is clearly marked with directional signage.",
+            "D": "Bicycle shelters were removed last winter after failing municipal storm-drainage inspections."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) đưa ra hướng dẫn lối đi thay thế cụ thể cho hành khách ('use the newly resurfaced east concourse walkway') ngay sau thông báo đóng cửa lối vào phía bắc trong giờ thi công. (A), (B), và (D) đều sai sự thật hoặc mâu thuẫn với thông báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "efficient",
+            "B": "efficiency",
+            "C": "efficiencies",
+            "D": "efficiently"
+          },
+          "correct_option": "D",
+          "explanation": "Sau cụm động từ + tân ngữ 'will irrigate the new flowerbeds' cần một trạng từ bổ nghĩa cho động từ 'irrigate' (tưới tiêu một cách hiệu quả) → chọn 'efficiently'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — Mass Timber & Solar Innovation at Gothenburg Mobility Hub",
+          "content": "<h3>CivicArch Studio and Solis Energy Systems Unveil Timber-and-Solar Mobility Hub</h3><p class=\"lead\"><em>GOTHENBURG — Nordic Architecture &amp; Infrastructure Journal</em></p><p>CivicArch Studio has officially opened the Lindholmen Mobility Hub in Gothenburg, a three-story municipal transit center constructed almost entirely from cross-laminated timber. Designed by lead architect Rebecca Shaw, the terminal combines exposed spruce trusses fabricated by TimberCraft Builders with a curved rooftop solar canopy [[143]] by Solis Energy Systems.</p><p>Unlike conventional steel-and-concrete terminals, the mass-timber structure sequestered more than 480 metric tons of carbon during fabrication and reduced on-site assembly time by nearly half. \"Because every beam arrived pre-cut to millimeter tolerances, our carpentry crews erected the main roof span [[144]] ahead of the municipal deadline,\" said Anders Lind, Project Manager at TimberCraft Builders. Meanwhile, the overhead photovoltaic array already supplies enough electricity to power station lighting, digital arrival boards, and twelve rapid electric-bus chargers.</p><p>Surrounding the terminal, GreenPath Landscaping transformed a former asphalt depot into a terraced rain garden featuring native birch groves and permeable stone paths. [[145]] City officials in Copenhagen and Manchester have already requested technical briefings from CivicArch Studio to evaluate whether a similar modular design could [[146]] future commuter hubs across their own transit networks.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "engineering",
+            "B": "engineer",
+            "C": "engineers",
+            "D": "engineered"
+          },
+          "correct_option": "D",
+          "explanation": "Cụm danh từ 'a curved rooftop solar canopy' đi kèm tác nhân phía sau 'by Solis Energy Systems' nên cần quá khứ phân từ rút gọn mệnh đề quan hệ bị động ('which was engineered by...') → chọn 'engineered' (được thiết kế kỹ thuật bởi...).",
+          "skill_tags": ["part6_participle"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "comfortably",
+            "B": "comfortable",
+            "C": "comfort",
+            "D": "comforting"
+          },
+          "correct_option": "A",
+          "explanation": "Cần một trạng từ bổ nghĩa cho cụm giới từ chỉ thời gian 'ahead of the municipal deadline' ('comfortably ahead of...' = sớm hơn thoải mái/dư dả thời gian so với thời hạn của thành phố) → chọn 'comfortably'.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "CivicArch Studio plans to demolish the birch groves next spring to build additional surface parking.",
+            "B": "By absorbing stormwater runoff before it reaches the harbor, these planted terraces also help protect nearby waterways during autumn storms.",
+            "C": "However, TimberCraft Builders refused to supply laminated spruce beams for any municipal buildings.",
+            "D": "Electric-bus charging stations at the hub remain disconnected from the rooftop solar canopy."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) dùng cụm 'these planted terraces' nối trực tiếp với mô tả 'a terraced rain garden featuring native birch groves' ở câu ngay trước và nêu rõ công dụng sinh thái của vườn mưa bậc thang (thấm nước mưa chảy tràn, bảo vệ nguồn nước lân cận). (A), (C), và (D) đều trái ngược với thông tin tích cực trong bài báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "disrupt",
+            "B": "postpone",
+            "C": "modernize",
+            "D": "restrict"
+          },
+          "correct_option": "C",
+          "explanation": "Giới chức Copenhagen và Manchester muốn đánh giá xem thiết kế mô-đun tương tự có thể giúp hiện đại hóa các trung tâm trung chuyển hành khách tương lai hay không → chọn 'modernize' (hiện đại hóa). 'disrupt' (làm gián đoạn), 'postpone' (trì hoãn), và 'restrict' (hạn chế) đều sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — Ottawa Philharmonic Autumn Chamber Concert Venue & Shuttle Update",
+        "content": "<div class=\"notice-box\"><p><strong>OTTAWA PHILHARMONIC SOCIETY — AUDIENCE ADVISORY</strong><br><em>Autumn Chamber Concert Series · Rideau Hall Auditorium (Ottawa)</em></p><p>Please note that due to municipal water-main maintenance along Laurier Avenue, the main underground parking garage beneath Rideau Hall Auditorium will be closed from <strong>Friday, October 9, through Sunday, October 11</strong>. Ticketholders attending this weekend's three classical chamber performances conducted by <strong>Camille Dubois</strong> should allow an extra twenty-five minutes for arrival.</p><p><strong>Complimentary Concert Shuttle:</strong> In partnership with <strong>Pacific Civic Transit</strong>, express shuttle buses will run every ten minutes between the Riverfront Public Lot and Rideau Hall's east courtyard entrance from <strong>6:00 P.M. to 11:00 P.M.</strong> each concert evening. Simply display your digital or printed concert ticket to ride free of charge.</p><p>Auditorium doors open sixty minutes prior to the 7:30 P.M. downbeat, and latecomers will not be seated until the conclusion of the opening Mozart quartet. For accessible drop-off arrangements near the west portico, please contact Patron Services at 613-555-0192 by 3:00 P.M. on the day of your performance.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Why is the underground parking garage at Rideau Hall Auditorium closed from October 9 to October 11?",
+        "options": {
+          "A": "Pacific Civic Transit is repaving the auditorium's east courtyard.",
+          "B": "A municipal concert festival has reserved all underground spaces.",
+          "C": "City crews are performing water-main repair work on a nearby street.",
+          "D": "The west portico entrance is undergoing structural renovations."
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 1 của thông báo nêu rõ lý do đóng bãi đỗ xe ngầm từ 9/10 đến 11/10: 'due to municipal water-main maintenance along Laurier Avenue' (do công tác bảo trì đường ống nước chính của thành phố dọc đại lộ Laurier).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 148,
+        "content": "What must concertgoers do to use the express shuttle bus without paying a fare?",
+        "options": {
+          "A": "Show their concert ticket to the driver or boarding attendant",
+          "B": "Call Patron Services before 3:00 P.M. on the day of the show",
+          "C": "Arrive at the Riverfront Public Lot at least sixty minutes early",
+          "D": "Request a complimentary transit voucher at the auditorium box office"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Complimentary Concert Shuttle hướng dẫn: 'Simply display your digital or printed concert ticket to ride free of charge' — chỉ cần xuất trình vé hòa nhạc bản điện tử hoặc bản in để đi xe buýt trung chuyển miễn phí.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — AutoCare Motors Seasonal Fleet & Passenger Vehicle Service Promotion",
+        "content": "<p><strong>AUTOCARE MOTORS — AUTUMN SAFETY &amp; HYBRID DIAGNOSTIC EVENT</strong></p><p>Keep your personal sedan or commercial delivery van running reliably before cold weather arrives. Now through <strong>November 15</strong>, all <strong>AutoCare Motors</strong> service bays in <strong>Munich</strong> and <strong>San Francisco</strong> are offering our comprehensive <strong>40-Point Autumn Readiness Package</strong> at a special promotional rate of <strong>$119</strong> (regularly $165).</p><ul><li><strong>Package Includes:</strong> Brake pad and rotor thickness measurement, battery load and alternator testing, coolant freeze-point verification, windshield wiper blade inspection, and full hybrid or combustion engine computer diagnostics.</li><li><strong>Bonus Tire Rotation:</strong> Customers who schedule an appointment online at autocaremotors.com using promo code <strong>AUTUMN40</strong> receive a <strong>complimentary four-wheel tire rotation</strong> and <strong>$25 off</strong> any replacement cabin air filter installed during the same visit.</li><li><strong>Extended Weekday Hours:</strong> Drop off your vehicle as early as 6:30 A.M. Monday through Friday; complimentary local loaner bicycles and coffee-lounge Wi-Fi are available while you wait.</li></ul><p><em>Offer Terms: Promotional pricing applies exclusively to passenger cars, SUVs, and light commercial vans under 3.5 metric tons. Heavy-duty diesel trucks, collision bodywork, and replacement parts are excluded from the $119 package fee. Promo code AUTUMN40 must be entered at online booking and cannot be combined with corporate fleet contract discounts.</em></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "Which vehicles are excluded from the $119 Autumn Readiness Package?",
+        "options": {
+          "A": "Hybrid passenger sedans serviced in Munich",
+          "B": "Light commercial delivery vans under 3.5 metric tons",
+          "C": "Sport utility vehicles booked through the company website",
+          "D": "Heavy-duty diesel trucks weighing over the listed limit"
+        },
+        "correct_option": "D",
+        "explanation": "Mục Offer Terms nêu rõ gói ưu đãi $119 chỉ áp dụng cho xe du lịch, SUV và xe tải nhẹ dưới 3,5 tấn; 'Heavy-duty diesel trucks, collision bodywork, and replacement parts are excluded from the $119 package fee' (xe tải diesel hạng nặng bị loại trừ).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 150,
+        "content": "What must customers do to receive a free four-wheel tire rotation?",
+        "options": {
+          "A": "Drop off their vehicle before 6:30 A.M. on a weekday",
+          "B": "Reserve their service appointment online with promo code AUTUMN40",
+          "C": "Purchase a replacement cabin air filter at full retail price",
+          "D": "Enroll in a corporate fleet maintenance contract by November 15"
+        },
+        "correct_option": "B",
+        "explanation": "Mục Bonus Tire Rotation viết: 'Customers who schedule an appointment online at autocaremotors.com using promo code AUTUMN40 receive a complimentary four-wheel tire rotation' — phải đặt lịch trực tuyến và nhập mã AUTUMN40.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — SilverLake Resort Lakeside Pavilion Banquet Setup",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Stephanie Ortiz (2:05 P.M.):</span> Colin, the Ottawa Architectural Association just added 25 extra guests to tonight's welcome dinner at the Cedar Point Pavilion. Can your facilities team set up three more round tables before 5:00 P.M.?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Colin Fraser (2:09 P.M.):</span> We have plenty of round tables in the boathouse storeroom, Stephanie, but our spare linen tablecloths are still at the downtown laundry facility. The delivery van isn't due back at SilverLake Resort until 4:15 P.M.</div><div class=\"chat-msg\"><span class=\"sender\">Stephanie Ortiz (2:13 P.M.):</span> That's cutting it close since catering starts plating salads at 4:45. Let's have your crew place the three tables and twenty-four chairs now, and I'll ask the banquet captain to borrow extra ivory cloths from the Lakeside Ballroom inventory.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Colin Fraser (2:16 P.M.):</span> Good call. Should we also open the folding glass doors facing the marina? The afternoon breeze has cooled down nicely.</div><div class=\"chat-msg\"><span class=\"sender\">Stephanie Ortiz (2:20 P.M.):</span> Keep them closed for now—our grounds crew is mowing the north lawn until 3:30 P.M., and we don't want dust blowing onto the glassware. You can slide them open once they finish.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why is Mr. Fraser concerned about using the spare tablecloths from the boathouse?",
+        "options": {
+          "A": "They do not match the ivory color of the existing banquet tables.",
+          "B": "They will not return from the laundry service until 4:15 P.M.",
+          "C": "They were already reserved for an event in the Lakeside Ballroom.",
+          "D": "The boathouse storeroom is locked until the grounds crew finishes mowing."
+        },
+        "correct_option": "B",
+        "explanation": "Lúc 2:09 P.M., Colin Fraser nhắn rằng tuy còn nhiều bàn tròn nhưng 'our spare linen tablecloths are still at the downtown laundry facility. The delivery van isn't due back at SilverLake Resort until 4:15 P.M.' — khăn trải bàn dự phòng đang ở tiệm giặt và phải đến 4:15 P.M. mới giao về.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 152,
+        "content": "What does Ms. Ortiz instruct Mr. Fraser to do regarding the folding glass doors?",
+        "options": {
+          "A": "Open them immediately so the dining room cools down before 4:45 P.M.",
+          "B": "Ask the catering staff to cover the glassware near the marina",
+          "C": "Wait until lawn mowing finishes at 3:30 P.M. before opening them",
+          "D": "Leave them locked for the rest of the evening to block lake wind"
+        },
+        "correct_option": "C",
+        "explanation": "Tin nhắn cuối lúc 2:20 P.M. của Stephanie Ortiz viết: 'Keep them closed for now—our grounds crew is mowing the north lawn until 3:30 P.M., and we don't want dust blowing onto the glassware. You can slide them open once they finish.' (Giữ cửa đóng cho đến khi đội cắt cỏ xong lúc 3:30 P.M. rồi mới mở).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Business Email — Halcyon Legal Group Cross-Border Licensing Review",
+        "content": "<div class=\"doc-header\"><strong>To:</strong> Andre Williams, Vice President of Regulatory Affairs, Vanguard Telecom (San Francisco)<br><strong>From:</strong> Mei-Ling Zhou, Senior Partner, Halcyon Legal Group (Seoul)<br><strong>Date:</strong> August 18<br><strong>Subject:</strong> Updated Spectrum-Sharing Agreement &amp; Filing Timeline</div><p>Dear Andre,</p><p>Thank you for sending over the revised technical annex for Vanguard Telecom's proposed 5G backbone partnership with Hanbit Wireless in Seoul. Our telecommunications practice team at Halcyon Legal Group completed its clause-by-clause compliance check this morning, and overall the intellectual-property licensing terms look solid.</p><p>However, we flagged two items in Section 9 that require adjustment before we submit the joint application to the Ministry of Science and ICT on <strong>September 4</strong>. First, the mutual indemnification cap is currently listed in U.S. dollars without specifying a reference exchange rate, which could delay regulatory clearance under local commercial guidelines. Second, Paragraph 9.4 still references a 2023 data-retention schedule rather than the updated <strong>twelve-month server log standard</strong> adopted this spring. I have uploaded a redlined draft containing recommended wording to our shared client portal.</p><p>Please review the redlined clauses with your engineering leads and confirm whether Vanguard Telecom agrees to anchor the currency conversion to the Bank of Korea closing rate on the contract signature date. If your team approves those edits by <strong>Wednesday, August 26</strong>, our paralegals will prepare the bilingual execution copies so both firms can sign electronically ahead of the September 4 submission.</p><p>Best regards,<br>Mei-Ling Zhou<br>Halcyon Legal Group</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "What is the main purpose of Ms. Zhou's email?",
+        "options": {
+          "A": "To announce that the Ministry of Science and ICT has approved Vanguard Telecom's application",
+          "B": "To introduce a new legal team handling intellectual-property cases in San Francisco",
+          "C": "To request an extension of the September 4 filing deadline with Hanbit Wireless",
+          "D": "To point out two contract provisions that need revision prior to regulatory submission"
+        },
+        "correct_option": "D",
+        "explanation": "Trong email, luật sư Mei-Ling Zhou thông báo đã rà soát phụ lục kỹ thuật và chỉ ra hai điểm tại Mục 9 cần điều chỉnh trước khi nộp hồ sơ chung vào ngày 4/9 ('we flagged two items in Section 9 that require adjustment before we submit the joint application').",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 154,
+        "content": "What problem did Halcyon Legal Group identify in Paragraph 9.4?",
+        "options": {
+          "A": "It cites an outdated rule regarding how long server logs must be kept.",
+          "B": "It omits the signature block required for bilingual electronic filings.",
+          "C": "It calculates engineering fees using the wrong Bank of Korea rate.",
+          "D": "It restricts Vanguard Telecom from sharing intellectual property with partners."
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 2 nêu rõ vấn đề thứ hai: 'Paragraph 9.4 still references a 2023 data-retention schedule rather than the updated twelve-month server log standard adopted this spring' — vẫn dẫn chiếu lịch lưu trữ dữ liệu cũ năm 2023 thay vì chuẩn lưu nhật ký máy chủ 12 tháng mới.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 155,
+        "content": "What will Halcyon Legal Group's paralegals do once Vanguard Telecom approves the edits by August 26?",
+        "options": {
+          "A": "Forward the technical annex directly to engineering leads in San Francisco",
+          "B": "Schedule an in-person signing ceremony at the Seoul ministry office",
+          "C": "Generate bilingual versions of the agreement for electronic signature",
+          "D": "Upload a new compliance checklist to the shared client portal"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối đoạn 3 cho biết: 'If your team approves those edits by Wednesday, August 26, our paralegals will prepare the bilingual execution copies so both firms can sign electronically ahead of the September 4 submission.' (Chuẩn bị bản hợp đồng song ngữ để hai bên ký điện tử).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Pacific Civic Transit Perth Airport & City Bus Timetable",
+        "content": "<p><strong>PACIFIC CIVIC TRANSIT — PERTH AIRPORT &amp; METRO BUS SERVICE GUIDE</strong></p><table class=\"toeic-table\"><thead><tr><th>Route &amp; Corridor</th><th>First Trip</th><th>Last Trip</th><th>Peak Frequency</th><th>Zone &amp; Base Fare</th><th>Service Notes</th></tr></thead><tbody><tr><td><strong>A1</strong> (Perth Airport T1/T2 &harr; Central Station)</td><td>04:30</td><td>00:30</td><td>Every 15 min</td><td>Zone 2 ($5.20)</td><td>Overhead luggage racks; cashless smart-card or tap-pay only</td></tr><tr><td><strong>B4</strong> (Central Station &harr; Technology Park)</td><td>05:45</td><td>22:15</td><td>Every 10 min</td><td>Zone 1 ($3.40)</td><td>Serves Vanguard Telecom campus; front rack holds 2 bicycles</td></tr><tr><td><strong>C7</strong> (Harbourfront &harr; Subiaco Medical Hub)</td><td>06:15</td><td>21:45</td><td>Every 20 min</td><td>Zone 1 ($3.40)</td><td>Low-floor wheelchair ramp; weekend detour via King Street</td></tr><tr><td><strong>E2</strong> (Perth Airport T3/T4 &harr; Fremantle Pier)</td><td>05:00</td><td>23:30</td><td>Every 30 min</td><td>Zone 3 ($6.80)</td><td>Express tunnel service; $4.00 surcharge for surfboards</td></tr></tbody></table><p><strong>Passenger Fare &amp; Boarding Guidelines:</strong></p><ul><li>Riders using a registered <strong>TransitSmart card</strong> who transfer from any Zone 1 bus to Route <strong>A1</strong> within <strong>90 minutes</strong> pay only the Zone 2 fare difference (<strong>$1.80</strong>) on the second leg rather than a full second ticket.</li><li>Exact-change cash fares are accepted aboard Routes <strong>B4</strong>, <strong>C7</strong>, and <strong>E2</strong>; Route <strong>A1</strong> operates strictly cashless and requires a pre-loaded TransitSmart card or contactless bank card.</li><li>Because exterior racks on Route <strong>B4</strong> hold at most two bicycles per bus, cyclists commuting between 7:00 A.M. and 9:00 A.M. are advised to allow extra travel time if racks are occupied.</li><li>Express coaches on Route <strong>E2</strong> bypass all intermediate stops between the airport toll tunnel and Fremantle Pier.</li></ul>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which route does NOT accept cash payments on board?",
+        "options": {
+          "A": "Route B4",
+          "B": "Route A1",
+          "C": "Route C7",
+          "D": "Route E2"
+        },
+        "correct_option": "B",
+        "explanation": "Mục hướng dẫn số 2 nêu rõ: tiền mặt đúng mệnh giá được chấp nhận trên các tuyến B4, C7 và E2; riêng 'Route A1 operates strictly cashless and requires a pre-loaded TransitSmart card or contactless bank card' (Tuyến A1 hoàn toàn không nhận tiền mặt).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 157,
+        "content": "What is indicated about Route E2?",
+        "options": {
+          "A": "It runs every ten minutes between Central Station and Technology Park.",
+          "B": "It follows a detour along King Street on Saturdays and Sundays.",
+          "C": "It connects Perth Airport Terminals 1 and 2 directly to Central Station.",
+          "D": "It makes no intermediate stops between the airport tunnel and Fremantle Pier."
+        },
+        "correct_option": "D",
+        "explanation": "Mục hướng dẫn cuối cùng viết: 'Express coaches on Route E2 bypass all intermediate stops between the airport toll tunnel and Fremantle Pier' — bỏ qua toàn bộ các trạm dừng trung gian giữa hầm thu phí sân bay và bến Fremantle Pier.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 158,
+        "content": "How much would a TransitSmart cardholder pay in total to ride Route C7 and transfer to Route A1 within 75 minutes?",
+        "options": {
+          "A": "$5.20",
+          "B": "$3.40",
+          "C": "$7.00",
+          "D": "$8.60"
+        },
+        "correct_option": "A",
+        "explanation": "Tra bảng: Route C7 thuộc Zone 1 với giá vé cơ bản $3.40. Theo quy tắc 1, hành khách dùng thẻ TransitSmart chuyển từ bất kỳ xe buýt Zone 1 nào sang tuyến A1 trong vòng 90 phút (75 phút nằm trong giới hạn này) chỉ trả thêm phần chênh lệch Zone 2 là $1.80 ở chặng hai → Tổng chi phí: $3.40 + $1.80 = $5.20.",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Vanguard Telecom Clean-Room Optical Transceiver Calibration Policy",
+        "content": "<div class=\"doc-header\"><strong>INTERNAL MEMORANDUM</strong><br><strong>To:</strong> Assembly Supervisors &amp; Quality Assurance Leads — Munich Precision Plant<br><strong>From:</strong> Lukas Brandt, Vice President of Hardware Manufacturing<br><strong>Date:</strong> September 21<br><strong>Subject:</strong> Mandatory Laser-Alignment &amp; Electrostatic Audit Protocol</div><p>During third-quarter reliability testing at our Munich precision manufacturing facility, engineers traced a 3.2 percent signal-attenuation variance on batch VT-800 optical transceivers to microscopic dust accumulation inside fiber-coupling sleeves. [1] Post-audit inspections revealed that routine compressed-air nozzles at stations four through seven were operating below specified filtration pressure during shift changes. [2] To safeguard delivery commitments for Pacific Civic Transit and our European telecom partners, updated clean-room controls take effect on <strong>October 1</strong>.</p><p>Under the revised procedure, line technicians must replace inline micro-filters every forty-eight operating hours and log differential pressure readings in the PlantPulse terminal prior to energizing laser-alignment rigs. In addition, every assembled housing must pass an automated electrostatic-discharge check before entering final optical burn-in testing. [3] Any tray registering electrostatic readings outside the permitted threshold must be quarantined in the grounded holding cabinet and re-tested by a senior quality engineer rather than wiped manually on the bench.</p><p>Finally, starting next month, shipping coordinators will attach serialized tamper-evident seals to all outbound ESD-shielded crates bound for Perth and Seoul. [4] Line supervisors should brief second-shift operators during Wednesday's stand-up meeting and verify that extra filter cartridges are stocked at every workstation by Friday afternoon.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "What caused the signal-attenuation variance observed in batch VT-800 optical transceivers?",
+        "options": {
+          "A": "Outdated firmware installed on the PlantPulse logging terminals",
+          "B": "Inadequate pressure in compressed-air filtration nozzles during shift transitions",
+          "C": "Damage to ESD-shielded shipping crates during transit to Perth",
+          "D": "Technicians manually wiping laser-alignment rigs with unapproved cloths"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1 nêu nguyên nhân của sai lệch suy hao tín hiệu (signal-attenuation variance) là bụi siêu mịn tích tụ do 'routine compressed-air nozzles at stations four through seven were operating below specified filtration pressure during shift changes' — vòi khí nén hoạt động dưới áp suất lọc quy định vào lúc giao ca.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 160,
+        "content": "What must be done with a tray that fails the automated electrostatic-discharge check?",
+        "options": {
+          "A": "It must be isolated in a grounded cabinet for re-testing by a senior engineer.",
+          "B": "It must be cleaned immediately at the workstation using compressed air.",
+          "C": "It must be sent directly to final optical burn-in testing for recalibration.",
+          "D": "It must be returned to the Munich shipping dock with a tamper-evident seal."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối đoạn 2 quy định rõ: 'Any tray registering electrostatic readings outside the permitted threshold must be quarantined in the grounded holding cabinet and re-tested by a senior quality engineer rather than wiped manually on the bench.' (Cách ly trong tủ nối đất và để kỹ sư chất lượng cao cấp kiểm tra lại).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This measure ensures that customs inspectors and regional depots can confirm the modules remained sealed after leaving Munich.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "D",
+        "explanation": "Cụm 'This measure' và 'remained sealed after leaving Munich' liên kết trực tiếp với câu ngay trước vị trí [4] về việc gắn niêm phong chống giả có số sê-ri lên các thùng hàng xuất đi Perth và Seoul ('attach serialized tamper-evident seals to all outbound ESD-shielded crates bound for Perth and Seoul').",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — AutoCare Motors & Pacific Civic Transit Bus Telemetry Installation",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Priya Deshmukh (10:04 A.M.):</span> Hi team. My Vanguard Telecom field crew just finished mounting the rooftop 5G telemetry antennas on the six Pacific Civic Transit coaches parked inside AutoCare Motors' Bay 3. Ready to run the live route-beacon ping test?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Min-Jae Han (10:08 A.M.):</span> Hold off on energizing the beacons for a few minutes, Priya. Our AutoCare technicians are still calibrating the regenerative brake sensors beneath Coach 402, and the high-voltage isolation switch needs to stay locked out until they clear the pit.</div><div class=\"chat-msg\"><span class=\"sender\">Priya Deshmukh (10:11 A.M.):</span> Understood—we won't power up any roof units until Bay 3 is cleared. In the meantime, can Andre confirm whether the transit dispatch server in Perth already has the new device serial numbers whitelisted?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Andre Williams (10:13 A.M.):</span> Yes, I uploaded all six serial IDs to the Perth staging server at 9:30 A.M. Once Min-Jae gives the green light, each coach should register on the dispatch map within thirty seconds.</div><div class=\"chat-msg\"><span class=\"sender\">Min-Jae Han (10:15 A.M.):</span> Just checked Bay 3—our mechanics are wrapping up the final torque check on Coach 402 right now. Let's not jump ahead of safety protocol; give us fifteen minutes to pull the wheel chocks and close the inspection pit before you flip the switches.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Priya Deshmukh (10:18 A.M.):</span> Sounds good. My crew will label the interior wiring harnesses on Coaches 405 and 406 until 10:30 A.M., then start the ping test once your bay lead signals clear.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "What did Mr. Williams already finish doing earlier in the morning?",
+        "options": {
+          "A": "Mounting the 5G telemetry antennas onto six transit coaches",
+          "B": "Adding the new device serial IDs to the Perth dispatch staging server",
+          "C": "Completing the regenerative brake sensor calibration on Coach 402",
+          "D": "Labeling the interior wiring harnesses inside Coaches 405 and 406"
+        },
+        "correct_option": "B",
+        "explanation": "Lúc 10:13 A.M., Andre Williams xác nhận: 'Yes, I uploaded all six serial IDs to the Perth staging server at 9:30 A.M.' (Đã tải toàn bộ 6 mã sê-ri thiết bị lên máy chủ điều phối tại Perth lúc 9:30 sáng).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. Han most likely mean when he writes, \"Let's not jump ahead of safety protocol\"?",
+        "options": {
+          "A": "Ms. Deshmukh should cancel the live ping test until the coaches return to Perth.",
+          "B": "Mr. Williams must remove the serial numbers from the server before noon.",
+          "C": "The telecom crew should wait until mechanics finish clearing the pit before powering the antennas.",
+          "D": "AutoCare Motors technicians need to re-mount the rooftop antennas on Coach 402."
+        },
+        "correct_option": "C",
+        "explanation": "Lúc 10:15 A.M., Min-Jae Han báo thợ máy đang hoàn tất kiểm tra lực siết cuối cùng trên xe 402 và nói tiếp: 'give us fifteen minutes to pull the wheel chocks and close the inspection pit before you flip the switches.' → Ý của anh là không được đốt cháy quy trình an toàn mà phải chờ thêm 15 phút cho đội kỹ thuật dọn chèn bánh và đóng hầm kiểm tra rồi mới cấp điện bật thiết bị.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What will Ms. Deshmukh's crew do between 10:18 A.M. and 10:30 A.M.?",
+        "options": {
+          "A": "Attach labels to interior wiring harnesses on two coaches",
+          "B": "Verify torque measurements beneath Coach 402",
+          "C": "Remove the wheel chocks from Bay 3",
+          "D": "Run the route-beacon ping test on the Perth staging server"
+        },
+        "correct_option": "A",
+        "explanation": "Tin nhắn cuối lúc 10:18 A.M. của Priya viết: 'My crew will label the interior wiring harnesses on Coaches 405 and 406 until 10:30 A.M., then start the ping test once your bay lead signals clear.' (Dán nhãn bó dây nội thất trên hai xe 405 và 406 đến 10:30 A.M.).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — AutoCare Motors Commercial Shuttle Fleet Maintenance Statement",
+        "content": "<div class=\"doc-header\"><strong>AUTOCARE MOTORS — FLEET SERVICE &amp; DIAGNOSTICS DIVISION</strong><br><strong>Invoice #:</strong> AM-2026-4812 · <strong>Account #:</strong> SLR-904<br><strong>Issue Date:</strong> November 3 · <strong>Payment Due:</strong> December 3 (Net 30)<br><strong>Bill To:</strong> SilverLake Resort (Attn: Colin Fraser, Facilities Director)</div><table class=\"toeic-table\"><thead><tr><th>Service Code</th><th>Description</th><th>Quantity</th><th>Unit Price</th><th>Amount</th></tr></thead><tbody><tr><td>SVC-101</td><td>Hybrid Brake Caliper &amp; Rotor Overhaul</td><td>4 shuttle vans</td><td>$450.00</td><td>$1,800.00</td></tr><tr><td>SVC-208</td><td>Four-Wheel Suspension Alignment &amp; Balancing</td><td>4 shuttle vans</td><td>$180.00</td><td>$720.00</td></tr><tr><td>ELC-315</td><td>Telematics &amp; Battery Diagnostic Calibration</td><td>4 shuttle vans</td><td>$120.00</td><td>$480.00</td></tr><tr><td>PRT-420</td><td>OEM Windshield Assembly Replacement (Sublet Glass Vendor)</td><td>1 unit</td><td>$620.00</td><td>$620.00</td></tr><tr><td>ENV-905</td><td>Hazardous Fluid &amp; Scrap Tire Disposal Levy (Municipal Pass-Through)</td><td>1 fee</td><td>$180.00</td><td>$180.00</td></tr></tbody></table><p><strong>Total Balance Due: $3,800.00</strong></p><p><strong>Payment &amp; Warranty Terms:</strong> Accounts settled in full by electronic bank transfer on or before <strong>November 13</strong> qualify for a <strong>10% prompt-payment discount</strong>, calculated solely on AutoCare Motors' in-house labor and diagnostic services (codes <strong>SVC-101</strong>, <strong>SVC-208</strong>, and <strong>ELC-315</strong>). Sublet glass vendor charges (PRT-420) and municipal pass-through disposal levies (ENV-905) are not eligible for discounts. Charge PRT-420 reflects emergency windshield replacement authorized by Mr. Fraser after gravel cracked Van #3's front glass on Highway 7. All in-house brake and alignment work carries a 12-month / 20,000-kilometer workmanship warranty; any billing discrepancies must be reported within <strong>7 business days</strong> of the invoice date.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How much would SilverLake Resort pay if it settles the invoice in full by electronic transfer on November 10?",
+        "options": {
+          "A": "$3,420.00",
+          "B": "$3,800.00",
+          "C": "$3,720.00",
+          "D": "$3,500.00"
+        },
+        "correct_option": "D",
+        "explanation": "Thanh toán vào ngày 10/11 (trước hạn 13/11) được giảm 10%, nhưng chỉ tính trên các hạng mục dịch vụ và chẩn đoán nội bộ gồm SVC-101 ($1,800) + SVC-208 ($720) + ELC-315 ($480) = $3,000.00 (không tính PRT-420 và ENV-905). Mức giảm 10% của $3,000 là $300 → Tổng thanh toán: $3,800.00 − $300.00 = $3,500.00. (Phương án A $3,420 là bẫy giảm 10% trên toàn bộ $3,800).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "Why does charge PRT-420 appear on the invoice?",
+        "options": {
+          "A": "The municipal depot charged a pass-through fee for scrap glass disposal.",
+          "B": "Mr. Fraser approved urgent windshield replacement following highway gravel damage.",
+          "C": "A third-party vendor calibrated the telematics sensors on all four vans.",
+          "D": "SilverLake Resort requested tinted glass upgrades before winter shuttle service."
+        },
+        "correct_option": "B",
+        "explanation": "Phần ghi chú giải thích rõ: 'Charge PRT-420 reflects emergency windshield replacement authorized by Mr. Fraser after gravel cracked Van #3's front glass on Highway 7.' (Ông Fraser đã phê duyệt thay kính chắn gió khẩn cấp sau khi đá văng làm nứt kính xe số 3 trên Quốc lộ 7).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 167,
+        "content": "Within how many business days of November 3 must SilverLake Resort report any billing errors?",
+        "options": {
+          "A": "Ten business days",
+          "B": "Twelve business days",
+          "C": "Seven business days",
+          "D": "Thirty business days"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối cùng của hóa đơn quy định: 'any billing discrepancies must be reported within 7 business days of the invoice date' (mọi sai sót hóa đơn phải được thông báo trong vòng 7 ngày làm việc kể từ ngày phát hành 3/11).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Vanguard Telecom & Pacific Civic Transit Launch Smart Airport Bus Corridor",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — VANGUARD TELECOM &amp; PACIFIC CIVIC TRANSIT</strong><br><em>October 14 · Perth &amp; Seoul</em></div><p><strong>Pacific Civic Transit</strong> and <strong>Vanguard Telecom</strong> announced today the commercial launch of an automated 5G transit-priority corridor connecting Perth International Airport with downtown rail interchanges. Under the three-year deployment agreement, forty-two low-emission shuttle coaches will transmit real-time passenger-load and battery-range telemetry to municipal traffic controllers, trimming peak airport commute times by an estimated 18 percent.</p><p>The joint system pairs precision roof-mounted transceivers engineered at Vanguard Telecom's Munich plant with dynamic traffic-signal software developed by transit specialists in Seoul. As an approaching coach nears a congested intersection, roadside relays grant brief green-light extensions whenever the bus is running more than ninety seconds behind schedule. According to Pacific Civic Transit Director Colin Fraser, early field trials showed that smoothing stop-and-go intersections also extends regenerative brake life by nearly a quarter—helping maintenance partner AutoCare Motors channel workshop hours toward preventive battery diagnostics rather than emergency pad replacements.</p><p>Before the corridor opened to public riders, <strong>Halcyon Legal Group</strong> spent four months auditing cross-border data-privacy safeguards governing onboard passenger counters and driver-fatigue alerts. All telemetry packets are anonymized before leaving the vehicle, ensuring compliance with municipal privacy statutes in both Australia and South Korea. City officials note, however, that express coaches serving the outer coastal industrial zone will remain on conventional fixed-timer signals until road-widening work near the southern port concludes next autumn.</p><p>\"Reliable airport transit hinges on predictable schedules, not just newer buses,\" said Vanguard Telecom Vice President Andre Williams. \"By linking precision telecom hardware with responsive signal timing, riders can move smoothly from airport gates to city offices while operators cut energy waste.\"</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "The rollout of a 5G traffic-priority system for airport shuttle buses",
+          "B": "A new municipal privacy law affecting passenger data in Australia",
+          "C": "The expansion of Vanguard Telecom's precision hardware plant in Munich",
+          "D": "A road-widening project near Perth's southern industrial port"
+        },
+        "correct_option": "A",
+        "explanation": "Toàn bài thông cáo công bố việc Pacific Civic Transit và Vanguard Telecom chính thức vận hành hành lang ưu tiên giao thông 5G cho 42 xe buýt trung chuyển kết nối Sân bay Quốc tế Perth với trung tâm thành phố.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "The word \"channel\" in paragraph 2, sentence 3, is closest in meaning to",
+        "options": {
+          "A": "broadcast",
+          "B": "restrict",
+          "C": "measure",
+          "D": "direct"
+        },
+        "correct_option": "D",
+        "explanation": "Trong câu 3 đoạn 2 ('helping maintenance partner AutoCare Motors channel workshop hours toward preventive battery diagnostics rather than emergency pad replacements'), động từ 'channel... toward' mang nghĩa hướng/điều chuyển (nguồn lực, giờ làm việc ở xưởng) vào mục tiêu chẩn đoán pin phòng ngừa → đồng nghĩa gần nhất với 'direct'.",
+        "skill_tags": ["part7_vocabulary_in_context"]
+      },
+      {
+        "question_number": 170,
+        "content": "Which of the following is NOT mentioned as a benefit or feature of the new transit system?",
+        "options": {
+          "A": "Granting green-light extensions to coaches running behind schedule",
+          "B": "Automatically charging bus batteries through roadside wireless pads",
+          "C": "Anonymizing telemetry packets before transmission from the bus",
+          "D": "Reducing peak travel times between the airport and downtown interchanges"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 chỉ nhắc xe truyền dữ liệu mức pin và giúp kéo dài tuổi thọ phanh tái sinh, hoàn toàn không đề cập sạc pin không dây qua tấm sạc bên đường (B). Trong khi đó, A (đoạn 2: grant brief green-light extensions), C (đoạn 3: All telemetry packets are anonymized before leaving the vehicle) và D (đoạn 1: trimming peak airport commute times by an estimated 18 percent) đều được nêu rõ.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 171,
+        "content": "Why are express buses in the outer coastal industrial zone excluded from the new signal system for now?",
+        "options": {
+          "A": "Halcyon Legal Group has not yet completed its privacy audit for that district.",
+          "B": "AutoCare Motors must first upgrade regenerative brakes on those coaches.",
+          "C": "Road-widening construction near the southern port will not finish until next autumn.",
+          "D": "Vanguard Telecom is still assembling roof transceivers for coastal routes."
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối đoạn 3 nêu rõ: 'express coaches serving the outer coastal industrial zone will remain on conventional fixed-timer signals until road-widening work near the southern port concludes next autumn.' (Phải chờ công trình mở rộng đường gần cảng phía nam hoàn tất vào mùa thu năm sau).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "newsletter",
+        "title": "Industry Newsletter — Acoustic Sensors & Precision Hardware in Civic Venues and Resorts",
+        "content": "<div class=\"doc-header\"><strong>PRECISION ENGINEERING &amp; ACOUSTIC INFRASTRUCTURE QUARTERLY · ISSUE 19</strong><br><em>Feature Analysis: Real-Time Telemetry Bridges Concert Acoustics, Lakeside Hospitality, and Fleet Maintenance</em></div><p>For much of the past century, acoustic calibration inside major symphonic halls and maintenance scheduling for municipal shuttle fleets relied on periodic manual inspections rather than continuous telemetry. [1] Today, however, precision sensor arrays—originally developed for optical telecom networks—are transforming how facility engineers monitor everything from concert-hall humidity to hybrid shuttle drivetrains. Across hubs such as Munich, Ottawa, and San Francisco, venue directors and fleet managers are embedding compact wireless probes into physical structures to catch subtle wear long before guests or audiences notice a disruption.</p><p>At the Ottawa Philharmonic's Rideau Hall Auditorium, music director Camille Dubois recently partnered with acoustic specialists from Munich to install thirty-six micro-vibrational sensors behind cedar wall baffles. Because wooden instruments respond sensitively to rapid shifts in hall temperature and relative humidity during sold-out autumn concerts, the wireless probes stream live resonance metrics directly to HVAC dampers backstage. [2] Rather than waiting for musicians to report flat string pitch during intermission, stage engineers adjust airflow automatically between movements, keeping timber panels acoustically stable throughout three-hour gala performances.</p><p>A similar sensor-driven shift is reshaping hospitality operations at SilverLake Resort, where facilities teams must maintain lakeside banquet pavilions alongside an all-electric guest shuttle fleet. Following guidance from Halcyon Legal Group on vendor data-sharing contracts, the resort linked its pier-side HVAC monitors and AutoCare Motors diagnostic gateways onto a single predictive dashboard. As a result, AutoCare Motors technicians receive automated fault alerts whenever a van's regenerative inverter draws excess current—allowing parts to be ordered days before the vehicle even arrives at the service bay. [3]</p><p>Despite those operational gains, industry consultants caution that retrofitting older heritage buildings and mid-sized regional garages carries steep upfront integration costs. [4] Smaller service shops often lack dedicated calibration software engineers, meaning full adoption of cross-sector telemetry will likely proceed in phased upgrades led first by high-traffic airports, major concert venues, and multi-property hospitality groups.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "What is the main focus of the newsletter article?",
+        "options": {
+          "A": "Why heritage concert halls struggle to comply with modern HVAC fire codes",
+          "B": "How AutoCare Motors trained resort staff to repair cedar acoustic baffles",
+          "C": "Why Halcyon Legal Group recommends limiting wireless probe installations",
+          "D": "How precision telemetry sensors are improving concert venues and shuttle fleet upkeep"
+        },
+        "correct_option": "D",
+        "explanation": "Toàn bài bản tin phân tích cách các cảm biến đo lường chính xác (precision telemetry sensors) vốn dùng trong viễn thông đang cải thiện việc ổn định âm học tại phòng hòa nhạc cổ điển ở Ottawa cũng như công tác bảo trì dự báo đội xe trung chuyển tại SilverLake Resort và AutoCare Motors.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 173,
+        "content": "At Rideau Hall Auditorium, how do engineers keep wooden instruments and wall panels stable during concerts?",
+        "options": {
+          "A": "By having musicians re-tune cedar baffles backstage during intermission",
+          "B": "By using live sensor data to adjust backstage HVAC airflow between movements",
+          "C": "By restricting ticket sales during humid autumn weather in Ottawa",
+          "D": "By replacing wooden wall panels with optical telecom fiberglass"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 giải thích: các đầu dò truyền chỉ số cộng hưởng trực tiếp về bộ điều tiết HVAC hậu trường, và 'stage engineers adjust airflow automatically between movements, keeping timber panels acoustically stable throughout three-hour gala performances.' (Điều chỉnh luồng khí HVAC tự động giữa các chương nhạc dựa trên dữ liệu cảm biến).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 174,
+        "content": "What benefit does SilverLake Resort gain from linking its diagnostic gateways with AutoCare Motors?",
+        "options": {
+          "A": "Repair parts can be ordered in advance after automated inverter fault alerts.",
+          "B": "Halcyon Legal Group waives annual contract reviews for electric shuttle vans.",
+          "C": "Guests can track real-time bus arrival times on banquet pavilion screens.",
+          "D": "Van technicians no longer need to conduct physical inspections in service bays."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối đoạn 3 nêu rõ: kỹ thuật viên AutoCare Motors nhận cảnh báo lỗi tự động khi bộ biến tần tái sinh tiêu thụ dòng điện quá mức, 'allowing parts to be ordered days before the vehicle even arrives at the service bay' — cho phép đặt trước linh kiện nhiều ngày trước khi xe vào xưởng.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"When a shuttle van returns from an evening airport run, replacement components are already waiting on the workbench.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cần chèn ('When a shuttle van returns from an evening airport run, replacement components are already waiting on the workbench.') là hệ quả cụ thể nối tiếp trực tiếp ý đặt linh kiện trước nhiều ngày tại cuối đoạn 3 ('allowing parts to be ordered days before the vehicle even arrives at the service bay'), đồng thời hoàn thiện ý lợi ích vận hành ngay trước câu chuyển tiếp 'Despite those operational gains...' ở đầu đoạn 4.",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

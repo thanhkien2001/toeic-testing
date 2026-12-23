@@ -117,7 +117,7 @@ function handleAudioTick() {
                             thi này vào hồ sơ tiến độ!
                         </span>
                     </div>
-                    <Link href="/register" class="btn-stamp btn-stamp-primary px-4 py-1.5 text-xs font-mono shrink-0">
+                    <Link href="/register" class="btn-stamp btn-stamp-primary px-4 py-1.5 text-xs shrink-0">
                         Lưu vào tài khoản
                     </Link>
                 </div>
@@ -127,41 +127,41 @@ function handleAudioTick() {
                     class="grid grid-cols-1 lg:grid-cols-12 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[6px_6px_0_#14231F] overflow-hidden"
                 >
                     <div class="lg:col-span-5 bg-[#14231F] text-[#F7F4EE] p-6 sm:p-8 flex flex-col justify-between gap-5">
-                        <div class="flex items-center justify-between font-mono text-xs text-[#C9C1B2]">
-                            <span>PHIẾU KẾT QUẢ · {{ attempt.mode.toUpperCase() }}</span>
+                        <div class="flex items-center justify-between text-xs font-bold text-[#C9C1B2]">
+                            <span>Phiếu kết quả · {{ attempt.mode === 'full' ? 'Full Test' : 'Luyện tập' }}</span>
                             <Award class="w-5 h-5 text-[#C98A1A]" />
                         </div>
 
                         <div v-if="attempt.total_score !== null">
-                            <div class="font-mono text-6xl font-bold tracking-tight tabular-nums">
+                            <div class="font-serif text-6xl font-extrabold tracking-tight tabular-nums">
                                 {{ attempt.total_score }}
-                                <span class="text-xl text-[#A6B3AD] font-medium">/ 990</span>
+                                <span class="text-xl font-sans text-[#A6B3AD] font-semibold">/ 990</span>
                             </div>
-                            <div class="mt-4 grid grid-cols-2 gap-3 font-mono text-xs">
+                            <div class="mt-4 grid grid-cols-2 gap-3 text-xs tabular-nums">
                                 <div class="p-2.5 rounded-[3px] bg-white/8 border border-white/15">
-                                    <div class="text-[#A6B3AD]">LISTENING</div>
-                                    <div class="text-xl font-bold text-[#4ADE80]">{{ attempt.listening_score }}</div>
+                                    <div class="font-bold text-[#A6B3AD]">Listening</div>
+                                    <div class="text-xl font-extrabold text-[#4ADE80]">{{ attempt.listening_score }}</div>
                                     <div class="text-xs font-semibold text-[#C9C1B2]">{{ attempt.listening_correct }} / 100 đúng</div>
                                 </div>
                                 <div class="p-2.5 rounded-[3px] bg-white/8 border border-white/15">
-                                    <div class="text-[#A6B3AD]">READING</div>
-                                    <div class="text-xl font-bold text-[#FB923C]">{{ attempt.reading_score }}</div>
+                                    <div class="font-bold text-[#A6B3AD]">Reading</div>
+                                    <div class="text-xl font-extrabold text-[#FB923C]">{{ attempt.reading_score }}</div>
                                     <div class="text-xs font-semibold text-[#C9C1B2]">{{ attempt.reading_correct }} / 100 đúng</div>
                                 </div>
                             </div>
                         </div>
 
                         <div v-else>
-                            <div class="font-mono text-5xl font-bold tabular-nums text-[#4ADE80]">
+                            <div class="font-serif text-5xl font-extrabold tabular-nums text-[#4ADE80]">
                                 {{ attempt.accuracy_percent ?? 0 }}%
                             </div>
-                            <p class="font-mono text-xs text-[#C9C1B2] mt-2">
-                                CHẾ ĐỘ LUYỆN TẬP · {{ (attempt.listening_correct ?? 0) + (attempt.reading_correct ?? 0) }} /
-                                {{ attempt.total_questions_assigned }} CÂU ĐÚNG
+                            <p class="text-xs font-bold tabular-nums text-[#C9C1B2] mt-2">
+                                Chế độ luyện tập · {{ (attempt.listening_correct ?? 0) + (attempt.reading_correct ?? 0) }} /
+                                {{ attempt.total_questions_assigned }} câu đúng
                             </p>
                         </div>
 
-                        <div class="flex items-center justify-between pt-3 border-t border-white/15 font-mono text-xs text-[#C9C1B2]">
+                        <div class="flex items-center justify-between pt-3 border-t border-white/15 text-xs font-bold tabular-nums text-[#C9C1B2]">
                             <span class="flex items-center gap-1.5">
                                 <Clock class="w-3.5 h-3.5" />
                                 {{ formatSpent(attempt.time_spent_seconds) }}
@@ -176,22 +176,22 @@ function handleAudioTick() {
                     <div class="lg:col-span-7 p-6 sm:p-8 space-y-6">
                         <div>
                             <h1 class="font-serif text-2xl font-bold text-[#14231F]">{{ test.title }}</h1>
-                            <p class="font-mono text-xs text-[#34443E] mt-1">
-                                ĐÃ TRẢ LỜI {{ attempt.answered_count }} / {{ attempt.total_questions_assigned }} CÂU
+                            <p class="text-xs font-bold tabular-nums text-[#34443E] mt-1">
+                                Đã trả lời {{ attempt.answered_count }} / {{ attempt.total_questions_assigned }} câu
                             </p>
                         </div>
 
                         <!-- Part Breakdown Bars -->
                         <div v-if="attempt.part_breakdown?.length" class="space-y-2.5">
-                            <h2 class="font-mono text-xs font-bold uppercase tracking-wider text-[#14231F]">
+                            <h2 class="text-xs font-extrabold tracking-normal text-[#14231F]">
                                 Tỷ lệ chính xác theo từng Part
                             </h2>
                             <div
                                 v-for="pb in attempt.part_breakdown"
                                 :key="pb.part"
-                                class="grid grid-cols-12 items-center gap-3 text-xs font-mono"
+                                class="grid grid-cols-12 items-center gap-3 text-xs tabular-nums"
                             >
-                                <span class="col-span-2 font-bold">Part {{ pb.part }}</span>
+                                <span class="col-span-2 font-extrabold">Part {{ pb.part }}</span>
                                 <div class="col-span-7 h-2.5 bg-[#EFEAE0] border border-[#DBD3C5] rounded-[2px] overflow-hidden">
                                     <div
                                         class="h-full transition-all"
@@ -199,7 +199,7 @@ function handleAudioTick() {
                                         :style="{ width: `${pb.accuracy_percent}%` }"
                                     />
                                 </div>
-                                <span class="col-span-3 text-right font-semibold">
+                                <span class="col-span-3 text-right font-bold">
                                     {{ pb.correct }}/{{ pb.total }} ({{ pb.accuracy_percent }}%)
                                 </span>
                             </div>
@@ -207,14 +207,14 @@ function handleAudioTick() {
 
                         <!-- Weakness Diagnosis -->
                         <div v-if="skillWeaknesses.length" class="pt-4 border-t border-[#DBD3C5] space-y-2.5">
-                            <h2 class="font-mono text-xs font-bold uppercase tracking-wider text-[#C84B28]">
+                            <h2 class="text-xs font-extrabold tracking-normal text-[#C84B28]">
                                 Dạng câu cần ưu tiên ôn lại
                             </h2>
                             <div class="flex flex-wrap gap-2">
                                 <span
                                     v-for="sw in skillWeaknesses"
                                     :key="sw.tag"
-                                    class="px-2.5 py-1 rounded-[3px] border text-xs font-mono"
+                                    class="px-2.5 py-1 rounded-[3px] border text-xs font-semibold tabular-nums"
                                     :class="
                                         sw.accuracy_percent < 60
                                             ? 'bg-[#C84B28]/10 border-[#C84B28]/40 text-[#A63A1B]'
@@ -244,7 +244,7 @@ function handleAudioTick() {
                         ]"
                         :key="tab.id"
                         type="button"
-                        class="px-3 py-1.5 rounded-[3px] font-mono text-xs font-semibold border cursor-pointer"
+                        class="px-3 py-1.5 rounded-[3px] text-xs font-bold border cursor-pointer"
                         :class="
                             filterMode === tab.id
                                 ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
@@ -265,24 +265,24 @@ function handleAudioTick() {
                 >
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <div class="flex items-center gap-2.5">
-                            <span class="px-2.5 py-0.5 rounded-[3px] bg-[#14231F] text-[#FFFDF9] font-mono text-xs font-bold">
-                                CÂU {{ String(q.question_number).padStart(3, '0') }} · P{{ q.part }}
+                            <span class="px-2.5 py-0.5 rounded-[3px] bg-[#14231F] text-[#FFFDF9] text-xs font-extrabold tabular-nums">
+                                Câu {{ String(q.question_number).padStart(3, '0') }} · Part {{ q.part }}
                             </span>
                             <span
                                 v-if="answers[String(q.id)]?.is_correct"
-                                class="inline-flex items-center gap-1 font-mono text-xs font-bold text-[#156153]"
+                                class="inline-flex items-center gap-1 text-xs font-extrabold text-[#156153]"
                             >
-                                <CheckCircle2 class="w-4 h-4" /> CHÍNH XÁC
+                                <CheckCircle2 class="w-4 h-4" /> Chính xác
                             </span>
                             <span
                                 v-else
-                                class="inline-flex items-center gap-1 font-mono text-xs font-bold text-[#C84B28]"
+                                class="inline-flex items-center gap-1 text-xs font-extrabold text-[#C84B28]"
                             >
                                 <XCircle class="w-4 h-4" />
                                 {{
                                     answers[String(q.id)]?.selected_option
-                                        ? `CHỌN (${answers[String(q.id)]?.selected_option}) · ĐÁP ÁN (${q.correct_option})`
-                                        : `BỎ TRỐNG · ĐÁP ÁN (${q.correct_option})`
+                                        ? `Chọn (${answers[String(q.id)]?.selected_option}) · Đáp án (${q.correct_option})`
+                                        : `Bỏ trống · Đáp án (${q.correct_option})`
                                 }}
                             </span>
                             <Flag
@@ -294,7 +294,7 @@ function handleAudioTick() {
                         <button
                             v-if="q.part <= 4 && (q.audio_url || test.full_audio_url)"
                             type="button"
-                            class="px-2.5 py-1 rounded-[3px] border border-[#156153] bg-[#E3F1ED] text-[#156153] font-mono text-xs font-semibold flex items-center gap-1 cursor-pointer"
+                            class="px-2.5 py-1 rounded-[3px] border border-[#156153] bg-[#E3F1ED] text-[#156153] text-xs font-bold flex items-center gap-1 cursor-pointer"
                             @click="playCue(q)"
                         >
                             <Volume2 class="w-3.5 h-3.5" /> Nghe lại câu này
@@ -353,19 +353,19 @@ function handleAudioTick() {
                     >
                         <button
                             type="button"
-                            class="w-full px-3.5 py-2 bg-[#EFEAE0] text-left font-mono text-xs font-bold flex items-center justify-between cursor-pointer"
+                            class="w-full px-3.5 py-2 bg-[#EFEAE0] text-left text-xs font-extrabold flex items-center justify-between cursor-pointer"
                             @click="openTranscripts[q.id] = !openTranscripts[q.id]"
                         >
                             <span class="flex items-center gap-1.5">
                                 <Headphones class="w-3.5 h-3.5 text-[#156153]" />
-                                TRANSCRIPT (LỜI THOẠI TIẾNG ANH)
+                                Transcript (Lời thoại tiếng Anh)
                             </span>
                             <ChevronUp v-if="openTranscripts[q.id]" class="w-4 h-4" />
                             <ChevronDown v-else class="w-4 h-4" />
                         </button>
                         <pre
                             v-if="openTranscripts[q.id]"
-                            class="p-4 text-xs sm:text-sm font-sans whitespace-pre-wrap leading-relaxed bg-[#FFFDF9] text-[#14231F]"
+                            class="p-4 text-xs sm:text-sm font-sans font-medium whitespace-pre-wrap leading-relaxed bg-[#FFFDF9] text-[#14231F]"
                         >{{ q.transcript || groupsById[q.group_id!]?.transcript }}</pre>
                     </div>
 
@@ -374,7 +374,7 @@ function handleAudioTick() {
                         v-if="q.explanation"
                         class="p-4 rounded-[4px] bg-[#F7F4EE] border-l-4 border-[#156153] text-sm leading-relaxed space-y-1"
                     >
-                        <div class="font-mono text-xs font-semibold font-bold uppercase text-[#156153] flex items-center gap-1.5">
+                        <div class="text-xs font-extrabold text-[#156153] flex items-center gap-1.5">
                             <BookOpen class="w-3.5 h-3.5" /> Giải thích chi tiết
                         </div>
                         <p>{{ q.explanation }}</p>

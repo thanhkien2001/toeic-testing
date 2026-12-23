@@ -1,0 +1,494 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule & Service Policy — AutoCare Motors (Munich Commercial Garage)",
+        "content": "<p><strong>AUTOCARE MOTORS (MUNICH) — COMMERCIAL FLEET SERVICE SCHEDULE</strong><br><strong>Service Week:</strong> September 14–17, 2026 · <strong>Lead Garage Coordinator:</strong> Lukas Brandt</p><table class=\"toeic-table\"><thead><tr><th>Service Bay</th><th>Client Organization &amp; Vehicle</th><th>Scheduled Window (CEST)</th><th>Service Package</th><th>Parts Deposit Status</th></tr></thead><tbody><tr><td>Bay 1</td><td>Vanguard Telecom (Van #VT-408)</td><td>Mon, Sep 14 · 08:00–11:30</td><td>60,000-km Brake &amp; Transmission Service</td><td>Paid</td></tr><tr><td>Bay 2</td><td>Halcyon Legal Group (Sedan #HL-112)</td><td>Tue, Sep 15 · 09:00–12:30</td><td>High-Voltage Battery Diagnostics</td><td>Paid</td></tr><tr><td>Bay 3</td><td>Pacific Civic Transit (Airport Express Shuttle #PC-29)</td><td>Wed, Sep 16 · 10:00–14:00</td><td>Inverter Cooling &amp; Suspension Overhaul</td><td>Pending (€420)</td></tr><tr><td>Bay 4</td><td>SilverLake Resort (Guest Coach #SL-07)</td><td>Thu, Sep 17 · 13:00–16:30</td><td>Climate Control &amp; Axle Alignment</td><td>Paid</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Commercial Bay Policies &amp; Courtesy Vehicle Rates:</strong></p><ul><li><strong>24-Hour Authorization &amp; Deposit Cutoff:</strong> For all <em>High-Voltage</em> and <em>Inverter Cooling</em> appointments, signed work authorization and any pending parts deposit must be uploaded to the AutoCare Portal <strong>at least 24 hours prior to the scheduled start time</strong>. Appointments missing either requirement by the cutoff are automatically moved to the <strong>Friday Overflow Bay (Sep 18 · 08:30–12:30)</strong> and assessed a <strong>€95 Rescheduling Administrative Fee</strong>.</li><li><strong>Courtesy Loaner Vehicle Fee:</strong> Commercial accounts requiring a replacement shuttle or utility van during service may rent a loaner vehicle for <strong>€110 per day</strong>. This rental charge is <strong>waived</strong> for accounts with active enrollment in AutoCare's <em>Premier Fleet Care</em> plan (coverage begins on the first day of the calendar month following sign-up).</li><li><strong>Technician Shift Notice:</strong> Lead EV Technician <strong>Lukas Brandt</strong> will attend an off-site safety certification briefing until <strong>10:30 CEST on Tuesday, September 15</strong>. Senior Mechanic <strong>Camille Dubois</strong> will oversee Bay 2 intake until Mr. Brandt returns.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Airport Express Shuttle Service & Loaner Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Min-Jae Han &lt;m.han@pacificcivic.org&gt;<br><strong>To:</strong> Lukas Brandt &lt;l.brandt@autocaremotors.de&gt;<br><strong>Date:</strong> Tuesday, September 15, 2026 · 11:20 CEST<br><strong>Subject:</strong> Tomorrow's Minibus Overhaul &amp; Courtesy Loaner Request</div><p>Dear Mr. Brandt,</p><p>I am writing regarding Pacific Civic Transit's electric minibus scheduled for its <strong>Inverter Cooling &amp; Suspension Overhaul</strong> tomorrow morning, <strong>Wednesday, September 16</strong>. An internal accounting approval delay held up our accounts-payable release yesterday; consequently, our signed work authorization and pending <strong>€420 parts deposit</strong> were not uploaded to the AutoCare Portal until <strong>11:05 CEST today (September 15)</strong>.</p><p>Could your service desk confirm whether our appointment will remain on Wednesday morning or shift to the Friday Overflow Bay? Because our Munich Airport transfer timetable cannot be disrupted, we will also need to rent <strong>one courtesy loaner shuttle for two days</strong> while our minibus is in your shop.</p><p>Please note that although Pacific Civic Transit signed up for AutoCare Motors' <em>Premier Fleet Care</em> plan on <strong>September 10</strong>, I understand our active plan benefits do not take effect until <strong>October 1</strong>. Thank you for confirming our revised service window and the total balance due upon pickup.</p><p>Best regards,<br><strong>Min-Jae Han</strong><br>Fleet Maintenance Coordinator, Pacific Civic Transit (Munich)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the service notice, what will happen on Tuesday morning, September 15?",
+        "options": {
+          "A": "All Bay 1 and Bay 2 appointments will be postponed until Friday.",
+          "B": "The AutoCare Portal will be unavailable until 10:30 CEST.",
+          "C": "Ms. Dubois will handle Bay 2 intake until Mr. Brandt returns.",
+          "D": "Mr. Brandt will conduct an on-site safety inspection for SilverLake Resort."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo ở văn bản 1 nêu rõ kỹ thuật viên trưởng xe điện Lukas Brandt dự buổi tập huấn an toàn bên ngoài đến 10:30 CEST thứ Ba 15/9, nên thợ máy trưởng Camille Dubois sẽ phụ trách tiếp nhận xe tại Bay 2 cho đến khi ông Brandt quay lại → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 177,
+        "content": "Which vehicle is Mr. Han writing about in his e-mail?",
+        "options": {
+          "A": "Airport Express Shuttle #PC-29",
+          "B": "Van #VT-408",
+          "C": "Sedan #HL-112",
+          "D": "Guest Coach #SL-07"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), Min-Jae Han thay mặt Pacific Civic Transit hỏi về lịch bảo dưỡng Inverter Cooling & Suspension Overhaul vào thứ Tư 16/9 cho xe buýt điện chạy tuyến sân bay Munich. Tra bảng lịch ở văn bản 1, xe của Pacific Civic Transit xếp lịch ngày 16/9 là Airport Express Shuttle #PC-29 (Bay 3) → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 178,
+        "content": "Why were Pacific Civic Transit's signed authorization and parts deposit uploaded on September 15?",
+        "options": {
+          "A": "AutoCare Motors revised the estimate for the suspension overhaul.",
+          "B": "The client had not yet selected a courtesy loaner shuttle.",
+          "C": "The Munich Airport transfer schedule changed unexpectedly.",
+          "D": "An internal accounting approval delay held up the payment release."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 email giải thích sự chậm trễ phê duyệt kế toán nội bộ (internal accounting approval delay) đã giữ lại lệnh chi ngày hôm qua nên văn bản ủy quyền và tiền cọc phụ tùng €420 đến 11:05 CEST ngày 15/9 mới được tải lên → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 179,
+        "content": "Under AutoCare Motors' policy, when will Pacific Civic Transit's minibus most likely be serviced?",
+        "options": {
+          "A": "Wednesday, September 16, from 10:00 to 14:00",
+          "B": "Friday, September 18, from 08:30 to 12:30",
+          "C": "Thursday, September 17, from 13:00 to 16:30",
+          "D": "Thursday, October 1, when Premier Fleet Care begins"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Gói Inverter Cooling & Suspension Overhaul của xe #PC-29 xếp lịch lúc 10:00 thứ Tư 16/9, nên hạn chót nộp ủy quyền và tiền cọc (trước ít nhất 24 giờ) là 10:00 CEST thứ Ba 15/9. Email cho biết hồ sơ mãi 11:05 CEST ngày 15/9 mới được tải lên (trễ 1 giờ 5 phút). Theo quy định văn bản 1, lịch hẹn tự động chuyển sang ca dự phòng thứ Sáu (Friday Overflow Bay: Sep 18 · 08:30–12:30) → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 180,
+        "content": "What is the total amount Pacific Civic Transit will owe AutoCare Motors for the parts deposit, administrative fee, and two-day loaner rental?",
+        "options": {
+          "A": "€420",
+          "B": "€515",
+          "C": "€640",
+          "D": "€735"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 2 văn bản: (1) Tiền cọc phụ tùng còn thiếu của xe #PC-29 là €420. (2) Do nộp trễ hạn 24 giờ, công ty chịu phí hành chính đổi lịch (Rescheduling Administrative Fee) €95. (3) Thuê 1 xe trung chuyển thay thế trong 2 ngày với giá €110/ngày = €220 (không được miễn vì gói Premier Fleet Care đăng ký ngày 10/9 đến 1/10 mới có hiệu lực). Tổng cộng: €420 + €95 + €220 = €735 → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Retreat & Concert Guide — SilverLake Resort (Ottawa Lakeside Conference Center)",
+        "content": "<div class=\"notice-box\"><p><strong>SILVERLAKE RESORT (OTTAWA) — CORPORATE RETREAT &amp; CONCERT PACKAGES</strong><br><strong>Effective Date:</strong> October 1, 2026</p><p>SilverLake Resort hosts executive summits, legal workshops, and evening classical chamber performances along the Ottawa shoreline.</p></div><table class=\"toeic-table\"><thead><tr><th>Retreat Package</th><th>Room Setup Fee</th><th>Per-Guest Catering &amp; Hall Rate</th><th>Maximum Capacity</th><th>Evening Chamber Concert Access</th></tr></thead><tbody><tr><td>Lakeside Standard</td><td>$300</td><td>$140 / guest</td><td>60 guests</td><td>Not included ($45 / guest add-on)</td></tr><tr><td>Executive Symphony</td><td>$550</td><td>$185 / guest</td><td>120 guests</td><td>Included (Reserved Balcony Seating)</td></tr><tr><td>Grand Pavilion Gala</td><td>$900</td><td>$240 / guest</td><td>200 guests</td><td>Included + Private Musician Reception</td></tr></tbody></table><p><strong>Booking &amp; Equipment Terms:</strong></p><ul><li><strong>Group Size Discount:</strong> Confirmed bookings for <strong>50 or more guests</strong> automatically receive a <strong>10% discount on the per-guest catering &amp; hall rate</strong> (room setup fees and optional equipment charges are not discounted).</li><li><strong>Audio-Visual &amp; Legal Briefing Kit:</strong> Dual-projector presentation equipment and acoustic privacy partitioning cost <strong>$260</strong> per event, and are <strong>waived</strong> for <em>Grand Pavilion Gala</em> bookings.</li><li><strong>Early Confirmation Deadline:</strong> Written confirmations received by <strong>5:00 P.M. EDT on Wednesday, October 7</strong> for autumn retreats include complimentary lakeside shuttle transfers from Ottawa Union Station (a <strong>$350</strong> value).</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Booking Portal Chat — Halcyon Legal Group & SilverLake Resort (October 7, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Stephanie Ortiz [Halcyon Legal Group] (2:15 P.M. EDT):</span> Hi Colin! Halcyon Legal Group is finalizing our annual partners and associates summit for November 6, and we have <strong>70 confirmed attendees</strong>. Since we want reserved balcony seating for the Friday evening classical chamber concert, we'd like to book your <em>Executive Symphony</em> package.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Colin Fraser [SilverLake Resort] (2:22 P.M. EDT):</span> Welcome back, Stephanie! For 70 attendees, <em>Executive Symphony</em> is ideal because <em>Lakeside Standard</em> has a 60-guest maximum. Would you also like our dual-projector and acoustic privacy partitioning kit for your afternoon legal briefings?</div><div class=\"chat-msg\"><span class=\"sender\">Andre Williams [Halcyon Legal Group] (2:28 P.M. EDT):</span> Yes, please include the audio-visual and acoustic privacy partitioning kit—our client-case review sessions require strict confidentiality. Colin, should we switch to <em>Grand Pavilion Gala</em> just so that $260 kit fee is waived?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Colin Fraser [SilverLake Resort] (2:34 P.M. EDT):</span> I wouldn't advise upgrading solely for that waiver. Even after the group size discount, <em>Grand Pavilion Gala</em> raises both your room setup fee and your per-guest rate by far more than $260.</div><div class=\"chat-msg\"><span class=\"sender\">Stephanie Ortiz [Halcyon Legal Group] (2:40 P.M. EDT):</span> That makes complete sense. Please lock us in under <em>Executive Symphony</em> for 70 guests with the AV and privacy kit. I am submitting our signed written confirmation right now so we qualify for the complimentary Ottawa Union Station shuttle transfers before today's 5:00 P.M. cutoff.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the SilverLake Resort document?",
+        "options": {
+          "A": "To announce a schedule change for the Friday evening chamber concert",
+          "B": "To outline corporate retreat packages, rates, and booking policies",
+          "C": "To recruit catering staff for autumn conferences in Ottawa",
+          "D": "To advertise a seasonal renovation of the Grand Pavilion"
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 1 trình bày bảng 3 gói hội thảo doanh nghiệp (Lakeside Standard, Executive Symphony, Grand Pavilion Gala) kèm phí chuẩn bị phòng, đơn giá theo khách, sức chứa, quyền lợi hòa nhạc và các điều khoản chiết khấu, thiết bị → chọn (B).",
+        "skill_tags": [
+          "part7_main_purpose"
+        ]
+      },
+      {
+        "question_number": 182,
+        "content": "Why is the Lakeside Standard package unsuitable for Halcyon Legal Group's November 6 summit?",
+        "options": {
+          "A": "It does not permit afternoon legal briefing sessions.",
+          "B": "It is unavailable for autumn dates after October 7.",
+          "C": "The firm's 70 attendees exceed the package's 60-guest limit.",
+          "D": "It is excluded from the 10% group size discount."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Trong đoạn chat (2:15 & 2:22 P.M.), Stephanie Ortiz cho biết hội nghị có 70 người tham dự, và Colin Fraser chỉ rõ gói Lakeside Standard chỉ chứa tối đa 60 khách (khớp với cột Maximum Capacity ở bảng văn bản 1) → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 183,
+        "content": "Why does Mr. Williams request the audio-visual and acoustic privacy partitioning kit?",
+        "options": {
+          "A": "The firm's client-case review sessions require strict confidentiality.",
+          "B": "The main concert hall lacks projection screens for daytime talks.",
+          "C": "SilverLake Resort requires the kit for all groups over 50 guests.",
+          "D": "It is needed to connect with remote speakers from Ottawa Union Station."
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (2:28 P.M.), Andre Williams yêu cầu bộ thiết bị trình chiếu và vách ngăn cách âm vì các phiên rà soát hồ sơ khách hàng của công ty đòi hỏi tính bảo mật nghiêm ngặt ('our client-case review sessions require strict confidentiality') → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 184,
+        "content": "What complimentary benefit will Halcyon Legal Group receive for confirming its booking at 2:40 P.M. EDT on October 7?",
+        "options": {
+          "A": "A private post-concert reception with the chamber musicians",
+          "B": "A waived $550 room setup fee",
+          "C": "Free audio-visual and acoustic privacy partitioning",
+          "D": "Shuttle transfers from Ottawa Union Station valued at $350"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Cuối đoạn chat, Stephanie gửi xác nhận bằng văn bản lúc 2:40 P.M. ngày 7/10 để kịp hạn chót 5:00 P.M. Văn bản 1 quy định các đơn xác nhận bằng văn bản trước 5:00 P.M. EDT thứ Tư 7/10 được tặng dịch vụ xe đưa đón từ ga Ottawa Union trị giá $350 → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 185,
+        "content": "What will be the total cost of Halcyon Legal Group's booking, including the room setup fee and the audio-visual kit?",
+        "options": {
+          "A": "$12,205",
+          "B": "$12,340",
+          "C": "$12,465",
+          "D": "$13,760"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 2 văn bản: (1) Gói Executive Symphony có phí chuẩn bị phòng $550 và đơn giá gốc $185/khách. (2) Đặt cho 70 khách (từ 50 khách trở lên) được giảm 10% đơn giá theo khách: $185 × 0,90 = $166,50/khách → 70 × $166,50 = $11,655. (3) Phí chuẩn bị phòng ($550) và bộ thiết bị AV & cách âm ($260, không được miễn ở gói Executive Symphony) không được giảm giá. Tổng cộng: $11,655 + $550 + $260 = $12,465 → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Web Page — Vanguard Telecom (Seoul Precision Supply Catalog)",
+        "content": "<div class=\"doc-header\"><strong>VANGUARD TELECOM (SEOUL DISTRIBUTION HUB) — FIBER &amp; NETWORK HARDWARE CATALOG</strong><br><em>Q3 2026 Enterprise Pricing &amp; Freight Terms (Prices in USD)</em></div><table class=\"toeic-table\"><thead><tr><th>Product Name</th><th>SKU</th><th>Unit Price</th><th>Technical Specification</th></tr></thead><tbody><tr><td>Precision Optical Splicer</td><td>OS-400</td><td>$850 / unit</td><td>Sub-micron core alignment</td></tr><tr><td>Shielded 5G Relay Transceiver</td><td>RT-90</td><td>$400 / unit</td><td>Weatherproof IP68 housing</td></tr><tr><td>Armored Fiber Trunk Reel (500 m)</td><td>FT-500</td><td>$620 / reel</td><td>Direct-burial steel sheath</td></tr><tr><td>Rack-Mount Signal Analyzer</td><td>SA-12</td><td>$1,100 / unit</td><td>Real-time spectrum diagnostics</td></tr></tbody></table><p><strong>Enterprise Purchasing &amp; Freight Policy:</strong></p><ul><li><strong>Enterprise Hardware Discount:</strong> Orders with a pre-discount merchandise total of <strong>$7,000 or more</strong> receive an automatic <strong>15% discount</strong> on all catalog items <em>except Armored Fiber Trunk Reels (SKU: FT-500)</em>, which are net-priced.</li><li><strong>Air-Freight Express Shipping:</strong> Standard air-freight shipping from Seoul is <strong>$380 per shipment</strong>, but is <strong>waived completely</strong> when the post-discount merchandise subtotal equals or exceeds <strong>$8,000</strong>.</li><li><strong>Calibration Warranty:</strong> All <em>OS-400</em> splicers and <em>SA-12</em> analyzers carry a 3-year factory calibration warranty, provided serial numbers are registered online within <strong>30 calendar days of delivery</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Commercial Invoice — Vanguard Telecom (#VT-2026-4419)",
+        "content": "<div class=\"doc-header\"><strong>VANGUARD TELECOM — SEOUL DISTRIBUTION HUB</strong><br><strong>Invoice #:</strong> VT-2026-4419 · <strong>Order Date:</strong> July 2, 2026 · <strong>Delivered:</strong> July 10, 2026<br><strong>Bill To:</strong> Perth Precision Networks (Western Australia Expansion) · Attn: Priya Deshmukh, Procurement Manager</div><table class=\"toeic-table\"><thead><tr><th>Item Description (SKU)</th><th>Qty</th><th>Unit Price</th><th>Line Total</th></tr></thead><tbody><tr><td>Precision Optical Splicer (OS-400)</td><td>6</td><td>$850</td><td>$5,100</td></tr><tr><td>Shielded 5G Relay Transceiver (RT-90)</td><td>10</td><td>$400</td><td>$4,000</td></tr><tr><td>Armored Fiber Trunk Reel (FT-500)</td><td>4</td><td>$620</td><td>$2,480</td></tr></tbody></table><p><strong>Summary of Charges:</strong><br>Pre-Discount Merchandise Total: $11,580<br>Enterprise Hardware Discount (15% on OS-400 &amp; RT-90): −$1,365<br>Post-Discount Merchandise Subtotal: $10,215<br>Air-Freight Express Shipping: $380<br><strong>Total Billed: $10,595</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Account Support Chat — Vanguard Telecom & Perth Precision Networks (July 15, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Priya Deshmukh [Perth Precision Networks] (09:10 AWST):</span> Hi Mei-Ling! Our shipment for Invoice #VT-2026-4419 arrived in Perth on July 10, and we noticed two issues. First, <strong>two of the ten Shielded 5G Relay Transceivers (RT-90)</strong> arrived with cracked weatherproof seals—we would like to return those two units for a refund credit rather than waiting for replacements.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Mei-Ling Zhou [Vanguard Telecom] (09:16 AWST):</span> I'm very sorry about the damaged seals, Priya! I'll schedule a courier pickup for those two RT-90 transceivers tomorrow and credit your account for their discounted unit price. What was the second issue?</div><div class=\"chat-msg\"><span class=\"sender\">Priya Deshmukh (09:21 AWST):</span> Our invoice includes a $380 air-freight express shipping charge, even though our post-discount merchandise subtotal exceeded $8,000. Also, if we return two RT-90 transceivers, will that push our order below the free-shipping threshold?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Mei-Ling Zhou (09:27 AWST):</span> Good catch on the billing error—our portal failed to trigger the freight waiver! And don't worry: subtracting the discounted price of two <em>RT-90</em> units still leaves your post-discount merchandise subtotal comfortably above $8,000, so free air-freight shipping still applies. I will issue a combined credit memo today removing both the two returned units and the $380 shipping charge.</div><div class=\"chat-msg\"><span class=\"sender\">Priya Deshmukh (09:33 AWST):</span> That's great news, thank you! Our field engineers will register the serial numbers for all six <em>OS-400</em> splicers on <strong>August 5</strong>, well ahead of the warranty registration cutoff.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog, which product is excluded from the 15% enterprise hardware discount?",
+        "options": {
+          "A": "Precision Optical Splicer",
+          "B": "Armored Fiber Trunk Reel",
+          "C": "Shielded 5G Relay Transceiver",
+          "D": "Rack-Mount Signal Analyzer"
+        },
+        "correct_option": "B",
+        "explanation": "Trang web danh mục (văn bản 1) quy định chiết khấu 15% áp dụng cho mọi mặt hàng ngoại trừ cuộn cáp Armored Fiber Trunk Reels (SKU: FT-500), vốn tính theo giá niêm yết thuần ('except Armored Fiber Trunk Reels (SKU: FT-500), which are net-priced') → chọn (B).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 187,
+        "content": "Why was the $380 shipping charge on Invoice #VT-2026-4419 an error?",
+        "options": {
+          "A": "The post-discount merchandise subtotal was at least $8,000.",
+          "B": "Shipments to Perth never incur air-freight express fees.",
+          "C": "Orders containing optical splicers automatically ship free.",
+          "D": "The pre-discount merchandise total exceeded $7,000."
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối văn bản 1 và 2: Trang web (văn bản 1) quy định phí vận chuyển $380 được miễn hoàn toàn khi tổng tiền hàng sau chiết khấu đạt từ $8,000 trở lên. Hóa đơn (văn bản 2) ghi tổng tiền hàng sau chiết khấu là $10,215 (vượt $8,000), nên khoản phí $380 đã bị tính nhầm → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 188,
+        "content": "What is the latest date by which Perth Precision Networks must register the serial numbers of its OS-400 splicers to keep their calibration warranties?",
+        "options": {
+          "A": "August 5, 2026",
+          "B": "August 8, 2026",
+          "C": "August 10, 2026",
+          "D": "August 9, 2026"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Trang web (văn bản 1) yêu cầu đăng ký số sê-ri trong vòng 30 ngày lịch kể từ ngày giao hàng ('within 30 calendar days of delivery'). Hóa đơn (văn bản 2) và đoạn chat (văn bản 3) xác nhận hàng giao ngày 10/7/2026. Tháng 7 có 31 ngày: 10 + 30 = 40 → 40 − 31 = ngày 9/8/2026 (đội kỹ sư dự kiến đăng ký ngày 5/8, sớm hơn hạn chót 9/8) → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 189,
+        "content": "After the two damaged transceivers are credited and the shipping error is corrected, what will Perth Precision Networks' final adjusted balance be for Invoice #VT-2026-4419?",
+        "options": {
+          "A": "$9,415",
+          "B": "$9,535",
+          "C": "$9,795",
+          "D": "$9,915"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: (1) Tổng tiền hàng sau chiết khấu trên hóa đơn là $10,215 (chưa tính phí vận chuyển $380 bị tính nhầm). (2) Một bộ thu phát RT-90 có giá gốc $400; sau chiết khấu 15% còn $400 × 0,85 = $340/chiếc → trả lại 2 chiếc được trừ 2 × $340 = $680. (3) Tổng tiền hàng sau chiết khấu còn lại là $10,215 − $680 = $9,535. Vì $9,535 vẫn >= $8,000 nên đơn hàng tiếp tục được miễn phí vận chuyển $380 (tổng tiền trừ trên hóa đơn $10,595 là $680 + $380 = $1,060; $10,595 − $1,060 = $9,535) → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 190,
+        "content": "What does Ms. Zhou confirm during the chat?",
+        "options": {
+          "A": "Returning two transceivers will not disqualify the order from free shipping.",
+          "B": "Replacement RT-90 transceivers will be dispatched from Seoul on July 16.",
+          "C": "Serial numbers must be registered before the courier pickup arrives.",
+          "D": "Armored fiber trunk reels qualify for a retroactive 15% discount."
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (09:27 AWST), Mei-Ling Zhou khẳng định việc trừ tiền 2 bộ thu phát RT-90 vẫn giữ tổng tiền hàng sau chiết khấu trên mức $8,000, nên đơn hàng vẫn đủ điều kiện miễn phí vận chuyển hàng không ('still leaves your post-discount merchandise subtotal comfortably above $8,000, so free air-freight shipping still applies') → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Symposium Program — 5th Pacific Civic Arts & Concert Venue Symposium (San Francisco)",
+        "content": "<div class=\"doc-header\"><strong>SAN FRANCISCO CONSERVATORY HALL — OCTOBER 22–23, 2026</strong><br><em>Continuing Education Workshops</em></div><table class=\"toeic-table\"><thead><tr><th>Session</th><th>Lead Presenter</th><th>Date &amp; Time (PDT)</th><th>Assigned Room</th><th>Capacity</th></tr></thead><tbody><tr><td>Session 1: Acoustic Engineering for Historic Concert Halls</td><td>Lukas Brandt</td><td>Thu, Oct 22 · 09:00–11:30</td><td>Chamber Hall B (Floor 2)</td><td>55 attendees</td></tr><tr><td>Session 2: Contract Law for International Touring Orchestras</td><td>Stephanie Ortiz</td><td>Thu, Oct 22 · 13:30–16:00</td><td>Lyric Studio 104 (Floor 1)</td><td>45 attendees</td></tr><tr><td>Session 3: Airport &amp; City Bus Shuttles for Evening Concertgoers</td><td>Min-Jae Han</td><td>Fri, Oct 23 · 09:30–12:00</td><td>Chamber Hall B (Floor 2)</td><td>55 attendees</td></tr><tr><td>Session 4: Digital Ticketing &amp; Patron Retention Models</td><td>Camille Dubois</td><td>Fri, Oct 23 · 14:00–16:30</td><td>Grand Recital Auditorium (Floor 3)</td><td>150 attendees</td></tr></tbody></table><p><strong>Accreditation &amp; Materials Policy:</strong></p><ul><li>Each completed 2.5-hour session awards <strong>2.0 Arts &amp; Venue Management (AVM) credits</strong>.</li><li>Digital handouts are posted in the symposium portal; <strong>printed spiral-bound casebooks are supplied only for sessions with a room capacity of 60 attendees or fewer</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memorandum — Symposium Room Relocations & Presenter Updates",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Symposium Presenters &amp; Registration Staff<br><strong>FROM:</strong> Andre Williams, Symposium Coordinator (San Francisco)<br><strong>DATE:</strong> Monday, October 19, 2026<br><strong>SUBJECT:</strong> Room Reassignment, Speaker Coverage &amp; Bonus Credit Policy</div><p>Please update your coordination packets with three operational changes before Thursday's opening:</p><ul><li><strong>Session 2 Relocation:</strong> Advance registrations for <em>Contract Law for International Touring Orchestras</em> reached 78 delegates, exceeding Lyric Studio 104's 45-seat limit. Session 2 will move to <strong>Grand Recital Auditorium (Floor 3, capacity 150)</strong>. Because the new room capacity exceeds 60 seats, printed spiral-bound casebooks will <strong>no longer</strong> be handed out at Session 2; participants should download the digital packet in the symposium portal.</li><li><strong>Friday Morning Speaker Coverage:</strong> Due to coastal fog delaying a connecting flight out of Ottawa, <strong>Min-Jae Han</strong> (Pacific Civic Transit) will not arrive in San Francisco until Friday at 12:45 P.M. <strong>Colin Fraser</strong> (SilverLake Resort) has agreed to lead <em>Session 3</em> on Friday morning in Chamber Hall B, while Mr. Han will join Camille Dubois as a guest co-presenter during <em>Session 4</em> on Friday afternoon.</li><li><strong>Multi-Session Bonus Credit:</strong> Attendees whose symposium badges scan in at <strong>three or more sessions</strong> over the two days will automatically earn an additional <strong>1.5 AVM leadership bonus credits</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Delegate Itinerary & Casebook Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Priya Deshmukh &lt;p.deshmukh@perthnetworks.au&gt;<br><strong>To:</strong> Andre Williams &lt;a.williams@pacificartssymposium.org&gt;<br><strong>Date:</strong> Tuesday, October 20, 2026<br><strong>Subject:</strong> Re: San Francisco Symposium Attendance &amp; Casebooks</div><p>Hi Andre,</p><p>Thank you for sharing Monday's operational memo. I am flying in from Perth tomorrow evening to attend the symposium and have registered for three sessions: <strong>Session 1</strong> on Thursday morning, <strong>Stephanie Ortiz's contract law workshop</strong> on Thursday afternoon, and <strong>Session 3</strong> on Friday morning. Unfortunately, my return flight to Perth departs San Francisco International Airport at 16:00 on Friday, so I must catch the express airport bus at 13:15 and will miss Friday afternoon's closing session.</p><p>I had hoped to speak with <strong>Min-Jae Han</strong> about evening transit shuttles for Perth's riverside concert hall. Since I will depart before he joins the Friday afternoon session, could you pass along my contact card to him? Also, because I prefer annotating legal clauses on paper during smaller workshops, I plan to pick up printed spiral-bound casebooks at both <strong>Session 2</strong> and <strong>Session 3</strong>.</p><p>See you on Thursday,<br><strong>Priya Deshmukh</strong><br>Procurement &amp; Facilities Liaison, Perth Precision Networks</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the memorandum, why will Mr. Han miss Session 3 on Friday morning?",
+        "options": {
+          "A": "He is preparing digital packets for Grand Recital Auditorium.",
+          "B": "He asked to co-lead Session 1 with Lukas Brandt.",
+          "C": "A flight delay out of Ottawa prevents him from arriving before 12:45 P.M.",
+          "D": "He is catching an express airport bus to Perth on Friday afternoon."
+        },
+        "correct_option": "C",
+        "explanation": "Bản ghi nhớ (văn bản 2) giải thích: 'Due to coastal fog delaying a connecting flight out of Ottawa, Min-Jae Han (Pacific Civic Transit) will not arrive in San Francisco until Friday at 12:45 P.M.' → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will Ms. Deshmukh attend Ms. Ortiz's workshop on Thursday afternoon?",
+        "options": {
+          "A": "Lyric Studio 104",
+          "B": "Chamber Hall B",
+          "C": "Ottawa Lounge 201",
+          "D": "Grand Recital Auditorium"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Priya Deshmukh dự hội thảo luật hợp đồng của Stephanie Ortiz vào chiều thứ Năm. Tra bảng chương trình (văn bản 1), đó là Session 2 (ban đầu xếp ở Lyric Studio 104). Bản ghi nhớ (văn bản 2) thông báo Session 2 được chuyển sang Grand Recital Auditorium (Floor 3) vì số người đăng ký đạt 78 người → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 193,
+        "content": "What is Ms. Deshmukh mistaken about in her e-mail?",
+        "options": {
+          "A": "Receiving a printed spiral-bound casebook at Session 2",
+          "B": "The time she needs to leave for San Francisco International Airport",
+          "C": "Which session Mr. Han will join on Friday afternoon",
+          "D": "Receiving a printed spiral-bound casebook at Session 3"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: Trong email (văn bản 3), Priya viết cô dự định lấy sách tài liệu in gáy xoắn (printed spiral-bound casebooks) ở cả Session 2 và Session 3. Tuy nhiên, văn bản 1 quy định sách in chỉ phát cho phòng tối đa 60 chỗ, và văn bản 2 nêu rõ do Session 2 dời sang phòng 150 chỗ (Grand Recital Auditorium) nên sách in sẽ KHÔNG còn phát tại Session 2 nữa (Session 3 vẫn ở Chamber Hall B 55 chỗ nên vẫn được phát) → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 194,
+        "content": "How many total AVM credits will Ms. Deshmukh earn by following her stated itinerary?",
+        "options": {
+          "A": "4.0",
+          "B": "6.0",
+          "C": "7.5",
+          "D": "9.5"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Priya tham dự 3 phiên: Session 1, Session 2 (hội thảo của Stephanie Ortiz) và Session 3 (lỡ Session 4). Theo bảng chương trình (văn bản 1), mỗi phiên được 2,0 tín chỉ AVM → 3 × 2,0 = 6,0 tín chỉ. Theo bản ghi nhớ (văn bản 2), người dự từ 3 phiên trở lên được cộng thêm 1,5 tín chỉ thưởng lãnh đạo → 6,0 + 1,5 = 7,5 tín chỉ → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 195,
+        "content": "Who will lead the Friday morning session that Ms. Deshmukh plans to attend?",
+        "options": {
+          "A": "Camille Dubois",
+          "B": "Colin Fraser",
+          "C": "Andre Williams",
+          "D": "Lukas Brandt"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) nêu Priya sẽ dự Session 3 sáng thứ Sáu. Chương trình (văn bản 1) ban đầu ghi Min-Jae Han chủ trì Session 3, nhưng bản ghi nhớ (văn bản 2) thông báo Colin Fraser (SilverLake Resort) sẽ thay thế điều phối Session 3 sáng thứ Sáu tại Chamber Hall B → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Vanguard Telecom & Pacific Civic Transit Launch \"SmartCommute Link\" (September 3, 2026)",
+        "content": "<p><strong>VANGUARD TELECOM PARTNERS WITH TRANSIT OPERATORS FOR \"SMARTCOMMUTE LINK\" ROLLOUT</strong></p><p><strong>SAN FRANCISCO (September 3)</strong> — <strong>Vanguard Telecom</strong> has launched <em>SmartCommute Link</em>, a municipal transit modernization package that equips airport express coaches and city buses with dual-band 5G passenger Wi-Fi routers, automated fare-card validators, and real-time arrival telemetry screens. During a four-month pilot across 12 commuter routes, <em>SmartCommute Link</em> reduced average boarding dwell time by <strong>28%</strong> while maintaining 99.4% onboard network uptime.</p><p>Initially deployed in <strong>San Francisco, Ottawa, and Munich</strong>, the program waives all monthly fleet-analytics dashboard fees for transit agencies equipping <strong>25 or more buses</strong> within a single rollout phase. In addition, to <strong>bolster</strong> early adoption during its inaugural year, Vanguard Telecom has pledged to absorb all municipal radio-frequency compliance inspection fees (processed with regulatory counsel at <strong>Halcyon Legal Group</strong>) through <strong>December 31, 2027</strong>.</p><p>\"Public transit riders expect reliable airport connections and seamless onboard connectivity,\" said <strong>Mei-Ling Zhou</strong>, Vice President of Enterprise Mobility at Vanguard Telecom. \"Once European and Australian cellular spectrum approvals are finalized, we plan to expand <em>SmartCommute Link</em> to <strong>Seoul and Perth in Q1 2027</strong>.\"</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Vanguard Telecom Account Review",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Mei-Ling Zhou &lt;m.zhou@vanguardtelecom.com&gt;<br><strong>To:</strong> Camille Dubois &lt;c.dubois@vanguardtelecom.com&gt;<br><strong>Date:</strong> Monday, November 9, 2026<br><strong>Subject:</strong> Follow-Up Required — Pacific Civic Transit (Ottawa Division)</div><p>Camille,</p><p>Pacific Civic Transit's Ottawa Division joined <em>SmartCommute Link</em> on October 5 and just completed its first 30-day rollout with <strong>30 airport and city buses</strong>. Their Fleet Operations Coordinator, <strong>Min-Jae Han</strong>, submitted a formal 30-day deployment review on Friday, and while he praised our boarding speed improvements, two billing and technical items require immediate follow-up.</p><p>First, our automated billing engine erroneously added <strong>$1,850 in municipal radio-frequency compliance inspection fees</strong> to Ottawa Division's November 5 invoice (<strong>#VT-7721</strong>). Please issue a full credit memo before 5:00 P.M. today—as we pledged publicly in our September 3 press release, Vanguard absorbs all radio-frequency compliance inspection fees through December 31, 2027. (I verified that monthly fleet-analytics dashboard fees were properly waived based on their 30-bus deployment.) Second, real-time arrival telemetry screens on Bus Route 14 dropped offline for three hours on November 2 because five coaches were still running <strong>router firmware v3.1 instead of v3.4</strong>. Please check back with Mr. Han after their depot technicians install the update this Wednesday.</p><p>Pacific Civic Transit's parent group also operates commuter express corridors in <strong>Perth</strong> and plans to equip <strong>40% of its Australian coaches</strong> with <em>SmartCommute Link</em> once our Australian spectrum approval comes through, so keeping this flagship transit partner satisfied is critical.</p><p>Best regards,<br><strong>Mei-Ling</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Partner Deployment Feedback Form — SmartCommute Link (30-Day Review)",
+        "content": "<div class=\"doc-header\"><strong>Transit Agency:</strong> Pacific Civic Transit — Ottawa Division<br><strong>Evaluator:</strong> Min-Jae Han, Fleet Operations Coordinator · <strong>Submitted:</strong> Friday, November 6, 2026<br><strong>Rollout Scope:</strong> 30 airport and city buses (October 5 – November 4, 2026)</div><table class=\"toeic-table\"><thead><tr><th>Evaluation Metric</th><th>Rating</th><th>Operational &amp; Billing Notes</th></tr></thead><tbody><tr><td>Boarding Dwell Time Reduction</td><td>5 / 5</td><td>Achieved a <strong>34%</strong> average reduction in boarding dwell time across all 30 buses, surpassing published pilot benchmarks.</td></tr><tr><td>Dashboard Fee Billing</td><td>5 / 5</td><td>Monthly fleet-analytics dashboard fees were waived accurately (rollout exceeded the 25-bus threshold).</td></tr><tr><td>Compliance Fee &amp; Invoice Accuracy</td><td>2 / 5</td><td>Invoice <strong>#VT-7721</strong> (Nov 5) unexpectedly included $1,850 in municipal radio-frequency compliance inspection fees.</td></tr><tr><td>Telemetry Screen Stability</td><td>3 / 5</td><td>Five Route 14 coaches lost real-time arrival telemetry for 3 hours on November 2 due to outdated router firmware; restored by depot reset.</td></tr></tbody></table><p><strong>Additional Comments:</strong> <em>SmartCommute Link</em> has noticeably improved punctuality along our Ottawa airport corridor. Once Invoice #VT-7721 is credited and our depot technicians push firmware v3.4 this Wednesday, we plan to outfit 15 additional municipal shuttles in Ottawa—and bring our Perth express coaches onto the platform as soon as Australian service launches.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the press release, the word \"bolster\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "delay",
+          "B": "strengthen",
+          "C": "restrict",
+          "D": "audit"
+        },
+        "correct_option": "B",
+        "explanation": "Trong ngữ cảnh thúc đẩy việc áp dụng sớm ('to bolster early adoption during its inaugural year, Vanguard Telecom has pledged to absorb all municipal radio-frequency compliance inspection fees'), 'bolster' mang nghĩa củng cố, tăng cường, thúc đẩy (= strengthen) → chọn (B).",
+        "skill_tags": [
+          "part7_vocab_in_context"
+        ]
+      },
+      {
+        "question_number": 197,
+        "content": "According to the press release, which of the following is NOT mentioned as part of the SmartCommute Link package?",
+        "options": {
+          "A": "Dual-band 5G passenger Wi-Fi routers",
+          "B": "Automated fare-card validators",
+          "C": "Real-time arrival telemetry screens",
+          "D": "Electric battery-charging kiosks"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 thông cáo báo chí liệt kê 3 hạng mục trang bị cho xe buýt: (A) dual-band 5G passenger Wi-Fi routers, (B) automated fare-card validators, và (C) real-time arrival telemetry screens. Trạm sạc pin điện (D) hoàn toàn không được nhắc đến → chọn (D).",
+        "skill_tags": [
+          "part7_not_true"
+        ]
+      },
+      {
+        "question_number": 198,
+        "content": "Why does Ms. Zhou instruct Ms. Dubois to issue a credit memo for Invoice #VT-7721?",
+        "options": {
+          "A": "Vanguard Telecom pledged to absorb radio-frequency compliance inspection fees through December 31, 2027.",
+          "B": "Five Route 14 coaches experienced a three-hour telemetry outage on November 2.",
+          "C": "Ottawa transit agencies are exempt from all router firmware update fees.",
+          "D": "Pacific Civic Transit equipped fewer than 25 buses during its initial rollout."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Biểu mẫu phản hồi (văn bản 3) báo hóa đơn #VT-7721 ngày 5/11 bị tính nhầm $1,850 phí kiểm định tuân thủ tần số vô tuyến. Email (văn bản 2) chỉ đạo Camille Dubois xuất giấy báo có trước 5:00 P.M. vì theo cam kết công khai ở thông cáo báo chí ngày 3/9 (văn bản 1), Vanguard chịu toàn bộ phí kiểm định tuân thủ tần số vô tuyến đến hết ngày 31/12/2027 → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 199,
+        "content": "What is indicated about Pacific Civic Transit's first 30 buses equipped with SmartCommute Link?",
+        "options": {
+          "A": "They were billed monthly fleet-analytics dashboard fees on Invoice #VT-7721.",
+          "B": "All 30 buses lost cellular telemetry for three hours on November 2.",
+          "C": "Their boarding dwell time reduction surpassed the 28% pilot benchmark reported in the press release.",
+          "D": "They were deployed in Perth prior to Australian spectrum approval."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 1 và 3: Thông cáo báo chí (văn bản 1) cho biết giai đoạn thử nghiệm giúp giảm trung bình 28% thời gian dừng đón khách. Biểu mẫu đánh giá (văn bản 3) ghi nhận 30 xe buýt đầu tiên tại Ottawa đạt mức giảm trung bình 34% ('Achieved a 34% average reduction... surpassing published pilot benchmarks'), vượt mốc 28% → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 200,
+        "content": "When will Pacific Civic Transit most likely begin equipping its Perth express coaches with SmartCommute Link?",
+        "options": {
+          "A": "Later in November 2026, once firmware v3.4 is installed",
+          "B": "Before December 31, 2027, to qualify for waived dashboard fees",
+          "C": "In the first quarter of 2027",
+          "D": "Immediately after Invoice #VT-7721 is credited"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp cả 3 văn bản: Văn bản 3 viết Pacific Civic Transit sẽ đưa các xe buýt tốc hành tại Perth lên nền tảng ngay khi dịch vụ tại Úc khai trương ('as soon as Australian service launches'); văn bản 2 nêu tập đoàn mẹ dự kiến trang bị cho 40% đội xe tại Úc sau khi phê duyệt phổ tần hoàn tất; và thông cáo báo chí (văn bản 1) cho biết Vanguard dự kiến triển khai SmartCommute Link tại Seoul và Perth vào quý 1 năm 2027 ('in Q1 2027') → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  }
+]

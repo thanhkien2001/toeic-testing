@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Dr. Miriam Al-Mansoor confirmed that the temperature-sensitive biologics stored at CarePoint Pharmacy remained _______ potent despite the brief power transfer.",
+      "options": {
+        "A": "remark",
+        "B": "remarkably",
+        "C": "remarkable",
+        "D": "remarkableness"
+      },
+      "correct_option": "B",
+      "explanation": "Bẫy từ loại kinh điển sau động từ nối 'remained': phía sau chỗ trống đã có tính từ 'potent' (có hiệu lực/tác dụng mạnh), nên cần một trạng từ bổ nghĩa cho tính từ đó ('remained remarkably potent' = vẫn giữ được hiệu lực đáng kinh ngạc). Thí sinh dễ chọn nhầm tính từ 'remarkable' nếu chỉ nhìn vào 'remained'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "_______ updated European Union pharmacovigilance directives, BioNova Labs has revised its adverse-event reporting workflow across its Basel research campus.",
+      "options": {
+        "A": "Inasmuch",
+        "B": "Provided",
+        "C": "Whereas",
+        "D": "Pursuant to"
+      },
+      "correct_option": "D",
+      "explanation": "Theo sau chỗ trống là cụm danh từ 'updated European Union pharmacovigilance directives' (không có động từ chia thì), nên cần một giới từ ghép trang trọng mang nghĩa 'theo đúng / tuân theo' → chọn 'Pursuant to'. 'Inasmuch' (thường đi với 'as'), 'Provided', và 'Whereas' đều là liên từ đòi hỏi mệnh đề đầy đủ.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 103,
+      "content": "Every evening at 9:00 P.M., CarePoint Pharmacy supervisors must _______ electronic dispensing records against physical controlled-substance inventory logs.",
+      "options": {
+        "A": "reconcile",
+        "B": "stipulate",
+        "C": "speculate",
+        "D": "circulate"
+      },
+      "correct_option": "A",
+      "explanation": "Collocation chuẩn trong kiểm toán và quản trị nhà thuốc: 'reconcile [records] against [logs]' = đối chiếu, rà soát khớp số liệu giữa hai hệ thống sổ sách. 'stipulate' (quy định điều khoản), 'speculate' (suy đoán), và 'circulate' (lưu hành) không đi với ngữ cảnh đối chiếu số liệu tồn kho.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 104,
+      "content": "_______ BioNova Labs fail to submit its Phase II toxicology dossier before Friday's cutoff, the ethics review board in Basel will defer trial authorization until next quarter.",
+      "options": {
+        "A": "Were",
+        "B": "Had",
+        "C": "Should",
+        "D": "Unless"
+      },
+      "correct_option": "C",
+      "explanation": "Đảo ngữ câu điều kiện loại 1 trang trọng: 'Should + S + V-nguyên mẫu, S + will + V' (thay cho 'If BioNova Labs should fail...'). Dấu hiệu nhận biết quan trọng là động từ 'fail' giữ nguyên mẫu không chia '-s' sau chủ ngữ số ít 'BioNova Labs', nên loại 'Unless'; 'Were' đòi hỏi 'to + V' và 'Had' đòi hỏi V3.",
+      "skill_tags": ["part5_conjunction", "part5_conditional"]
+    },
+    {
+      "question_number": 105,
+      "content": "Hospital administrator Henrik Nyman insisted that every outpatient intake record _______ encrypted prior to synchronization with WellSpring Clinic's central server.",
+      "options": {
+        "A": "is",
+        "B": "be",
+        "C": "was",
+        "D": "being"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc thức giả định (mandative subjunctive) sau động từ 'insisted that': 'insist that + S + (should) + V-nguyên mẫu'. Ở thể bị động, bắt buộc dùng 'be + V3' ('be encrypted') bất kể chủ ngữ số ít hay thì quá khứ của động từ chính 'insisted'.",
+      "skill_tags": ["part5_verb_form", "part5_subjunctive"]
+    },
+    {
+      "question_number": 106,
+      "content": "Because assay _______ is critical in oncology diagnostics, Helvetia Diagnostics calibrates its robotic pipetting workstations prior to every shift.",
+      "options": {
+        "A": "reproduce",
+        "B": "reproducible",
+        "C": "reproducibly",
+        "D": "reproducibility"
+      },
+      "correct_option": "D",
+      "explanation": "Trong mệnh đề trạng ngữ 'Because assay _______ is critical...', danh từ 'assay' (phép thử nghiệm) đóng vai trò bổ ngữ đứng trước một danh từ chính làm chủ ngữ cho động từ 'is' → chọn danh từ 'reproducibility' (tính tái lập / độ lặp lại chuẩn xác của phép thử).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "Because immunocompromised patients are particularly _______ to airborne hospital-acquired infections, WellSpring Clinic maintains negative-pressure isolation suites.",
+      "options": {
+        "A": "conducive",
+        "B": "resistant",
+        "C": "susceptible",
+        "D": "adjacent"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm tính từ y khoa – học thuật: 'susceptible to' = dễ bị tổn thương / nhạy cảm / dễ mắc (bệnh nhiễm trùng). Bẫy trái nghĩa 'resistant' (kháng lại); 'conducive to' (có lợi cho, tạo điều kiện cho) và 'adjacent to' (nằm kề bên) không phù hợp về nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 108,
+      "content": "Clinical investigators _______ reagent shipments originate from the Osaka synthesis facility must enter the updated customs batch codes into the lab registry.",
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "which",
+        "D": "who"
+      },
+      "correct_option": "A",
+      "explanation": "Cần đại từ quan hệ sở hữu đứng trước cụm danh từ 'reagent shipments' để chỉ mối quan hệ sở hữu ('các lô thuốc thử của những nhà nghiên cứu lâm sàng đó') → chọn 'whose'. 'whom', 'which', và 'who' không thể đứng trực tiếp để bổ nghĩa sở hữu cho danh từ theo sau.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 109,
+      "content": "During the Minneapolis executive retreat, Grace Osei presented a financial study assessing the _______ of expanding St. Jude Medical Supply's regional cold-chain fleet.",
+      "options": {
+        "A": "feasible",
+        "B": "feasibly",
+        "C": "feasibility",
+        "D": "feasibleness"
+      },
+      "correct_option": "C",
+      "explanation": "Sau mạo từ 'the' và trước giới từ 'of' cần một danh từ chuẩn mực trong văn bản tài chính – dự án → 'assessing the feasibility of...' (đánh giá tính khả thi của việc...). 'feasibility' là danh từ học thuật/kinh doanh chuẩn xác nhất thay vì dạng không tự nhiên 'feasibleness'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 110,
+      "content": "_______ stringent customs inspections in Bristol, St. Jude Medical Supply delivered all twelve anesthesia workstations ahead of the surgical wing's inauguration.",
+      "options": {
+        "A": "Although",
+        "B": "Notwithstanding",
+        "C": "Whereas",
+        "D": "Even if"
+      },
+      "correct_option": "B",
+      "explanation": "Sau chỗ trống là cụm danh từ 'stringent customs inspections in Bristol' mang ý nghĩa nhượng bộ ('mặc dù trải qua kiểm tra hải quan nghiêm ngặt') → chọn giới từ trang trọng 'Notwithstanding' (= despite). Ba đáp án còn lại đều là liên từ phải đi kèm mệnh đề có động từ chia thì.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 111,
+      "content": "CarePoint Pharmacy's hospital-outreach partnership is projected to generate sufficient prescription volume to _______ initial automation equipment expenditures within two years.",
+      "options": {
+        "A": "comply",
+        "B": "incur",
+        "C": "withhold",
+        "D": "offset"
+      },
+      "correct_option": "D",
+      "explanation": "Collocation tài chính doanh nghiệp: 'offset expenditures/costs' = bù đắp chi phí đầu tư ban đầu bằng doanh thu/khối lượng đơn hàng mới. 'comply' (tuân thủ, cần giới từ 'with'), 'incur' (phát sinh/gánh chịu chi phí), và 'withhold' (giữ lại) đều sai ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 112,
+      "content": "_______ from shatter-resistant medical polymers in Osaka, the single-use diagnostic cartridges withstand repeated centrifugation without micro-fracturing.",
+      "options": {
+        "A": "Molded",
+        "B": "Molding",
+        "C": "Mold",
+        "D": "To mold"
+      },
+      "correct_option": "A",
+      "explanation": "Rút gọn mệnh đề trạng ngữ mang nghĩa bị động: chủ ngữ của mệnh đề chính là 'the single-use diagnostic cartridges' (được đúc từ polymer y tế), nên dùng quá khứ phân từ 'Molded' ('Molded from...'). 'Molding' là chủ động nên bị thiếu tân ngữ trực tiếp.",
+      "skill_tags": ["part5_participle", "part5_verb_form"]
+    },
+    {
+      "question_number": 113,
+      "content": "Specialty oncology infusions at WellSpring Clinic cannot be compounded by pharmacy technicians _______ an attending hematologist countersigns the dosage protocol.",
+      "options": {
+        "A": "provided",
+        "B": "despite",
+        "C": "whereas",
+        "D": "unless"
+      },
+      "correct_option": "D",
+      "explanation": "Quan hệ điều kiện phủ định: thuốc truyền chuyên khoa không thể được pha chế 'trừ khi' bác sĩ huyết học phụ trách đồng ký xác nhận phác đồ liều lượng → chọn liên từ 'unless'. 'provided' (miễn là) làm đảo ngược logic; 'despite' là giới từ; 'whereas' diễn tả sự tương phản.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 114,
+      "content": "Helvetia Diagnostics' upgraded clinician portal makes anonymized pathology imaging immediately _______ to consulting specialists across Stockholm and Basel.",
+      "options": {
+        "A": "access",
+        "B": "accessible",
+        "C": "accessibly",
+        "D": "accessibility"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc 'make + tân ngữ (anonymized pathology imaging) + tính từ': cần tính từ đứng sau trạng từ 'immediately' để mô tả trạng thái của hình ảnh bệnh học → chọn 'accessible' ('immediately accessible to...' = có thể truy cập ngay lập tức bởi...).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Procurement director Takumi Ito warned that relying on a single overseas supplier for sterile vials could _______ BioNova Labs to severe production disruptions.",
+      "options": {
+        "A": "subject",
+        "B": "confine",
+        "C": "adhere",
+        "D": "allocate"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm động từ C1/TOEIC 850: 'subject [someone/something] to [something]' = khiến ai/tổ chức nào phải đối mặt với rủi ro hoặc tình huống bất lợi ('subject BioNova Labs to severe production disruptions'). 'confine to' (giới hạn trong), 'adhere to' (tuân thủ, nội động từ), và 'allocate to' (phân bổ cho) không đúng nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 116,
+      "content": "Cold-storage capacity at WellSpring Clinic's newly expanded Minneapolis pharmacy is nearly triple _______ of its original downtown dispensary.",
+      "options": {
+        "A": "those",
+        "B": "it",
+        "C": "that",
+        "D": "which"
+      },
+      "correct_option": "C",
+      "explanation": "Cấu trúc so sánh song song: cần đại từ chỉ định thay thế cho danh từ không đếm được/số ít 'Cold-storage capacity' đứng trước cụm giới từ 'of its original downtown dispensary' → chọn 'that'. 'those' chỉ thay thế danh từ số nhiều; 'it' không nhận cụm giới từ 'of...' đứng sau.",
+      "skill_tags": ["part5_pronoun", "part5_comparison"]
+    },
+    {
+      "question_number": 117,
+      "content": "_______ intensifying regulatory scrutiny over antibiotic supply resilience, Helvetia Diagnostics expanded its European quality-testing laboratories.",
+      "options": {
+        "A": "Amid",
+        "B": "Except",
+        "C": "Until",
+        "D": "Beneath"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ 'Amid' (giữa bối cảnh, trong lúc) kết hợp tự nhiên với cụm danh từ trừu tượng chỉ áp lực hoặc tình hình biến động ('Amid intensifying regulatory scrutiny' = giữa lúc sự giám sát pháp lý ngày càng siết chặt).",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Following the unexpected temperature excursion in Bristol, Fiona McAllister conducted an _______ audit of every refrigerated vaccine lot before authorizing distribution.",
+      "options": {
+        "A": "exhaust",
+        "B": "exhausted",
+        "C": "exhaustively",
+        "D": "exhaustive"
+      },
+      "correct_option": "D",
+      "explanation": "Bẫy phân biệt hai tính từ cùng gốc: 'exhausted' nghĩa là kiệt sức (chỉ người/nguồn lực cạn kiệt), còn 'exhaustive' nghĩa là toàn diện, thấu đáo, không bỏ sót chi tiết nào ('an exhaustive audit' = một cuộc kiểm tra toàn diện). Đứng giữa mạo từ 'an' và danh từ 'audit' bắt buộc là tính từ 'exhaustive'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 119,
+      "content": "By the time the Nordic Biomedical Symposium opens in Stockholm next month, BioNova Labs _______ enrollment across all twelve regional clinical-trial sites.",
+      "options": {
+        "A": "completed",
+        "B": "has completed",
+        "C": "will have completed",
+        "D": "was completing"
+      },
+      "correct_option": "C",
+      "explanation": "Mệnh đề trạng ngữ thời gian 'By the time + hiện tại đơn (opens in Stockholm next month)' chỉ một mốc thời gian trong tương lai; hành động hoàn tất trước mốc đó phải chia thì tương lai hoàn thành → chọn 'will have completed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 120,
+      "content": "Although early blood-pressure screenings revealed no abnormalities, the occupational physician ordered a follow-up electrocardiogram as a _______ measure.",
+      "options": {
+        "A": "retroactive",
+        "B": "precautionary",
+        "C": "tentative",
+        "D": "complacent"
+      },
+      "correct_option": "B",
+      "explanation": "Collocation y tế chuẩn xác: 'precautionary measure' = biện pháp phòng ngừa cẩn trọng (làm điện tâm đồ bổ sung để chắc chắn dù kiểm tra ban đầu bình thường). 'retroactive' (có hiệu lực hồi tố), 'tentative' (tạm thời), và 'complacent' (tự mãn) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "Audrey Laurent's corporate wellness pilot in Minneapolis lowered staff sick-day claims by eighteen percent; _______, several departments requested extended ergonomics workshops.",
+      "options": {
+        "A": "consequently",
+        "B": "otherwise",
+        "C": "nevertheless",
+        "D": "conversely"
+      },
+      "correct_option": "A",
+      "explanation": "Hai mệnh đề nối bằng dấu chấm phẩy có quan hệ nguyên nhân – kết quả rõ rệt (chương trình thử nghiệm giúp giảm 18% ngày nghỉ ốm → kết quả là nhiều phòng ban đề nghị mở rộng hội thảo công thái học) → chọn trạng từ liên kết 'consequently' (do đó, kết quả là).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 122,
+      "content": "Upgrading to barcode-assisted medication dispensing has _______ reduced dosage-selection errors across WellSpring Clinic's inpatient wards.",
+      "options": {
+        "A": "mark",
+        "B": "marked",
+        "C": "markedly",
+        "D": "markedness"
+      },
+      "correct_option": "C",
+      "explanation": "Giữa trợ động từ 'has' và phân từ hai 'reduced' cần một trạng từ chỉ mức độ bổ nghĩa cho động từ → chọn 'markedly' (một cách rõ rệt / đáng kể). 'marked' là tính từ; 'mark' là danh từ/động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "During the compliance inspection in Basel, Simon Kwak flagged minor _______ between the cleanroom humidity sensors and the handwritten calibration ledger.",
+      "options": {
+        "A": "endorsements",
+        "B": "incentives",
+        "C": "capacities",
+        "D": "discrepancies"
+      },
+      "correct_option": "D",
+      "explanation": "Ngữ cảnh thanh tra tuân thủ phát hiện sự chênh lệch giữa cảm biến phòng sạch và sổ hiệu chuẩn viết tay → chọn 'discrepancies' ('discrepancies between X and Y' = những điểm sai lệch/bất nhất giữa X và Y). 'endorsements' (sự chứng thực), 'incentives' (ưu đãi), và 'capacities' (công suất) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 124,
+      "content": "_______ clinic branch size, every WellSpring Clinic pharmacy unit must verify cold-chain logger calibration at the beginning of each week.",
+      "options": {
+        "A": "Regardless",
+        "B": "Irrespective of",
+        "C": "Provided that",
+        "D": "Even though"
+      },
+      "correct_option": "B",
+      "explanation": "Theo sau chỗ trống là cụm danh từ 'clinic branch size' nên cần một giới từ ghép mang nghĩa 'bất kể / không phân biệt' → chọn 'Irrespective of'. Bẫy quen thuộc là 'Regardless' thiếu giới từ 'of'; 'Provided that' và 'Even though' là liên từ chỉ đi với mệnh đề.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 125,
+      "content": "Helvetia Diagnostics appointed an accredited pharmacovigilance _______ to oversee clinical safety submissions across its Stockholm and Bristol offices.",
+      "options": {
+        "A": "consult",
+        "B": "consultation",
+        "C": "consultant",
+        "D": "consulting"
+      },
+      "correct_option": "C",
+      "explanation": "Bẫy danh từ chỉ người vs. danh từ chỉ sự việc: động từ 'appointed' (bổ nhiệm) kết hợp với tính từ 'accredited' (được công nhận/cấp chứng chỉ) đòi hỏi danh từ chỉ người → chọn 'consultant' (chuyên gia tư vấn), không dùng 'consultation' (buổi/sự tư vấn).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 126,
+      "content": "_______ conventional microbiology cultures often require forty-eight hours to confirm bacterial resistance, Helvetia Diagnostics' rapid molecular panel delivers results in ninety minutes.",
+      "options": {
+        "A": "Whereas",
+        "B": "Despite",
+        "C": "Moreover",
+        "D": "In spite of"
+      },
+      "correct_option": "A",
+      "explanation": "Chỗ trống mở đầu một mệnh đề hoàn chỉnh tương phản trực tiếp với mệnh đề chính (nuôi cấy truyền thống mất 48 giờ >< xét nghiệm phân tử nhanh cho kết quả trong 90 phút) → chọn liên từ tương phản 'Whereas' (trong khi). 'Despite' và 'In spite of' là giới từ; 'Moreover' là trạng từ nối.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 127,
+      "content": "Because Carlos Mendez detected _______ voltage fluctuations on the diagnostic centrifuge circuit, he rescheduled the plasma separation run to an isolated backup bay.",
+      "options": {
+        "A": "unanimous",
+        "B": "affluent",
+        "C": "obsolete",
+        "D": "erratic"
+      },
+      "correct_option": "D",
+      "explanation": "Collocation kỹ thuật phòng thí nghiệm: 'erratic voltage fluctuations' = biến động điện áp thất thường/không ổn định (lý do phải chuyển máy ly tâm sang khu dự phòng). 'unanimous' (nhất trí), 'affluent' (giàu có), và 'obsolete' (lỗi thời) không kết hợp với 'fluctuations'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "The entire consignment of sterile orthopedic implants bound for WellSpring Clinic's Bristol surgical center _______ currently undergoing batch verification.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "were",
+        "D": "have been"
+      },
+      "correct_option": "A",
+      "explanation": "Bẫy hòa hợp chủ ngữ – động từ với cụm bổ ngữ dài: chủ ngữ chính của câu là danh từ số ít 'The entire consignment' (toàn bộ lô hàng), không phải danh từ số nhiều 'implants'. Kết hợp với trạng từ 'currently', cần động từ hiện tại tiếp diễn số ít → chọn 'is'.",
+      "skill_tags": ["part5_verb_tense", "part5_verb_form"]
+    },
+    {
+      "question_number": 129,
+      "content": "To ensure uninterrupted patient billing during the Minneapolis hospital migration, CarePoint Pharmacy will run both the legacy dispensary database and the cloud platform _______ for thirty days.",
+      "options": {
+        "A": "retroactively",
+        "B": "concurrently",
+        "C": "reluctantly",
+        "D": "sparsely"
+      },
+      "correct_option": "B",
+      "explanation": "Ngữ cảnh chuyển đổi hệ thống thanh toán vận hành cả cơ sở dữ liệu cũ lẫn nền tảng đám mây cùng lúc trong 30 ngày để bảo đảm liên tục → chọn 'concurrently' (đồng thời, song song). Bẫy cao cấp 'retroactively' nghĩa là 'có hiệu lực hồi tố', không phù hợp với hành động chạy song song trong tương lai.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 130,
+      "content": "St. Jude Medical Supply attributes its low equipment-return rate to the _______ testing of every infusion pump valve before shipment from Osaka.",
+      "options": {
+        "A": "system",
+        "B": "systematize",
+        "C": "systematic",
+        "D": "systematically"
+      },
+      "correct_option": "C",
+      "explanation": "Cấu trúc danh động từ danh từ hóa 'the + tính từ + V-ing + of': do có mạo từ 'the' đứng trước và giới từ 'of' đứng sau, 'testing' đóng vai trò danh từ, nên bắt buộc dùng tính từ 'systematic' ('the systematic testing of...' = việc kiểm thử có hệ thống), không dùng trạng từ 'systematically'.",
+      "skill_tags": ["part5_word_form"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Outpatient Wing Infusion Pump Deployment",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Henrik Nyman &lt;h.nyman@wellspringclinic.org&gt;<br><strong>To:</strong> Grace Osei &lt;g.osei@stjudemedical.com&gt;<br><strong>Date:</strong> May 4<br><strong>Subject:</strong> Outpatient Wing Infusion Equipment — Delivery &amp; Commissioning Schedule</div><p>Dear Ms. Osei,</p><p>Thank you for sending the updated freight manifest for the forty-eight smart infusion pumps and automated medication carts bound for WellSpring Clinic's new Minneapolis outpatient wing. Over the past four weeks, our clinical engineering team [[131]] load-capacity inspections on all ceiling power booms and wireless telemetry routers to ensure seamless bedside integration.</p><p>Under our phased commissioning schedule, the primary surgical recovery ward will transition to the new St. Jude Medical Supply hardware on May 12, [[132]] the oncology infusion bay will continue operating on leased backup pumps until May 19. [[133]] Please confirm that your field service technicians can remain on site through Friday evening to sign off on nurse-station calibration records.</p><p>Once the integrated drug-library software goes live across both wards, pharmacy directors anticipate a [[134]] decline in manual dosage overrides. Should any customs documentation from your Osaka assembly plant require an updated hospital tax-exemption certificate, please notify my procurement office by Wednesday noon.</p><p>Sincerely,<br>Henrik Nyman<br>Director of Clinical Procurement, WellSpring Clinic</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "conduct",
+            "B": "will conduct",
+            "C": "has conducted",
+            "D": "had been conducted"
+          },
+          "correct_option": "C",
+          "explanation": "Cụm trạng ngữ thời gian 'Over the past four weeks' (trong suốt bốn tuần qua tính tới thời điểm gửi email) đi với thì hiện tại hoàn thành dạng chủ động (chủ ngữ số ít 'our clinical engineering team' thực hiện hành động lên tân ngữ 'load-capacity inspections') → chọn 'has conducted'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "whereas",
+            "B": "therefore",
+            "C": "in spite of",
+            "D": "provided"
+          },
+          "correct_option": "A",
+          "explanation": "Nối hai mệnh đề đối lập nhau sau dấu phẩy (khu hồi sức phẫu thuật chuyển sang thiết bị mới vào 12/5 >< khu truyền hóa chất vẫn dùng máy dự phòng thuê đến 19/5) → chọn liên từ tương phản 'whereas' (trong khi đó). 'therefore' không thể nối hai mệnh đề độc lập chỉ bằng dấu phẩy; 'in spite of' là giới từ; 'provided' sai nghĩa điều kiện.",
+          "skill_tags": ["part6_conjunction"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "All leased backup pumps in Minneapolis were permanently decommissioned last autumn.",
+            "B": "Consequently, annual patient consultation fees at WellSpring Clinic will increase by ten percent.",
+            "C": "St. Jude Medical Supply plans to relocate its European headquarters from Basel to Bristol next year.",
+            "D": "Staggering these two cutover dates prevents treatment delays while nursing teams complete mandatory hands-on training."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) tạo cầu nối mạch lạc trực tiếp với câu trước: cụm 'these two cutover dates' quy chiếu tới hai mốc 12/5 và 19/5 vừa nêu, giải thích lý do chia giai đoạn để tránh gián đoạn điều trị trong khi điều dưỡng hoàn tất đào tạo thực hành, dẫn tự nhiên sang yêu cầu kỹ thuật viên ở lại ký nghiệm thu ở câu sau.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "measure",
+            "B": "measurable",
+            "C": "measurably",
+            "D": "measurement"
+          },
+          "correct_option": "B",
+          "explanation": "Giữa mạo từ 'a' và danh từ 'decline' cần một tính từ bổ nghĩa → chọn 'measurable' ('a measurable decline' = mức sụt giảm rõ rệt, đo lường được trong các thao tác ghi đè liều thủ công).",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memo — Electronic Chain-of-Custody for Biobank Specimens",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> Clinical Trial Coordinators &amp; Biobank Supervisors (Basel &amp; Stockholm)<br><strong>FROM:</strong> Dr. Miriam Al-Mansoor, Chief Medical Officer, BioNova Labs<br><strong>DATE:</strong> June 9<br><strong>SUBJECT:</strong> Mandatory Electronic Chain-of-Custody Verification</div><p>Following last month's internal quality review of Phase III oncology trial samples, BioNova Labs is deploying dual-sensor cryo-barcode scanners across all central specimen-processing rooms. Under the updated standard operating procedure, every frozen serum aliquot must undergo automated thermal and barcode verification [[135]] entering our ultra-low-temperature storage vaults.</p><p>[[136]] Scanner installation at the Basel laboratory will begin on June 22, while the Stockholm biobank will complete hardware integration during the first week of July. Shift supervisors should coordinate sample-intake windows carefully to avoid temporary backlogs at receiving airlocks.</p><p>Although the dual-scan step adds roughly forty seconds per rack during initial intake, pilot data confirmed that eliminating handwritten transfer ledgers yields a substantial improvement in regulatory [[137]]. Updated validation protocols and staff training checklists have been posted to the Quality Management Portal for your immediate [[138]].</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "before",
+            "B": "unless",
+            "C": "despite",
+            "D": "during"
+          },
+          "correct_option": "A",
+          "explanation": "Trước danh động từ 'entering our ultra-low-temperature storage vaults' cần từ chỉ trình tự thời gian hợp quy trình lưu trữ mẫu → chọn 'before' (trước khi đưa vào kho lưu trữ nhiệt độ siêu thấp). 'during' không đi trực tiếp với V-ing; 'unless' và 'despite' sai logic.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Both research sites have already completed the upgrade and retired all barcode equipment.",
+            "B": "Oncology trial participants may no longer submit blood samples at regional outpatient clinics.",
+            "C": "To prevent disruptions to active clinical studies, the scanners will be installed in two staggered phases.",
+            "D": "Nevertheless, handwritten paper logs remain preferred for ultra-low-temperature specimen tracking."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) mở đoạn 2 bằng thông báo triển khai lắp đặt theo 'hai giai đoạn xen kẽ' ('two staggered phases'), dẫn trực tiếp sang lịch lắp đặt cụ thể cho phòng thí nghiệm ở Basel (22/6) và ngân hàng sinh học Stockholm (tuần đầu tháng 7) ở câu liền sau.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "attrition",
+            "B": "overhead",
+            "C": "complacency",
+            "D": "traceability"
+          },
+          "correct_option": "D",
+          "explanation": "Thuật ngữ chuyên ngành quản lý chất lượng dược phẩm & ngân hàng sinh học: 'regulatory traceability' = khả năng truy xuất nguồn gốc phục vụ thanh tra pháp lý. Việc loại bỏ sổ ghi chép tay giúp nâng cao độ chính xác và khả năng truy xuất chuỗi bảo quản mẫu. 'attrition' (hao hụt nhân sự), 'overhead' (chi phí cố định), và 'complacency' (sự tự mãn) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "refer",
+            "B": "reference",
+            "C": "referred",
+            "D": "referring"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm từ cố định trong văn bản nội bộ doanh nghiệp: 'for your immediate reference' (để bạn tham khảo ngay). Sau tính từ sở hữu 'your' và tính từ 'immediate' bắt buộc là danh từ 'reference'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Official Notice — Encrypted E-Prescribing & Corporate Immunization Clinics",
+          "content": "<div class=\"notice-box\"><h3>CAREPOINT PHARMACY — CLINICAL COMPLIANCE NOTICE</h3><p><strong>Issued by:</strong> Fiona McAllister, Vice President of Pharmacy Operations<br><strong>Effective Date:</strong> August 1 | <strong>Regions:</strong> Bristol &amp; Stockholm</p><p>In alignment with updated national electronic-prescribing regulations, all CarePoint Pharmacy dispensaries are transitioning exclusively to verified digital prescription routing for scheduled analgesics and specialty biologics. Unencrypted faxed orders or handwritten paper scripts lacking cryptographic practitioner signatures will no longer be [[139]] by our dispensing pharmacists.</p><p>Partner clinics and corporate wellness physicians must transmit specialty refill authorizations through the CarePoint E-Script Gateway at least four hours prior to scheduled patient pickup. [[140]], order fulfillment may be deferred until the following clinical verification cycle. [[141]]</p><p>To assist clinic administrators ahead of the August 1 cutover, our Bristol compliance team is conducting live workflow briefings every Thursday in July. Participation is complimentary for enrolled partner clinics, and step-by-step onboarding guides remain [[142]] on the CarePoint Partner Portal.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "accepting",
+            "B": "accepted",
+            "C": "acceptable",
+            "D": "acceptance"
+          },
+          "correct_option": "B",
+          "explanation": "Bẫy bị động vs. tính từ: phía sau chỗ trống có tác nhân 'by our dispensing pharmacists' nên bắt buộc dùng cấu trúc bị động 'will no longer be accepted by...' (sẽ không còn được chấp nhận bởi các dược sĩ cấp phát). Tính từ 'acceptable' đi với giới từ 'to' ('acceptable to'), không đi với 'by'.",
+          "skill_tags": ["part6_verb_form"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "Similarly",
+            "B": "Nevertheless",
+            "C": "Otherwise",
+            "D": "Moreover"
+          },
+          "correct_option": "C",
+          "explanation": "Câu trước nêu yêu cầu bắt buộc (bác sĩ phải gửi đơn qua cổng điện tử trước giờ nhận thuốc ít nhất 4 tiếng), câu sau nêu hậu quả nếu không tuân thủ (việc cấp phát có thể bị hoãn sang chu kỳ xác minh tiếp theo) → chọn trạng từ liên kết điều kiện 'Otherwise' (nếu không thì).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Emergency on-call pharmacists remain available via the urgent hotline to authorize time-critical hospital discharges.",
+            "B": "All compliance briefings in Bristol were canceled last spring due to low clinic enrollment.",
+            "C": "Consequently, CarePoint Pharmacy will stop supplying specialty biologics to partner clinics in Stockholm.",
+            "D": "Patients in Minneapolis are exempt from electronic prescription verification until next year."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) bổ sung ngoại lệ hợp lý ngay sau quy định có thể hoãn xử lý đơn thông thường ('order fulfillment may be deferred'): giải thích rằng dược sĩ trực khẩn cấp vẫn sẵn sàng qua đường dây nóng để phê duyệt kịp thời các ca xuất viện cấp bách. Các phương án (B), (C), (D) mâu thuẫn với thông báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "confidential",
+            "B": "negligible",
+            "C": "provisional",
+            "D": "accessible"
+          },
+          "correct_option": "D",
+          "explanation": "Ngữ cảnh tài liệu hướng dẫn từng bước vẫn sẵn sàng trên cổng đối tác để nhân viên phòng khám xem và tải về → chọn 'accessible' ('remain accessible on the CarePoint Partner Portal'). 'confidential' (bảo mật), 'negligible' (không đáng kể), và 'provisional' (tạm thời) không hợp nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Medical Trade Article — Rapid Point-of-Care Cardiac Diagnostic Platform",
+          "content": "<h3>Helvetia Diagnostics and BioNova Labs Unveil Rapid Point-of-Care Assay in Stockholm</h3><p class=\"lead\"><em>STOCKHOLM — European Healthcare Review</em></p><p>At the International Biomedical Innovation Congress on Thursday, Helvetia Diagnostics and BioNova Labs introduced a compact point-of-care immunoassay platform designed for emergency triage centers and corporate wellness clinics. Combining Helvetia Diagnostics' microfluidic cartridge architecture with BioNova Labs' monoclonal antibody reagents, the tabletop unit allows clinicians to [[143]] multi-marker cardiac panels in under twelve minutes.</p><p>During a six-month multicenter evaluation across hospitals in Basel, Bristol, and Osaka, emergency-department turnaround times fell by nearly thirty-five percent. \"Diagnostic bottlenecks rarely stem from laboratory staffing alone,\" said Audrey Laurent, Vice President of Clinical Strategy at Helvetia Diagnostics. \"By automating plasma separation inside sealed cartridges, we eliminate the manual sample-prep steps that [[144]] delayed bedside triage decisions.\" [[145]]</p><p>Health-system analysts observe that the collaboration arrives as outpatient networks seek decentralized screening tools for corporate preventive-health programs. Takumi Ito, Chief Commercial Officer at BioNova Labs, confirmed that commercial shipments to Minneapolis and Stockholm will commence in the fourth quarter, [[146]] that final medical-device clearances proceed on schedule.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "process",
+            "B": "reimburse",
+            "C": "withstand",
+            "D": "speculate"
+          },
+          "correct_option": "A",
+          "explanation": "Ngữ cảnh bác sĩ lâm sàng chạy/xử lý bộ xét nghiệm dấu ấn sinh học tim mạch đa chỉ số chỉ trong chưa đầy 12 phút trên thiết bị đặt tại bàn → chọn 'process' ('process multi-marker cardiac panels'). 'reimburse' (hoàn tiền), 'withstand' (chịu đựng), và 'speculate' (suy đoán) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "history",
+            "B": "historic",
+            "C": "historically",
+            "D": "historian"
+          },
+          "correct_option": "C",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'delayed' trong mệnh đề quan hệ ('that historically delayed...' = vốn từ trước tới nay vẫn làm chậm trễ các quyết định phân loại bệnh nhân). 'history' và 'historian' là danh từ; 'historic' là tính từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "BioNova Labs has since discontinued all antibody reagent manufacturing in Osaka.",
+            "B": "Faster onsite results also reduce unnecessary hospital observation stays for low-risk corporate screening patients.",
+            "C": "However, neither partner plans to seek regulatory approval outside Basel.",
+            "D": "The emergency department in Bristol suspended all diagnostic testing throughout the six-month trial."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) vừa mở rộng lợi ích thực tiễn của kết quả xét nghiệm nhanh tại chỗ ở đoạn 2 ('Faster onsite results'), vừa chuyển mạch tự nhiên sang nhu cầu sàng lọc dự phòng tại các chương trình sức khỏe doanh nghiệp ('corporate preventive-health programs') ở câu đầu đoạn 3. Các lựa chọn (A), (C), (D) đều trực tiếp mâu thuẫn với nội dung bài báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "regardless",
+            "B": "according",
+            "C": "regarding",
+            "D": "assuming"
+          },
+          "correct_option": "D",
+          "explanation": "Theo sau chỗ trống là liên từ 'that' mở đầu mệnh đề điều kiện ('that final medical-device clearances proceed on schedule') → chọn phân từ liên kết 'assuming' ('assuming that' = với giả định rằng / miễn là). 'regardless' đi với 'of + N', 'according' đi với 'to + N', và 'regarding' là giới từ đi trực tiếp với cụm danh từ chứ không đi với 'that + mệnh đề'.",
+          "skill_tags": ["part6_conjunction"]
+        }
+      ]
+    }
+  ]
+}

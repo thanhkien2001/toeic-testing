@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hi Evelyn, this is Naomi Takahashi calling from CopperLens Productions in Los Angeles. I wanted to give you a heads-up regarding the flagship skincare commercial we're shooting for Prism Creative Agency on Wednesday. During this morning's camera prep, our lead cinematographer spotted a slight optical flare on the rented anamorphic lens when filming under studio LEDs. Rather than risking delays on the main set tomorrow, we're dispatching a courier to swap it for a freshly calibrated prime lens set from our Burbank vault. Because our crew needs an extra ninety minutes for lens tests, call time for your creative director will shift to ten-thirty. Please text me once you've updated the call sheet.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is Ms. Takahashi calling Ms. Cho?",
+        "options": {
+          "A": "To negotiate rental rates for extra studio lighting",
+          "B": "To alert a client about a schedule adjustment for an upcoming film shoot",
+          "C": "To confirm delivery of skincare product samples to Burbank",
+          "D": "To request feedback on edited commercial footage"
+        },
+        "correct_option": "B",
+        "explanation": "Bà Takahashi gọi báo trước cho Evelyn về buổi quay quảng cáo vào thứ Tư cho Prism Creative Agency sẽ phải dời giờ tập trung của giám đốc sáng tạo sang 10 giờ 30 vì đoàn phim cần thêm 90 phút để thử ống kính ('call time for your creative director will shift to ten-thirty').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "What problem did the production crew discover during preparation?",
+        "options": {
+          "A": "A courier delivered the wrong camera cases to the studio.",
+          "B": "Overhead LED fixtures lost power during morning rehearsals.",
+          "C": "The creative director's revised call sheet was never circulated.",
+          "D": "A rented lens produced unwanted light distortion under studio lighting."
+        },
+        "correct_option": "D",
+        "explanation": "Khi chuẩn bị máy quay sáng nay, đạo diễn hình ảnh trưởng phát hiện ống kính anamorphic thuê ngoài bị lóa quang học nhẹ khi quay dưới đèn LED trường quay ('spotted a slight optical flare on the rented anamorphic lens when filming under studio LEDs').",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does Ms. Takahashi ask Ms. Cho to do?",
+        "options": {
+          "A": "Send a text message after revising the production call sheet",
+          "B": "Pick up a calibrated prime lens set from the Burbank vault",
+          "C": "Arrive ninety minutes early to inspect the studio LEDs",
+          "D": "Cancel Wednesday's shoot if the replacement lens is delayed"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối lời nhắn đề nghị Evelyn nhắn tin lại sau khi đã cập nhật bảng lịch quay ('Please text me once you've updated the call sheet').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good afternoon, shoppers, and welcome to Stradivari Music House in London. Beginning at five o'clock today, our climate-control technicians will service the humidity regulators inside the Second-Floor Acoustic Vault, where our vintage classical guitars and concert cellos are displayed. To protect the tonewoods while air pressure is recalibrated, the Second-Floor Vault will close for the remainder of the evening. However, customers with private trial appointments may still audition reserve instruments in the Soundproof Mezzanine Studio directly opposite the sheet-music counter. Meanwhile, our luthier repair desk on the ground floor will remain open until nine for bow rehairing and string replacements. Thank you for your cooperation.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "What is the main purpose of the announcement?",
+        "options": {
+          "A": "To promote a weekend clearance sale on vintage concert cellos",
+          "B": "To introduce a new sheet-music section on the mezzanine level",
+          "C": "To inform shoppers of an early closure in one showroom area",
+          "D": "To recruit experienced luthiers for the ground-floor repair desk"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo cho biết từ 5 giờ chiều hôm nay, khu vực Second-Floor Acoustic Vault sẽ đóng cửa trong phần còn lại của buổi tối để bảo trì thiết bị điều tiết độ ẩm ('the Second-Floor Vault will close for the remainder of the evening').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 75,
+        "content": "Why is the Second-Floor Acoustic Vault being closed?",
+        "options": {
+          "A": "Environmental equipment controlling moisture levels is being serviced.",
+          "B": "A private classical guitar recital is being recorded there.",
+          "C": "Damaged floorboards are being replaced before five o'clock.",
+          "D": "Newly arrived instruments are being unpacked and tuned."
+        },
+        "correct_option": "A",
+        "explanation": "Kỹ thuật viên điều hòa khí hậu sẽ bảo trì bộ điều chỉnh độ ẩm và hiệu chuẩn lại áp suất không khí để bảo vệ gỗ làm đàn ('climate-control technicians will service the humidity regulators... To protect the tonewoods while air pressure is recalibrated').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 76,
+        "content": "Where can customers with scheduled appointments try out instruments?",
+        "options": {
+          "A": "Behind the luthier repair desk on the ground floor",
+          "B": "Inside the Second-Floor Acoustic Vault after five o'clock",
+          "C": "At a temporary display near the main store entrance",
+          "D": "In an insulated room across from the printed music counter"
+        },
+        "correct_option": "D",
+        "explanation": "Khách có lịch hẹn thử đàn riêng vẫn có thể thử các nhạc cụ đặt trước tại Soundproof Mezzanine Studio ngay đối diện quầy bản nhạc ('audition reserve instruments in the Soundproof Mezzanine Studio directly opposite the sheet-music counter').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Good afternoon, everyone, and thanks for reviewing our fall frontlist dashboard before we adjourn. As you know, our Toronto lithographic printer has capacity for only one rush batch of advance reader copies this Friday. Marketing asked us to prioritize whichever book currently in final proofing carries the larger initial print run, since major bookshop chains are already requesting early display units. The other title in that same stage will simply wait until Monday's regular press slot. Once Friday's rush files are locked, Sebastien Moreau will ship the foil-stamped jacket proofs directly to our publicity contacts in London and Amsterdam.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "Folio Press Publishing — Fall Frontlist Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Book Title</th><th>Lead Editor</th><th>Production Stage</th><th>Initial Print Run</th></tr></thead><tbody><tr><td>Northern Ink</td><td>A. Mehta</td><td>Copyediting</td><td>12,000 copies</td></tr><tr><td>The Glass Archipelago</td><td>T. Van Dijk</td><td>Final Proofing</td><td>18,500 copies</td></tr><tr><td>Echoes of Velvet</td><td>S. Moreau</td><td>Final Proofing</td><td>25,000 copies</td></tr><tr><td>Static &amp; Signal</td><td>M. Cole</td><td>Jacket Design</td><td>9,500 copies</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A commercial lithographic press operator",
+          "B": "An editorial manager at a book publishing house",
+          "C": "A purchasing buyer for a London bookshop chain",
+          "D": "A freelance foil-stamping designer"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói chủ trì buổi họp tổng kết bảng tiến độ đầu sách mùa thu của Folio Press Publishing tại Toronto, điều phối lịch in gấp theo yêu cầu bộ phận marketing và giao việc cho biên tập viên Sebastien Moreau → quản lý biên tập tại nhà xuất bản.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which book will be printed in Friday's rush batch?",
+        "options": {
+          "A": "Northern Ink",
+          "B": "The Glass Archipelago",
+          "C": "Echoes of Velvet",
+          "D": "Static & Signal"
+        },
+        "correct_option": "C",
+        "explanation": "Bộ phận marketing yêu cầu ưu tiên đầu sách đang ở giai đoạn đọc bản in thử cuối cùng ('currently in final proofing') và có số lượng in đợt đầu lớn hơn ('carries the larger initial print run'). Tra bảng: hai sách ở giai đoạn Final Proofing là The Glass Archipelago (18,500 copies) và Echoes of Velvet (25,000 copies) → đầu sách có số lượng in lớn hơn là Echoes of Velvet.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What will Sebastien Moreau do once Friday's print files are finalized?",
+        "options": {
+          "A": "Deliver advance reader copies to Toronto bookshop chains",
+          "B": "Reassign copyediting duties for Northern Ink",
+          "C": "Book Monday's regular press slot with the printer",
+          "D": "Send embossed cover proofs to international publicity partners"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối nêu rõ sau khi khóa tệp in gấp vào thứ Sáu, Sebastien Moreau sẽ gửi các bản in thử bìa áo ép nhũ trực tiếp tới đầu mối truyền thông ở London và Amsterdam ('ship the foil-stamped jacket proofs directly to our publicity contacts in London and Amsterdam').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Welcome back to Creative Signal, broadcast from Wavelength Studios here in Sydney. Today we're examining why top global brands are commissioning bespoke sonic logos instead of pulling generic loops from online libraries. Using a royalty-free track for a flagship campaign is like wearing a borrowed tuxedo with the price tag still dangling. After the break, Zoe Campbell, executive audio producer at Prism Creative Agency, joins us to break down a three-second melodic motif she recently scored for a European luxury automaker. Listeners can also visit our podcast page afterward to stream raw stem mixes from her recording session.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is today's broadcast mainly about?",
+        "options": {
+          "A": "Custom-composed audio identities for brand marketing",
+          "B": "Licensing fees charged by European luxury automakers",
+          "C": "Acoustics renovations at Wavelength Studios in Sydney",
+          "D": "Building low-cost online music libraries for indie filmmakers"
+        },
+        "correct_option": "A",
+        "explanation": "Chương trình bàn về lý do các thương hiệu toàn cầu đặt hàng nhạc hiệu nhận diện riêng thay vì dùng nhạc có sẵn trên thư viện mạng, cùng phần phân tích của Zoe Campbell về mô-típ giai điệu 3 giây cho một hãng xe sang châu Âu ('commissioning bespoke sonic logos instead of pulling generic loops').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"Using a royalty-free track for a flagship campaign is like wearing a borrowed tuxedo with the price tag still dangling\"?",
+        "options": {
+          "A": "Stock music libraries often charge hidden royalties on international ads.",
+          "B": "Short sonic logos cost more to produce than full-length jingles.",
+          "C": "Generic background music makes a premier campaign look unoriginal and cheap.",
+          "D": "Audio producers prefer dressing formally when presenting to luxury clients."
+        },
+        "correct_option": "C",
+        "explanation": "Câu ví von 'dùng bản nhạc miễn phí bản quyền cho chiến dịch chủ lực chẳng khác nào mặc bộ lễ phục đi mượn mà còn treo nguyên nhãn giá' hàm ý nhạc có sẵn đại trà làm chiến dịch lớn thiếu bản sắc riêng và lộ vẻ sơ sài, rẻ tiền.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "What can listeners find on the podcast's Web page after the show?",
+        "options": {
+          "A": "A discount code for Prism Creative Agency workshops",
+          "B": "Unmixed individual audio tracks from a studio session",
+          "C": "Video footage of a European automaker's television shoot",
+          "D": "Written transcripts of past Sydney radio broadcasts"
+        },
+        "correct_option": "B",
+        "explanation": "Người dẫn chương trình mời thính giả ghé trang podcast sau buổi phát sóng để nghe trực tuyến các bản phối tách lớp thô từ buổi thu âm của Zoe Campbell ('stream raw stem mixes from her recording session').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome, everyone, to Wavelength Studios' flagship post-production complex in London. Before we step onto Soundstage B, please silence your mobile devices completely rather than leaving them on vibrate, as our condenser microphones pick up even low-frequency hum through isolation glass. Inside this wing, foley artists re-create footsteps, cloth rustles, and ambient street textures on interchangeable stone and timber floor pits. Notice the perforated cedar baffles lining the walls; those custom panels absorb stray reflections without deadening natural room warmth. After this orientation, head upstairs to Mixing Suite Four, where Arjun Mehta will demonstrate spatial audio panning for an upcoming feature documentary.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Who most likely are the listeners?",
+        "options": {
+          "A": "Construction contractors installing cedar wall baffles",
+          "B": "Documentary subjects arriving for studio interviews",
+          "C": "Retail buyers testing consumer condenser microphones",
+          "D": "Visitors receiving a tour of a sound post-production facility"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói chào đón đoàn tham quan tổ hợp hậu kỳ Wavelength Studios tại London, giới thiệu Soundstage B, khu tạo tiếng động (foley) và kết thúc phần định hướng bằng việc mời mọi người lên phòng trộn âm xem trình diễn ('Welcome, everyone, to Wavelength Studios' flagship post-production complex... After this orientation, head upstairs').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 84,
+        "content": "Why does the speaker ask listeners not to leave phones on vibrate?",
+        "options": {
+          "A": "Vibration signals interfere with wireless mixing consoles.",
+          "B": "Sensitive microphones can capture faint low-frequency vibrations.",
+          "C": "Phone alerts distract actors reading scripts on Soundstage B.",
+          "D": "Studio insurance prohibits active electronics near timber floor pits."
+        },
+        "correct_option": "B",
+        "explanation": "Người nói giải thích micro tụ điện của phòng thu có thể thu được cả tiếng rung tần số thấp xuyên qua lớp kính cách âm ('our condenser microphones pick up even low-frequency hum through isolation glass').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 85,
+        "content": "What is the function of the perforated cedar panels on the walls?",
+        "options": {
+          "A": "To dampen unwanted echoes while keeping natural acoustic warmth",
+          "B": "To shield the studio from street traffic outside the building",
+          "C": "To conceal wiring behind the interchangeable floor pits",
+          "D": "To amplify footsteps recorded by foley artists"
+        },
+        "correct_option": "A",
+        "explanation": "Các tấm vách gỗ tuyết tùng đục lỗ dọc tường giúp hấp thụ phản xạ âm thừa mà không làm mất đi độ ấm tự nhiên của căn phòng ('absorb stray reflections without deadening natural room warmth').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Tired of hauling fragile cinema rigs across Los Angeles traffic between morning shoots and afternoon color grading? Book your next commercial production at CopperLens Productions' integrated studio lot. Every reservation comes with three-phase power distribution, acoustic blackout curtains, and drive-in loading access for grip trucks. Even better, creative agencies that reserve before November fifteenth under the least expensive package that includes access to our colorist suite will receive complimentary overnight gear-vault storage—saving three hundred fifty dollars per shoot day. Visit copperlens.example today to check stage availability and request a custom lighting plot.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "CopperLens Productions — Studio Rental Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package Tier</th><th>Daily Rate</th><th>Lighting Rig</th><th>Colorist Suite</th></tr></thead><tbody><tr><td>Indie Daylight</td><td>$1,200</td><td>Basic LED Kit</td><td>Not included</td></tr><tr><td>Editorial Pro</td><td>$1,950</td><td>Full Tungsten &amp; LED</td><td>Not included</td></tr><tr><td>Agency Commercial</td><td>$2,800</td><td>Full Tungsten &amp; LED</td><td>Included</td></tr><tr><td>Feature Soundstage</td><td>$4,400</td><td>Motorized Overhead Grid</td><td>Included</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "Who is this advertisement primarily intended for?",
+        "options": {
+          "A": "Independent musicians booking rehearsal rooms in Los Angeles",
+          "B": "Grip-truck drivers seeking overnight commercial parking",
+          "C": "Advertising agencies and commercial video production teams",
+          "D": "Colorists applying for full-time post-production positions"
+        },
+        "correct_option": "C",
+        "explanation": "Quảng cáo hướng tới các đội ngũ quay quảng cáo và agency sáng tạo cần trường quay tích hợp tại Los Angeles ('Book your next commercial production... creative agencies that reserve before November fifteenth').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the daily rate of the package that qualifies for free overnight gear-vault storage?",
+        "options": {
+          "A": "$2,800",
+          "B": "$1,200",
+          "C": "$1,950",
+          "D": "$4,400"
+        },
+        "correct_option": "A",
+        "explanation": "Ưu đãi lưu kho thiết bị qua đêm miễn phí áp dụng cho gói rẻ nhất trong số các gói có bao gồm phòng chỉnh màu ('the least expensive package that includes access to our colorist suite'). Tra bảng: hai gói có Colorist Suite ('Included') là Agency Commercial ($2,800) và Feature Soundstage ($4,400) → gói rẻ nhất là Agency Commercial với giá $2,800/ngày.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can prospective clients arrange on the CopperLens Productions Web site?",
+        "options": {
+          "A": "A guided tour of the overnight gear vault",
+          "B": "Hourly rental of individual tungsten lamps",
+          "C": "Remote color-grading sessions before November fifteenth",
+          "D": "Stage scheduling checks and bespoke lighting layouts"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối hướng dẫn khách truy cập website để kiểm tra lịch trống của trường quay và yêu cầu sơ đồ bố trí ánh sáng riêng ('check stage availability and request a custom lighting plot').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Good evening, colleagues and guests, and welcome to Amsterdam for tonight's European Book Design Honors. I am delighted to present the Vanguard Typography Prize to Tessa Van Dijk, creative director at Folio Press Publishing. Over the past decade, Tessa has proved that print publishing can thrive in a screen-saturated era through tactile craftsmanship. By pairing uncoated Japanese cotton paper with bold Swiss-grid layouts, her recent monograph series sold out three consecutive printings across Europe. Before Tessa shares her keynote address on sustainable ink formulations and cover art, please join me in applauding her and welcoming her to the stage.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the main purpose of the speaker's remarks?",
+        "options": {
+          "A": "To announce Folio Press Publishing's expansion into Tokyo",
+          "B": "To present a design award and introduce the evening's speaker",
+          "C": "To thank European booksellers for supporting independent presses",
+          "D": "To unveil a new digital reading platform at a book fair"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói trao giải Vanguard Typography Prize cho Tessa Van Dijk và mời bà lên sân khấu trình bày bài diễn văn chính ('present the Vanguard Typography Prize to Tessa Van Dijk... Before Tessa shares her keynote address... welcoming her to the stage').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "What contributed to the success of Ms. Van Dijk's recent monograph series?",
+        "options": {
+          "A": "Exclusive digital editions distributed to European libraries",
+          "B": "Low-cost coated paper that reduced retail cover prices",
+          "C": "A combination of textured cotton paper and structured page grids",
+          "D": "Promotional appearances at design schools across Amsterdam"
+        },
+        "correct_option": "C",
+        "explanation": "Loạt sách chuyên khảo gần đây của bà bán hết ba đợt in liên tiếp nhờ kết hợp giấy cotton Nhật Bản không tráng phủ với bố cục lưới Thụy Sĩ sắc nét ('pairing uncoated Japanese cotton paper with bold Swiss-grid layouts').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will Ms. Van Dijk discuss in her upcoming speech?",
+        "options": {
+          "A": "Environmentally responsible inks and book jacket design",
+          "B": "Strategies for competing with online ebook retailers",
+          "C": "Hiring practices for creative directors in Europe",
+          "D": "Historical typography archives in Amsterdam museums"
+        },
+        "correct_option": "A",
+        "explanation": "Bài diễn văn chính sắp tới của Tessa sẽ đề cập tới công thức mực in bền vững và nghệ thuật thiết kế bìa sách ('her keynote address on sustainable ink formulations and cover art').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling the Client Care Line at Stradivari Music House in Toronto, supporting conservatory musicians, collectors, and symphony ensembles. Please note that our master luthiers are fully booked on orchestral restorations through the end of the month. If you need a routine bow rehair, bridge adjustment, or insurance valuation certificate, you may drop off your instrument at our Yonge Street service counter without an appointment, or upload photos through our online repair queue for a written estimate. Press two to check the status of an instrument already in our workshop, or remain on the line for urgent concert-day emergencies.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Who is this recorded message intended for?",
+        "options": {
+          "A": "Music students registering for conservatory auditions",
+          "B": "Courier drivers delivering shipments to Yonge Street",
+          "C": "Job applicants inquiring about apprentice luthier roles",
+          "D": "Performers and collectors seeking instrument repair or appraisal"
+        },
+        "correct_option": "D",
+        "explanation": "Đường dây phục vụ nghệ sĩ nhạc viện, nhà sưu tầm và dàn nhạc giao hưởng cần sửa chữa, bảo dưỡng hoặc định giá bảo hiểm nhạc cụ ('supporting conservatory musicians, collectors, and symphony ensembles... bow rehair, bridge adjustment, or insurance valuation certificate').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"our master luthiers are fully booked on orchestral restorations through the end of the month\"?",
+        "options": {
+          "A": "The Toronto showroom will remain closed for inventory until next month.",
+          "B": "Callers cannot schedule major restoration work right away.",
+          "C": "Insurance appraisals are suspended during symphony concert season.",
+          "D": "Walk-in customers must pay an extra fee for minor bow repairs."
+        },
+        "correct_option": "B",
+        "explanation": "Câu thông báo các nghệ nhân làm đàn bậc thầy đã kín lịch phục chế nhạc cụ dàn nhạc đến hết tháng ('our master luthiers are fully booked on orchestral restorations through the end of the month') hàm ý khách gọi sẽ không thể đặt lịch ngay cho các ca đại tu/phục chế lớn trong tháng này.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "How can callers request a repair quote without visiting the Yonge Street counter?",
+        "options": {
+          "A": "By pressing two to speak with an insurance appraiser",
+          "B": "By mailing a written description to the Toronto workshop",
+          "C": "By submitting photographs through an online service queue",
+          "D": "By scheduling a video consultation with a master luthier"
+        },
+        "correct_option": "C",
+        "explanation": "Người gọi có thể tải ảnh lên hàng chờ sửa chữa trực tuyến để nhận báo giá bằng văn bản ('upload photos through our online repair queue for a written estimate').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Welcome back from lunch, everyone, as we prepare for the afternoon workshops at the Prism Creative Summit. Before you head out, please note one room change on your printed program. Facility engineers are replacing an overhead lighting truss inside Studio North until three o'clock, so the earlier session listed for Studio North has been moved across the corridor to the Gallery Lounge. The later session assigned to Studio North will proceed there as scheduled once safety inspections wrap up. Finally, remember to submit a quick session rating in the summit app afterward, as that unlocks downloadable typography templates and slide decks.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Prism Creative Summit — Afternoon Workshop Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Title</th><th>Facilitator</th><th>Room</th></tr></thead><tbody><tr><td>1:30 – 2:30 P.M.</td><td>Crisis PR for Luxury Brands</td><td>J. Vance</td><td>Studio North</td></tr><tr><td>2:00 – 3:00 P.M.</td><td>Editorial Color Grading Workflows</td><td>N. Takahashi</td><td>Screening Room B</td></tr><tr><td>3:15 – 4:15 P.M.</td><td>Brand Identity &amp; Motion Systems</td><td>T. Van Dijk</td><td>Studio North</td></tr><tr><td>4:30 – 5:30 P.M.</td><td>Podcast Monetization Strategies</td><td>Z. Campbell</td><td>Atrium Hall</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has one afternoon workshop been relocated?",
+        "options": {
+          "A": "Afternoon registration numbers exceeded Studio North's seating.",
+          "B": "A facilitator requested additional soundproofing for a podcast panel.",
+          "C": "Technicians are replacing ceiling lighting hardware in the assigned room.",
+          "D": "Lunch catering tables are still occupying part of the corridor."
+        },
+        "correct_option": "C",
+        "explanation": "Kỹ sư cơ sở vật chất đang thay thế khung giàn đèn trần bên trong Studio North cho đến 3 giờ chiều nên phải chuyển phòng ('replacing an overhead lighting truss inside Studio North until three o'clock').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop has been moved to the Gallery Lounge?",
+        "options": {
+          "A": "Podcast Monetization Strategies",
+          "B": "Editorial Color Grading Workflows",
+          "C": "Brand Identity & Motion Systems",
+          "D": "Crisis PR for Luxury Brands"
+        },
+        "correct_option": "D",
+        "explanation": "Chỉ chuyên đề SỚM HƠN xếp tại Studio North được chuyển sang Gallery Lounge, còn chuyên đề sau vẫn giữ nguyên tại Studio North sau khi kiểm tra an toàn xong ('the earlier session listed for Studio North has been moved across the corridor to the Gallery Lounge'). Tra bảng: hai chuyên đề ở Studio North là Crisis PR for Luxury Brands (1:30 – 2:30 P.M.) và Brand Identity & Motion Systems (3:15 – 4:15 P.M.) → chuyên đề sớm hơn là Crisis PR for Luxury Brands.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "Why are attendees encouraged to rate each session in the summit app?",
+        "options": {
+          "A": "To reserve front-row seats for the late-afternoon atrium panel",
+          "B": "To unlock digital slide presentations and typography templates",
+          "C": "To enter a prize drawing hosted by Prism Creative Agency",
+          "D": "To earn continuing-education certificates printed at check-out"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói nhắc gửi đánh giá nhanh trong ứng dụng hội nghị sau buổi học để mở khóa các mẫu phông chữ và bộ slide có thể tải về ('submit a quick session rating in the summit app afterward, as that unlocks downloadable typography templates and slide decks').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, everyone, and welcome to London for the annual Transatlantic Design and Publishing Forum, co-hosted by Prism Creative Agency and Folio Press Publishing. Our registration waitlist grew longer than the guest list itself two weeks before opening night. Over the next three days, creative directors, independent publishers, and documentary filmmakers from fifteen countries will explore how print editorial, cinema, and spatial audio reinforce one another. Shortly, Marcus Cole, executive creative partner at Prism Creative Agency, will deliver our opening address on cohesive cross-media brand worlds. Please remember that press badges must remain visible inside all screening rooms, and tonight's rooftop reception starts at six-thirty.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"Our registration waitlist grew longer than the guest list itself two weeks before opening night\"?",
+        "options": {
+          "A": "Demand to attend the forum far exceeded available seating.",
+          "B": "Several keynote speakers confirmed their attendance at the last minute.",
+          "C": "Organizers reduced venue capacity to enlarge the screening rooms.",
+          "D": "Early registrants had to wait two weeks for printed badges."
+        },
+        "correct_option": "A",
+        "explanation": "Câu nói 'danh sách chờ đăng ký dài hơn cả danh sách khách mời từ hai tuần trước đêm khai mạc' hàm ý nhu cầu tham dự diễn đàn vượt xa sức chứa chỗ ngồi hiện có.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What will Mr. Cole discuss in his opening address?",
+        "options": {
+          "A": "International copyright agreements for independent publishers",
+          "B": "Cost comparisons between cinema commercials and print brochures",
+          "C": "Recruiting creative directors across fifteen European cities",
+          "D": "Creating unified brand experiences across multiple media formats"
+        },
+        "correct_option": "D",
+        "explanation": "Ông Marcus Cole sẽ trình bày diễn văn khai mạc về việc xây dựng thế giới thương hiệu nhất quán đa phương tiện ('deliver our opening address on cohesive cross-media brand worlds').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "What are attendees instructed to do inside the screening rooms?",
+        "options": {
+          "A": "Turn in feedback cards before the six-thirty rooftop reception",
+          "B": "Check recording equipment with forum security staff",
+          "C": "Keep their identification badges displayed where staff can see them",
+          "D": "Sit according to the country designations on their programs"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối nhắc thẻ báo chí/thẻ tham dự phải luôn được đeo hiển thị rõ bên trong mọi phòng chiếu phim ('press badges must remain visible inside all screening rooms').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  }
+]

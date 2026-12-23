@@ -14,8 +14,8 @@ defineProps<{
 <template>
     <PublicLayout>
         <section class="mx-auto max-w-2xl px-4 py-24 text-center space-y-5">
-            <div class="inline-block px-4 py-1 font-mono text-xs font-bold border border-[#C84B28] text-[#C84B28] bg-[#FFFDF9]">
-                MÃ TRẠNG THÁI {{ error.status }}
+            <div class="inline-block px-4 py-1 text-xs font-extrabold tabular-nums border-[1.5px] border-[#C84B28] text-[#C84B28] bg-[#FFFDF9] rounded-[4px]">
+                Mã lỗi {{ error.status }}
             </div>
             <h1 class="font-serif text-4xl font-bold text-[#14231F]">
                 {{ error.status === 404 ? 'Không tìm thấy trang này' : 'Đã xảy ra sự cố ngoài ý muốn' }}

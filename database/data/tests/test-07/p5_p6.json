@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Cedar Cycle Shop customers can drop off their bicycles for brake tune-ups _______ 8:00 A.M. and 6:00 P.M. on weekdays.",
+      "options": {
+        "A": "among",
+        "B": "between",
+        "C": "into",
+        "D": "onto"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc cặp giới từ chỉ khoảng thời gian từ mốc đầu đến mốc cuối là 'between ... and ...' ('between 8:00 A.M. and 6:00 P.M.') → chọn (B). 'among' dùng cho từ ba đối tượng trở lên, còn 'into' và 'onto' chỉ hướng chuyển động.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 102,
+      "content": "Hearthstone Bakery uses _______ grown strawberries and organic flour in all of its weekend fruit tarts.",
+      "options": {
+        "A": "fresh",
+        "B": "freshness",
+        "C": "freshly",
+        "D": "freshen"
+      },
+      "correct_option": "C",
+      "explanation": "Trước quá khứ phân từ đóng vai trò tính từ 'grown' (được trồng) cần một trạng từ bổ nghĩa → chọn (C) 'freshly' ('freshly grown' = mới thu hoạch/trồng tươi). 'fresh' là tính từ, 'freshness' là danh từ, và 'freshen' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 103,
+      "content": "Every Tuesday evening, Pulse Fitness Studio _______ a beginner stretching class in the sunlit upper room.",
+      "options": {
+        "A": "offers",
+        "B": "is offered",
+        "C": "offering",
+        "D": "to offer"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm 'Every Tuesday evening' diễn tả lịch trình lặp lại hằng tuần nên chia thì hiện tại đơn; chủ ngữ số ít 'Pulse Fitness Studio' đi kèm tân ngữ 'a beginner stretching class' cần động từ chủ động số ít → chọn (A) 'offers'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 104,
+      "content": "Visitors to Riverview Library can _______ up to ten books at one time using a free neighborhood library card.",
+      "options": {
+        "A": "attend",
+        "B": "repair",
+        "C": "arrive",
+        "D": "borrow"
+      },
+      "correct_option": "D",
+      "explanation": "Động từ phù hợp ngữ cảnh mượn sách tại thư viện công cộng là 'borrow' (mượn) → chọn (D). 'attend' (tham dự), 'repair' (sửa chữa) và 'arrive' (đến nơi) không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 105,
+      "content": "_______ the light morning rain, dozens of shoppers brought reusable bags to GreenVale Market on Saturday.",
+      "options": {
+        "A": "Although",
+        "B": "Despite",
+        "C": "Because",
+        "D": "Unless"
+      },
+      "correct_option": "B",
+      "explanation": "Theo sau chỗ trống là cụm danh từ 'the light morning rain' (không phải mệnh đề) và mang nghĩa nhượng bộ → chọn giới từ (B) 'Despite' (mặc dù). 'Although', 'Because' và 'Unless' đều là liên từ phải đi kèm mệnh đề có chủ ngữ và động từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 106,
+      "content": "Maya Gupta received warm praise from shoppers for her _______ advice at the Cedar Cycle Shop helmet display.",
+      "options": {
+        "A": "helpful",
+        "B": "help",
+        "C": "helpfully",
+        "D": "helpfulness"
+      },
+      "correct_option": "A",
+      "explanation": "Giữa tính từ sở hữu 'her' và danh từ 'advice' (lời khuyên) cần một tính từ bổ nghĩa → chọn (A) 'helpful' (hữu ích). 'help' là danh/động từ, 'helpfully' là trạng từ và 'helpfulness' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "Noah Jenkins opened the Madison clothing boutique early so _______ could arrange the new cotton jackets in the front window.",
+      "options": {
+        "A": "him",
+        "B": "his",
+        "C": "himself",
+        "D": "he"
+      },
+      "correct_option": "D",
+      "explanation": "Vị trí trước động từ 'could arrange' trong mệnh đề chỉ mục đích cần đại từ nhân xưng đóng vai trò chủ ngữ → chọn (D) 'he'. 'him' là tân ngữ, 'his' là sở hữu, và 'himself' là đại từ phản thân.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 108,
+      "content": "Apartment residents are asked to _______ their empty recycling bins to the storage room after Sunday collection.",
+      "options": {
+        "A": "explain",
+        "B": "invite",
+        "C": "return",
+        "D": "depend"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm động từ phù hợp ngữ cảnh mang thùng rác tái chế về lại phòng chứa sau khi thu gom là 'return ... to' (trả/đưa lại về) → chọn (C). 'explain' (giải thích), 'invite' (mời) và 'depend' (phụ thuộc) không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 109,
+      "content": "A bright yellow notice about the Galway summer book sale is posted _______ the community bulletin board.",
+      "options": {
+        "A": "on",
+        "B": "into",
+        "C": "between",
+        "D": "without"
+      },
+      "correct_option": "A",
+      "explanation": "Thông báo được dán trên bề mặt bảng tin dùng giới từ 'on' ('posted on the community bulletin board') → chọn (A). 'into', 'between' và 'without' không phù hợp.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 110,
+      "content": "Customers frequently praise the _______ of the freshly baked sourdough loaves sold at Hearthstone Bakery in Portland.",
+      "options": {
+        "A": "soft",
+        "B": "softly",
+        "C": "soften",
+        "D": "softness"
+      },
+      "correct_option": "D",
+      "explanation": "Sau mạo từ 'the' và trước giới từ 'of' cần một danh từ làm tân ngữ cho động từ 'praise' → chọn (D) 'softness' (độ mềm). 'soft' là tính từ, 'softly' là trạng từ và 'soften' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 111,
+      "content": "Yesterday afternoon, Tessa Morales _______ twenty wooden crates of fresh apples for the GreenVale Market stand.",
+      "options": {
+        "A": "packs",
+        "B": "packed",
+        "C": "will pack",
+        "D": "is packing"
+      },
+      "correct_option": "B",
+      "explanation": "Trạng ngữ chỉ thời gian trong quá khứ 'Yesterday afternoon' (chiều hôm qua) yêu cầu động từ chia ở thì quá khứ đơn → chọn (B) 'packed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 112,
+      "content": "Please check the weekly class _______ on our website before visiting Pulse Fitness Studio for an evening workout.",
+      "options": {
+        "A": "schedule",
+        "B": "receipt",
+        "C": "luggage",
+        "D": "blanket"
+      },
+      "correct_option": "A",
+      "explanation": "Danh từ phù hợp để kiểm tra giờ học tại phòng tập trước khi đến là 'schedule' (lịch học/lịch trình) → chọn (A). 'receipt' (biên lai), 'luggage' (hành lý) và 'blanket' (chăn) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 113,
+      "content": "Oliver Grant usually takes the morning train downtown, _______ he rides his bicycle whenever the weather is sunny.",
+      "options": {
+        "A": "for",
+        "B": "so",
+        "C": "but",
+        "D": "nor"
+      },
+      "correct_option": "C",
+      "explanation": "Hai mệnh đề nêu hai lựa chọn đi lại đối lập (thường đi tàu, nhưng khi trời nắng thì đạp xe) → chọn liên từ đẳng lập chỉ sự tương phản (C) 'but' (nhưng).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 114,
+      "content": "Riverview Library recently hired two _______ part-time assistants to help young readers find picture books on weekends.",
+      "options": {
+        "A": "addition",
+        "B": "additional",
+        "C": "additionally",
+        "D": "add"
+      },
+      "correct_option": "B",
+      "explanation": "Trước cụm danh từ 'part-time assistants' cần một tính từ bổ nghĩa mang nghĩa 'bổ sung, thêm vào' → chọn (B) 'additional'. 'addition' là danh từ, 'additionally' là trạng từ và 'add' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Members of the Auckland running club meet _______ the main park fountain every Saturday at seven o'clock.",
+      "options": {
+        "A": "into",
+        "B": "among",
+        "C": "until",
+        "D": "near"
+      },
+      "correct_option": "D",
+      "explanation": "Giới từ chỉ vị trí hẹn gặp ở khu vực gần đài phun nước trong công viên là 'near' (gần) → chọn (D). 'into' chỉ hướng đi vào, 'among' dùng cho nhiều vật, còn 'until' chỉ thời gian.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 116,
+      "content": "The boutique clothing store on Oak Street is offering a twenty-percent _______ on all wool sweaters through Sunday.",
+      "options": {
+        "A": "discount",
+        "B": "promise",
+        "C": "corner",
+        "D": "reason"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm kết hợp chuẩn trong bán lẻ khi giảm giá theo phần trăm là 'a twenty-percent discount' (mức giảm giá 20%) → chọn (A). Các từ 'promise' (lời hứa), 'corner' (góc) và 'reason' (lý do) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 117,
+      "content": "Ji-Hoon Seo spoke _______ to the new gym members while showing them how to adjust the rowing machines.",
+      "options": {
+        "A": "clear",
+        "B": "clarity",
+        "C": "clearly",
+        "D": "clearness"
+      },
+      "correct_option": "C",
+      "explanation": "Sau nội động từ 'spoke' (nói) cần một trạng từ chỉ cách thức để bổ nghĩa → chọn (C) 'clearly' (một cách rõ ràng). 'clear' là tính từ, còn 'clarity' và 'clearness' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 118,
+      "content": "The apartment building's laundry room _______ tomorrow morning while technicians install two new washing machines.",
+      "options": {
+        "A": "closes",
+        "B": "closed",
+        "C": "has closed",
+        "D": "will be closed"
+      },
+      "correct_option": "D",
+      "explanation": "Mốc thời gian tương lai 'tomorrow morning' kết hợp chủ ngữ chỉ địa điểm 'laundry room' (được đóng cửa để kỹ thuật viên lắp máy) cần chia thì tương lai đơn thể bị động → chọn (D) 'will be closed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 119,
+      "content": "Every commuter bicycle purchased at Cedar Cycle Shop includes a free safety _______ during the first three months.",
+      "options": {
+        "A": "recipe",
+        "B": "inspection",
+        "C": "concert",
+        "D": "holiday"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm danh từ phù hợp với dịch vụ kiểm tra an toàn xe đạp miễn phí là 'safety inspection' (kiểm tra an toàn) → chọn (B). 'recipe' (công thức nấu ăn), 'concert' (buổi hòa nhạc) và 'holiday' (kỳ nghỉ) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 120,
+      "content": "Emily Scott knits warm wool scarves _______ are sold at small neighborhood clothing boutiques across Edinburgh.",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "whose",
+        "D": "whom"
+      },
+      "correct_option": "A",
+      "explanation": "Đại từ quan hệ thay thế cho danh từ chỉ vật 'warm wool scarves' và làm chủ ngữ cho động từ 'are sold' → chọn (A) 'that'. 'who' và 'whom' dùng cho người, còn 'whose' chỉ sự sở hữu.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 121,
+      "content": "_______ you finish using a weight bench at Pulse Fitness Studio, please wipe the surface with a clean towel.",
+      "options": {
+        "A": "Although",
+        "B": "Because of",
+        "C": "During",
+        "D": "After"
+      },
+      "correct_option": "D",
+      "explanation": "Theo sau chỗ trống là mệnh đề đầy đủ 'you finish using a weight bench' và câu diễn tả trình tự thời gian (sau khi dùng xong thì lau sạch) → chọn liên từ (D) 'After' (sau khi). 'Because of' và 'During' là giới từ không đi với mệnh đề.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 122,
+      "content": "GreenVale Market guarantees quick and _______ service at every checkout lane on busy Sunday mornings.",
+      "options": {
+        "A": "friend",
+        "B": "friendly",
+        "C": "friendliness",
+        "D": "befriended"
+      },
+      "correct_option": "B",
+      "explanation": "Liên từ 'and' nối hai tính từ song song bổ nghĩa cho danh từ 'service' ('quick and friendly service' = dịch vụ nhanh chóng và thân thiện) → chọn (B) 'friendly'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "Tenants in the Parkview building must notify the property office before _______ any large furniture deliveries.",
+      "options": {
+        "A": "answering",
+        "B": "forgetting",
+        "C": "arranging",
+        "D": "guessing"
+      },
+      "correct_option": "C",
+      "explanation": "Động từ phù hợp ngữ cảnh cư dân thông báo cho ban quản lý trước khi sắp xếp lịch giao đồ nội thất lớn là 'arranging' (sắp xếp) → chọn (C). Các lựa chọn khác không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 124,
+      "content": "Hearthstone Bakery will stay open _______ 9:00 P.M. on Fridays so commuters can pick up fresh bread on their way home.",
+      "options": {
+        "A": "until",
+        "B": "between",
+        "C": "among",
+        "D": "across"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ chỉ hành động kéo dài đến một mốc giờ cụ thể ('open until 9:00 P.M.' = mở cửa cho đến 9 giờ tối) → chọn (A) 'until'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 125,
+      "content": "Nina Kowalski works as a certified group fitness _______ at the studio's downtown Madison location.",
+      "options": {
+        "A": "instruct",
+        "B": "instruction",
+        "C": "instructor",
+        "D": "instructive"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm 'works as a ...' cần danh từ chỉ nghề nghiệp của người ('fitness instructor' = huấn luyện viên thể dục) → chọn (C) 'instructor'. 'instruct' là động từ, 'instruction' là sự hướng dẫn, còn 'instructive' là tính từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 126,
+      "content": "Because the library's quiet study area was completely _______, Jack Foster sat at a wooden table near the courtyard.",
+      "options": {
+        "A": "cheap",
+        "B": "full",
+        "C": "polite",
+        "D": "loose"
+      },
+      "correct_option": "B",
+      "explanation": "Tính từ hợp lý giải thích nguyên nhân Jack Foster phải ngồi bàn gần sân trong là khu tự học yên tĩnh đã kín chỗ → chọn (B) 'full' (đầy, hết chỗ).",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 127,
+      "content": "Over the past year, more than three hundred residents _______ for free weekend baking workshops at Hearthstone Bakery.",
+      "options": {
+        "A": "have registered",
+        "B": "register",
+        "C": "were registering",
+        "D": "will register"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm thời gian 'Over the past year' (trong suốt một năm qua) nối quá khứ tới hiện tại nên chia thì hiện tại hoàn thành → chọn (A) 'have registered'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 128,
+      "content": "Main Street will be closed to cars for the autumn farmers market; _______, cyclists should use the riverfront bike path.",
+      "options": {
+        "A": "otherwise",
+        "B": "however",
+        "C": "therefore",
+        "D": "meanwhile"
+      },
+      "correct_option": "C",
+      "explanation": "Hai mệnh đề nối bằng dấu chấm phẩy có quan hệ nguyên nhân – kết quả (đường đóng để tổ chức chợ nông sản, do đó người đi xe đạp nên đi lối ven sông) → chọn trạng từ nối (C) 'therefore' (vì vậy).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 129,
+      "content": "Riverview Library asks all visitors to speak _______ when walking through the second-floor reading room.",
+      "options": {
+        "A": "quiet",
+        "B": "quietness",
+        "C": "quieter",
+        "D": "quietly"
+      },
+      "correct_option": "D",
+      "explanation": "Sau động từ 'speak' (nói) cần trạng từ chỉ cách thức bổ nghĩa → chọn (D) 'quietly' (nhỏ nhẹ, khẽ). 'quiet' và 'quieter' là tính từ, còn 'quietness' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "Customers who bring a reusable mug to the bakery counter _______ fifty cents off any hot coffee or herbal tea.",
+      "options": {
+        "A": "invent",
+        "B": "receive",
+        "C": "permit",
+        "D": "follow"
+      },
+      "correct_option": "B",
+      "explanation": "Động từ phù hợp nghĩa được giảm 50 xu khi mang cốc cá nhân là 'receive' (nhận được ưu đãi giảm giá) → chọn (B). 'invent' (phát minh), 'permit' (cho phép) và 'follow' (theo sau) không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Saturday Farmers Market Booth Details",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Emily Scott &lt;emily@hearthstonebakery.com&gt;<br><strong>To:</strong> Oliver Grant &lt;ogrant@greenvalemarket.org&gt;<br><strong>Date:</strong> April 18<br><strong>Subject:</strong> Saturday Farmers Market Booth Details</div><p>Dear Mr. Grant,</p><p>Thank you for confirming our corner booth space for the opening weekend of GreenVale Market in Portland. Our bakers are busy preparing a selection of [[131]] loaves, cinnamon rolls, and berry tarts for Saturday morning shoppers.</p><p>As discussed on the phone, our delivery van will arrive at the east gate [[132]] 6:45 A.M. so we can set up our display tables before the market opens at eight o'clock. [[133]] We hope these extra items will encourage visitors to stop by and try our recipes.</p><p>Please send a quick [[134]] by Thursday afternoon if our booth number or unloading lane changes. I look forward to another wonderful market season with your team.</p><p>Best regards,<br>Emily Scott<br>Owner, Hearthstone Bakery</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "seasonal",
+            "B": "crowded",
+            "C": "patient",
+            "D": "plastic"
+          },
+          "correct_option": "A",
+          "explanation": "Tính từ phù hợp mô tả các loại bánh mì và bánh ngọt làm theo mùa tại tiệm bánh thủ công ở chợ nông sản là 'seasonal' (theo mùa) → chọn (A). 'crowded' (đông đúc), 'patient' (kiên nhẫn) và 'plastic' (bằng nhựa) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "from",
+            "B": "into",
+            "C": "by",
+            "D": "among"
+          },
+          "correct_option": "C",
+          "explanation": "Giới từ chỉ hạn chót/muộn nhất vào một thời điểm cụ thể ('arrive ... by 6:45 A.M.' = đến trước hoặc chậm nhất là 6:45 sáng) để kịp bày bàn trước giờ mở cửa → chọn (C) 'by'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "The downtown library will close early on Monday for carpet cleaning.",
+            "B": "We will also bring small sample slices and gluten-free muffins for passersby to taste.",
+            "C": "Several bicycle lanes near the bridge were repainted last October.",
+            "D": "Winter coat donations can be dropped off at the main apartment lobby."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) giới thiệu thêm bánh mẫu dùng thử và bánh muffin không chứa gluten, kết nối trực tiếp với cụm 'these extra items' (những món thêm này) ở câu liền sau → chọn (B).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "confirm",
+            "B": "confirmed",
+            "C": "confirming",
+            "D": "confirmation"
+          },
+          "correct_option": "D",
+          "explanation": "Sau mạo từ 'a' và tính từ 'quick' cần một danh từ làm tân ngữ cho động từ 'send' → chọn (D) 'confirmation' (lời/thư xác nhận).",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memorandum — Summer Reading Program Launch",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> All Riverview Library Staff and Volunteers<br><strong>FROM:</strong> Tessa Morales, Head Librarian<br><strong>DATE:</strong> May 26<br><strong>SUBJECT:</strong> Summer Community Reading Program</div><p>Our annual Summer Reading Program begins next Monday at the Edinburgh branch, and we expect a busy first week at the front desk. Over the past two weeks, the youth services team [[135]] colorful reading logs and sticker sheets for elementary students.</p><p>[[136]] Please keep extra starter packets stacked neatly behind the main counter so staff members can hand them out quickly during afternoon rushes. When signing up new participants, remember to explain the stamp rules [[137]] so young readers know how to track their progress.</p><p>[[138]], additional folding chairs will be placed near the south window before each Saturday morning story hour.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "prepares",
+            "B": "has prepared",
+            "C": "will be prepared",
+            "D": "was preparing"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm thời gian 'Over the past two weeks' (trong suốt hai tuần vừa qua) đi với thì hiện tại hoàn thành; chủ ngữ 'the youth services team' có tân ngữ đi kèm nên dùng dạng chủ động → chọn (B) 'has prepared'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Fresh loaves of rye bread are delivered to the café every morning.",
+            "B": "Gym members must bring a photo ID to renew their locker rentals.",
+            "C": "All exterior apartment balconies will be washed next Tuesday.",
+            "D": "Children who finish five books will receive a free canvas tote bag donated by local shops."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) bổ sung thông tin phần thưởng của Chương trình Đọc sách Mùa hè (trẻ đọc xong năm cuốn sẽ nhận túi vải từ các cửa hàng địa phương), nối mạch tự nhiên từ khâu chuẩn bị sổ đọc sách sang việc phát bộ khởi đầu ở câu sau → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "clearly",
+            "B": "clear",
+            "C": "clarity",
+            "D": "clearness"
+          },
+          "correct_option": "A",
+          "explanation": "Cần một trạng từ bổ nghĩa cho động từ 'explain' ('explain the stamp rules clearly' = giải thích quy định đóng dấu một cách rõ ràng) → chọn (A) 'clearly'.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "However",
+            "B": "Otherwise",
+            "C": "In addition",
+            "D": "Instead"
+          },
+          "correct_option": "C",
+          "explanation": "Đoạn cuối bổ sung thêm một công tác chuẩn bị khác cho giờ kể chuyện sáng thứ Bảy (bố trí thêm ghế xếp gần cửa sổ phía nam) → chọn cụm từ nối bổ sung (C) 'In addition' (ngoài ra).",
+          "skill_tags": ["part6_transition"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Resident Notice — Courtyard Upgrades & Hallway Painting",
+          "content": "<div class=\"notice-box\"><h3>PARKVIEW APARTMENTS — RESIDENT NOTICE</h3><p>To keep our Galway residence clean and well maintained, technicians will install new covered bicycle racks in the central courtyard [[139]] May 12 to May 15. During those four days, painters will also refresh the first-floor hallway walls.</p><p>The main street entrance and elevator will remain [[140]] to all tenants throughout the project. [[141]]</p><p>We apologize for any brief paint odors or daytime tool noise while crews are on site. Thank you for helping us maintain a safe and [[142]] home for everyone in the building.</p><p>Sincerely,<br>Jack Foster, Property Manager</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "on",
+            "B": "over",
+            "C": "into",
+            "D": "from"
+          },
+          "correct_option": "D",
+          "explanation": "Cấu trúc cặp giới từ chuẩn chỉ khoảng thời gian bắt đầu và kết thúc là 'from ... to ...' ('from May 12 to May 15') → chọn (D) 'from'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "accessible",
+            "B": "expensive",
+            "C": "delicious",
+            "D": "narrow"
+          },
+          "correct_option": "A",
+          "explanation": "Tính từ phù hợp để trấn an cư dân rằng cửa chính và thang máy vẫn sử dụng/ra vào bình thường trong thời gian sửa chữa là 'accessible' (có thể tiếp cận/sử dụng được) → chọn (A).",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Artisan fruit pies can be preordered online before Friday noon.",
+            "B": "Saturday story hour starts at ten o'clock in the children's room.",
+            "C": "Residents who store bicycles in the courtyard are asked to move them to the west patio before Sunday night.",
+            "D": "Boutique gift certificates do not expire and may be used on sale merchandise."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) đưa ra hướng dẫn thiết thực cho cư dân có xe đạp trong sân giữa (di dời tạm sang hiên phía tây trước tối Chủ nhật) để thợ lắp giá để xe mới ở đoạn trước → chọn (C).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "comfort",
+            "B": "comfortable",
+            "C": "comfortably",
+            "D": "comforted"
+          },
+          "correct_option": "B",
+          "explanation": "Liên từ 'and' nối hai tính từ song song cùng bổ nghĩa cho danh từ 'home' ('a safe and comfortable home' = một mái ấm an toàn và thoải mái) → chọn (B) 'comfortable'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — Commuter Fitness Partnership in Madison",
+          "content": "<h3>Local Fitness Studio and Bike Shop Team Up for Commuter Wellness</h3><p class=\"lead\"><em>By Nina Kowalski, Community Business Reporter</em></p><p>MADISON — Pulse Fitness Studio and Cedar Cycle Shop have launched a joint spring program encouraging daily physical [[143]] among neighborhood workers. Under the new partnership, commuters who ride their bicycles to work three days a week earn free weekend pass credits for strength and yoga classes.</p><p>Last month, more than 120 local residents [[144]] the Saturday kick-off ride organized by studio director Ji-Hoon Seo and shop manager Maya Gupta. [[145]]</p><p>Organizers plan to add monthly stretching clinics for cyclists and seasonal nutrition talks featuring produce from nearby markets. Both businesses hope the friendly neighborhood challenge will continue to [[146]] healthy habits across the city throughout the year.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "active",
+            "B": "actively",
+            "C": "activity",
+            "D": "activate"
+          },
+          "correct_option": "C",
+          "explanation": "Sau tính từ 'physical' cần một danh từ tạo thành cụm phổ biến 'physical activity' (hoạt động thể chất) làm tân ngữ cho động từ 'encouraging' → chọn (C) 'activity'.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "joined",
+            "B": "joins",
+            "C": "will join",
+            "D": "is joining"
+          },
+          "correct_option": "A",
+          "explanation": "Trạng ngữ chỉ mốc thời gian quá khứ 'Last month' (tháng trước) yêu cầu động từ chia ở thì quá khứ đơn → chọn (A) 'joined' (đã tham gia).",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Late book returns at the library are charged a small daily fee.",
+            "B": "Apartment balconies should remain clear of large storage boxes.",
+            "C": "Silk scarves from the autumn collection sold out within two days.",
+            "D": "Participants also received complimentary tire-pressure checks and safety lights at the Cedar Cycle Shop tent."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) dùng chủ ngữ 'Participants' quy chiếu tới hơn 120 cư dân vừa tham gia chuyến đạp xe khai mạc ở câu trước và nêu thêm quyền lợi do Cedar Cycle Shop cung cấp tại sự kiện → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "reduce",
+            "B": "support",
+            "C": "cancel",
+            "D": "borrow"
+          },
+          "correct_option": "B",
+          "explanation": "Động từ phù hợp ngữ cảnh hai đơn vị hy vọng thử thách cộng đồng sẽ tiếp tục thúc đẩy/hỗ trợ các thói quen lành mạnh là 'support' (hỗ trợ, cổ vũ) → chọn (B). 'reduce' (giảm), 'cancel' (hủy) và 'borrow' (mượn) sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

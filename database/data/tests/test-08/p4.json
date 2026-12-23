@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, Mr. Haddad. This is Brianna Hayes calling from the custom millwork shop at TimberCraft Builders in Austin. I'm following up on the curved white-oak reception panels we fabricated for CivicArch Studio's downtown renovation. During our final moisture check this morning, our head carpenter noticed that two wall sections warped slightly after unexpected humidity in the storage bay. Rather than installing timber that could split later, we are re-milling two replacement panels from kiln-dried stock. Because of this adjustment, delivery will shift from Tuesday to Thursday afternoon. Could you please call me back to confirm whether the building's freight elevator is available after two o'clock on Thursday?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is Ms. Hayes calling Mr. Haddad?",
+        "options": {
+          "A": "To request final design drawings for an office lobby",
+          "B": "To inform him of a revised delivery schedule for custom woodwork",
+          "C": "To confirm payment for a completed renovation project",
+          "D": "To invite him to inspect raw lumber at a warehouse"
+        },
+        "correct_option": "B",
+        "explanation": "Bà Hayes gọi để báo lịch giao các tấm ốp gỗ sồi trắng đặt riêng cho CivicArch Studio bị lùi từ thứ Ba sang chiều thứ Năm ('Because of this adjustment, delivery will shift from Tuesday to Thursday afternoon').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "What problem occurred at the TimberCraft Builders facility?",
+        "options": {
+          "A": "A delivery truck broke down before leaving Austin.",
+          "B": "The wrong shade of oak stain was applied to the panels.",
+          "C": "A milling machine malfunctioned during overnight production.",
+          "D": "Damp warehouse conditions caused two wood panels to lose their shape."
+        },
+        "correct_option": "D",
+        "explanation": "Khi kiểm tra độ ẩm lần cuối, thợ mộc trưởng phát hiện hai mảng tường gỗ bị cong nhẹ do độ ẩm bất thường trong kho ('two wall sections warped slightly after unexpected humidity in the storage bay').",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does Ms. Hayes ask Mr. Haddad to verify?",
+        "options": {
+          "A": "Access to a service elevator on Thursday afternoon",
+          "B": "The exact dimensions of the downtown reception desk",
+          "C": "Whether carpenters can work overnight on Tuesday",
+          "D": "If kiln-dried oak stock is approved by CivicArch Studio"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối lời nhắn đề nghị ông Haddad gọi lại xác nhận xem thang máy chở hàng của tòa nhà có sử dụng được sau 2 giờ chiều thứ Năm hay không ('confirm whether the building's freight elevator is available after two o'clock on Thursday').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): May I have your attention, please, MetroLine Transit passengers at Manchester Central Station. Beginning next Monday, construction crews will begin upgrading Platform Two on the Eastbound Green Line. Over the next three weeks, contractors will install tactile safety paving, energy-saving LED canopies, and step-free boarding ramps. While this work is underway, all Eastbound Green Line trains will bypass Platform Two and depart from Platform Five on the lower concourse instead. Airport express and Blue Line services will continue operating on their normal tracks. Transit ambassadors wearing bright yellow vests will be stationed near the central escalators to assist passengers carrying heavy luggage or using wheelchairs.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "What is the main purpose of the announcement?",
+        "options": {
+          "A": "To explain a fare increase on airport express routes",
+          "B": "To recruit transit ambassadors for Manchester Central Station",
+          "C": "To notify commuters about a temporary platform relocation",
+          "D": "To announce the launch of a new evening Blue Line schedule"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo cho biết trong thời gian nâng cấp Sân ga số 2, toàn bộ các chuyến tàu tuyến Green Line đi hướng Đông sẽ bỏ qua sân ga này và khởi hành từ Sân ga số 5 ở sảnh dưới ('all Eastbound Green Line trains will bypass Platform Two and depart from Platform Five on the lower concourse instead').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 75,
+        "content": "What improvement is being made to Platform Two?",
+        "options": {
+          "A": "Accessibility ramps and new lighting canopies are being added.",
+          "B": "Automatic ticket gates are replacing existing turnstiles.",
+          "C": "An underground walkway is being built to connect to the airport line.",
+          "D": "Old wooden benches are being replaced with heated seating."
+        },
+        "correct_option": "A",
+        "explanation": "Nhà thầu sẽ lắp đặt gạch dẫn hướng an toàn, mái che đèn LED tiết kiệm điện và dốc lên tàu không bậc ('install tactile safety paving, energy-saving LED canopies, and step-free boarding ramps').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 76,
+        "content": "Who will be positioned near the central escalators?",
+        "options": {
+          "A": "Electrical contractors inspecting the LED canopy wiring",
+          "B": "Security officers checking commuter transit passes",
+          "C": "Maintenance crews cleaning the lower concourse",
+          "D": "Station staff ready to help travelers who need assistance"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối nêu các nhân viên hỗ trợ giao thông mặc áo phản quang vàng sẽ túc trực gần thang cuốn trung tâm để giúp hành khách mang hành lý nặng hoặc đi xe lăn ('Transit ambassadors wearing bright yellow vests will be stationed near the central escalators to assist passengers').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Good morning, team. Before we wrap up CivicArch Studio's weekly site briefing here in Calgary, please look at the active project board on your screen. Under municipal building rules, every commercial build currently in the structural steel stage must pass an on-site weld inspection before interior work can begin. Since we have two builds in that stage right now, city engineers instructed us to schedule the higher-budget steel project for inspection tomorrow morning at eight. Once that walkthrough is booked, Jonas Berg will confirm with our general contractor that temporary perimeter fencing and safety harnesses are ready on site.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "CivicArch Studio — Calgary Active Builds",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Project Site</th><th>Lead Architect</th><th>Building Stage</th><th>Remaining Budget</th></tr></thead><tbody><tr><td>Harborview Annex</td><td>F. Cho</td><td>Foundation</td><td>$420,000</td></tr><tr><td>Northgate Atrium</td><td>D. Navarro</td><td>Structural Steel</td><td>$510,000</td></tr><tr><td>Horizon Plaza</td><td>J. Berg</td><td>Structural Steel</td><td>$680,000</td></tr><tr><td>Westbrook Hub</td><td>R. Shaw</td><td>Interior Millwork</td><td>$190,000</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A municipal weld inspector",
+          "B": "An architecture project manager",
+          "C": "A structural steel supplier",
+          "D": "A city zoning attorney"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói chủ trì cuộc họp giao ban công trường hàng tuần của CivicArch Studio tại Calgary, theo dõi tiến độ các dự án trên bảng và phân công nhiệm vụ cho Jonas Berg ('wrap up CivicArch Studio's weekly site briefing... Jonas Berg will confirm with our general contractor') → quản lý dự án kiến trúc.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which project site will be inspected tomorrow morning?",
+        "options": {
+          "A": "Harborview Annex",
+          "B": "Northgate Atrium",
+          "C": "Horizon Plaza",
+          "D": "Westbrook Hub"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói cho biết có hai công trình đang ở giai đoạn kết cấu thép ('two builds in that stage right now') và kỹ sư thành phố yêu cầu xếp lịch kiểm tra vào sáng mai cho dự án kết cấu thép có ngân sách cao hơn ('schedule the higher-budget steel project for inspection tomorrow morning'). Tra bảng: hai dự án Structural Steel là Northgate Atrium ($510,000) và Horizon Plaza ($680,000) → dự án ngân sách cao hơn là Horizon Plaza.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What will Jonas Berg do after the inspection is scheduled?",
+        "options": {
+          "A": "Submit revised budget figures to the Calgary planning office",
+          "B": "Order interior millwork materials for Westbrook Hub",
+          "C": "Meet city engineers at Harborview Annex",
+          "D": "Verify that required site safety equipment is in place"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối cho biết sau khi đặt lịch kiểm tra, Jonas Berg sẽ xác nhận với tổng thầu rằng hàng rào bảo vệ tạm thời và dây đai an toàn đã sẵn sàng tại công trường ('confirm with our general contractor that temporary perimeter fencing and safety harnesses are ready on site').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Welcome back to Green Built Radio, our weekly broadcast covering clean technology and urban construction. Today we're reporting from Copenhagen, where industrial districts are converting flat warehouse roofs into local power stations. When a warehouse roof sits empty in the sun, you are literally letting free electricity evaporate. Joining me right after this brief sponsor message is Anders Lind, chief engineer at Solis Energy Systems. He'll explain how his company's ultra-lightweight solar arrays lowered daytime electricity costs for logistics centers by forty percent without requiring costly steel reinforcement on older roof trusses. Visit our Web site afterward to download Copenhagen's updated commercial solar-rebate guide.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the radio program mainly about?",
+        "options": {
+          "A": "Generating solar power on commercial building rooftops",
+          "B": "Expanding public transportation routes across Copenhagen",
+          "C": "Replacing aging warehouse roofs with steel frames",
+          "D": "Reducing residential heating bills during the winter"
+        },
+        "correct_option": "A",
+        "explanation": "Chương trình đưa tin từ Copenhagen về việc biến mái nhà kho phẳng thành trạm phát điện và giới thiệu cuộc phỏng vấn với kỹ sư trưởng của Solis Energy Systems về hệ thống pin mặt trời áp mái ('converting flat warehouse roofs into local power stations').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"When a warehouse roof sits empty in the sun, you are literally letting free electricity evaporate\"?",
+        "options": {
+          "A": "Direct sunlight damages waterproof roofing membranes over time.",
+          "B": "Solar batteries lose stored power quickly in warm climates.",
+          "C": "Unused commercial rooftops represent a missed opportunity for clean energy.",
+          "D": "Warehouse cooling units consume too much power during summer afternoons."
+        },
+        "correct_option": "C",
+        "explanation": "Câu nói 'When a warehouse roof sits empty in the sun, you are literally letting free electricity evaporate' (khi mái nhà kho để trống dưới nắng, bạn đang để điện năng miễn phí bốc hơi mất) hàm ý việc bỏ trống mái nhà thương mại là lãng phí một nguồn năng lượng mặt trời sẵn có.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "According to the speaker, what is a benefit of Solis Energy Systems' solar panels?",
+        "options": {
+          "A": "They are manufactured entirely from recycled warehouse aluminum.",
+          "B": "They can be installed on older roofs without extra structural support.",
+          "C": "They qualify for a full refund through Copenhagen's rebate program.",
+          "D": "They operate at peak efficiency even without direct sunlight."
+        },
+        "correct_option": "B",
+        "explanation": "Hệ thống tấm pin siêu nhẹ của Solis Energy Systems giúp giảm 40% tiền điện ban ngày mà không cần gia cố khung vì kèo thép tốn kém trên mái cũ ('without requiring costly steel reinforcement on older roof trusses').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome everyone to today's orientation walk through Gothenburg's newly restored Riverfront Botanical Park, designed by GreenPath Landscaping. Before we step onto the cedar boardwalk, please keep strictly to the gravel and timber paths and avoid stepping inside the terraced rain gardens. The young sedge and willow seedlings planted there filter urban stormwater runoff, and heavy foot traffic can easily crush their roots. Our first stop is the sunken rainwater amphitheater, where terraced stone steps naturally slow down heavy rainfall. Afterward, senior horticulturist Keiko Mori will lead a short soil-composting demonstration beside the glass visitor pavilion.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why are visitors asked to stay on the gravel and timber paths?",
+        "options": {
+          "A": "Wet mud near the riverfront creates a slipping hazard.",
+          "B": "Landscaping crews are still pouring concrete near the boardwalk.",
+          "C": "Insects thrive inside the damp soil of the sunken amphitheater.",
+          "D": "Walking in the rain gardens could harm delicate stormwater plants."
+        },
+        "correct_option": "D",
+        "explanation": "Hướng dẫn viên giải thích các cây cói và liễu non mới trồng trong vườn mưa bậc thang có tác dụng lọc nước mưa đô thị và dễ bị giẫm gãy rễ nếu có người đi vào ('young sedge and willow seedlings... filter urban stormwater runoff, and heavy foot traffic can easily crush their roots').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "Which organization designed the renovated park?",
+        "options": {
+          "A": "GreenPath Landscaping",
+          "B": "TimberCraft Builders",
+          "C": "CivicArch Studio",
+          "D": "Gothenburg Botanical Society"
+        },
+        "correct_option": "A",
+        "explanation": "Câu mở đầu giới thiệu công viên thực vật ven sông mới phục hồi tại Gothenburg được thiết kế bởi GreenPath Landscaping ('designed by GreenPath Landscaping').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will happen near the glass visitor pavilion?",
+        "options": {
+          "A": "Guests will receive complimentary cedar seedlings to plant at home.",
+          "B": "Tour guides will hand out maps of Gothenburg's municipal parks.",
+          "C": "A horticulturist will demonstrate soil-composting techniques.",
+          "D": "City engineers will explain how the rainwater amphitheater was built."
+        },
+        "correct_option": "C",
+        "explanation": "Sau điểm dừng đầu tiên, chuyên gia làm vườn cao cấp Keiko Mori sẽ hướng dẫn buổi trình diễn ngắn về ủ phân đất bên cạnh nhà kính đón khách ('Keiko Mori will lead a short soil-composting demonstration beside the glass visitor pavilion').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Are dusty solar panels and undetected inverter faults quietly cutting into your commercial property's energy output? Keep your rooftop array running at peak efficiency with a Maintenance Care Plan from Solis Energy Systems. Every annual subscription includes twenty-four-seven output tracking, scheduled panel washing, and priority technician dispatch. Best of all, building owners who enroll before October thirty-first in the least expensive plan that includes battery storage diagnostics will receive a complimentary inverter calibration—a four-hundred-dollar value at no extra charge. Visit solisenergysystems.com today to schedule a free rooftop efficiency assessment with our certified solar engineers.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "Solis Energy Systems — Commercial Maintenance Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Tier</th><th>Annual Fee</th><th>Drone Scans</th><th>Battery Diagnostics</th></tr></thead><tbody><tr><td>Starter Roof</td><td>$1,400</td><td>1 per year</td><td>Not included</td></tr><tr><td>Solar Care Plus</td><td>$2,200</td><td>2 per year</td><td>Included</td></tr><tr><td>Commercial Pro</td><td>$3,500</td><td>4 per year</td><td>Included</td></tr><tr><td>Campus Grid</td><td>$5,800</td><td>Monthly</td><td>Included</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "Who is this advertisement most likely intended for?",
+        "options": {
+          "A": "Homeowners shopping for portable camping solar chargers",
+          "B": "Owners or managers of commercial buildings with solar roofs",
+          "C": "Drone photographers seeking aerial mapping contracts",
+          "D": "Utility technicians repairing municipal power lines"
+        },
+        "correct_option": "B",
+        "explanation": "Quảng cáo nhắc tới hiệu suất năng lượng của bất động sản thương mại ('commercial property's energy output') và ưu đãi dành cho chủ tòa nhà ('building owners').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the annual fee of the plan that qualifies for a complimentary inverter calibration?",
+        "options": {
+          "A": "$2,200",
+          "B": "$1,400",
+          "C": "$3,500",
+          "D": "$5,800"
+        },
+        "correct_option": "A",
+        "explanation": "Ưu đãi hiệu chuẩn bộ biến tần miễn phí áp dụng cho gói rẻ nhất trong số các gói có chẩn đoán pin lưu trữ ('the least expensive plan that includes battery storage diagnostics'). Tra bảng: các gói có Battery Diagnostics ('Included') gồm Solar Care Plus ($2,200), Commercial Pro ($3,500) và Campus Grid ($5,800) → gói rẻ nhất là Solar Care Plus với mức phí $2,200.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can prospective customers arrange on the company's Web site?",
+        "options": {
+          "A": "A thirty-day trial of monthly drone scanning",
+          "B": "Same-day installation of replacement rooftop batteries",
+          "C": "Online certification courses for property managers",
+          "D": "A free evaluation of their rooftop solar performance"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối mời khách hàng truy cập website để đặt lịch đánh giá hiệu suất mái điện mặt trời miễn phí cùng kỹ sư được chứng nhận ('schedule a free rooftop efficiency assessment with our certified solar engineers').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Good evening, everyone, and thank you for joining us in Austin for tonight's Sustainable Building Awards banquet. It is my privilege to present the Civic Architecture Leadership Award to Diego Navarro, founding partner at CivicArch Studio. Over the past twelve years, Diego has shown how underused industrial warehouses can be transformed into bright, energy-positive community hubs. By championing locally harvested mass timber instead of high-carbon poured concrete, his recent transit pavilion reduced structural construction emissions by nearly fifty percent. Before Diego delivers tonight's keynote talk on adaptive building reuse, please join me in congratulating him and welcoming him to the podium.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the main purpose of the speaker's remarks?",
+        "options": {
+          "A": "To announce a partnership between two Austin construction firms",
+          "B": "To thank municipal officials for funding a new transit pavilion",
+          "C": "To present an industry award and introduce the evening's main speaker",
+          "D": "To recruit architectural engineers for CivicArch Studio"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói trao Giải thưởng Lãnh đạo Kiến trúc Đô thị cho Diego Navarro và mời ông lên bục phát biểu bài diễn văn chính ('present the Civic Architecture Leadership Award to Diego Navarro... Before Diego delivers tonight's keynote talk... welcoming him to the podium').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "How did Mr. Navarro reduce construction emissions on his recent transit pavilion?",
+        "options": {
+          "A": "By importing prefabricated steel columns from northern Europe",
+          "B": "By building with locally sourced structural wood instead of concrete",
+          "C": "By eliminating exterior glass walls to conserve indoor heat",
+          "D": "By powering on-site construction equipment exclusively with batteries"
+        },
+        "correct_option": "B",
+        "explanation": "Ông giảm gần 50% lượng khí thải xây dựng nhờ ưu tiên dùng gỗ khối khai thác tại địa phương thay cho bê tông đổ hàm lượng carbon cao ('championing locally harvested mass timber instead of high-carbon poured concrete').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will happen immediately after this introduction?",
+        "options": {
+          "A": "Banquet guests will vote on next year's design finalists.",
+          "B": "CivicArch Studio will unveil blueprints for an Austin warehouse.",
+          "C": "Dinner will be served in the banquet hall.",
+          "D": "Mr. Navarro will give a speech about repurposing existing structures."
+        },
+        "correct_option": "D",
+        "explanation": "Câu kết dẫn trực tiếp sang bài phát biểu chính của Diego Navarro về tái sử dụng thích ứng công trình cũ ('deliver tonight's keynote talk on adaptive building reuse').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling TimberCraft Builders' Order Support Desk in Calgary, serving commercial contractors, architects, and custom furniture makers. Because spring commercial renovation orders have surged across western Canada, our support desk is experiencing wait times of over twenty-five minutes this morning. To check shipment tracking on an existing cabinetry order or download CAD installation drawings, please sign in to the TimberCraft Trade Portal using your six-digit contractor ID. If you are calling to report damaged millwork or missing hardware delivered to a job site today, press three now to reach a quality-assurance specialist. Otherwise, please stay on the line.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Who is this recorded telephone message intended for?",
+        "options": {
+          "A": "Trade professionals purchasing custom woodworking supplies",
+          "B": "Job applicants inquiring about carpenter positions in Calgary",
+          "C": "Homeowners scheduling residential kitchen remodeling quotes",
+          "D": "Truck drivers requesting directions to the loading dock"
+        },
+        "correct_option": "A",
+        "explanation": "Lời nhắn tự động nêu rõ đường dây phục vụ các nhà thầu thương mại, kiến trúc sư và thợ đóng nội thất đặt hàng ('serving commercial contractors, architects, and custom furniture makers').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"our support desk is experiencing wait times of over twenty-five minutes this morning\"?",
+        "options": {
+          "A": "Support representatives limit phone consultations to twenty-five minutes.",
+          "B": "Contractor identification numbers reset every twenty-five minutes.",
+          "C": "Callers should check standard order updates online rather than staying on hold.",
+          "D": "Quality-assurance specialists will return missed calls within twenty-five minutes."
+        },
+        "correct_option": "C",
+        "explanation": "Ngay sau khi thông báo thời gian chờ máy vượt quá 25 phút ('our support desk is experiencing wait times of over twenty-five minutes this morning'), hệ thống hướng dẫn đăng nhập TimberCraft Trade Portal để tra cứu vận đơn và tải bản vẽ CAD → hàm ý khuyên người gọi tra cứu trực tuyến thay vì chờ máy.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "When should a caller press three?",
+        "options": {
+          "A": "When requesting a new six-digit contractor ID",
+          "B": "When reporting defective woodwork received at a project site",
+          "C": "When downloading architectural CAD drawings",
+          "D": "When placing a rush order for spring renovation cabinetry"
+        },
+        "correct_option": "B",
+        "explanation": "Người gọi báo cáo sản phẩm mộc bị hư hỏng hoặc thiếu phụ kiện giao tới công trường trong hôm nay được hướng dẫn bấm phím 3 ('report damaged millwork or missing hardware delivered to a job site today, press three now').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Welcome back from the midday break for the afternoon workshops at the Manchester Urban Green Symposium. Before we divide into groups, please make one adjustment on your printed timetable. Building technicians are replacing a faulty overhead projector inside Cedar Hall until two-thirty, so the earlier workshop scheduled for Cedar Hall has been relocated across the courtyard to Room 108. The later session listed for Cedar Hall will proceed there as scheduled once repairs conclude. Also, remember to scan the QR badge posted outside each workshop entrance, as we no longer collect paper sign-in sheets for continuing-education credits.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Manchester Urban Green Symposium — Afternoon Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Session</th><th>Presenter</th><th>Location</th></tr></thead><tbody><tr><td>1:15 – 2:15 P.M.</td><td>Permeable Paving for City Plazas</td><td>R. Shaw</td><td>Cedar Hall</td></tr><tr><td>2:00 – 3:00 P.M.</td><td>Custom Acoustic Wood Joinery</td><td>B. Hayes</td><td>Room 104</td></tr><tr><td>3:00 – 4:00 P.M.</td><td>Commercial Rooftop Solar Retrofits</td><td>A. Lind</td><td>Cedar Hall</td></tr><tr><td>4:15 – 5:15 P.M.</td><td>Transit Corridor Tree Canopy Design</td><td>K. Mori</td><td>Oak Room</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has a workshop room been changed?",
+        "options": {
+          "A": "Attendance for the afternoon sessions exceeded Cedar Hall's capacity.",
+          "B": "Lunch catering equipment is still being cleared from the courtyard.",
+          "C": "A presenter requested extra demonstration tables for wood joinery.",
+          "D": "Audiovisual equipment in one of the halls is being repaired."
+        },
+        "correct_option": "D",
+        "explanation": "Lý do đổi phòng là kỹ thuật viên tòa nhà đang thay máy chiếu trần bị hỏng tại Cedar Hall đến 2 giờ 30 ('replacing a faulty overhead projector inside Cedar Hall until two-thirty').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop has been moved to Room 108?",
+        "options": {
+          "A": "Permeable Paving for City Plazas",
+          "B": "Custom Acoustic Wood Joinery",
+          "C": "Commercial Rooftop Solar Retrofits",
+          "D": "Transit Corridor Tree Canopy Design"
+        },
+        "correct_option": "A",
+        "explanation": "Chỉ chuyên đề SỚM HƠN xếp tại Cedar Hall được chuyển sang Phòng 108, còn chuyên đề sau vẫn giữ nguyên tại Cedar Hall sau khi sửa xong ('the earlier workshop scheduled for Cedar Hall has been relocated across the courtyard to Room 108'). Tra bảng: hai chuyên đề tại Cedar Hall là Permeable Paving for City Plazas (1:15 – 2:15 P.M.) và Commercial Rooftop Solar Retrofits (3:00 – 4:00 P.M.) → chuyên đề sớm hơn là Permeable Paving for City Plazas.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "How should attendees record their workshop participation for credits?",
+        "options": {
+          "A": "By signing a printed attendance sheet at the registration desk",
+          "B": "By emailing their notes to the session presenter afterward",
+          "C": "By scanning a code displayed outside each workshop room",
+          "D": "By submitting a feedback form during the final Oak Room session"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói dặn người tham dự quét thẻ mã QR dán bên ngoài cửa mỗi phòng hội thảo thay cho tờ ký tên giấy để tính tín chỉ đào tạo liên tục ('scan the QR badge posted outside each workshop entrance').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, distinguished guests, and welcome to Gothenburg for the annual Nordic Sustainable Infrastructure Summit, jointly hosted by MetroLine Transit and CivicArch Studio. Every seat in this auditorium was claimed three weeks before registration even closed. Over the next two days, transit planners, structural architects, and solar engineers from eighteen countries will examine low-emission rail corridors and timber-built commuter stations. Shortly, Rebecca Shaw, MetroLine Transit's director of station modernization, will present our opening case study on zero-emission transit hubs. Please note that wireless translation headsets may be borrowed at the lobby desk with a photo ID, and tonight's reception begins at six o'clock.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"Every seat in this auditorium was claimed three weeks before registration even closed\"?",
+        "options": {
+          "A": "Several late registrants had to attend the summit remotely.",
+          "B": "Demand to attend this year's summit was exceptionally high.",
+          "C": "The auditorium seating layout was reduced to expand the lobby.",
+          "D": "Registration deadlines were extended to accommodate international guests."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'Every seat in this auditorium was claimed three weeks before registration even closed' (mọi chỗ ngồi trong khán phòng này đã kín từ ba tuần trước khi cổng đăng ký kịp đóng) hàm ý nhu cầu và sự quan tâm tham dự hội nghị năm nay cực kỳ cao.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What will Ms. Shaw discuss in her opening presentation?",
+        "options": {
+          "A": "Budget forecasts for joint European architecture studios",
+          "B": "Safety regulations for high-speed rail maintenance crews",
+          "C": "Landscaping guidelines for coastal parks in Gothenburg",
+          "D": "Upgrading commuter rail stations to eliminate emissions"
+        },
+        "correct_option": "D",
+        "explanation": "Bà Rebecca Shaw, Giám đốc hiện đại hóa nhà ga của MetroLine Transit, sắp trình bày nghiên cứu điển hình mở màn về các trung tâm trung chuyển không phát thải ('present our opening case study on zero-emission transit hubs').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "What do attendees need in order to borrow translation headsets?",
+        "options": {
+          "A": "A refundable cash deposit paid at the auditorium door",
+          "B": "A printed invitation to tonight's six o'clock reception",
+          "C": "An official identification document with a photograph",
+          "D": "Proof of employment with one of the sponsoring organizations"
+        },
+        "correct_option": "C",
+        "explanation": "Tai nghe phiên dịch không dây có thể mượn tại quầy tiền sảnh bằng giấy tờ tùy thân có ảnh ('wireless translation headsets may be borrowed at the lobby desk with a photo ID').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  }
+]

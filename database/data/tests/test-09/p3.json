@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Julian, we're forty-eight hours out from presenting Prism Creative Agency's global launch deck for the Solace fragrance campaign here in London, and our outdoor media rollout is already slipping.\nM (UK): Didn't our media-buying vendor lock in the Piccadilly digital billboard takeover last Tuesday?\nW (US): They missed the reservation cutoff before quarterly rates jumped, so the original prime-time slots were snapped up by an athletic apparel brand.\nM (UK): That's a setback, though Naomi Takahashi already pitched a compelling workaround—pairing boutique window installations in Mayfair with commuter shelter wraps near Regent Street.\nW (US): Smart pivot. I'll call Naomi right now to rebalance the media budget, and then I'll send out the embargoed press kits to our lifestyle editors.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "What kind of campaign are the speakers preparing in London?",
+        "options": {
+          "A": "A seasonal athletic apparel promotion",
+          "B": "A global launch for a fragrance line",
+          "C": "A grand opening for a Mayfair department store",
+          "D": "A regional transit safety awareness drive"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ mở đầu bằng việc nhắc sắp đến buổi thuyết trình chiến dịch ra mắt toàn cầu cho dòng nước hoa Solace tại London ('presenting Prism Creative Agency's global launch deck for the Solace fragrance campaign').",
+        "skill_tags": ["part3_main_topic", "part3_detail"]
+      },
+      {
+        "question_number": 33,
+        "content": "Why did the outdoor advertising plan fall behind schedule?",
+        "options": {
+          "A": "Digital screens in Piccadilly are undergoing technical repairs.",
+          "B": "City regulators rejected the fragrance artwork as too provocative.",
+          "C": "Lifestyle editors requested changes to the campaign slogan.",
+          "D": "The media buyer failed to book billboard slots before a rate increase."
+        },
+        "correct_option": "D",
+        "explanation": "Khi người nam hỏi đối tác mua quảng cáo đã chốt bảng điện tử Piccadilly chưa, người nữ đáp họ bỏ lỡ hạn đặt chỗ trước khi giá quý tăng nên khung giờ đẹp bị thương hiệu đồ thể thao lấy mất ('missed the reservation cutoff before quarterly rates jumped').",
+        "skill_tags": ["part3_reason", "part3_problem"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Consult Naomi Takahashi on budget adjustments and email press kits",
+          "B": "Ask the athletic apparel brand to share the Piccadilly billboard",
+          "C": "Postpone the client presentation by forty-eight hours",
+          "D": "Inspect the commuter shelter wraps along Regent Street"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ nói sẽ gọi ngay cho Naomi để cân đối lại ngân sách truyền thông rồi gửi bộ thông cáo báo chí có lệnh cấm đăng trước cho các biên tập viên ('call Naomi right now to rebalance the media budget, and then I'll send out the embargoed press kits').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Evelyn, CopperLens Productions needs to courier the documentary rough cut to the Toronto film festival's screener duplication house tomorrow morning. Are the picture-locked files ready for export?\nW (CA): Half the night-exterior reels still have mismatched color temperatures from the B-camera.\nM (AU): Ah, I thought the assistant colorist balanced those harbourfront scenes on Monday.\nW (CA): She ran out of studio hours before finishing the tungsten-to-daylight LUT pass. If we export as is, the shadow grain will look jarring on a theater projector.\nM (AU): Fair enough—we can't risk a muddy screener. Let's have Sebastien Moreau run an overnight color-correction batch while I finalize and sign off on the music licensing cue sheet.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Booking travel for a documentary crew in Toronto",
+          "B": "Purchasing a new B-camera for night filming",
+          "C": "Readying a documentary cut for festival submission",
+          "D": "Composing an original musical score for a harbor scene"
+        },
+        "correct_option": "C",
+        "explanation": "Hai người đang kiểm tra tiến độ hoàn thiện bản dựng phim tài liệu của CopperLens Productions để gửi đến đơn vị nhân bản bản chiếu cho liên hoan phim Toronto ('courier the documentary rough cut to the Toronto film festival's screener duplication house').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the woman imply when she says, \"Half the night-exterior reels still have mismatched color temperatures from the B-camera.\"?",
+        "options": {
+          "A": "The film files are not yet ready to be exported for duplication.",
+          "B": "The duplication house lost half of the documentary footage.",
+          "C": "The harbourfront scenes need to be reshot with better lighting.",
+          "D": "The theater projector in Toronto is poorly calibrated."
+        },
+        "correct_option": "A",
+        "explanation": "Khi người nam hỏi các tệp đã sẵn sàng xuất bản gửi đi nhân bản chưa, người nữ đáp nửa số cuộn cảnh ngoại ban đêm từ máy quay B vẫn bị lệch nhiệt độ màu, ngụ ý phim chưa thể xuất file ngay vì chất lượng hình ảnh khi chiếu rạp sẽ rất thô.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the man say he will handle?",
+        "options": {
+          "A": "Applying an overnight color-correction pass to the reels",
+          "B": "Extending the studio booking for the assistant colorist",
+          "C": "Testing the exported screener on a theater projector",
+          "D": "Completing the paperwork for music licensing rights"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam giao phần chỉnh màu qua đêm cho Sebastien Moreau còn bản thân anh sẽ hoàn tất và ký bảng kê bản quyền âm nhạc ('finalize and sign off on the music licensing cue sheet').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for jumping into Studio B between sessions, Tessa and Marcus. I just scrubbed through yesterday's Wavelength Studios podcast tape with the Sydney urban planner, and Guest Mic Two has a hollow room echo plus a faint low-end rumble.\nM (AU): Could the overhead LED lighting grid be causing electrical hum in that XLR channel, Zoe?\nW2 (UK): Actually, the noise floor is clean of electrical buzz. When I inspected the booth after Tuesday's four-person panel, two corner bass traps were unlatched and tilted away from the wall.\nW1 (US): That explains the boxy resonance. Can we salvage the interview before Friday's syndication feed?\nW2 (UK): Easily—I'll run a spectral de-reverb pass on the guest track and re-secure the acoustic panels before our afternoon voice-over.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What audio issue are the speakers troubleshooting?",
+        "options": {
+          "A": "A guest's voice-over recording was accidentally erased.",
+          "B": "One microphone track picked up room echo and low-frequency noise.",
+          "C": "The studio's syndication feed dropped out during a live broadcast.",
+          "D": "Background traffic from outside Sydney entered the booth."
+        },
+        "correct_option": "B",
+        "explanation": "Zoe (W1) cho biết khi rà lại bản thu podcast hôm qua ở Studio B, kênh micro khách mời số 2 bị vang phòng và ù trầm nhẹ ('Guest Mic Two has a hollow room echo plus a faint low-end rumble').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 39,
+        "content": "What does Marcus suggest might be responsible for the issue?",
+        "options": {
+          "A": "A faulty headphone amplifier on the console",
+          "B": "Too many panelists crowding into Studio B",
+          "C": "Electrical interference from the studio's ceiling lights",
+          "D": "Outdated firmware on the digital audio recorder"
+        },
+        "correct_option": "C",
+        "explanation": "Marcus (M) hỏi liệu dàn đèn LED treo trần có thể gây nhiễu điện trên kênh XLR đó không ('Could the overhead LED lighting grid be causing electrical hum in that XLR channel').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What does Tessa plan to do before the afternoon session?",
+        "options": {
+          "A": "Clean up the vocal track digitally and refasten the acoustic panels",
+          "B": "Re-record the urban planner's interview in a larger booth",
+          "C": "Replace the XLR cabling beneath the overhead lighting rig",
+          "D": "Delay Friday's syndication feed until next week"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, Tessa (W2) khẳng định xử lý được bằng cách chạy bộ lọc khử vang phổ âm trên bản thu khách mời và gắn chặt lại các tấm tiêu âm trước buổi thu chiều nay ('run a spectral de-reverb pass... and re-secure the acoustic panels').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Marcus, our offset printer in Amsterdam just pinged Folio Press Publishing asking for press-ready PDFs of Tessa Van Dijk's architectural monograph by five o'clock.\nM (US): Hold off on uploading the master files. Our senior proofreader flagged two issues in Chapter Four just an hour ago.\nW (CA): Oh no—was it another typesetting glitch with the fold-out diagrams?\nM (US): Worse: several metric-to-imperial conversions are inconsistent in the captions, and three archival blueprint credits are missing entirely.\nW (CA): Good catch. Let's pause the print release until Arjun Mehta verifies the archive licensing paperwork, and I'll have the copy editor standardize those measurements.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "What type of book is Folio Press Publishing preparing for print?",
+        "options": {
+          "A": "A travel guidebook to Amsterdam",
+          "B": "A compilation of museum essays",
+          "C": "A hardcover photography manual",
+          "D": "An architectural monograph"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ nói nhà in tại Amsterdam đang chờ tệp PDF sẵn sàng in cho chuyên khảo kiến trúc của Tessa Van Dijk ('Tessa Van Dijk's architectural monograph').",
+        "skill_tags": ["part3_detail", "part3_main_topic"]
+      },
+      {
+        "question_number": 42,
+        "content": "What errors did the proofreader uncover in Chapter Four?",
+        "options": {
+          "A": "Inverted fold-out diagrams and blurred page numbers",
+          "B": "Inconsistent unit conversions and omitted image credits",
+          "C": "Misspelled Dutch street names in the chapter index",
+          "D": "Low-resolution scans of modern residential photographs"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nêu hai lỗi được người hiệu đính phát hiện ở Chương 4: quy đổi đơn vị mét-anh không đồng nhất trong chú thích và thiếu hoàn toàn ba dòng ghi nguồn bản vẽ lưu trữ ('metric-to-imperial conversions are inconsistent... and three archival blueprint credits are missing').",
+        "skill_tags": ["part3_detail", "part3_problem"]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the woman say she will ask the copy editor to do?",
+        "options": {
+          "A": "Upload the corrected PDFs to the Amsterdam printer tonight",
+          "B": "Obtain new archival blueprints from Tessa Van Dijk",
+          "C": "Make the measurement captions uniform across the text",
+          "D": "Negotiate a print deadline extension with Arjun Mehta"
+        },
+        "correct_option": "C",
+        "explanation": "Ở câu cuối, trong khi chờ Arjun Mehta xác nhận giấy phép bản quyền lưu trữ, người nữ nói cô sẽ nhờ biên tập viên bản thảo chuẩn hóa lại các số đo ('have the copy editor standardize those measurements').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Zoe, the visiting string ensemble from the Sydney Conservatory just phoned Stradivari Music House to reserve one of our private acoustic audition suites for tomorrow afternoon.\nW (AU): Wonderful—we'll want to match them with the right room. How many musicians are in their group?\nM (UK): Six players in total, plus they're bringing two antique cellos and a Baroque lute, so their instrument conservator requires precision climate control between forty-five and fifty percent humidity.\nW (AU): Got it. Also, their conservatory travel voucher caps room rental at four hundred dollars for the half-day block.\nM (UK): Let's check the rate sheet—only one suite fits their headcount, humidity spec, and budget ceiling. I'll email the tour manager our booking confirmation right away.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Stradivari Music House — Private Audition Suites",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Suite Name</th><th>Seating Capacity</th><th>Humidity Control</th><th>Half-Day Rate</th></tr></thead><tbody><tr><td>Brahms Room</td><td>4 musicians</td><td>Precision (45–50%)</td><td>$320</td></tr><tr><td>Paganini Room</td><td>8 musicians</td><td>Standard (Unregulated)</td><td>$350</td></tr><tr><td>Guarneri Hall</td><td>12 musicians</td><td>Precision (45–50%)</td><td>$540</td></tr><tr><td>Vivaldi Room</td><td>8 musicians</td><td>Precision (45–50%)</td><td>$380</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Where do the speakers most likely work?",
+        "options": {
+          "A": "At a specialty musical instrument store",
+          "B": "At a university music conservatory",
+          "C": "At an antique furniture restoration workshop",
+          "D": "At a commercial HVAC engineering firm"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nói nhóm hòa tấu ghé thăm đã gọi tới Stradivari Music House để đặt phòng thử đàn riêng ('phoned Stradivari Music House to reserve one of our private acoustic audition suites').",
+        "skill_tags": ["part3_detail", "part3_main_topic"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. Which audition suite should the speakers reserve?",
+        "options": {
+          "A": "Brahms Room",
+          "B": "Paganini Room",
+          "C": "Guarneri Hall",
+          "D": "Vivaldi Room"
+        },
+        "correct_option": "D",
+        "explanation": "Nhóm có 6 nhạc công (loại Brahms Room chỉ chứa 4 người), cần kiểm soát độ ẩm chính xác 45–50% (loại Paganini Room chỉ có mức Standard không điều tiết), và mức phí tối đa 400 USD cho nửa ngày (loại Guarneri Hall giá 540 USD). Chỉ Vivaldi Room (8 chỗ, Precision 45–50%, 380 USD) đáp ứng cả ba điều kiện.",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 46,
+        "content": "What will the man do immediately?",
+        "options": {
+          "A": "Deliver two antique cellos to the Sydney Conservatory",
+          "B": "Send a reservation confirmation to the tour manager",
+          "C": "Calibrate the hygrometers in Guarneri Hall",
+          "D": "Request a higher travel voucher from the ensemble"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, người nam nói sẽ gửi email xác nhận đặt phòng ngay cho người quản lý chuyến lưu diễn ('email the tour manager our booking confirmation right away').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Sebastien, Prism Creative Agency's Amsterdam packaging client wants to lock in production for their limited-edition loose-leaf tea canisters this afternoon. Should I release the vector die-lines to the tin fabricator?\nM (CA): The metallic foil swatch proofs didn't clear quality control this morning.\nW (US): Really? I thought our print vendor nailed the copper-leaf embossing on the second press check.\nM (CA): The register looked sharp, but the matte overcoat cracked along the curved lid seam during drop testing.\nW (US): Better to catch that now than scrap ten thousand tins. I'll call Tessa Van Dijk to expedite a flexible-resin swatch sample by courier.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What product packaging are the speakers developing?",
+        "options": {
+          "A": "Glass bottles for cold-pressed olive oil",
+          "B": "Folding paperboard sleeves for vinyl records",
+          "C": "Embossed metal canisters for specialty tea",
+          "D": "Insulated gift boxes for artisan chocolates"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ nhắc đến khách hàng bao bì tại Amsterdam đang muốn chốt sản xuất hộp thiếc đựng trà lá phiên bản giới hạn ('limited-edition loose-leaf tea canisters') với kỹ thuật dập nổi lá đồng ('copper-leaf embossing').",
+        "skill_tags": ["part3_detail", "part3_main_topic"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the man imply when he says, \"The metallic foil swatch proofs didn't clear quality control this morning.\"?",
+        "options": {
+          "A": "The tin fabricator delivered the wrong canister dimensions.",
+          "B": "The final packaging files should not be sent to production yet.",
+          "C": "The client rejected the agency's copper color palette.",
+          "D": "The courier lost the overnight shipment from Amsterdam."
+        },
+        "correct_option": "B",
+        "explanation": "Khi người nữ hỏi có nên xuất bản vẽ khuôn cắt vector gửi cho nhà sản xuất hộp thiếc chiều nay không, người nam trả lời các mẫu thử ép nhũ kim loại đã trượt kiểm định chất lượng sáng nay vì lớp phủ nứt ở mép nắp cong, ngụ ý chưa thể gửi tệp cho bên gia công.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 49,
+        "content": "What does the woman offer to do?",
+        "options": {
+          "A": "Inspect ten thousand finished tins at the factory",
+          "B": "Simplify the curved lid seam in the vector die-lines",
+          "C": "Cancel the limited-edition canister launch entirely",
+          "D": "Arrange rush delivery of a revised coating sample"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nữ nói sẽ gọi cho Tessa Van Dijk để chuyển phát nhanh mẫu thử dùng lớp phủ nhựa dẻo mới ('call Tessa Van Dijk to expedite a flexible-resin swatch sample by courier').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Naomi and Marcus, we're losing soft morning light in this Los Angeles courtyard, and the high-noon glare is already blowing out the highlights on these brushed-aluminum speakers.\nM2 (CA): We can tame the contrast quickly, Julian. If my grips rig a twelve-by-twelve silk diffuser overhead on heavy C-stands, it'll wrap the product in even illumination.\nW (UK): Let's also tether the medium-format camera directly to my calibrated monitor so I can check specular reflections in real time.\nM1 (US): Good call—that saves us heavy retouching in post. Naomi, before Marcus sets the rig, could you verify with the building concierge whether sandbags and stand footprints are allowed on the travertine terrace?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What challenge are the speakers facing during the photo shoot?",
+        "options": {
+          "A": "Harsh overhead sunlight is creating excessive glare on metallic surfaces.",
+          "B": "A tethered medium-format camera failed to connect to the monitor.",
+          "C": "Noise from courtyard maintenance crews is disrupting the filming.",
+          "D": "Cloud cover has forced the crew to move indoors prematurely."
+        },
+        "correct_option": "A",
+        "explanation": "Julian (M1) nói ánh nắng dịu buổi sáng đã hết và ánh chói giữa trưa đang làm cháy sáng các chi tiết trên loa nhôm xước ('the high-noon glare is already blowing out the highlights on these brushed-aluminum speakers').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 51,
+        "content": "What equipment does Marcus propose setting up?",
+        "options": {
+          "A": "A backdrop screen behind the travertine terrace",
+          "B": "A pair of battery-powered strobe lights",
+          "C": "An overhead fabric diffuser mounted on stands",
+          "D": "A motorized slider rail for wide-angle shots"
+        },
+        "correct_option": "C",
+        "explanation": "Marcus (M2) đề xuất cho nhóm kỹ thuật dựng tấm tản sáng lụa 12x12 phía trên bằng chân đèn nặng C-stand ('rig a twelve-by-twelve silk diffuser overhead on heavy C-stands').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 52,
+        "content": "What does Julian ask Naomi to check with the building concierge?",
+        "options": {
+          "A": "Where the crew can park their grip truck in Los Angeles",
+          "B": "Whether the courtyard power outlets support a monitor",
+          "C": "How late CopperLens Productions may stay on site",
+          "D": "If lighting stands and weights are permitted on the stone floor"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, Julian (M1) nhờ Naomi hỏi người quản lý tòa nhà xem bao cát và chân đèn có được phép đặt trên sân lát đá travertine không ('verify with the building concierge whether sandbags and stand footprints are allowed on the travertine terrace').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Arjun, we have a PR headache on our hands for tomorrow's Toronto press briefing. A prominent tech columnist just posted a quote from our confidential background memo twenty-four hours before the embargo lifts.\nM (US): Evelyn Cho caught that leak at seven this morning and already phoned the magazine's managing editor.\nW (AU): Thank goodness. Did they agree to pull the premature post?\nM (US): Yes—the editor took the snippet offline right away and promised to run the full launch profile cleanly at nine tomorrow morning.\nW (AU): That's a huge relief. Since the media cycle is locked again, I'll move our virtual press Q-and-A thirty minutes earlier so broadcast producers in Los Angeles can join live.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What problem does the woman report at the beginning of the conversation?",
+        "options": {
+          "A": "A keynote speaker canceled an appearance in Toronto.",
+          "B": "A journalist published embargoed material ahead of schedule.",
+          "C": "A magazine refused to cover the agency's press briefing.",
+          "D": "Broadcast producers received an incorrect video link."
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ báo một cây bút công nghệ nổi tiếng vừa đăng trích dẫn từ bản ghi nhớ bảo mật trước khi lệnh cấm đăng hết hạn 24 giờ ('posted a quote from our confidential background memo twenty-four hours before the embargo lifts').",
+        "skill_tags": ["part3_problem", "part3_main_topic"]
+      },
+      {
+        "question_number": 54,
+        "content": "What has Evelyn Cho already done?",
+        "options": {
+          "A": "Got the magazine editor to remove the early excerpt temporarily",
+          "B": "Drafted a replacement background memo for Toronto reporters",
+          "C": "Cancelled the tech columnist's invitation to tomorrow's event",
+          "D": "Scheduled a separate interview for Los Angeles producers"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nói Evelyn Cho phát hiện vụ rò rỉ lúc 7 giờ sáng và đã gọi tổng biên tập tạp chí; vị này gỡ đoạn trích xuống ngay và hẹn đăng bài đầy đủ lúc 9 giờ sáng mai ('took the snippet offline right away').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 55,
+        "content": "How will the woman adjust tomorrow's press briefing?",
+        "options": {
+          "A": "By limiting live questions to print journalists",
+          "B": "By distributing physical press kits instead of digital memos",
+          "C": "By starting the online question session half an hour earlier",
+          "D": "By moving the briefing location from Toronto to Los Angeles"
+        },
+        "correct_option": "C",
+        "explanation": "Ở câu cuối, người nữ nói sẽ đẩy phiên hỏi đáp báo chí trực tuyến sớm hơn 30 phút để các nhà sản xuất truyền hình ở Los Angeles kịp tham gia trực tiếp ('move our virtual press Q-and-A thirty minutes earlier').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Tessa, Stradivari Music House wants to sponsor a Wavelength Studios podcast series in London next quarter to promote their new line of acoustic studio monitors.\nW (CA): Great fit for our audience. Did their marketing director specify an ad format?\nM (UK): Yes—they strictly want host-read mid-roll spots rather than pre-recorded pre-roll ads, and they need at least eighty thousand downloads per episode.\nW (CA): Understood. What is their maximum per-episode budget?\nM (UK): They capped it at six thousand five hundred dollars per episode. That leaves only one show on our rate card. I'll send them a sample host-read script and insertion order this afternoon.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Wavelength Studios — Podcast Sponsorship Rate Card",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Podcast Series</th><th>Ad Placement</th><th>Avg. Downloads</th><th>Rate per Episode</th></tr></thead><tbody><tr><td>Soundcheck Weekly</td><td>Pre-recorded Pre-roll</td><td>95,000</td><td>$4,200</td></tr><tr><td>The Vinyl Hour</td><td>Host-read Mid-roll</td><td>68,000</td><td>$5,100</td></tr><tr><td>Studio Notes</td><td>Host-read Mid-roll</td><td>110,000</td><td>$6,100</td></tr><tr><td>Backstage Dispatch</td><td>Host-read Mid-roll</td><td>145,000</td><td>$7,800</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "What product does Stradivari Music House plan to advertise?",
+        "options": {
+          "A": "Rare orchestral violins",
+          "B": "Turntables for home listening",
+          "C": "Acoustic guitar strings",
+          "D": "Studio monitor speakers"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam mở đầu bằng việc nhắc Stradivari Music House muốn tài trợ một loạt podcast của Wavelength Studios để quảng bá dòng loa kiểm âm mới ('new line of acoustic studio monitors').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. Which podcast series meets all of the client's criteria?",
+        "options": {
+          "A": "Soundcheck Weekly",
+          "B": "The Vinyl Hour",
+          "C": "Studio Notes",
+          "D": "Backstage Dispatch"
+        },
+        "correct_option": "C",
+        "explanation": "Khách hàng yêu cầu quảng cáo do MC đọc ở giữa chương trình (Host-read Mid-roll -> loại Soundcheck Weekly), tối thiểu 80.000 lượt tải mỗi tập (loại The Vinyl Hour chỉ có 68.000), và ngân sách tối đa 6.500 USD/tập (loại Backstage Dispatch giá 7.800 USD). Duy nhất Studio Notes (Host-read Mid-roll, 110.000 lượt tải, 6.100 USD) đáp ứng đủ cả ba điều kiện.",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 58,
+        "content": "What will the man send to the client this afternoon?",
+        "options": {
+          "A": "A sample ad script and booking contract",
+          "B": "Demographic charts for London listeners",
+          "C": "A discounted quote for Backstage Dispatch",
+          "D": "Audio recordings of past pre-roll spots"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nam nói sẽ gửi cho khách hàng kịch bản mẫu để MC đọc cùng đơn đặt lịch phát quảng cáo ('send them a sample host-read script and insertion order').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (UK): Arjun, before we lock Folio Press Publishing's autumn catalog in London, did you want to revisit the publication schedule for your historical novel?\nM (AU): Actually, yes. The literary festival shortlist committee just moved their eligibility cutoff up by three weeks, so I was hoping we could push our hardcover retail launch into late October.\nW (UK): Our typesetter hasn't even received the final copyedited galleys from Julian Vance.\nM (AU): Ah—so binding and warehouse distribution couldn't possibly clear in time for October.\nW (UK): Not without sacrificing proofreading. However, if we submit bound advance reader copies of the uncorrected proof to the festival jury this week, your novel stays eligible while keeping our November retail date.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What does the man ask about at the start of the conversation?",
+        "options": {
+          "A": "Adding his novel to the spring audiobook lineup",
+          "B": "Advancing the retail release date of his hardcover book",
+          "C": "Replacing Julian Vance as the manuscript's copy editor",
+          "D": "Increasing the initial print run for London bookstores"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam hỏi liệu có thể đẩy lịch phát hành bản bìa cứng lên cuối tháng Mười (sớm hơn ba tuần) để kịp hạn xét chọn giải văn học hay không ('push our hardcover retail launch into late October').",
+        "skill_tags": ["part3_purpose", "part3_detail"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"Our typesetter hasn't even received the final copyedited galleys from Julian Vance.\"?",
+        "options": {
+          "A": "Julian Vance misplaced several chapters of the historical novel.",
+          "B": "The autumn catalog will omit Arjun's upcoming novel.",
+          "C": "The typesetter prefers working directly with literary festival judges.",
+          "D": "Moving the hardcover publication date earlier is not realistic."
+        },
+        "correct_option": "D",
+        "explanation": "Khi người nam muốn đẩy lịch phát hành sách bìa cứng sớm lên cuối tháng Mười, người nữ đáp thợ dàn trang thậm chí còn chưa nhận được bản bông biên tập cuối từ Julian Vance, ngụ ý không thể hoàn tất đóng sách và phân phối sớm như vậy.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 61,
+        "content": "What workaround does the woman propose?",
+        "options": {
+          "A": "Sending advance proof copies to the festival judges",
+          "B": "Releasing an e-book edition ahead of the print version",
+          "C": "Requesting a three-week extension from the committee",
+          "D": "Skipping final proofreading to speed up warehouse delivery"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nữ đề xuất gửi các bản in thử đóng gáy sớm (advance reader copies) cho ban giám khảo tuần này để đủ điều kiện dự thi mà vẫn giữ nguyên ngày phát hành bán lẻ tháng Mười Một ('submit bound advance reader copies of the uncorrected proof to the festival jury this week').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (AU): Thanks for reviewing these bilingual exhibition layouts with me, Evelyn and Sebastien. Our Amsterdam museum client wants Prism Creative Agency's wayfinding signage and lobby posters wrapped up before Friday's fabrication deadline.\nW2 (CA): What's giving the layout trouble, Zoe?\nW1 (AU): Dutch gallery titles run nearly thirty percent longer than the English translations, which keeps throwing off our symmetrical poster grid.\nW2 (CA): Instead of shrinking the font inconsistently, I can build a modular split-column grid using a condensed sans-serif for secondary titles so both languages align cleanly.\nM (US): That'll hold up nicely at scale. Once Evelyn exports the updated vector templates, I'll verify the contrast ratios on the backlit lobby mock-ups and release the files to the sign fabricator.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What design project are the speakers working on?",
+        "options": {
+          "A": "An interactive audio guide app for tourists",
+          "B": "Bilingual gift shop packaging for an art gallery",
+          "C": "Directional signage and posters for a museum",
+          "D": "An outdoor billboard campaign across Amsterdam"
+        },
+        "correct_option": "C",
+        "explanation": "Zoe (W1) nói nhóm đang hoàn thiện hệ thống biển chỉ dẫn song ngữ và áp phích sảnh cho khách hàng bảo tàng tại Amsterdam ('wayfinding signage and lobby posters').",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 63,
+        "content": "What issue does Zoe identify in the current layouts?",
+        "options": {
+          "A": "Longer Dutch titles disrupt the balance of the poster grid.",
+          "B": "Backlit lobby panels wash out the museum's primary brand color.",
+          "C": "The English translations contain several typographical errors.",
+          "D": "The sign fabricator cannot meet Friday's production deadline."
+        },
+        "correct_option": "A",
+        "explanation": "Zoe (W1) giải thích tên phòng trưng bày bằng tiếng Hà Lan dài hơn bản tiếng Anh gần 30%, làm mất cân đối lưới bố cục áp phích ('throwing off our symmetrical poster grid').",
+        "skill_tags": ["part3_problem", "part3_detail"]
+      },
+      {
+        "question_number": 64,
+        "content": "What does Sebastien say he will do after receiving the updated templates?",
+        "options": {
+          "A": "Translate the remaining gallery captions into Dutch",
+          "B": "Test display contrast levels and send files for fabrication",
+          "C": "Ask the Amsterdam museum to approve a condensed typeface",
+          "D": "Visit the workshop to inspect finished aluminum signs"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, Sebastien (M) nói khi Evelyn xuất mẫu vector mới, anh sẽ kiểm tra tỷ lệ độ tương phản trên mô hình đèn nền ở sảnh rồi chuyển tệp cho xưởng làm biển ('verify the contrast ratios on the backlit lobby mock-ups and release the files to the sign fabricator').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Naomi, our Toronto showroom is almost prepped for Stradivari Music House's Saturday vintage-guitar collector open house. All twelve acoustic models are tuned and inside the humidity cases.\nW (US): Great—can we move that rare 1964 hollow-body archtop out onto the main floor display stand tomorrow morning?\nM (CA): Our master luthier is still waiting on period-correct tuning pegs to replace two cracked originals.\nW (US): Right, collectors definitely won't settle for modern aftermarket hardware on an instrument of that caliber. When do the replacement pegs arrive?\nM (CA): Early next week. In the meantime, I'll photograph the archtop in the workshop so you can offer VIP subscribers a pre-reservation preview.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What kind of event is Stradivari Music House hosting on Saturday?",
+        "options": {
+          "A": "An acoustic concert by Toronto conservatory students",
+          "B": "A workshop on maintaining showroom humidity cases",
+          "C": "A grand opening of a second instrument repair studio",
+          "D": "A showcase open house for vintage guitar collectors"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói phòng trưng bày ở Toronto sắp sẵn sàng cho sự kiện mở cửa đón các nhà sưu tập guitar cổ điển vào thứ Bảy ('Saturday vintage-guitar collector open house').",
+        "skill_tags": ["part3_detail", "part3_main_topic"]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the man imply when he says, \"Our master luthier is still waiting on period-correct tuning pegs to replace two cracked originals.\"?",
+        "options": {
+          "A": "The master luthier will demonstrate guitar repairs on Saturday.",
+          "B": "The 1964 guitar cannot be placed on the showroom floor yet.",
+          "C": "Two acoustic models inside the humidity cases were damaged.",
+          "D": "Collectors prefer modern tuning hardware on vintage guitars."
+        },
+        "correct_option": "B",
+        "explanation": "Khi người nữ hỏi có thể đưa cây đàn hollow-body archtop năm 1964 ra quầy trưng bày sáng mai không, người nam đáp nghệ nhân làm đàn vẫn đang chờ bộ khóa lên dây đúng đời để thay hai chiếc bị nứt, ngụ ý cây đàn chưa hoàn chỉnh để bày bán vào thứ Bảy.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 67,
+        "content": "What does the man suggest doing in the meantime?",
+        "options": {
+          "A": "Installing temporary aftermarket pegs for the weekend",
+          "B": "Postponing the open house until early next week",
+          "C": "Taking photos of the guitar for an advance VIP preview",
+          "D": "Moving the luthier's workbench into the main showroom"
+        },
+        "correct_option": "C",
+        "explanation": "Ở câu cuối, người nam nói trong lúc chờ đợi anh sẽ chụp ảnh cây đàn trong xưởng để người nữ gửi bản xem trước cho khách VIP đặt giữ chỗ ('photograph the archtop in the workshop so you can offer VIP subscribers a pre-reservation preview').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (AU): Tessa, CopperLens Productions just received an urgent bulletin from facilities regarding Thursday's studio allocation here in Los Angeles.\nW (UK): Let me pull up the booking sheet. Which part of the building is affected?\nM (AU): Soundstage A's overhead rigging grid requires an unscheduled hydraulic safety inspection from four to eight p.m. on Thursday.\nW (UK): Well, Julian Vance's morning tabletop shoot in Soundstage A wraps up well before noon, and neither Soundstage B nor Color Suite One shares that rigging system.\nM (AU): Right—so only the late-afternoon Soundstage A booking has to move. I'll call that director right away to shift her silhouette sequence to Friday morning.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "CopperLens Productions — Thursday Studio Allocation Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time Block</th><th>Stage / Bay</th><th>Director</th><th>Production Task</th></tr></thead><tbody><tr><td>08:00–10:30</td><td>Soundstage A</td><td>Julian Vance</td><td>Tabletop product macro shoot</td></tr><tr><td>11:00–13:30</td><td>Soundstage B</td><td>Naomi Takahashi</td><td>Acoustic performance filming</td></tr><tr><td>14:00–16:30</td><td>Color Suite 1</td><td>Sebastien Moreau</td><td>Commercial HDR grading</td></tr><tr><td>17:00–19:30</td><td>Soundstage A</td><td>Evelyn Cho</td><td>Choreographed silhouette sequence</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why must Thursday's studio schedule be revised?",
+        "options": {
+          "A": "Overhead rigging equipment in one stage requires a safety check.",
+          "B": "A commercial HDR grading suite lost electrical power.",
+          "C": "A musical performer delayed her flight to Los Angeles.",
+          "D": "Macro camera lenses arrived late from a rental house."
+        },
+        "correct_option": "A",
+        "explanation": "Người nam thông báo dàn treo trên trần ở Soundstage A cần kiểm tra an toàn thủy lực đột xuất từ 4 giờ đến 8 giờ tối thứ Năm ('Soundstage A's overhead rigging grid requires an unscheduled hydraulic safety inspection from four to eight p.m.').",
+        "skill_tags": ["part3_reason", "part3_problem"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which director's session must be rescheduled?",
+        "options": {
+          "A": "Julian Vance",
+          "B": "Naomi Takahashi",
+          "C": "Evelyn Cho",
+          "D": "Sebastien Moreau"
+        },
+        "correct_option": "C",
+        "explanation": "Đợt kiểm tra chỉ diễn ra tại Soundstage A từ 16:00 đến 20:00 (four to eight p.m.). Ca sáng tại Soundstage A (08:00–10:30, Julian Vance), Soundstage B (Naomi Takahashi) và Color Suite 1 (Sebastien Moreau) đều không bị ảnh hưởng. Chỉ ca chiều muộn tại Soundstage A (17:00–19:30) của đạo diễn Evelyn Cho phải dời lịch.",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the man do immediately?",
+        "options": {
+          "A": "Move the acoustic filming to Color Suite One",
+          "B": "Ask Julian Vance to shorten his tabletop shoot",
+          "C": "Cancel the hydraulic safety inspection until Friday",
+          "D": "Phone Evelyn Cho to move her shoot to Friday morning"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam nói sẽ gọi ngay cho nữ đạo diễn bị ảnh hưởng để dời cảnh quay bóng hình (silhouette sequence) của cô sang sáng thứ Sáu ('call that director right away to shift her silhouette sequence to Friday morning').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

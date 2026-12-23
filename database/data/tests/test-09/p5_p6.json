@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Prism Creative Agency will not finalize the global billboard layout until the pharmaceutical client grants written _______ of the revised tagline.",
+      "options": {
+        "A": "approve",
+        "B": "approval",
+        "C": "approving",
+        "D": "approvingly"
+      },
+      "correct_option": "B",
+      "explanation": "Sau tính từ 'written' (bằng văn bản) cần một danh từ làm tân ngữ cho động từ 'grants' → chọn (B) 'approval' ('written approval' = sự phê duyệt bằng văn bản). 'approve' là động từ, 'approving' là phân từ/tính từ, còn 'approvingly' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "Before CopperLens Productions ships its cinema camera rigs to Toronto, technicians must _______ every optical sensor against factory color charts.",
+      "options": {
+        "A": "abbreviate",
+        "B": "circulate",
+        "C": "reside",
+        "D": "calibrate"
+      },
+      "correct_option": "D",
+      "explanation": "Động từ chuyên ngành phù hợp với cụm 'optical sensor against factory color charts' (cảm biến quang học theo bảng màu chuẩn của nhà máy) là 'calibrate' (hiệu chỉnh) → chọn (D). 'abbreviate' (viết tắt), 'circulate' (lưu hành) và 'reside' (cư trú) đều sai ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 103,
+      "content": "_______ recent fluctuations in vinyl pressing costs, Folio Press Publishing has decided to postpone its limited-edition audiobook box set.",
+      "options": {
+        "A": "Owing to",
+        "B": "Provided that",
+        "C": "Even though",
+        "D": "Whereas"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là một cụm danh từ ('recent fluctuations in vinyl pressing costs'), nên cần giới từ ghép chỉ nguyên nhân → chọn (A) 'Owing to' (do / bởi vì). 'Provided that', 'Even though' và 'Whereas' đều là liên từ phụ thuộc, bắt buộc phải đi với mệnh đề hoàn chỉnh.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 104,
+      "content": "Wavelength Studios agreed to extend the podcast host's syndication contract, _______ the new episodes maintain a minimum weekly download threshold.",
+      "options": {
+        "A": "unless",
+        "B": "despite",
+        "C": "provided that",
+        "D": "notwithstanding"
+      },
+      "correct_option": "C",
+      "explanation": "Theo sau chỗ trống là một mệnh đề nêu điều kiện ('the new episodes maintain...') → chọn liên từ điều kiện (C) 'provided that' (miễn là / với điều kiện là). 'unless' (trừ phi) ngược nghĩa, còn 'despite' và 'notwithstanding' là giới từ chỉ đi với cụm danh từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 105,
+      "content": "By the time Zoe Campbell arrives at the London soundstage tomorrow morning, the lighting crew _______ rigging the overhead truss.",
+      "options": {
+        "A": "finishes",
+        "B": "will have finished",
+        "C": "has finished",
+        "D": "had finished"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm thời gian 'By the time ... arrives ... tomorrow morning' diễn tả hành động sẽ hoàn tất trước một mốc trong tương lai → chia thì tương lai hoàn thành, chọn (B) 'will have finished'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 106,
+      "content": "Stradivari Music House attributes the steady rise in conservatory orders to the _______ craftsmanship of its Amsterdam restoration workshop.",
+      "options": {
+        "A": "except",
+        "B": "exception",
+        "C": "exceptionally",
+        "D": "exceptional"
+      },
+      "correct_option": "D",
+      "explanation": "Giữa mạo từ 'the' và danh từ 'craftsmanship' (tay nghề chế tác) cần một tính từ bổ nghĩa → chọn (D) 'exceptional' (xuất sắc, vượt trội). 'except' là giới từ/động từ, 'exception' là danh từ và 'exceptionally' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "Because the luxury watch commercial featured copyrighted archival footage, Arjun Mehta had to secure international _______ clearance before the broadcast deadline.",
+      "options": {
+        "A": "licensing",
+        "B": "tuition",
+        "C": "vacancy",
+        "D": "inventory"
+      },
+      "correct_option": "A",
+      "explanation": "Ngữ cảnh quảng cáo sử dụng tư liệu lưu trữ có bản quyền cần xin giấy phép phát sóng → chọn danh từ ghép 'licensing clearance' (giấy phép bản quyền), đáp án (A). 'tuition' (học phí), 'vacancy' (vị trí trống) và 'inventory' (hàng tồn kho) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 108,
+      "content": "Folio Press Publishing presented its lifetime achievement award to the graphic novelist _______ serialized trilogy revitalized the imprint's young-adult catalog.",
+      "options": {
+        "A": "whom",
+        "B": "which",
+        "C": "whose",
+        "D": "who"
+      },
+      "correct_option": "C",
+      "explanation": "Trước cụm danh từ 'serialized trilogy' (bộ ba tác phẩm đăng kỳ) cần một đại từ quan hệ mang nghĩa sở hữu chỉ bộ truyện của nữ/nam tác giả → chọn (C) 'whose'. 'whom', 'which' và 'who' không đứng ngay trước danh từ để biểu thị quan hệ sở hữu.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 109,
+      "content": "All acoustic guitars consigned to Stradivari Music House remain covered under the gallery's transit policy _______ the forty-eight-hour inspection window.",
+      "options": {
+        "A": "among",
+        "B": "throughout",
+        "C": "between",
+        "D": "toward"
+      },
+      "correct_option": "B",
+      "explanation": "Trước cụm danh từ chỉ khoảng thời gian liên tục ('the forty-eight-hour inspection window') cần giới từ mang nghĩa 'xuyên suốt, trong suốt khoảng thời gian đó' → chọn (B) 'throughout'. 'among' và 'between' chỉ vị trí/khoảng giữa các đối tượng, còn 'toward' chỉ hướng.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 110,
+      "content": "_______ in natural skylight inside the Los Angeles studio, the ceramic tableware collection required minimal post-production color grading.",
+      "options": {
+        "A": "Photograph",
+        "B": "Photographing",
+        "C": "To photograph",
+        "D": "Photographed"
+      },
+      "correct_option": "D",
+      "explanation": "Mệnh đề trạng ngữ rút gọn có cùng chủ ngữ với mệnh đề chính là 'the ceramic tableware collection' (bộ đồ gốm sứ — chịu tác động được chụp ảnh) → dùng quá khứ phân từ mang nghĩa bị động, chọn (D) 'Photographed'.",
+      "skill_tags": ["part5_participle"]
+    },
+    {
+      "question_number": 111,
+      "content": "Evelyn Cho asked the editorial assistant to verify the footnotes _______ so that Folio Press Publishing could avoid costly reprint corrections.",
+      "options": {
+        "A": "meticulously",
+        "B": "meticulous",
+        "C": "meticulousness",
+        "D": "more meticulous"
+      },
+      "correct_option": "A",
+      "explanation": "Sau cụm động từ + tân ngữ ('verify the footnotes') cần một trạng từ bổ nghĩa cho hành động kiểm tra đối chiếu → chọn (A) 'meticulously' (một cách tỉ mỉ, kỹ lưỡng). 'meticulous' và 'more meticulous' là tính từ, còn 'meticulousness' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 112,
+      "content": "The documentary's rough cut received enthusiastic feedback from test audiences in Sydney; _______, the distributors requested a tighter ninety-minute theatrical edit.",
+      "options": {
+        "A": "therefore",
+        "B": "likewise",
+        "C": "nevertheless",
+        "D": "furthermore"
+      },
+      "correct_option": "C",
+      "explanation": "Hai mệnh đề mang sắc thái nhượng bộ tương phản: bản dựng thô nhận phản hồi rất tích cực nhưng nhà phát hành vẫn yêu cầu cắt gọn xuống 90 phút → chọn trạng từ liên kết (C) 'nevertheless' (tuy nhiên / dù vậy). 'therefore' (do đó), 'likewise' (tương tự) và 'furthermore' (hơn nữa) sai quan hệ logic.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 113,
+      "content": "During yesterday's brand pitch, Sebastien Moreau's visual mockup effectively _______ the client's concern that minimalist packaging might look too austere.",
+      "options": {
+        "A": "aggravated",
+        "B": "dispelled",
+        "C": "provoked",
+        "D": "replicated"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm động từ kết hợp tự nhiên: 'dispel a concern' = xua tan mối lo ngại → chọn (B) 'dispelled'. 'aggravated' (làm trầm trọng thêm), 'provoked' (kích động/gây ra) và 'replicated' (sao chép lại) đều không hợp nghĩa tích cực của bản mẫu.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 114,
+      "content": "Once the final orchestral score _______ into the film's master audio stems, CopperLens Productions will deliver the screening copy to Cannes.",
+      "options": {
+        "A": "has integrated",
+        "B": "integrating",
+        "C": "will integrate",
+        "D": "is integrated"
+      },
+      "correct_option": "D",
+      "explanation": "Chủ ngữ 'the final orchestral score' (bản nhạc giao hưởng cuối cùng) chịu tác động được hòa trộn vào các track âm thanh gốc, đồng thời nằm trong mệnh đề thời gian bắt đầu bằng 'Once' hướng về tương lai → dùng hiện tại đơn bị động, chọn (D) 'is integrated'.",
+      "skill_tags": ["part5_verb_voice"]
+    },
+    {
+      "question_number": 115,
+      "content": "Although the vintage synthesizer required rare analog components, Stradivari Music House's chief technician confirmed that restoring it was still commercially _______.",
+      "options": {
+        "A": "viable",
+        "B": "viability",
+        "C": "viably",
+        "D": "viabilities"
+      },
+      "correct_option": "A",
+      "explanation": "Sau động từ liên kết 'was' và trạng từ 'commercially' cần một tính từ làm bổ ngữ cho chủ ngữ 'restoring it' → chọn (A) 'viable' ('commercially viable' = khả thi về mặt thương mại). 'viability'/'viabilities' là danh từ, còn 'viably' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 116,
+      "content": "The acoustic clarity of Wavelength Studios' flagship broadcast console noticeably surpasses _______ of the portable field mixers used on location.",
+      "options": {
+        "A": "which",
+        "B": "them",
+        "C": "that",
+        "D": "whose"
+      },
+      "correct_option": "C",
+      "explanation": "Trong cấu trúc so sánh thay thế cho danh từ không đếm được/số ít đã nhắc trước đó ('the acoustic clarity'), cần dùng đại từ chỉ định 'that' ('surpasses that of...' = vượt trội hơn độ trong âm thanh của...) → chọn (C).",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 117,
+      "content": "_______ the licensing agreement signed in Amsterdam, Prism Creative Agency retains full archival rights to all unused campaign photography.",
+      "options": {
+        "A": "Regardless of",
+        "B": "Apart from",
+        "C": "Contrary to",
+        "D": "Pursuant to"
+      },
+      "correct_option": "D",
+      "explanation": "Giới từ pháp lý/hợp đồng trang trọng mang nghĩa 'chiếu theo, căn cứ theo' thỏa thuận cấp phép là 'Pursuant to' → chọn (D). 'Regardless of' (bất chấp), 'Apart from' (ngoài ra) và 'Contrary to' (trái với) đều sai nghĩa.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Julian Vance's debut typography manual garnered widespread critical _______ across design journals in London and Toronto.",
+      "options": {
+        "A": "custody",
+        "B": "acclaim",
+        "C": "compliance",
+        "D": "surcharge"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm kết hợp chuẩn trong giới xuất bản và nghệ thuật: 'widespread critical acclaim' (sự tán dương rộng rãi từ giới phê bình) → chọn (B) 'acclaim'. 'custody' (quyền giám hộ/lưu giữ), 'compliance' (sự tuân thủ) và 'surcharge' (phụ phí) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 119,
+      "content": "To preserve acoustic _______ inside the mastering suite, Wavelength Studios mounted staggered mineral-wool panels along every exterior wall.",
+      "options": {
+        "A": "neutrality",
+        "B": "neutral",
+        "C": "neutralize",
+        "D": "neutrally"
+      },
+      "correct_option": "A",
+      "explanation": "Sau tính từ 'acoustic' cần một danh từ đóng vai trò tân ngữ cho động từ 'preserve' → chọn (A) 'neutrality' ('acoustic neutrality' = tính trung tính âm học). 'neutral' là tính từ, 'neutralize' là động từ và 'neutrally' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 120,
+      "content": "_______ the symphony cellist request a custom bridge adjustment before Friday's recital, Stradivari Music House's master luthier can accommodate the appointment.",
+      "options": {
+        "A": "Had",
+        "B": "Were",
+        "C": "Should",
+        "D": "Would"
+      },
+      "correct_option": "C",
+      "explanation": "Đây là câu điều kiện loại 1 dạng đảo ngữ trang trọng ('Should + S + V nguyên mẫu' thay cho 'If + S + should + V'), đi kèm mệnh đề chính dùng 'can accommodate' → chọn (C) 'Should'. 'Had' đòi hỏi phân từ hai, còn 'Were' cần 'to V'.",
+      "skill_tags": ["part5_conditional"]
+    },
+    {
+      "question_number": 121,
+      "content": "CopperLens Productions' drone operators routinely secure indoor studio permits weeks in advance _______ inclement coastal weather forces a sudden schedule shift.",
+      "options": {
+        "A": "in order that",
+        "B": "as long as",
+        "C": "now that",
+        "D": "in the event that"
+      },
+      "correct_option": "D",
+      "explanation": "Liên từ phức diễn tả tình huống dự phòng ('phòng trường hợp thời tiết xấu buộc lịch trình phải thay đổi đột ngột') là 'in the event that' → chọn (D). 'in order that' (để mà), 'as long as' (miễn là) và 'now that' (bởi vì bây giờ) sai logic câu.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 122,
+      "content": "Naomi Takahashi urged the account executives to _______ vague buzzwords from the agency's creative brief in favor of measurable campaign targets.",
+      "options": {
+        "A": "omit",
+        "B": "confer",
+        "C": "sustain",
+        "D": "enclose"
+      },
+      "correct_option": "A",
+      "explanation": "Cấu trúc 'omit [something] from [something] in favor of [something]' có nghĩa là lược bỏ những từ sáo rỗng mơ hồ khỏi bản tóm tắt sáng tạo để ưu tiên mục tiêu đo lường được → chọn (A) 'omit'. 'confer' (trao đổi/ban tặng), 'sustain' (duy trì) và 'enclose' (đính kèm) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 123,
+      "content": "The independent record label praised Tessa Van Dijk and her team at Wavelength Studios for delivering a _______ balanced vinyl master within forty-eight hours.",
+      "options": {
+        "A": "remark",
+        "B": "remarkably",
+        "C": "remarkable",
+        "D": "remarked"
+      },
+      "correct_option": "B",
+      "explanation": "Trước tính từ phân từ 'balanced' (bổ nghĩa cho danh từ 'vinyl master') cần một trạng từ chỉ mức độ → chọn (B) 'remarkably' (cân bằng một cách xuất sắc, đáng kinh ngạc).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 124,
+      "content": "_______ minor revisions to the jacket flap biography, the hardcover edition of Marcus Cole's memoir is cleared for binding.",
+      "options": {
+        "A": "Across",
+        "B": "Beside",
+        "C": "Pending",
+        "D": "Within"
+      },
+      "correct_option": "C",
+      "explanation": "Giới từ 'Pending' đứng trước cụm danh từ mang nghĩa 'trong khi chờ đợi / trước khi hoàn tất' những chỉnh sửa nhỏ cho tiểu sử trên bìa gập → chọn (C). 'Across' (ngang qua), 'Beside' (bên cạnh) và 'Within' (trong vòng) đều không hợp nghĩa.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 125,
+      "content": "Although the boutique PR firm commands higher retainers than regional competitors, clients value its _______ access to senior broadcast journalists.",
+      "options": {
+        "A": "redundant",
+        "B": "negligible",
+        "C": "tentative",
+        "D": "unrivaled"
+      },
+      "correct_option": "D",
+      "explanation": "Tương phản với mức phí giữ chân ('retainers') cao hơn đối thủ là lợi thế vượt trội thu hút khách hàng: khả năng tiếp cận 'không đối thủ / vô song' tới các nhà báo phát thanh truyền hình kỳ cựu → chọn (D) 'unrivaled'. 'redundant' (dư thừa), 'negligible' (không đáng kể) và 'tentative' (tạm thời) trái nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 126,
+      "content": "After the acoustic consultant identified low-frequency echo in the booth, Wavelength Studios installed bass traps to _______ the distortion.",
+      "options": {
+        "A": "mitigate",
+        "B": "provoke",
+        "C": "cultivate",
+        "D": "assemble"
+      },
+      "correct_option": "A",
+      "explanation": "Động từ phù hợp với mục đích lắp đặt bẫy âm trầm ('bass traps') đối với hiện tượng méo âm ('the distortion') là 'mitigate' (làm giảm nhẹ, khắc phục bớt) → chọn (A). 'provoke' (gây ra), 'cultivate' (trau dồi) và 'assemble' (lắp ráp) sai ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 127,
+      "content": "Folio Press Publishing requires all freelance illustrators to sign a _______ agreement prohibiting the disclosure of unannounced book covers.",
+      "options": {
+        "A": "confide",
+        "B": "confidentially",
+        "C": "confidentiality",
+        "D": "confident"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm danh từ chuẩn trong hợp đồng xuất bản là 'confidentiality agreement' (thỏa thuận bảo mật) → chọn (C). 'confide' là động từ, 'confidentially' là trạng từ, còn 'confident' (tự tin) sai cả từ loại lẫn nghĩa.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 128,
+      "content": "Before approving the final broadcast script, the legal department checked every product claim to ensure strict _______ with advertising standards.",
+      "options": {
+        "A": "obstruction",
+        "B": "compliance",
+        "C": "reluctance",
+        "D": "departure"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm danh từ + giới từ chuẩn là 'strict compliance with [standards]' (tuân thủ nghiêm ngặt các tiêu chuẩn quảng cáo) → chọn (B) 'compliance'. 'obstruction' (sự cản trở), 'reluctance' (sự miễn cưỡng) và 'departure' (sự rời đi/chệch hướng) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 129,
+      "content": "_______ Zoe Campbell had originally budgeted four days for location scouting in Toronto, favorable weather allowed her crew to finish in two.",
+      "options": {
+        "A": "Whereas",
+        "B": "Because",
+        "C": "Unless",
+        "D": "Until"
+      },
+      "correct_option": "A",
+      "explanation": "Hai mệnh đề nêu sự đối lập giữa kế hoạch dự trù bốn ngày và thực tế hoàn thành trong hai ngày → chọn liên từ chỉ sự tương phản (A) 'Whereas' (trong khi / mặc dù). 'Because', 'Unless' và 'Until' đều sai quan hệ logic.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 130,
+      "content": "The documentary's soaring string arrangement added emotional _______ to an otherwise understated closing sequence.",
+      "options": {
+        "A": "deep",
+        "B": "deeply",
+        "C": "deepen",
+        "D": "depth"
+      },
+      "correct_option": "D",
+      "explanation": "Sau tính từ 'emotional' cần một danh từ làm tân ngữ cho động từ 'added' → chọn (D) 'depth' ('emotional depth' = chiều sâu cảm xúc). 'deep' là tính từ/trạng từ, 'deeply' là trạng từ và 'deepen' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Revised Storyboards and Post-Production Milestones",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Sebastien Moreau &lt;s.moreau@prismcreative.co.uk&gt;<br><strong>To:</strong> Zoe Campbell &lt;z.campbell@copperlens.ca&gt;<br><strong>Date:</strong> August 18<br><strong>Subject:</strong> Revised Storyboards and Post-Production Milestones — Autumn Campaign</div><p>Dear Zoe,</p><p>Thank you for sending the Toronto studio's rough lighting tests yesterday. After reviewing the footage with our London brand strategists, we have finalized the shot list and [[131]] the voice-over cues across all three thirty-second commercials. Please confirm that your camera team can incorporate the revised dolly tracking shot in Scene 4 before principal photography wraps on Friday.</p><p>[[132]], our graphic design department is exporting high-resolution print proofs for the airport billboard rollout. [[133]] We have also reserved two mixing suites at Wavelength Studios next Tuesday so both the broadcast spots and the podcast sponsorships share a cohesive sonic identity.</p><p>Could you upload the raw color-graded dailies to our encrypted portal by Monday noon? That will give our junior editors sufficient time to assemble the client preview reel [[134]] Wednesday's executive review.</p><p>Best regards,<br>Sebastien Moreau<br>Creative Director, Prism Creative Agency</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "synchronize",
+            "B": "synchronized",
+            "C": "synchronizing",
+            "D": "synchronization"
+          },
+          "correct_option": "B",
+          "explanation": "Động từ đứng sau liên từ 'and' phải song song dạng thức với 'have finalized' (thì hiện tại hoàn thành) → chọn quá khứ phân từ (B) 'synchronized' (đã đồng bộ hóa các tín hiệu thu âm lời bình).",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "Meanwhile",
+            "B": "Otherwise",
+            "C": "Consequently",
+            "D": "Conversely"
+          },
+          "correct_option": "A",
+          "explanation": "Đoạn văn chuyển sang hoạt động đang diễn ra song song tại bộ phận thiết kế đồ họa trong cùng chiến dịch → chọn trạng từ chuyển tiếp (A) 'Meanwhile' (trong khi đó / song song với việc đó).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "Stradivari Music House recently relocated its vintage violin showroom to central Amsterdam.",
+            "B": "Folio Press Publishing will distribute hardcover art monographs at next month's book fair.",
+            "C": "Those outdoor layouts must match the color palette established in your on-set film lookbook.",
+            "D": "Our agency requires all freelance illustrators to submit timesheets by the fifteenth of each month."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) dùng cụm 'Those outdoor layouts' quy chiếu trực tiếp tới ấn phẩm bảng quảng cáo sân bay ('airport billboard rollout') ở câu ngay trước và kết nối yêu cầu đồng bộ bảng màu với tài liệu phong cách hình ảnh phim trường ('on-set film lookbook') trước khi nhắc tiếp đến sự đồng bộ âm thanh ở câu sau → chọn (C).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "among",
+            "B": "throughout",
+            "C": "beside",
+            "D": "prior to"
+          },
+          "correct_option": "D",
+          "explanation": "Đội ngũ dựng phim cần đủ thời gian lắp ghép bản xem trước cho khách hàng trước cuộc họp đánh giá của ban lãnh đạo vào thứ Tư → chọn cụm giới từ chỉ thời gian (D) 'prior to' (trước khi diễn ra).",
+          "skill_tags": ["part6_preposition"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memorandum — Updated Galley Proofing and Pre-Release Embargo Protocol",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> All Editorial and Production Staff<br><strong>FROM:</strong> Evelyn Cho, Managing Editor, Folio Press Publishing<br><strong>DATE:</strong> September 4<br><strong>SUBJECT:</strong> Updated Galley Proofing and Pre-Release Embargo Protocol</div><p>Beginning October 1, Folio Press Publishing will implement a two-stage digital proofing workflow for all upcoming hardcover and trade paperback titles. Over the past quarter, late-stage pagination errors [[135]] unnecessary delays at our contracted bindery in Los Angeles. [[136]]</p><p>Under the updated procedure, senior copyeditors must lock final chapter layouts at least three weeks before the printer's press check. In addition, publicists distributing advance review copies to literary journalists must watermark every PDF file with the recipient's name and outlet. This safeguard ensures [[137]] accountability if pre-publication excerpts leak prior to the official release date.</p><p>Department heads will hold a brief training walkthrough on Thursday at 10:00 A.M. to demonstrate the new annotation tools [[138]] within our editorial dashboard.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "have caused",
+            "B": "will cause",
+            "C": "are causing",
+            "D": "were caused"
+          },
+          "correct_option": "A",
+          "explanation": "Cụm trạng ngữ thời gian 'Over the past quarter' (trong suốt quý vừa qua) đòi hỏi thì hiện tại hoàn thành chủ động với tân ngữ 'unnecessary delays' → chọn (A) 'have caused'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Last autumn's poetry anthology sold out its initial print run within ten days of launch.",
+            "B": "By restructuring our sign-off schedule, we intend to eliminate those costly printing bottlenecks.",
+            "C": "Podcast producers at Wavelength Studios often record guest interviews in separate soundproof booths.",
+            "D": "All travel reimbursements for the Frankfurt book exposition require itemized hotel receipts."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) dùng 'those costly printing bottlenecks' quy chiếu trực tiếp tới tình trạng chậm trễ tại xưởng đóng sách vừa nêu ở câu trước, đồng thời mở đường tự nhiên cho câu đầu đoạn hai ('Under the updated procedure...') → chọn (B).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "verify",
+            "B": "verifiably",
+            "C": "verifiable",
+            "D": "verification"
+          },
+          "correct_option": "C",
+          "explanation": "Trước danh từ 'accountability' (trách nhiệm giải trình) cần một tính từ bổ nghĩa → chọn (C) 'verifiable' (có thể kiểm chứng, truy xuất được). 'verify' là động từ, 'verifiably' là trạng từ và 'verification' là danh từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "integrate",
+            "B": "integrating",
+            "C": "integration",
+            "D": "integrated"
+          },
+          "correct_option": "D",
+          "explanation": "Danh từ 'the new annotation tools' (các công cụ chú thích mới) chịu tác động được tích hợp sẵn bên trong bảng điều khiển biên tập → dùng quá khứ phân từ bổ nghĩa sau danh từ, chọn (D) 'integrated'.",
+          "skill_tags": ["part6_participle"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Public Notice — Stradivari Music House Autumn Luthiery & Acoustic Showcase",
+          "content": "<div class=\"notice-box\"><h3>STRADIVARI MUSIC HOUSE — AUTUMN LUTHIERY &amp; ACOUSTIC SHOWCASE</h3><p>Stradivari Music House welcomes conservatory musicians, conductors, and collectors to our annual Autumn Luthiery &amp; Acoustic Showcase in Amsterdam from November 6 to November 8. Throughout the three-day exhibition, master luthiers will inspect bowed string instruments and offer complimentary tonal [[139]] in our upstairs recital gallery.</p><p>Guests wishing to audition rare nineteenth-century cellos or French bows must reserve a private twenty-minute slot [[140]] the online booking calendar by November 1. [[141]]</p><p>In addition, Wavelength Studios will set up a portable condenser-microphone booth on the main showroom floor so visiting performers can test how individual instruments project during live studio recording. Attendance is complimentary, [[142]] space in the evening chamber concerts is strictly limited to eighty ticketed guests.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "assessments",
+            "B": "subscriptions",
+            "C": "invoices",
+            "D": "broadcasts"
+          },
+          "correct_option": "A",
+          "explanation": "Ngữ cảnh nghệ nhân chế tác đàn kiểm tra nhạc cụ dây kéo và đưa ra đánh giá miễn phí về chất lượng âm sắc → chọn (A) 'assessments' ('tonal assessments' = đánh giá âm sắc). 'subscriptions' (gói đăng ký), 'invoices' (hóa đơn) và 'broadcasts' (chương trình phát sóng) đều không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "toward",
+            "B": "via",
+            "C": "among",
+            "D": "beside"
+          },
+          "correct_option": "B",
+          "explanation": "Trước phương thức đặt lịch trực tuyến ('the online booking calendar') cần giới từ chỉ phương tiện/kênh thực hiện → chọn (B) 'via' (thông qua).",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Folio Press Publishing recently announced a paperback reprint of its bestselling architectural guide.",
+            "B": "Filming permits for outdoor drone sequences in Toronto require three weeks of municipal review.",
+            "C": "Prism Creative Agency will host a branding workshop for nonprofit directors later this spring.",
+            "D": "Walk-in visitors will still be able to browse contemporary upright pianos and sheet-music editions on the ground floor."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) tạo sự đối chiếu trực tiếp với câu trước đó: việc thử đàn cello quý đòi hỏi đặt lịch riêng trước ngày 1/11, trong khi khách vãng lai ('Walk-in visitors') vẫn có thể tự do xem đàn piano và tổng phổ ở tầng trệt → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "consequently",
+            "B": "furthermore",
+            "C": "although",
+            "D": "unless"
+          },
+          "correct_option": "C",
+          "explanation": "Sau dấu phẩy cần một liên từ phụ thuộc nối hai mệnh đề có nghĩa tương phản (vé vào cửa triển lãm miễn phí, dù chỗ ngồi cho hòa nhạc thính phòng buổi tối giới hạn 80 khách có vé) → chọn (C) 'although'. 'consequently' và 'furthermore' là trạng từ liên kết không nối trực tiếp hai mệnh đề chỉ bằng dấu phẩy.",
+          "skill_tags": ["part6_transition"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — Wavelength Studios Opens Cross-Media Broadcast Hub in Sydney",
+          "content": "<h3>Wavelength Studios Opens Cross-Media Broadcast Hub in Sydney</h3><p class=\"lead\"><em>By Marcus Cole, Media &amp; Publishing Correspondent</em></p><p>SYDNEY — Wavelength Studios has officially inaugurated a four-story production complex in central Sydney, marking the audio network's largest Pacific [[143]] to date. Founded by chief acoustic engineer Julian Vance, the company produces flagship investigative podcasts, commercial radio dramas, and bespoke film scores.</p><p>Designed in partnership with Prism Creative Agency, the facility integrates six isolated vocal booths, a Dolby-certified mixing theater, and an adjacent foley stage. Earlier this year, Wavelength Studios [[144]] a multi-year co-production pact with CopperLens Productions to supply synchronized location sound and post-production mastering for documentary features. [[145]]</p><p>Industry analysts observe that demand for serialized narrative audio and high-definition video podcasts has grown [[146]] over the past eighteen months. With regional advertisers shifting budgets toward branded audio storytelling, Wavelength Studios expects its Sydney division to reach full booking capacity before the second quarter.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "invest",
+            "B": "investment",
+            "C": "investor",
+            "D": "investing"
+          },
+          "correct_option": "B",
+          "explanation": "Sau sở hữu cách 'the audio network's' và các tính từ 'largest Pacific' cần danh từ chỉ công trình/khoản đầu tư → chọn (B) 'investment' (khoản đầu tư lớn nhất tại khu vực Thái Bình Dương cho đến nay). 'invest' là động từ, 'investor' là danh từ chỉ người (nhà đầu tư), còn 'investing' là danh động từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "signs",
+            "B": "will sign",
+            "C": "signed",
+            "D": "has been signing"
+          },
+          "correct_option": "C",
+          "explanation": "Cụm thời gian 'Earlier this year' (đầu năm nay) chỉ một sự kiện đã hoàn tất tại một thời điểm xác định trong quá khứ → chia thì quá khứ đơn, chọn (C) 'signed'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Under that alliance, the two firms will also share a dedicated media-licensing desk for international streaming releases.",
+            "B": "Amateur violinists frequently visit Stradivari Music House to purchase rosin and replacement strings.",
+            "C": "All hardcover galleys must receive final sign-off from the managing editor before printing.",
+            "D": "Staff badges must be scanned at the London security turnstile before 6:00 P.M. each evening."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) dùng 'Under that alliance' (theo liên minh đó) quy chiếu trực tiếp tới thỏa thuận hợp tác sản xuất nhiều năm ('a multi-year co-production pact') với CopperLens Productions ở câu ngay trước → chọn (A).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "vaguely",
+            "B": "reluctantly",
+            "C": "sparingly",
+            "D": "exponentially"
+          },
+          "correct_option": "D",
+          "explanation": "Ngữ cảnh thị trường cho thấy nhà quảng cáo đang dồn ngân sách và tổ hợp sản xuất sắp đạt công suất tối đa, nên nhu cầu nội dung âm thanh/podcast tăng vọt nhanh chóng → chọn trạng từ (D) 'exponentially' (theo cấp số nhân / tăng vọt). 'vaguely' (mơ hồ), 'reluctantly' (miễn cưỡng) và 'sparingly' (dè dặt/ít ỏi) đều trái nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

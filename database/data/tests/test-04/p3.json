@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, is this Aurelia Bistro? My name is Elena Rossi. I booked your catering team for a corporate luncheon in Melbourne this Friday, and our guest count just went up from forty to fifty-five.\nM (UK): Hi, Ms. Rossi, this is Marco Silva. We can certainly accommodate fifteen extra guests, though our kitchen would need to switch from individually plated meals to a hot buffet setup so everything stays warm.\nW (US): A buffet works fine for us. Also, six attendees noted on their forms that they follow a vegetarian diet.\nM (UK): No problem at all. We can replace the roast chicken tray with wild mushroom risotto and grilled seasonal vegetables alongside the beef tenderloin.\nW (US): That sounds wonderful. Could you send me the revised invoice once you update the order?\nM (UK): Of course—I'll email the updated menu and price estimate before three o'clock this afternoon.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why is the woman calling?",
+        "options": {
+          "A": "To reserve a private dining room",
+          "B": "To postpone a Friday luncheon",
+          "C": "To modify an existing catering order",
+          "D": "To complain about a cold seafood dish"
+        },
+        "correct_option": "C",
+        "explanation": "Elena gọi đến Aurelia Bistro để điều chỉnh đơn đặt tiệc trưa thứ Sáu: tăng số khách từ 40 lên 55 ('guest count just went up from forty to fifty-five') và bổ sung suất ăn chay.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 33,
+        "content": "What change does the man recommend to handle the larger group?",
+        "options": {
+          "A": "Serving the food buffet-style",
+          "B": "Starting the luncheon thirty minutes later",
+          "C": "Hiring two additional banquet servers",
+          "D": "Delivering the trays in two separate vans"
+        },
+        "correct_option": "A",
+        "explanation": "Marco đề xuất chuyển từ phục vụ đĩa riêng sang tiệc buffet nóng ('switch from individually plated meals to a hot buffet setup') để đồ ăn luôn ấm.",
+        "skill_tags": ["part3_suggestion"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the man do before 3:00 P.M.?",
+        "options": {
+          "A": "Confirm the venue's kitchen access",
+          "B": "Deliver tasting samples to Elena's office",
+          "C": "Contact the vegetarian attendees directly",
+          "D": "Send a revised menu and price estimate"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối Marco nói: 'I'll email the updated menu and price estimate before three o'clock this afternoon.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Excuse me, I'm booked on SkyBridge Airlines Flight 612 from Vienna to Lisbon, and the departure monitor just showed a ninety-minute delay. Is there an earlier flight I could switch to?\nW (CA): Let me check our system, Mr. Sato. There is one window seat left on our four-fifteen departure, Flight 408, which starts boarding at Gate B14 in thirty-five minutes. Normally we can't transfer checked luggage that quickly, though.\nM (AU): I'm only traveling with a carry-on bag today.\nW (CA): Oh, that makes things much simpler! I'll reissue your boarding pass for Flight 408 right now at no extra charge.\nM (AU): Thank you so much—that means I'll still make my client dinner in Lisbon tonight.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What problem does the man mention?",
+        "options": {
+          "A": "His suitcase was damaged during transit",
+          "B": "His scheduled flight to Lisbon has been delayed",
+          "C": "He misplaced his original boarding pass",
+          "D": "His seat assignment was changed without notice"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam (ông Sato) cho biết chuyến bay 612 từ Vienna đi Lisbon bị hoãn 90 phút ('the departure monitor just showed a ninety-minute delay').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"I'm only traveling with a carry-on bag today.\"?",
+        "options": {
+          "A": "He wants to purchase an extra baggage allowance",
+          "B": "He left his presentation materials in Vienna",
+          "C": "He prefers sitting near the overhead bins",
+          "D": "He can take the earlier flight without a luggage transfer issue"
+        },
+        "correct_option": "D",
+        "explanation": "Nhân viên lo ngại không kịp chuyển hành lý ký gửi ('can't transfer checked luggage that quickly'), nên câu nói chỉ mang hành lý xách tay ngụ ý ông ấy có thể đổi sang chuyến sớm hơn mà không gặp vướng mắc chuyển hành lý.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Issue a new boarding pass for Flight 408",
+          "B": "Arrange a complimentary hotel room near the airport",
+          "C": "Call the baggage handlers at Gate B14",
+          "D": "Upgrade the man to a business-class seat"
+        },
+        "correct_option": "A",
+        "explanation": "Nhân viên nói: 'I'll reissue your boarding pass for Flight 408 right now at no extra charge.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for meeting, Liam and Yuna. Harbor Roasters just received final approval to supply our autumn espresso blend to twelve specialty cafés in Kyoto.\nM (UK): That's fantastic news! Our main roaster can easily handle the extra two hundred kilograms a week, as long as we shift our routine maintenance check from Tuesday mornings to Sunday evenings.\nW2 (AU): Good idea. On the packaging side, the print shop sent proofs for the matte-black bags with gold lettering, and the colors look crisp. We just need to add Japanese ingredient labels before approving the run.\nW1 (US): Let's not miss next Thursday's shipping cutoff. Yuna, please send the translated label text to the printer by five today.\nW2 (AU): Will do, and Liam, I'll copy you so you can schedule the pallet pickup once the bags arrive.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Opening a flagship coffee shop in Kyoto",
+          "B": "Purchasing a larger commercial coffee roaster",
+          "C": "Preparing a wholesale coffee order for international cafés",
+          "D": "Redesigning the company's loyalty membership cards"
+        },
+        "correct_option": "C",
+        "explanation": "W1 mở đầu bằng việc Harbor Roasters vừa được duyệt cung cấp dòng espresso mùa thu cho 12 quán cà phê đặc sản ở Kyoto ('supply our autumn espresso blend to twelve specialty cafés in Kyoto'), sau đó cả nhóm bàn kế hoạch rang và đóng gói.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 39,
+        "content": "What adjustment does Liam propose?",
+        "options": {
+          "A": "Ordering extra matte-black bags from a second printer",
+          "B": "Moving routine equipment maintenance to Sunday evenings",
+          "C": "Hiring part-time baristas to test the new blend",
+          "D": "Reducing the weekly shipment to one hundred kilograms"
+        },
+        "correct_option": "B",
+        "explanation": "Liam (M) đề xuất dời lịch bảo trì định kỳ từ sáng thứ Ba sang tối Chủ nhật ('shift our routine maintenance check from Tuesday mornings to Sunday evenings').",
+        "skill_tags": ["part3_three_speakers", "part3_suggestion"]
+      },
+      {
+        "question_number": 40,
+        "content": "What is Yuna asked to do by 5:00 P.M. today?",
+        "options": {
+          "A": "Confirm the freight schedule with the shipping carrier",
+          "B": "Review samples of the autumn espresso blend",
+          "C": "Inspect the roaster after Sunday maintenance",
+          "D": "Forward translated label wording to the printer"
+        },
+        "correct_option": "D",
+        "explanation": "W1 yêu cầu Yuna: 'please send the translated label text to the printer by five today.'",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Victor, how are preparations going in the East Atrium for next Saturday's glass sculpture exhibition here at Veranda Museum?\nM (US): All twenty-four glass pieces arrived safely from Montreal's port warehouse this morning, and my installation crew has already placed them on the reinforced pedestals.\nW (CA): Fantastic. One concern, though—the light meter near the north skylight showed a sharp spike in afternoon glare, and the guest artist specifically asked for soft, diffused lighting.\nM (US): I noticed that too. I've already ordered tinted UV filters for those overhead panels. Our maintenance team will fit them tomorrow morning before the museum opens.\nW (CA): Perfect. Once the filters are installed, I'll walk through with the curatorial interns to verify the bilingual wall placards.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Where do the speakers most likely work?",
+        "options": {
+          "A": "At an art museum",
+          "B": "At a glass manufacturing plant",
+          "C": "At a commercial shipping port",
+          "D": "At a window installation showroom"
+        },
+        "correct_option": "A",
+        "explanation": "Các từ khóa 'glass sculpture exhibition here at Veranda Museum', 'before the museum opens', 'curatorial interns' khẳng định họ làm việc tại một bảo tàng nghệ thuật.",
+        "skill_tags": ["part3_location"]
+      },
+      {
+        "question_number": 42,
+        "content": "What concern does the woman raise?",
+        "options": {
+          "A": "Several pedestals are too narrow for the sculptures",
+          "B": "Some bilingual wall placards contain spelling errors",
+          "C": "Afternoon sunlight through a skylight is too bright",
+          "D": "The customs shipment from the port warehouse is delayed"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ lo ngại đồng hồ đo sáng gần giếng trời phía bắc báo độ chói buổi chiều tăng mạnh ('sharp spike in afternoon glare'), trong khi nghệ sĩ yêu cầu ánh sáng dịu.",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 43,
+        "content": "When will the UV filters be installed?",
+        "options": {
+          "A": "Late this afternoon after closing",
+          "B": "Tomorrow morning before opening hours",
+          "C": "Friday evening during the press preview",
+          "D": "Next Saturday right before noon"
+        },
+        "correct_option": "B",
+        "explanation": "Victor nói rõ: 'Our maintenance team will fit them tomorrow morning before the museum opens.'",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Good morning, I'm calling about reserving space at Grandview Banquet Hall in Vienna for a publishing awards dinner on November twelfth.\nW (AU): Certainly! How many guests are you expecting, and do you have a budget range in mind?\nM (UK): We're expecting about one hundred twenty guests, and our committee wants to keep the room rental fee under four thousand dollars.\nW (AU): In that case, our package with the hundred-forty-person capacity is your best match. It's available on November twelfth and includes table linens and stage lighting.\nM (UK): That fits nicely. Could we schedule a walk-through next Tuesday afternoon so our floral decorator can measure the entrance archway?\nW (AU): Of course—I'll pencil you in for two o'clock on Tuesday and email a deposit form beforehand.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Grandview Banquet Hall — Event Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Hall</th><th>Max Guests</th><th>Rate</th></tr></thead><tbody><tr><td>Silver Reception</td><td>Orchard Room</td><td>80</td><td>$2,400</td></tr><tr><td>Gold Gala</td><td>Terrace Pavilion</td><td>140</td><td>$3,850</td></tr><tr><td>Platinum Banquet</td><td>Imperial Ballroom</td><td>220</td><td>$5,200</td></tr><tr><td>Executive Summit</td><td>Belvedere Suite</td><td>60</td><td>$1,950</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "What event is the man planning?",
+        "options": {
+          "A": "A corporate wedding reception",
+          "B": "A university graduation ceremony",
+          "C": "A charity coffee tasting",
+          "D": "A publishing awards dinner"
+        },
+        "correct_option": "D",
+        "explanation": "Câu mở đầu người nam nói rõ: 'reserving space at Grandview Banquet Hall in Vienna for a publishing awards dinner on November twelfth.'",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. Which hall does the woman recommend?",
+        "options": {
+          "A": "Orchard Room",
+          "B": "Terrace Pavilion",
+          "C": "Imperial Ballroom",
+          "D": "Belvedere Suite"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam cần sức chứa khoảng 120 khách và chi phí dưới 4.000 USD; người nữ gợi ý gói có sức chứa tối đa 140 người ('the hundred-forty-person capacity'). Tra bảng: Max Guests = 140 (giá $3,850) tương ứng với Terrace Pavilion.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "Why does the man want to visit the venue next Tuesday?",
+        "options": {
+          "A": "So a florist can take measurements",
+          "B": "To audition a live string quartet",
+          "C": "To sample three banquet dessert menus",
+          "D": "To pay the deposit in cash"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam đề nghị đi khảo sát chiều thứ Ba tới để thợ trang trí hoa đo vòm cổng ('so our floral decorator can measure the entrance archway').",
+        "skill_tags": ["part3_reason"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Liam, the box office just confirmed that all six hundred seats are sold out for tonight's premiere of The Harbor Violinist here in Melbourne.\nM (CA): That's exciting. Though I just heard there's a tram disruption on Collins Street, so quite a few ticket holders might reach the lobby right before seven thirty. Should we push the curtain back by fifteen minutes?\nW (US): The orchestra's union contract has strict overtime fees after ten thirty.\nM (CA): Right—better to start on time, then. Let's open the auditorium doors fifteen minutes earlier and station extra ushers at the side entrances to speed up ticket scanning.\nW (US): Great thinking. I'll notify the front-of-house staff right away.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "Where does the conversation most likely take place?",
+        "options": {
+          "A": "At a commuter rail station",
+          "B": "At a musical instrument store",
+          "C": "At a performing arts theater",
+          "D": "At a hotel concierge desk"
+        },
+        "correct_option": "C",
+        "explanation": "Các chi tiết 'box office', 'six hundred seats', 'tonight's premiere', 'curtain', 'orchestra', 'auditorium doors', 'ushers' cho thấy cuộc hội thoại diễn ra tại một nhà hát biểu diễn.",
+        "skill_tags": ["part3_location"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the woman imply when she says, \"The orchestra's union contract has strict overtime fees after ten thirty.\"?",
+        "options": {
+          "A": "The performance should not be delayed",
+          "B": "The musicians need a longer intermission break",
+          "C": "Ticket prices should be raised for weekend shows",
+          "D": "A second conductor has been hired for tonight"
+        },
+        "correct_option": "A",
+        "explanation": "Khi Liam hỏi có nên lùi giờ kéo màn 15 phút không, người nữ nhắc đến phí làm thêm giờ nghiêm ngặt sau 10h30 theo hợp đồng dàn nhạc — ngụ ý không nên trì hoãn giờ diễn (Liam lập tức đáp: 'Right—better to start on time, then').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "What solution does the man suggest?",
+        "options": {
+          "A": "Arranging shuttle buses from Collins Street",
+          "B": "Refunding tickets for late arrivals",
+          "C": "Shortening the first act by ten minutes",
+          "D": "Opening the doors earlier and adding ushers"
+        },
+        "correct_option": "D",
+        "explanation": "Liam đề xuất: 'open the auditorium doors fifteen minutes earlier and station extra ushers at the side entrances' để tăng tốc độ quét vé.",
+        "skill_tags": ["part3_suggestion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Thanks for staying after the lunch rush, Chloe and Marco. Since our weekday dinners at Aurelia Bistro Montreal have been steady, headquarters wants us to pilot a weekend brunch service starting next month.\nW (CA): I'd love that. I've been testing a cardamom brioche and a savory mushroom tart that we can bake in advance each morning so kitchen wait times stay under twelve minutes.\nM2 (UK): That helps a lot on the floor. Our main bottleneck will be espresso drinks, though—our single-group espresso machine won't keep up if sixty brunch guests order lattes at once.\nM1 (US): Good catch, Marco. Let's lease a dual-group machine from Harbor Roasters before launch day.\nW (CA): I can also organize a staff tasting next Wednesday afternoon so the servers learn every dish's ingredients.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "Why are the speakers holding this meeting?",
+        "options": {
+          "A": "To address declining weekday dinner sales",
+          "B": "To plan the launch of a weekend brunch service",
+          "C": "To interview candidates for a pastry chef position",
+          "D": "To select a new restaurant location in Montreal"
+        },
+        "correct_option": "B",
+        "explanation": "M1 nêu mục đích cuộc họp: trụ sở chính muốn chi nhánh Aurelia Bistro Montreal thí điểm phục vụ bữa sáng muộn cuối tuần từ tháng sau ('pilot a weekend brunch service starting next month').",
+        "skill_tags": ["part3_three_speakers", "part3_purpose"]
+      },
+      {
+        "question_number": 51,
+        "content": "What concern does Marco raise?",
+        "options": {
+          "A": "Baking pastries early might affect their freshness",
+          "B": "Servers have not memorized the dinner wine list",
+          "C": "The current espresso machine cannot handle high brunch demand",
+          "D": "The dining room lacks enough tables for sixty guests"
+        },
+        "correct_option": "C",
+        "explanation": "Marco (M2) cảnh báo máy pha espresso hiện tại không đáp ứng nổi nếu 60 khách brunch cùng gọi latte ('single-group espresso machine won't keep up if sixty brunch guests order lattes at once').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 52,
+        "content": "What does Chloe offer to organize next Wednesday?",
+        "options": {
+          "A": "A menu tasting session for restaurant servers",
+          "B": "An equipment demonstration with Harbor Roasters",
+          "C": "A photo shoot for the brunch brochure",
+          "D": "A deep cleaning of the pastry ovens"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối Chloe (W) đề nghị: 'I can also organize a staff tasting next Wednesday afternoon so the servers learn every dish's ingredients.'",
+        "skill_tags": ["part3_three_speakers", "part3_offer"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Haruto, we just got the quarterly passenger survey results for the SkyBridge Airlines lounge serving Kyoto travelers, and overall satisfaction jumped to ninety-two percent.\nM (US): That's great to hear! Did passengers highlight anything we still need to improve?\nW (AU): Yes—several frequent flyers noted that power outlets along the window counter are often occupied during the evening rush, and they'd like a few enclosed booths for confidential phone calls.\nM (US): Actually, our contractor just finished drawing up plans to convert the unused magazine corner into four soundproof work pods with built-in USB-C ports.\nW (AU): Sounds ideal. Let's make sure the renovation takes place overnight between eleven P.M. and five A.M. so we don't disrupt departing flights.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Launching a new nonstop flight route to Kyoto",
+          "B": "Changing the lounge's boarding announcement policy",
+          "C": "Hiring extra receptionists for evening shifts",
+          "D": "Upgrading passenger amenities in an airline lounge"
+        },
+        "correct_option": "D",
+        "explanation": "Hai người trao đổi kết quả khảo sát phòng chờ SkyBridge Airlines và kế hoạch nâng cấp tiện ích (chuyển góc tạp chí thành 4 buồng làm việc cách âm có cổng sạc).",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 54,
+        "content": "What feedback did frequent flyers provide in the survey?",
+        "options": {
+          "A": "More charging outlets and private calling spaces are needed",
+          "B": "The magazine selection is outdated",
+          "C": "Evening buffet meals run out too early",
+          "D": "Security lines outside the lounge move too slowly"
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ cho biết hành khách thường xuyên phản hồi ổ cắm điện dọc quầy cửa sổ hay bị kín chỗ và họ muốn có các buồng kín cho cuộc gọi bảo mật ('power outlets... often occupied... enclosed booths for confidential phone calls').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 55,
+        "content": "Why does the woman want the renovation done overnight?",
+        "options": {
+          "A": "To qualify for a lower contractor rate",
+          "B": "Because building materials arrive after midnight",
+          "C": "To avoid inconveniencing passengers before flights",
+          "D": "Because airport rules prohibit daytime drilling"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối người nữ nói rõ: 'between eleven P.M. and five A.M. so we don't disrupt departing flights' (tránh làm phiền hành khách chuẩn bị khởi hành).",
+        "skill_tags": ["part3_reason"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Hello, I own a small bakery café in Lisbon, and I'd like to register two of my baristas for one of your weekend workshops at Harbor Roasters.\nW (UK): We'd be glad to have them! Which session were you considering?\nM (CA): Well, both baristas are scheduled for our Saturday morning rush, so they definitely can't attend an eleven o'clock class.\nW (UK): That makes it easy—we still have four spots left in our other weekend session, which covers grinder adjustments and pressure settings for commercial machines. Plus, booking two seats includes a complimentary bag of our house espresso blend for each attendee.\nM (CA): That sounds really practical. Please reserve two spots under Marco Silva and email me the payment link.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Harbor Roasters — Lisbon Workshop Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Workshop</th><th>Day</th><th>Time</th><th>Fee</th></tr></thead><tbody><tr><td>Pour-Over Fundamentals</td><td>Thursday</td><td>10:00 A.M.</td><td>$45</td></tr><tr><td>Latte Art Mastery</td><td>Friday</td><td>2:00 P.M.</td><td>$65</td></tr><tr><td>Single-Origin Cupping</td><td>Saturday</td><td>11:00 A.M.</td><td>$55</td></tr><tr><td>Commercial Espresso Calibration</td><td>Sunday</td><td>1:30 P.M.</td><td>$85</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Who most likely is the man?",
+        "options": {
+          "A": "A coffee bean importer",
+          "B": "A bakery café owner",
+          "C": "A kitchen appliance technician",
+          "D": "A culinary school instructor"
+        },
+        "correct_option": "B",
+        "explanation": "Ngay câu đầu người nam giới thiệu: 'I own a small bakery café in Lisbon.'",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. What is the registration fee per person for the workshop the man selects?",
+        "options": {
+          "A": "$45",
+          "B": "$55",
+          "C": "$65",
+          "D": "$85"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam đăng ký lớp cuối tuần nhưng nhân viên bận sáng thứ Bảy 11 giờ ('can't attend an eleven o'clock class'). Lớp cuối tuần còn lại trong bảng là Chủ nhật 1:30 P.M. — Commercial Espresso Calibration (học chỉnh máy xay và áp suất máy thương mại) với mức phí $85/người.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "What bonus does the woman mention for booking two seats?",
+        "options": {
+          "A": "A discounted rate on future workshops",
+          "B": "Private access to the roasting floor",
+          "C": "A free bag of coffee beans for each participant",
+          "D": "Branded ceramic tasting cups"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ thông báo: 'booking two seats includes a complimentary bag of our house espresso blend for each attendee.'",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Elena, the custom climate-controlled crate is ready for the nineteenth-century landscape painting we're lending to the partner gallery in Vienna. The art courier arrives at nine tomorrow morning.\nW (UK): Thanks, Liam. Before we seal the crate, did the Vienna gallery return the signed fine-art insurance certificate?\nM (AU): I checked my inbox ten minutes ago and haven't seen it yet. I figured I'd email them a quick reminder after our five o'clock staff briefing.\nW (UK): Their legal office closes at five, and it's already four forty-five.\nM (AU): Oh, good point! I'll call their gallery director right now instead so we don't have to reschedule the courier.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What are the speakers preparing to do?",
+        "options": {
+          "A": "Ship a loaned painting to a gallery in Vienna",
+          "B": "Restore a damaged nineteenth-century frame",
+          "C": "Auction a private collection of oil paintings",
+          "D": "Build a climate-controlled storage room"
+        },
+        "correct_option": "A",
+        "explanation": "Liam cho biết thùng kiểm soát khí hậu đã sẵn sàng cho bức tranh phong cảnh thế kỷ 19 gửi cho phòng trưng bày đối tác ở Vienna mượn ('landscape painting we're lending to the partner gallery in Vienna').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"Their legal office closes at five, and it's already four forty-five.\"?",
+        "options": {
+          "A": "The staff briefing should be moved to tomorrow morning",
+          "B": "The man should contact the gallery immediately rather than waiting",
+          "C": "The art courier will arrive later than scheduled",
+          "D": "The insurance fee is higher than originally agreed"
+        },
+        "correct_option": "B",
+        "explanation": "Liam định gửi email nhắc sau cuộc họp 5 giờ, nên Elena nhắc văn phòng pháp chế bên kia đóng cửa lúc 5 giờ mà giờ đã 4h45 — ngụ ý anh ấy phải liên hệ ngay lập tức chứ không thể đợi ('I'll call their gallery director right now instead').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What will the man do next?",
+        "options": {
+          "A": "Seal the wooden shipping crate",
+          "B": "Attend the five o'clock staff briefing first",
+          "C": "Ask the courier to come on Friday",
+          "D": "Phone the partner gallery's director"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối Liam nói: 'I'll call their gallery director right now instead so we don't have to reschedule the courier.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Alright everyone, doors open for the Grandview Banquet Hall charity gala in ninety minutes. Yuna, how is the sound check going with the jazz quartet from Lisbon?\nW2 (AU): The musicians sound wonderful, though we're getting slight audio feedback whenever the vocalist steps near the left floor monitor.\nM (CA): I can angle that monitor ten degrees toward the center and lower its treble level—that usually clears it right up. By the way, Amara, are we serving the main course during the first set?\nW1 (US): Actually, the event chair asked us to serve dinner first so clinking silverware doesn't distract from the acoustic solos.\nW2 (AU): Smart call. I'll let the bandleader know their first set starts right at eight fifteen after plates are cleared.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What technical issue does Yuna report?",
+        "options": {
+          "A": "A stage spotlight stopped turning on",
+          "B": "A microphone cable is too short for the vocalist",
+          "C": "Audio feedback occurs near one of the stage monitors",
+          "D": "The quartet's instruments were delayed at the airport"
+        },
+        "correct_option": "C",
+        "explanation": "Yuna (W2) báo hiện tượng hú âm thanh nhẹ mỗi khi ca sĩ bước gần loa kiểm âm sàn bên trái ('slight audio feedback whenever the vocalist steps near the left floor monitor').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 63,
+        "content": "Why will dinner be served before the musical performance?",
+        "options": {
+          "A": "To prevent dining noise from interrupting the music",
+          "B": "Because the quartet arrived late from Lisbon",
+          "C": "To give the kitchen staff extra time to prepare dessert",
+          "D": "Because guests requested an earlier dinner seating"
+        },
+        "correct_option": "A",
+        "explanation": "W1 giải thích trưởng ban sự kiện yêu cầu phục vụ bữa tối trước để tiếng dao nĩa va chạm không làm phân tâm các đoạn độc tấu acoustic ('so clinking silverware doesn't distract from the acoustic solos').",
+        "skill_tags": ["part3_three_speakers", "part3_reason"]
+      },
+      {
+        "question_number": 64,
+        "content": "What will Yuna do next?",
+        "options": {
+          "A": "Adjust the treble on the floor monitor",
+          "B": "Inform the bandleader of the exact start time",
+          "C": "Unlock the main banquet hall doors",
+          "D": "Distribute printed concert programs to tables"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối Yuna (W2) nói: 'I'll let the bandleader know their first set starts right at eight fifteen after plates are cleared.' (Phương án A là việc người nam sẽ làm.)",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Ms. Bennett, we're thrilled that Harbor Roasters was selected as the official coffee partner for next month's Melbourne Culinary Festival.\nW (US): We're excited to have you, Haruto. Your cold-brew concentrate was a huge hit at our preview tasting.\nM (AU): Thank you! Since you're projecting eight thousand visitors over the three days, I'm wondering if we should bring two mobile espresso carts instead of just one.\nW (US): Last year's line stretched all the way past the artisan cheese pavilion.\nM (AU): Say no more—we'll definitely bring both carts and an extra barista team. Could you confirm which electrical hookups will be assigned to our corner booth?\nW (US): Sure, I'll email you the updated vendor site map right after lunch.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What event are the speakers preparing for?",
+        "options": {
+          "A": "The grand opening of a Harbor Roasters café",
+          "B": "A regional barista training competition",
+          "C": "A wholesale artisan cheese trade show",
+          "D": "A three-day culinary festival in Melbourne"
+        },
+        "correct_option": "D",
+        "explanation": "Haruto nhắc đến 'next month's Melbourne Culinary Festival' kéo dài ba ngày ('over the three days').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the woman imply when she says, \"Last year's line stretched all the way past the artisan cheese pavilion.\"?",
+        "options": {
+          "A": "The coffee booth was placed too far from the main entrance",
+          "B": "Cheese vendors complained about crowded walkways",
+          "C": "High customer demand justifies bringing two coffee carts",
+          "D": "The festival has reduced the number of food stalls this year"
+        },
+        "correct_option": "C",
+        "explanation": "Khi Haruto hỏi có nên mang 2 xe pha espresso thay vì 1 không, cô Bennett kể năm ngoái hàng xếp dài tận qua gian phô mai thủ công — ngụ ý nhu cầu khách rất lớn, rất nên mang cả hai xe (Haruto đáp ngay: 'Say no more—we'll definitely bring both carts').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 67,
+        "content": "What will the woman send the man after lunch?",
+        "options": {
+          "A": "A revised map showing booth utility connections",
+          "B": "A list of approved cold-brew flavors",
+          "C": "Parking passes for his delivery vans",
+          "D": "A signed sponsorship agreement"
+        },
+        "correct_option": "A",
+        "explanation": "Haruto hỏi xác nhận ổ đấu điện cho gian góc ('electrical hookups will be assigned to our corner booth') và cô Bennett trả lời sẽ gửi sơ đồ khu gian hàng cập nhật sau bữa trưa ('email you the updated vendor site map right after lunch').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (CA): Excuse me, I'm flying on SkyBridge Airlines to Kyoto at four twenty this afternoon. I just received a text alert about a gate change, and the monitor near security wasn't updated yet.\nM (UK): Let me check our dispatch feed, Ms. Diallo. Yes, your Kyoto flight has been reassigned to the gate originally scheduled for our Lisbon flight, since that earlier plane was towed to a maintenance hangar.\nW (CA): Got it, thanks! Will my boarding time stay the same?\nM (UK): Boarding will begin fifteen minutes later than printed on your pass, at three fifty-five. Since you have extra time, there's a Harbor Roasters espresso bar right across from your new gate.\nW (CA): That's wonderful—I could definitely use a cappuccino before a long flight.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Montreal International Airport — Terminal B Departures",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Flight</th><th>Destination</th><th>Departure</th><th>Gate</th></tr></thead><tbody><tr><td>SB 204</td><td>Vienna</td><td>3:15 P.M.</td><td>B12</td></tr><tr><td>SB 318</td><td>Lisbon</td><td>3:45 P.M.</td><td>B19</td></tr><tr><td>SB 540</td><td>Kyoto</td><td>4:20 P.M.</td><td>B24</td></tr><tr><td>SB 712</td><td>Melbourne</td><td>5:05 P.M.</td><td>B08</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why does the woman approach the man?",
+        "options": {
+          "A": "To check in an oversized suitcase",
+          "B": "To confirm a gate change for her flight",
+          "C": "To request a seat upgrade to Kyoto",
+          "D": "To report a lost boarding pass"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ vừa nhận tin nhắn báo đổi cổng khởi hành cho chuyến đi Kyoto nhưng màn hình gần khu an ninh chưa cập nhật ('received a text alert about a gate change, and the monitor near security wasn't updated yet').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which gate should the woman go to?",
+        "options": {
+          "A": "Gate B08",
+          "B": "Gate B12",
+          "C": "Gate B19",
+          "D": "Gate B24"
+        },
+        "correct_option": "C",
+        "explanation": "Nhân viên thông báo chuyến đi Kyoto được chuyển sang cổng ban đầu của chuyến đi Lisbon ('reassigned to the gate originally scheduled for our Lisbon flight'). Tra bảng: chuyến SB 318 đi Lisbon ở cổng B19.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman most likely do before boarding?",
+        "options": {
+          "A": "Visit the airline's baggage claim counter",
+          "B": "Exchange currency near the security checkpoint",
+          "C": "Rebook her flight for a later departure",
+          "D": "Buy a coffee near her new gate"
+        },
+        "correct_option": "D",
+        "explanation": "Nhân viên chỉ quầy cà phê Harbor Roasters đối diện cổng mới, và người nữ đáp ngay: 'I could definitely use a cappuccino before a long flight.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, this is Elena Rossi calling from the catering desk at Aurelia Bistro with a message for Victor Chen regarding Friday evening's corporate dinner reception. Our kitchen has everything prepared for your sixty guests, including the mushroom risotto and grilled sea bass platters. However, our orchard supplier just informed us that this week's shipment of fresh figs has been delayed by road closures. Our head chef recommends substituting warm spiced pear tarts for the fig pastries at no additional cost. Please call me back at 555-0148 before noon tomorrow to approve the dessert swap and confirm whether our delivery van should unload at the north courtyard entrance.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is the speaker calling Mr. Chen?",
+        "options": {
+          "A": "To confirm a table reservation for six guests",
+          "B": "To reschedule Friday's reception to next week",
+          "C": "To propose a menu replacement for a catered event",
+          "D": "To request payment for a recent fruit delivery"
+        },
+        "correct_option": "C",
+        "explanation": "Elena Rossi gọi từ bộ phận tiệc của Aurelia Bistro để đề xuất thay thế món tráng miệng cho tiệc tối thứ Sáu: 'Our head chef recommends substituting warm spiced pear tarts for the fig pastries at no additional cost.'",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "What problem does the speaker mention?",
+        "options": {
+          "A": "An ingredient shipment from a supplier has been delayed.",
+          "B": "The restaurant's delivery van requires mechanical repairs.",
+          "C": "The north courtyard entrance is closed for paving.",
+          "D": "More guests registered for the dinner than expected."
+        },
+        "correct_option": "A",
+        "explanation": "Người nói nêu sự cố lô hàng nguyên liệu bị trễ: 'our orchard supplier just informed us that this week's shipment of fresh figs has been delayed by road closures.'",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 73,
+        "content": "What is Mr. Chen asked to do before noon tomorrow?",
+        "options": {
+          "A": "Pick up sample pastries at Aurelia Bistro",
+          "B": "Send an updated list of guest dietary needs",
+          "C": "Contact the orchard supplier directly",
+          "D": "Approve a dessert change and verify unloading access"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối đề nghị ông Chen gọi lại trước trưa mai: 'before noon tomorrow to approve the dessert swap and confirm whether our delivery van should unload at the north courtyard entrance.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good afternoon, passengers awaiting SkyBridge Airlines Flight 418 to Lisbon. Because our incoming aircraft from Vienna required a routine cabin safety inspection after landing, we will begin boarding twenty minutes later than posted, at three-forty. Once the gate opens, priority members and passengers seated in rows twenty through thirty-five will board first. As today's flight is completely full, overhead bin space will be limited. Travelers carrying large wheeled suitcases are invited to check them at the gate podium free of charge—tagged bags will be delivered straight to the main baggage carousel upon arrival in Lisbon. Thank you for your patience.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Where is this announcement most likely taking place?",
+        "options": {
+          "A": "On board a parked airplane",
+          "B": "At an airport departure gate",
+          "C": "At a hotel shuttle pickup area",
+          "D": "Inside an airline baggage claim hall"
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo hướng tới hành khách đang chờ lên chuyến bay ('passengers awaiting SkyBridge Airlines Flight 418', 'Once the gate opens', 'at the gate podium') → tại cổng khởi hành sân bay.",
+        "skill_tags": ["part4_location"]
+      },
+      {
+        "question_number": 75,
+        "content": "Why has boarding been postponed?",
+        "options": {
+          "A": "The flight crew arrived late from Lisbon.",
+          "B": "Heavy rain slowed down baggage loading.",
+          "C": "The gate podium computer needed restarting.",
+          "D": "An arriving plane underwent a safety check."
+        },
+        "correct_option": "D",
+        "explanation": "Lý do lùi giờ lên máy bay được nêu rõ: 'Because our incoming aircraft from Vienna required a routine cabin safety inspection after landing'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 76,
+        "content": "What are passengers with large wheeled bags invited to do?",
+        "options": {
+          "A": "Place them beneath the seat in front of them",
+          "B": "Check them at the gate at no extra cost",
+          "C": "Board ahead of priority members",
+          "D": "Collect them on the jet bridge in Vienna"
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo mời hành khách có vali kéo lớn ký gửi miễn phí tại cổng: 'Travelers carrying large wheeled suitcases are invited to check them at the gate podium free of charge'.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (AU): Thanks for joining our Monday morning roasting huddle here at Harbor Roasters in Melbourne. First, great work everyone—our sales team just finalized wholesale supply agreements with three boutique hotel cafés downtown, which has pushed this month's order volume to a record high. Now, please take a look at the October dispatch chart in front of you. Because the commercial grinder assigned to our heaviest wholesale batch needs a replacement burr set, Haruto Sato is pushing that blend's shipment back by twenty-four hours to allow extra cup testing. All other blends will ship as posted. Before wrapping up, please make sure every burlap sack is tagged with its roast lot code ahead of Friday's warehouse inspection.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Harbor Roasters — October Wholesale Dispatch Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Coffee Blend</th><th>Roast Profile</th><th>Order Weight</th><th>Dispatch Day</th></tr></thead><tbody><tr><td>Coastal Dawn</td><td>Light</td><td>180 kg</td><td>Monday</td></tr><tr><td>Velvet Cedar</td><td>Medium</td><td>240 kg</td><td>Tuesday</td></tr><tr><td>Kyoto Dusk</td><td>Medium-Dark</td><td>310 kg</td><td>Wednesday</td></tr><tr><td>Midnight Pier</td><td>Dark</td><td>150 kg</td><td>Thursday</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "What recent success does the speaker announce?",
+        "options": {
+          "A": "Opening a flagship café in downtown Melbourne",
+          "B": "Securing new wholesale accounts with local hotels",
+          "C": "Purchasing a faster commercial coffee grinder",
+          "D": "Passing an annual warehouse inspection"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói chúc mừng đội kinh doanh ký được hợp đồng bán sỉ mới: 'our sales team just finalized wholesale supply agreements with three boutique hotel cafés downtown'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which coffee blend will be shipped a day later than listed?",
+        "options": {
+          "A": "Coastal Dawn",
+          "B": "Velvet Cedar",
+          "C": "Kyoto Dusk",
+          "D": "Midnight Pier"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói cho biết lô bán sỉ nặng nhất ('our heaviest wholesale batch') bị lùi lịch giao 24 giờ. Đối chiếu cột Order Weight trong bảng: Kyoto Dusk nặng nhất (310 kg), nên đây là dòng bị dời lịch.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What are staff members reminded to do before Friday?",
+        "options": {
+          "A": "Label coffee sacks with roast lot codes",
+          "B": "Clean the cup-testing tables in the lab",
+          "C": "Confirm delivery times with hotel managers",
+          "D": "Order spare grinder parts from the supplier"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối nhắc nhân viên gắn mã lô rang trước buổi kiểm tra kho thứ Sáu: 'please make sure every burlap sack is tagged with its roast lot code ahead of Friday's warehouse inspection.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Welcome back to Harbor FM's Weekend Arts and Dining Report in Montreal. I'm your host, Liam O'Connor. This Saturday, the Riverside Culinary Market returns to Pier Three with thirty regional chefs—including pastry specialist Marco Silva—serving seasonal tasting plates and hosting live kitchen demonstrations. Admission to the pier is free of charge, though individual dishes are priced separately at each stall. Last year's turnout broke every city attendance record, so I'd get there right when the gates open. Also, because street paving is underway along the waterfront, organizers advise taking the metro to Old Port Station instead of driving. Coming up after a quick weather forecast, we'll preview two gallery exhibitions opening next week.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the main subject of this radio segment?",
+        "options": {
+          "A": "A new metro line serving the waterfront",
+          "B": "A grand opening of Marco Silva's bakery",
+          "C": "Upcoming road closures across Montreal",
+          "D": "A weekend food festival featuring local chefs"
+        },
+        "correct_option": "D",
+        "explanation": "Bản tin giới thiệu lễ hội ẩm thực cuối tuần tại Pier Three với 30 đầu bếp địa phương: 'This Saturday, the Riverside Culinary Market returns to Pier Three with thirty regional chefs'.",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"I'd get there right when the gates open\"?",
+        "options": {
+          "A": "Food dishes are discounted during the first hour.",
+          "B": "The event is likely to become very crowded.",
+          "C": "Live cooking demonstrations only happen in the morning.",
+          "D": "The waterfront pier closes earlier than usual on Saturday."
+        },
+        "correct_option": "B",
+        "explanation": "Ngay trước câu trích dẫn, người dẫn nhấn mạnh lượng khách năm ngoái lập kỷ lục ('Last year's turnout broke every city attendance record'), ngụ ý sự kiện sẽ rất đông đúc nên nên đến ngay khi mở cổng.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "What will listeners most likely hear next?",
+        "options": {
+          "A": "An interview with Marco Silva",
+          "B": "A traffic report for Old Port Station",
+          "C": "A weather update",
+          "D": "A review of downtown art galleries"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối cho biết phần tiếp theo ngay sau đó là bản tin thời tiết ('Coming up after a quick weather forecast, we'll preview two gallery exhibitions'), còn giới thiệu triển lãm diễn ra sau dự báo thời tiết.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Good morning, everyone, and welcome to the Veranda Museum here in Vienna. Before we climb the marble staircase to our modern sculpture wing, let me share a few quick guidelines. Oversized backpacks and wet umbrellas must be stored in the complimentary lockers beside the coat check. Flash-free photography is permitted throughout our permanent galleries, though video recording is not allowed inside the temporary porcelain exhibit curated by Yuna Park. Audio headsets are included with your entry ticket—simply switch yours to channel three for English commentary. After touring the upper rooms, we'll pause for twenty minutes in the courtyard garden before concluding our visit at the museum bookshop.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A museum tour guide",
+          "B": "A ceramic sculpture artist",
+          "C": "A coat-check attendant",
+          "D": "A bookstore clerk"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói chào đón đoàn tham quan tại bảo tàng, phổ biến nội quy và dẫn lộ trình tham quan ('welcome to the Veranda Museum', 'Before we climb the marble staircase', 'concluding our visit') → hướng dẫn viên bảo tàng.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 84,
+        "content": "What is prohibited inside Yuna Park's temporary exhibition?",
+        "options": {
+          "A": "Taking non-flash photographs",
+          "B": "Using museum audio headsets",
+          "C": "Filming with a camera or phone",
+          "D": "Entering with a small handbag"
+        },
+        "correct_option": "C",
+        "explanation": "Nội quy nêu rõ cấm quay phim trong triển lãm gốm sứ tạm thời: 'video recording is not allowed inside the temporary porcelain exhibit curated by Yuna Park.'",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "Where will the tour finish?",
+        "options": {
+          "A": "Beside the main coat check",
+          "B": "At the top of the marble staircase",
+          "C": "In the outdoor courtyard garden",
+          "D": "At the museum bookshop"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối nêu điểm kết thúc chuyến tham quan là hiệu sách của bảo tàng ('before concluding our visit at the museum bookshop'); vườn sân trong chỉ là điểm nghỉ 20 phút.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Organizing an executive awards dinner, company anniversary, or family milestone? Let Grandview Banquet Hall take care of every detail, from seasonal floral arrangements to stage lighting. Our historic riverfront property features four versatile event spaces, each supported by an experienced hospitality coordinator and an on-site culinary team. For reservations finalized before October thirty-first, we are waiving our audiovisual equipment rental fee and including complimentary valet parking for all guests. Better yet, clients who reserve our three-course plated dinner option will receive custom-printed linen menus at no extra charge. Visit grandviewbanquet.com today to request a private tour of the venue and schedule a complimentary menu tasting.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "price_list",
+        "title": "Grandview Banquet Hall — Private Event Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Max Guests</th><th>Catering Included</th><th>Package Rate</th></tr></thead><tbody><tr><td>Garden Lounge</td><td>60</td><td>Hors d'oeuvres &amp; Drinks</td><td>$2,400</td></tr><tr><td>Skyline Penthouse</td><td>90</td><td>Cocktail Reception &amp; Dessert Bar</td><td>$3,600</td></tr><tr><td>Terrace Dining</td><td>120</td><td>Three-Course Plated Dinner</td><td>$4,800</td></tr><tr><td>Grand Ballroom</td><td>250</td><td>Four-Course Banquet &amp; Live Band</td><td>$8,500</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "What is being advertised?",
+        "options": {
+          "A": "A flower delivery service",
+          "B": "An audiovisual equipment rental shop",
+          "C": "A riverfront sightseeing cruise",
+          "D": "A private event and banquet venue"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn quảng cáo giới thiệu trung tâm tổ chức tiệc và sự kiện Grandview Banquet Hall với 4 không gian linh hoạt ('four versatile event spaces') phục vụ tiệc công ty và gia đình.",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. How much does the package that includes custom-printed linen menus cost?",
+        "options": {
+          "A": "$2,400",
+          "B": "$3,600",
+          "C": "$4,800",
+          "D": "$8,500"
+        },
+        "correct_option": "C",
+        "explanation": "Bài nói nêu khách đặt gói 'three-course plated dinner option' sẽ được tặng thực đơn vải lanh in riêng ('custom-printed linen menus'). Tra bảng: gói Terrace Dining có Three-Course Plated Dinner với giá $4,800.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can customers schedule through the company's Web site?",
+        "options": {
+          "A": "A venue walkthrough and sample tasting",
+          "B": "Free parking for downtown theater patrons",
+          "C": "A live band audition in the ballroom",
+          "D": "Delivery of takeaway banquet trays"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối khuyến khích truy cập website để đặt lịch tham quan địa điểm và nếm thử thực đơn miễn phí: 'request a private tour of the venue and schedule a complimentary menu tasting.'",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (CA): Good evening, ladies and gentlemen, and welcome to the Annual Performing Arts Honors. Tonight, it is my distinct pleasure to introduce the recipient of our Excellence in Directing Award, Amara Diallo. Over the past two decades, Amara has enriched our city's live theater scene by staging bold original plays and mentoring emerging lighting and set designers. Earlier this spring, her acclaimed drama Paper Lanterns completed a sold-out six-week run in Kyoto before earning standing ovations back home. Beyond her achievements on stage, she launched a fellowship that provides local college students with paid backstage experience during summer productions. Please join me in welcoming Amara Diallo to the stage.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the speaker mainly doing?",
+        "options": {
+          "A": "Auditioning actors for a summer play",
+          "B": "Announcing a theater building renovation",
+          "C": "Reviewing a newly published novel",
+          "D": "Introducing an award honoree"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói mở đầu lời giới thiệu người nhận giải thưởng đạo diễn xuất sắc: 'it is my distinct pleasure to introduce the recipient of our Excellence in Directing Award, Amara Diallo.'",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "What is mentioned about the play Paper Lanterns?",
+        "options": {
+          "A": "Every performance during its six-week run in Kyoto sold out.",
+          "B": "It was written by local college students.",
+          "C": "It will open in Kyoto next spring.",
+          "D": "It received an award for costume design."
+        },
+        "correct_option": "A",
+        "explanation": "Vở kịch Paper Lanterns đã diễn cháy vé suốt 6 tuần tại Kyoto vào đầu mùa xuân vừa qua: 'completed a sold-out six-week run in Kyoto'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "According to the speaker, how has Ms. Diallo helped college students?",
+        "options": {
+          "A": "By donating discounted theater tickets to campus clubs",
+          "B": "By establishing a paid backstage training program",
+          "C": "By teaching full-time literature courses",
+          "D": "By funding international travel grants to Kyoto"
+        },
+        "correct_option": "B",
+        "explanation": "Bà Diallo sáng lập học bổng thực tập hậu trường có trả lương cho sinh viên địa phương: 'she launched a fellowship that provides local college students with paid backstage experience'.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Thank you for calling Aurelia Bistro's customer service and reservations line. Our dining room serves dinner Tuesday through Sunday from five to eleven P.M., and our seasonal wine and tasting menus are available online at aureliabistro.com. If you are calling to book or change a table for up to six guests, please press one to use our automated reservation system. For private banquet inquiries, catering orders, or food allergy requests, press two to leave a voice message for our hospitality manager, Elena Rossi. Please keep in mind that our outdoor harbor patio is seated strictly on a first-come basis—so remember, early birds get the best view of the harbor. Press zero at any time to hear these options again.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why would a caller press two?",
+        "options": {
+          "A": "To listen to the bistro's dinner hours",
+          "B": "To cancel a reservation for four people",
+          "C": "To hear a summary of tonight's wine list",
+          "D": "To ask about private events or dietary restrictions"
+        },
+        "correct_option": "D",
+        "explanation": "Lời nhắn tự động hướng dẫn: 'For private banquet inquiries, catering orders, or food allergy requests, press two to leave a voice message'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"early birds get the best view of the harbor\"?",
+        "options": {
+          "A": "The patio is only open for early breakfast service.",
+          "B": "Diners who arrive sooner are more likely to get prime patio seats.",
+          "C": "Local seabirds frequently gather along the outdoor railing.",
+          "D": "Harbor ferry schedules change after five o'clock."
+        },
+        "correct_option": "B",
+        "explanation": "Khu sân ngoài trời xếp chỗ theo thứ tự ai đến trước ngồi trước ('seated strictly on a first-come basis'), nên câu thành ngữ 'early birds get the best view of the harbor' ngụ ý khách đến sớm sẽ dễ có chỗ ngồi đẹp nhìn ra cảng.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "How can a caller repeat the automated menu?",
+        "options": {
+          "A": "By staying on the line for an operator",
+          "B": "By visiting the restaurant's Web site",
+          "C": "By pressing zero on the keypad",
+          "D": "By calling back after five P.M."
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối hướng dẫn nghe lại các lựa chọn: 'Press zero at any time to hear these options again.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Good morning, everyone, and welcome to Harbor Roasters' Barista Certification Workshop. I'm Chloe Bennett, and I'll be guiding today's hands-on training. Before we start tasting our first single-origin samples, please note one change to the printed schedule inside your welcome packet. Because a technician is inspecting a commercial steam boiler in Studio A right after lunch, we are moving our one o'clock session to the Cupping Lab instead. All other morning and afternoon modules will take place in their listed rooms. Also, we've placed complimentary canvas aprons and tasting notebooks on the supply table by the door—be sure to pick yours up during our ten-fifteen coffee break. Now, let's begin!",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Harbor Roasters — Barista Certification Workshop",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Module</th><th>Room</th></tr></thead><tbody><tr><td>9:00 – 10:15</td><td>Single-Origin Tasting</td><td>Cupping Lab</td></tr><tr><td>10:30 – 11:45</td><td>Espresso Calibration</td><td>Studio B</td></tr><tr><td>1:00 – 2:15</td><td>Milk Steaming Techniques</td><td>Studio A</td></tr><tr><td>2:30 – 3:45</td><td>Grinder Care &amp; Safety</td><td>Main Floor</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has a room adjustment been made?",
+        "options": {
+          "A": "Equipment in one room is being inspected.",
+          "B": "More trainees attended than expected.",
+          "C": "Lunch catering will be served in Studio A.",
+          "D": "The Cupping Lab was double-booked in the morning."
+        },
+        "correct_option": "A",
+        "explanation": "Lý do đổi phòng được nêu rõ: 'Because a technician is inspecting a commercial steam boiler in Studio A right after lunch'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop module will be held in the Cupping Lab instead of its listed room?",
+        "options": {
+          "A": "Single-Origin Tasting",
+          "B": "Espresso Calibration",
+          "C": "Milk Steaming Techniques",
+          "D": "Grinder Care & Safety"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói thông báo buổi 1 giờ chiều ở Studio A được chuyển sang Cupping Lab ('moving our one o'clock session to the Cupping Lab instead'). Tra bảng: khung giờ 1:00 – 2:15 tại Studio A là Milk Steaming Techniques.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What are participants encouraged to collect at 10:15?",
+        "options": {
+          "A": "Printed workshop certificates",
+          "B": "Spare grinder blades",
+          "C": "Packets of roasted coffee beans",
+          "D": "Aprons and tasting notebooks"
+        },
+        "correct_option": "D",
+        "explanation": "Người hướng dẫn dặn học viên lấy tạp dề và sổ ghi chú thử nếm miễn phí trong giờ nghỉ 10:15: 'complimentary canvas aprons and tasting notebooks on the supply table by the door—be sure to pick yours up during our ten-fifteen coffee break.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good afternoon, delegates, and welcome to the fifth annual Global Arts and Hospitality Summit here at Grandview Banquet Hall. It is wonderful to see museum curators, restaurateurs, and live theater producers from Lisbon, Vienna, and Montreal gathered under one roof. Over the next three days, our panels will examine how cultural institutions and independent restaurants can partner to revitalize historic downtown districts. Tonight's opening reception begins at six-thirty on the riverfront terrace, followed immediately by a chamber music concert. Before our first keynote begins, please stop by the registration counter in the main lobby to collect your digital lanyard—you'll need to scan it to enter any breakout session. Enjoy the summit!",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What is a main topic of the three-day summit?",
+        "options": {
+          "A": "Reducing international airline fuel costs",
+          "B": "Collaboration between cultural venues and local restaurants",
+          "C": "Designing modern suburban shopping malls",
+          "D": "Training museum security personnel"
+        },
+        "correct_option": "B",
+        "explanation": "Chủ đề chính của hội nghị 3 ngày được nêu: 'our panels will examine how cultural institutions and independent restaurants can partner to revitalize historic downtown districts.'",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 99,
+        "content": "What will take place right after tonight's opening reception?",
+        "options": {
+          "A": "A guided tour of the historic downtown district",
+          "B": "A keynote address by a curator from Vienna",
+          "C": "A chamber music performance",
+          "D": "A banquet dinner on a riverboat"
+        },
+        "correct_option": "C",
+        "explanation": "Ngay sau tiệc khai mạc lúc 6:30 tối là buổi hòa nhạc thính phòng: 'Tonight's opening reception begins at six-thirty on the riverfront terrace, followed immediately by a chamber music concert.'",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "Why are attendees instructed to visit the lobby registration counter?",
+        "options": {
+          "A": "To pick up a digital pass needed for breakout rooms",
+          "B": "To reserve seats for tonight's concert",
+          "C": "To verify their hotel airport shuttle times",
+          "D": "To submit receipts for conference meal vouchers"
+        },
+        "correct_option": "A",
+        "explanation": "Đại biểu cần đến quầy đăng ký ở sảnh chính lấy dây đeo thẻ kỹ thuật số để quét khi vào các phòng thảo luận nhóm: 'collect your digital lanyard—you'll need to scan it to enter any breakout session.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  }
+]

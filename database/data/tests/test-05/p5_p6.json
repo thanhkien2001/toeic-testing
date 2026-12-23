@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "All corporate expense reports for the third quarter must be submitted to ClearLedger Audit _______ October 15 for preliminary verification.",
+      "options": {
+        "A": "among",
+        "B": "by",
+        "C": "into",
+        "D": "between"
+      },
+      "correct_option": "B",
+      "explanation": "Trước mốc thời hạn cụ thể ('October 15'), cần giới từ chỉ hạn chót là 'by' (muộn nhất là vào ngày 15 tháng 10) → chọn (B). 'among' dùng cho từ ba đối tượng trở lên, 'into' chỉ hướng vào trong, còn 'between' cần đi với hai mốc kết nối bằng 'and'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 102,
+      "content": "Meridian Trust Bank has _______ increased its capital reserves ahead of the annual regulatory stress test in Frankfurt.",
+      "options": {
+        "A": "significant",
+        "B": "significance",
+        "C": "significantly",
+        "D": "signify"
+      },
+      "correct_option": "C",
+      "explanation": "Giữa trợ động từ 'has' và phân từ hai 'increased' cần một trạng từ để bổ nghĩa cho động từ → chọn (C) 'significantly' (đáng kể). 'significant' là tính từ, 'significance' là danh từ, và 'signify' là động từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 103,
+      "content": "_______ the new payroll software takes effect next month, employees will be able to download itemized tax statements directly from the portal.",
+      "options": {
+        "A": "Once",
+        "B": "Despite",
+        "C": "Except",
+        "D": "During"
+      },
+      "correct_option": "A",
+      "explanation": "Theo sau chỗ trống là một mệnh đề hoàn chỉnh ('the new payroll software takes effect next month'), nên cần liên từ phụ thuộc chỉ thời gian → chọn (A) 'Once' (một khi / ngay khi). 'Despite', 'Except' và 'During' đều là giới từ chỉ đi với cụm danh từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 104,
+      "content": "Summit Towers Leasing requires prospective commercial tenants to provide three years of audited financial statements to _______ their creditworthiness.",
+      "options": {
+        "A": "postpone",
+        "B": "assemble",
+        "C": "occupy",
+        "D": "demonstrate"
+      },
+      "correct_option": "D",
+      "explanation": "Động từ phù hợp về nghĩa với tân ngữ 'their creditworthiness' (mức độ tín nhiệm tài chính) là 'demonstrate' (chứng minh) → chọn (D). 'postpone' (trì hoãn), 'assemble' (tập hợp/lắp ráp) và 'occupy' (chiếm giữ/thuê ở) đều không hợp ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 105,
+      "content": "The updated employee onboarding handbook _______ to all newly hired analysts during next Monday's orientation session in Dublin.",
+      "options": {
+        "A": "distributed",
+        "B": "will be distributed",
+        "C": "has distributed",
+        "D": "is distributing"
+      },
+      "correct_option": "B",
+      "explanation": "Chủ ngữ chỉ vật 'The updated employee onboarding handbook' (sổ tay hội nhập nhân viên mới) chịu tác động của hành động phát tài liệu và đi kèm mốc tương lai 'next Monday's orientation session' → chia bị động thì tương lai đơn, chọn (B) 'will be distributed'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 106,
+      "content": "Before signing the five-year office lease in Vancouver, Gareth Davies requested a formal _______ of the after-hours maintenance fees.",
+      "options": {
+        "A": "clarification",
+        "B": "clarify",
+        "C": "clarified",
+        "D": "clarifying"
+      },
+      "correct_option": "A",
+      "explanation": "Sau mạo từ 'a' và tính từ 'formal' cần một danh từ làm tân ngữ cho động từ 'requested' → chọn (A) 'clarification' (sự giải thích làm rõ). 'clarify' là động từ nguyên mẫu, còn 'clarified' và 'clarifying' là các dạng phân từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "Although PeopleFirst HR hired an external recruiter to screen executive applicants, director Linh Tran interviewed every finalist _______.",
+      "options": {
+        "A": "she",
+        "B": "her",
+        "C": "herself",
+        "D": "hers"
+      },
+      "correct_option": "C",
+      "explanation": "Cuối mệnh đề cần đại từ phản thân để nhấn mạnh chủ ngữ nữ 'director Linh Tran' (chính bà tự mình phỏng vấn từng ứng viên vào vòng cuối) → chọn (C) 'herself'.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 108,
+      "content": "Participants at the European Finance Forum in Zurich are encouraged to _______ business cards during the afternoon networking reception.",
+      "options": {
+        "A": "withdraw",
+        "B": "enclose",
+        "C": "deduct",
+        "D": "exchange"
+      },
+      "correct_option": "D",
+      "explanation": "Cụm kết hợp tự nhiên trong hội nghị kết nối doanh nghiệp là 'exchange business cards' (trao đổi danh thiếp) → chọn (D). 'withdraw' (rút tiền/rút lui), 'enclose' (đính kèm) và 'deduct' (khấu trừ) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 109,
+      "content": "Full-time staff members become eligible for dental and vision insurance _______ completing their ninety-day probationary period.",
+      "options": {
+        "A": "upon",
+        "B": "among",
+        "C": "toward",
+        "D": "against"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ 'upon' (hoặc 'on') đi trước danh động từ 'completing' mang nghĩa 'ngay sau khi hoàn thành' giai đoạn thử việc 90 ngày → chọn (A). 'among', 'toward' và 'against' đều sai nghĩa.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 110,
+      "content": "Apex Advisory is seeking a _______ financial analyst who can manage multiple client portfolios under tight quarterly deadlines.",
+      "options": {
+        "A": "rely",
+        "B": "reliable",
+        "C": "reliably",
+        "D": "reliability"
+      },
+      "correct_option": "B",
+      "explanation": "Giữa mạo từ 'a' và cụm danh từ 'financial analyst' cần một tính từ bổ nghĩa cho danh từ chỉ người → chọn (B) 'reliable' (đáng tin cậy). 'rely' là động từ, 'reliably' là trạng từ và 'reliability' là danh từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 111,
+      "content": "_______ the downtown Chicago office building offers modern conference rooms, several tenants have expressed concern about limited underground parking.",
+      "options": {
+        "A": "Regardless of",
+        "B": "Because of",
+        "C": "Even though",
+        "D": "In addition to"
+      },
+      "correct_option": "C",
+      "explanation": "Theo sau chỗ trống là một mệnh đề đầy đủ mang ý nhượng bộ đối lập với mệnh đề chính ('tòa nhà có phòng họp hiện đại nhưng nhiều khách thuê lo ngại chỗ đỗ xe hạn chế') → chọn liên từ (C) 'Even though' (mặc dù). Ba phương án còn lại đều là cụm giới từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 112,
+      "content": "Because the keynote speaker's flight from Dublin was delayed by fog, conference organizers had to _______ the morning panel schedule.",
+      "options": {
+        "A": "adjust",
+        "B": "consult",
+        "C": "appoint",
+        "D": "prevail"
+      },
+      "correct_option": "A",
+      "explanation": "Do chuyến bay của diễn giả chính bị trễ vì sương mù, ban tổ chức phải điều chỉnh lại lịch trình tọa đàm buổi sáng ('adjust the morning panel schedule') → chọn (A). 'consult' (tham vấn), 'appoint' (bổ nhiệm) và 'prevail' (chiếm ưu thế) không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 113,
+      "content": "By the time the external auditors arrive next Tuesday, the accounting department _______ all quarterly reconciliation spreadsheets.",
+      "options": {
+        "A": "finalizes",
+        "B": "was finalizing",
+        "C": "has finalized",
+        "D": "will have finalized"
+      },
+      "correct_option": "D",
+      "explanation": "Cấu trúc 'By the time + mệnh đề hiện tại đơn (chỉ tương lai)' yêu cầu mệnh đề chính chia thì tương lai hoàn thành để diễn tả hành động hoàn tất trước một thời điểm trong tương lai → chọn (D) 'will have finalized'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 114,
+      "content": "To ensure strict _______ with European banking regulations, all wire transfers exceeding fifty thousand euros undergo secondary review.",
+      "options": {
+        "A": "comply",
+        "B": "compliance",
+        "C": "compliant",
+        "D": "compliantly"
+      },
+      "correct_option": "B",
+      "explanation": "Sau tính từ 'strict' và trước giới từ 'with' cần một danh từ tạo thành cụm 'strict compliance with' (sự tuân thủ nghiêm ngặt đối với) → chọn (B) 'compliance'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Monica Alvarez will lead the benefits workshop for new hires _______ employment contracts begin on the first of the month.",
+      "options": {
+        "A": "who",
+        "B": "whom",
+        "C": "which",
+        "D": "whose"
+      },
+      "correct_option": "D",
+      "explanation": "Giữa danh từ chỉ người 'new hires' và cụm danh từ 'employment contracts' cần đại từ quan hệ chỉ sở hữu ('hợp đồng lao động của những nhân viên mới') → chọn (D) 'whose'.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 116,
+      "content": "To attract top engineering talent, the firm offers a _______ compensation package that includes annual bonuses and full medical coverage.",
+      "options": {
+        "A": "temporary",
+        "B": "hesitant",
+        "C": "competitive",
+        "D": "narrow"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm từ chuyên ngành nhân sự quen thuộc là 'competitive compensation package' (gói lương thưởng phúc lợi cạnh tranh) → chọn (C). 'temporary' (tạm thời), 'hesitant' (do dự) và 'narrow' (hẹp) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 117,
+      "content": "All signed lease agreements and security deposit receipts must be filed _______ five business days of occupancy.",
+      "options": {
+        "A": "within",
+        "B": "among",
+        "C": "onto",
+        "D": "across"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ chỉ khoảng thời hạn tối đa phải hoàn tất thủ tục là 'within' ('within five business days' = trong vòng năm ngày làm việc) → chọn (A). 'among', 'onto' và 'across' không diễn tả giới hạn thời gian.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Because Samuel Boateng handled the merger negotiations so _______, Apex Advisory promoted him to managing partner.",
+      "options": {
+        "A": "skill",
+        "B": "skilled",
+        "C": "skillful",
+        "D": "skillfully"
+      },
+      "correct_option": "D",
+      "explanation": "Sau phó từ mức độ 'so' để bổ nghĩa cho động từ 'handled' cần một trạng từ chỉ cách thức → chọn (D) 'skillfully' (một cách khéo léo, thành thạo). 'skill' là danh từ, còn 'skilled' và 'skillful' là tính từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 119,
+      "content": "The commercial property in Frankfurt requires minor electrical upgrades; _______, its central location near the financial district makes it ideal for our regional branch.",
+      "options": {
+        "A": "therefore",
+        "B": "nevertheless",
+        "C": "otherwise",
+        "D": "consequently"
+      },
+      "correct_option": "B",
+      "explanation": "Hai mệnh đề nối bằng dấu chấm phẩy có quan hệ tương phản (tòa nhà cần nâng cấp điện nhẹ, tuy nhiên vị trí trung tâm lại rất lý tưởng) → chọn trạng từ nối (B) 'nevertheless' (tuy nhiên). 'therefore' và 'consequently' chỉ kết quả, còn 'otherwise' nghĩa là 'nếu không thì'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 120,
+      "content": "During the quarterly review, Ingrid Solberg emphasized the need to _______ administrative costs without reducing staff health benefits.",
+      "options": {
+        "A": "persuade",
+        "B": "enclose",
+        "C": "minimize",
+        "D": "reside"
+      },
+      "correct_option": "C",
+      "explanation": "Động từ phù hợp ngữ cảnh kiểm soát ngân sách là 'minimize' ('minimize administrative costs' = giảm thiểu chi phí hành chính) → chọn (C). 'persuade' (thuyết phục), 'enclose' (gửi kèm) và 'reside' (cư trú) đều sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "Since opening its Vancouver branch five years ago, PeopleFirst HR _______ more than four hundred mid-level managers for local technology firms.",
+      "options": {
+        "A": "has placed",
+        "B": "was placing",
+        "C": "will place",
+        "D": "places"
+      },
+      "correct_option": "A",
+      "explanation": "Mệnh đề trạng ngữ bắt đầu bằng 'Since' với mốc quá khứ ('five years ago') kéo dài tới hiện tại yêu cầu động từ chính chia thì hiện tại hoàn thành → chọn (A) 'has placed' (đã tuyển dụng/bố trí được).",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 122,
+      "content": "Tobias Weber presented a _______ proposal for consolidating Meridian Trust Bank's payroll processing under a single regional vendor.",
+      "options": {
+        "A": "persuade",
+        "B": "persuasion",
+        "C": "persuasive",
+        "D": "persuasively"
+      },
+      "correct_option": "C",
+      "explanation": "Giữa mạo từ 'a' và danh từ 'proposal' cần một tính từ bổ nghĩa → chọn (C) 'persuasive' (có sức thuyết phục). 'persuade' là động từ, 'persuasion' là danh từ và 'persuasively' là trạng từ.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "Any conference attendees _______ special dietary accommodations should notify the event hospitality desk at least seventy-two hours in advance.",
+      "options": {
+        "A": "require",
+        "B": "required",
+        "C": "are requiring",
+        "D": "requiring"
+      },
+      "correct_option": "D",
+      "explanation": "Cần phân từ rút gọn mệnh đề quan hệ mang nghĩa chủ động ('attendees who require special dietary accommodations') vì phía sau đã có động từ chính 'should notify' → chọn hiện tại phân từ (D) 'requiring'.",
+      "skill_tags": ["part5_verb_form"]
+    },
+    {
+      "question_number": 124,
+      "content": "ClearLedger Audit will _______ an independent review of the subsidiary's tax filings before the board approves the annual dividend.",
+      "options": {
+        "A": "attend",
+        "B": "conduct",
+        "C": "inherit",
+        "D": "depart"
+      },
+      "correct_option": "B",
+      "explanation": "Cụm động từ – danh từ chuẩn trong kiểm toán là 'conduct an independent review' (tiến hành cuộc rà soát độc lập) → chọn (B). 'attend' (tham dự), 'inherit' (thừa kế) và 'depart' (khởi hành) không kết hợp với 'review'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 125,
+      "content": "Ananya Rao has been placed in charge of vendor negotiations _______ the absence of the chief procurement officer.",
+      "options": {
+        "A": "during",
+        "B": "onto",
+        "C": "between",
+        "D": "toward"
+      },
+      "correct_option": "A",
+      "explanation": "Trước cụm danh từ chỉ khoảng thời gian/trạng thái kéo dài 'the absence of...' cần giới từ 'during' (trong thời gian vắng mặt) → chọn (A). Các giới từ còn lại chỉ vị trí hoặc hướng chuyển động.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 126,
+      "content": "Kevin Brooks was commended by the executive committee for his _______ in resolving the payroll discrepancy before payday.",
+      "options": {
+        "A": "prompt",
+        "B": "promptly",
+        "C": "prompter",
+        "D": "promptness"
+      },
+      "correct_option": "D",
+      "explanation": "Sau tính từ sở hữu 'his' cần một danh từ làm tân ngữ cho giới từ 'for' → chọn (D) 'promptness' (sự nhanh chóng, kịp thời). 'prompt' là tính từ/động từ, 'promptly' là trạng từ và 'prompter' là người nhắc lời/dạng so sánh hơn.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 127,
+      "content": "_______ Summit Towers Leasing includes basic janitorial service in its standard rate, tenants are billed separately for high-speed fiber internet.",
+      "options": {
+        "A": "Due to",
+        "B": "Regardless of",
+        "C": "Although",
+        "D": "Instead of"
+      },
+      "correct_option": "C",
+      "explanation": "Phía sau chỗ trống là một mệnh đề hoàn chỉnh có chủ ngữ và động từ ('Summit Towers Leasing includes...') diễn tả sự đối lập với việc tính phí internet riêng → chọn liên từ (C) 'Although'. Ba lựa chọn còn lại là cụm giới từ.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 128,
+      "content": "The Chicago Business Networking Summit will _______ workshops on cross-border mergers, executive leadership, and commercial real estate trends.",
+      "options": {
+        "A": "comply",
+        "B": "feature",
+        "C": "hesitate",
+        "D": "refund"
+      },
+      "correct_option": "B",
+      "explanation": "Động từ 'feature' mang nghĩa 'bao gồm / có điểm nhấn là' rất phổ biến khi mô tả chương trình sự kiện ('will feature workshops on...') → chọn (B). 'comply' (tuân thủ, đi với 'with'), 'hesitate' (do dự) và 'refund' (hoàn tiền) không hợp nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 129,
+      "content": "Under the revised benefits policy, full reimbursement for prescription eyewear is _______ only when employees visit in-network clinics.",
+      "options": {
+        "A": "available",
+        "B": "availability",
+        "C": "availably",
+        "D": "avail"
+      },
+      "correct_option": "A",
+      "explanation": "Sau động từ liên kết 'is' cần một tính từ mô tả trạng thái được áp dụng của khoản hoàn trả → chọn (A) 'available' (có sẵn, được áp dụng).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "Before finalizing the office renovation budget, Ms. Alvarez asked two contractors to submit written cost _______ for the new glass partitions.",
+      "options": {
+        "A": "routines",
+        "B": "obstacles",
+        "C": "estimates",
+        "D": "vacancies"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm từ chuyên ngành xây dựng và tài chính là 'cost estimates' (bảng ước tính/dự toán chi phí) → chọn (C). 'routines' (thói quen/quy trình), 'obstacles' (trở ngại) và 'vacancies' (chỗ trống) không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Suite 1800 Lease Renewal and Expansion Proposal",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Gareth Davies &lt;gdavies@summittowers.com&gt;<br><strong>To:</strong> Monica Alvarez &lt;malvarez@apexadvisory.com&gt;<br><strong>Date:</strong> August 12<br><strong>Subject:</strong> Suite 1800 Lease Renewal and Expansion Proposal</div><p>Dear Ms. Alvarez,</p><p>Thank you for meeting with me yesterday regarding the upcoming [[131]] of Apex Advisory's current lease for Suite 1800 in our Chicago building. As we discussed, Summit Towers Leasing deeply values having your firm as an anchor tenant over the past six years.</p><p>Because your consulting practice continues to grow, we are pleased to offer [[132]] office space in Suite 1920 directly above your present offices. [[133]] If you sign a five-year combined agreement before September 15, we can lock in a reduced square-foot rate and waive all interior renovation permit fees.</p><p>I would be glad to give you a private tour of the space [[134]] Tuesday or Wednesday afternoon. Please reply with a time that works best for your schedule so I can arrange security access.</p><p>Best regards,<br>Gareth Davies<br>Senior Leasing Director, Summit Towers Leasing</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "vacancy",
+            "B": "expiration",
+            "C": "deposit",
+            "D": "refund"
+          },
+          "correct_option": "B",
+          "explanation": "Trong bối cảnh gia hạn hợp đồng thuê văn phòng ('Lease Renewal'), danh từ chỉ thời điểm hợp đồng sắp kết thúc là 'expiration' (sự hết hạn) → chọn (B). 'vacancy' (chỗ trống), 'deposit' (tiền cọc) và 'refund' (khoản hoàn tiền) không khớp ngữ cảnh.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "addition",
+            "B": "additionally",
+            "C": "add",
+            "D": "additional"
+          },
+          "correct_option": "D",
+          "explanation": "Trước cụm danh từ 'office space' cần một tính từ bổ nghĩa mang nghĩa 'bổ sung, mở rộng thêm' → chọn (D) 'additional'. 'addition' là danh từ, 'additionally' là trạng từ và 'add' là động từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "This adjacent suite includes two glass-walled conference rooms and private elevator access.",
+            "B": "Our Zurich branch recently completed its third-quarter payroll audit ahead of schedule.",
+            "C": "Please remember to submit your annual health insurance enrollment form by Friday.",
+            "D": "All visitors to the conference venue must display a printed identification badge."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) dùng 'This adjacent suite' quy chiếu trực tiếp tới phòng Suite 1920 ngay phía trên văn phòng hiện tại được đề cập ở câu trước, mô tả tiện ích cụ thể trước khi chuyển sang ưu đãi ký hợp đồng gộp → chọn (A).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "at",
+            "B": "in",
+            "C": "on",
+            "D": "by"
+          },
+          "correct_option": "C",
+          "explanation": "Trước thứ trong tuần kèm buổi cụ thể ('Tuesday or Wednesday afternoon') luôn dùng giới từ 'on' → chọn (C). 'at' dùng cho giờ cụ thể, 'in' dùng cho tháng/năm/buổi chung chung không có thứ, còn 'by' chỉ hạn chót.",
+          "skill_tags": ["part6_preposition"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memorandum — Updated Payroll Schedule and Benefits Enrollment",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> All Dublin Branch Employees<br><strong>FROM:</strong> Linh Tran, Vice President of Human Resources<br><strong>DATE:</strong> October 3<br><strong>SUBJECT:</strong> Updated Payroll Schedule and Benefits Enrollment</div><p>Over the past six months, our payroll team [[135]] with external systems specialists to modernize direct-deposit processing across all Meridian Trust Bank offices. Starting November 1, salaried staff in Dublin will receive payments every two weeks rather than once per month. [[136]]</p><p>[[137]], employees wishing to add dependents to their supplemental health and dental coverage must submit the digital election form before October 25. No action is required for staff members who intend to keep their existing benefit selections unchanged.</p><p>Representatives from PeopleFirst HR will host drop-in Q&amp;A sessions in Conference Room 4B next Wednesday to explain the revised plan tiers [[138]].</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "collaborates",
+            "B": "will collaborate",
+            "C": "is collaborated",
+            "D": "has collaborated"
+          },
+          "correct_option": "D",
+          "explanation": "Cụm thời gian 'Over the past six months' (trong sáu tháng vừa qua) đi với thì hiện tại hoàn thành dạng chủ động → chọn (D) 'has collaborated'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Newly leased parking spaces on Level B2 will be assigned by lottery next spring.",
+            "B": "This change will allow staff members to access their earnings on a more predictable schedule.",
+            "C": "External auditors will inspect the Frankfurt branch's loan records during December.",
+            "D": "Conference keynote speakers should upload their presentation slides before October 20."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) dùng 'This change' quy chiếu trực tiếp tới việc chuyển từ trả lương hằng tháng sang hai tuần một lần ở câu ngay trước, giải thích lợi ích của sự thay đổi này cho nhân viên → chọn (B).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "Otherwise",
+            "B": "Conversely",
+            "C": "Additionally",
+            "D": "Nevertheless"
+          },
+          "correct_option": "C",
+          "explanation": "Đoạn văn chuyển sang thông báo nội dung thứ hai (việc bổ sung người phụ thuộc vào gói bảo hiểm y tế và nha khoa) nên dùng trạng từ chuyển tiếp mang nghĩa bổ sung → chọn (C) 'Additionally' (ngoài ra).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "thoroughly",
+            "B": "thorough",
+            "C": "thoroughness",
+            "D": "more thorough"
+          },
+          "correct_option": "A",
+          "explanation": "Cuối câu cần một trạng từ bổ nghĩa cho động từ 'explain' (giải thích cặn kẽ, chi tiết các hạng mức bảo hiểm) → chọn (A) 'thoroughly'. 'thorough' và 'more thorough' là tính từ, còn 'thoroughness' là danh từ.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Attendee Notice — Annual Corporate Banking & Audit Forum",
+          "content": "<div class=\"notice-box\"><h3>ANNUAL CORPORATE BANKING &amp; AUDIT FORUM — ATTENDEE NOTICE</h3><p>Welcome to the fifth annual Corporate Banking &amp; Audit Forum, hosted at the Lakeside Convention Center in Zurich [[139]] November 14 to November 16. All registered participants are asked to pick up their credential lanyards at the main lobby counter prior to the opening [[140]] at 9:00 A.M.</p><p>Afternoon breakout workshops led by Tobias Weber of Meridian Trust Bank and Ananya Rao of ClearLedger Audit will examine cross-border liquidity rules and quarterly reporting controls. [[141]]</p><p>Following each panel discussion, guests are invited to visit the second-floor networking lounge, with light refreshments [[142]] throughout the afternoon. Digital copies of all speaker slide decks will be emailed to attendees next week.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "between",
+            "B": "from",
+            "C": "until",
+            "D": "since"
+          },
+          "correct_option": "B",
+          "explanation": "Cặp giới từ chuẩn chỉ khoảng thời gian bắt đầu và kết thúc là 'from ... to ...' ('from November 14 to November 16') → chọn (B). 'between' phải đi với 'and', còn 'until' và 'since' không kết hợp với 'to'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "invoice",
+            "B": "tenant",
+            "C": "payroll",
+            "D": "session"
+          },
+          "correct_option": "D",
+          "explanation": "Cụm danh từ chuẩn trong lịch trình hội nghị là 'opening session' (phiên khai mạc lúc 9:00 sáng) → chọn (D). 'invoice' (hóa đơn), 'tenant' (người thuê) và 'payroll' (bảng lương) đều sai ngữ cảnh.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Tenant parking permits are nonrefundable once issued by the property manager.",
+            "B": "Job applicants must attach two professional references to their online profile.",
+            "C": "Seating for these interactive workshops is limited and will be allocated on a first-come, first-served basis.",
+            "D": "Health benefit deductions will appear on the second pay stub of next month."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) dùng 'these interactive workshops' quy chiếu trực tiếp tới các buổi hội thảo chuyên đề buổi chiều vừa được nhắc đến ở câu trước, đồng thời thông báo quy định chỗ ngồi → chọn (C).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "provided",
+            "B": "providing",
+            "C": "provide",
+            "D": "provision"
+          },
+          "correct_option": "A",
+          "explanation": "Cấu trúc 'with + danh từ + phân từ' mang nghĩa bị động (đồ ăn nhẹ được phục vụ xuyên suốt buổi chiều) → chọn quá khứ phân từ (A) 'provided'.",
+          "skill_tags": ["part6_participle"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Business Article — ClearLedger Audit Expands European Advisory Operations",
+          "content": "<h3>ClearLedger Audit Expands European Advisory Operations in Frankfurt</h3><p class=\"lead\"><em>By Kevin Brooks, Business Desk</em></p><p>FRANKFURT — ClearLedger Audit announced on Monday that it will open a dedicated regional compliance center in central Frankfurt, representing the firm's most ambitious European [[143]] this decade. Headquartered in Vancouver, the audit and risk consultancy serves multinational banks, commercial real estate developers, and technology enterprises.</p><p>Before choosing the twenty-story tower near the Main River, managing director Ingrid Solberg and her operations team [[144]] twelve commercial properties across the city. The new office will house an executive briefing suite alongside secure audit rooms for confidential client reviews.</p><p>PeopleFirst HR has been retained to recruit sixty certified auditors and tax consultants for the Frankfurt launch. [[145]] Industry analysts note that surging demand for cross-border financial oversight has [[146]] ClearLedger Audit's revenue growth well ahead of initial forecasts.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "expand",
+            "B": "expansive",
+            "C": "expansion",
+            "D": "expansively"
+          },
+          "correct_option": "C",
+          "explanation": "Sau sở hữu cách 'the firm's' và các tính từ 'most ambitious European' cần một danh từ chính làm tân ngữ của 'representing' → chọn (C) 'expansion' (sự mở rộng). 'expand' là động từ, 'expansive' là tính từ và 'expansively' là trạng từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "evaluate",
+            "B": "evaluated",
+            "C": "will evaluate",
+            "D": "are evaluating"
+          },
+          "correct_option": "B",
+          "explanation": "Việc lựa chọn tòa nhà đã hoàn tất trước thông báo ngày thứ Hai (quá khứ), nên hành động thẩm định 12 bất động sản trước đó phải chia thì quá khứ đơn → chọn (B) 'evaluated'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "The Vancouver leasing office will close early on Friday for routine elevator maintenance.",
+            "B": "Guests attending the evening banquet may request vegetarian entrees at the registration desk.",
+            "C": "Previous quarterly audits revealed minor discrepancies in municipal transit subsidies.",
+            "D": "Successful candidates will complete a three-week onboarding program led by senior partners from Zurich."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) dùng 'Successful candidates' (các ứng viên trúng tuyển) nối mạch trực tiếp với thông tin PeopleFirst HR được thuê để tuyển 60 kiểm toán viên và chuyên viên tư vấn thuế ở câu trước → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "accelerated",
+            "B": "postponed",
+            "C": "restricted",
+            "D": "vacated"
+          },
+          "correct_option": "A",
+          "explanation": "Động từ phù hợp với cụm 'revenue growth well ahead of initial forecasts' (tăng trưởng doanh thu vượt xa dự báo ban đầu) là 'accelerated' (thúc đẩy, đẩy nhanh) → chọn (A). 'postponed' (trì hoãn), 'restricted' (hạn chế) và 'vacated' (bỏ trống/rời đi) đều trái nghĩa hoặc không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hi, Liam. I just walked through the Austin shop floor to check on the custom white-oak reception desks for the Mueller technology hub.\nM (UK): Great timing. Are the kiln-dried oak planks ready for milling yet?\nW (US): The moisture readings came back at twelve percent this morning, so we need another forty-eight hours in the conditioning room before running them through the planer.\nM (UK): That makes sense—we don't want the curved panels warping after installation. At least Anders Lind finished machining all the brushed-brass inlay hardware yesterday.\nW (US): Yes, that keeps us from falling behind. While the wood acclimates, I'll update our CNC cutting schedule and send the client a quick note about the two-day buffer.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "What product are the speakers manufacturing for a client in Austin?",
+        "options": {
+          "A": "Outdoor timber benches",
+          "B": "Custom oak reception desks",
+          "C": "Acoustic wall partitions",
+          "D": "Display shelving for a library"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ mở đầu bằng việc kiểm tra tiến độ làm các quầy lễ tân bằng gỗ sồi trắng đặt riêng cho trung tâm công nghệ Mueller ở Austin ('check on the custom white-oak reception desks').",
+        "skill_tags": ["part3_main_topic", "part3_detail"]
+      },
+      {
+        "question_number": 33,
+        "content": "Why cannot the oak planks be milled immediately?",
+        "options": {
+          "A": "The shop's planer is undergoing routine maintenance.",
+          "B": "The client requested a darker wood stain.",
+          "C": "The brass inlay hardware has not arrived yet.",
+          "D": "The lumber still contains too much moisture."
+        },
+        "correct_option": "D",
+        "explanation": "Khi được hỏi gỗ đã sẵn sàng bào chưa, người nữ đáp gián tiếp rằng độ ẩm đo sáng nay là 12% nên cần thêm 48 giờ trong phòng điều ẩm ('moisture readings came back at twelve percent... need another forty-eight hours in the conditioning room').",
+        "skill_tags": ["part3_reason", "part3_problem"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do while the wood acclimates?",
+        "options": {
+          "A": "Adjust the cutting schedule and notify the client",
+          "B": "Ask Anders Lind to machine replacement brass inlays",
+          "C": "Order a second batch of kiln-dried white oak",
+          "D": "Deliver the curved panels to the Mueller site"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ nói sẽ cập nhật lịch cắt CNC và gửi thông báo ngắn cho khách hàng về khoảng đệm hai ngày ('update our CNC cutting schedule and send the client a quick note about the two-day buffer').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Claire, I'm reviewing the Solis Energy Systems proposal for the rooftop solar array at the Copenhagen maritime warehouse. To keep roof weight low, the vendor priced standard lightweight ballast racks.\nW (CA): Have you seen the structural wind profile for that district? The harbor gusts hit eighty kilometers an hour last November.\nM (AU): Good point. If uplift forces shift the panels, we'd risk membrane punctures and void the roof warranty.\nW (CA): Exactly. Tariq Haddad already modeled a low-profile mechanical anchor system that adds very little dead load while meeting coastal wind codes.\nM (AU): Let's go with that option. Forward Tariq's revised anchoring specifications to me, and I'll include them in the municipal permit packet.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Replacing damaged roofing membranes after a storm",
+          "B": "Hiring additional solar installers in Copenhagen",
+          "C": "Choosing mounting hardware for a rooftop solar project",
+          "D": "Negotiating electricity buyback rates with a utility"
+        },
+        "correct_option": "C",
+        "explanation": "Hai người thảo luận nên dùng giá đỡ dằn nhẹ tiêu chuẩn hay hệ thống neo cơ học thấp cho dự án điện mặt trời áp mái ở Copenhagen ('ballast racks' so với 'low-profile mechanical anchor system').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the woman imply when she says, \"The harbor gusts hit eighty kilometers an hour last November.\"?",
+        "options": {
+          "A": "Standard lightweight racks may not withstand local wind conditions.",
+          "B": "The warehouse roof needs repairs before solar installation begins.",
+          "C": "Construction crews should avoid working on the roof until spring.",
+          "D": "The municipal permit office closed during severe weather."
+        },
+        "correct_option": "A",
+        "explanation": "Khi người nam nhắc đến giá đỡ nhẹ tiêu chuẩn, người nữ nêu tốc độ gió giật ở cảng đạt 80 km/h tháng 11 năm ngoái để ngụ ý giá đỡ nhẹ khó chịu nổi lực gió ven biển, khiến người nam đồng ý ngay sau đó về nguy cơ xê dịch tấm pin.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the man plan to do with Tariq Haddad's revised specifications?",
+        "options": {
+          "A": "Present them at a warehouse tenant meeting",
+          "B": "Calculate a new warranty fee for the vendor",
+          "C": "Test them on a prototype rack in the yard",
+          "D": "Attach them to the city permit application"
+        },
+        "correct_option": "D",
+        "explanation": "Cuối hội thoại, người nam dặn chuyển bản thông số neo sửa đổi của Tariq để anh đưa vào hồ sơ xin giấy phép thành phố ('include them in the municipal permit packet').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for meeting out here along the Bow River path, Jonas and Brianna. GreenPath Landscaping planted these forty maple saplings three weeks ago, yet the ones on the terraced slope already show leaf scorch.\nM (UK): Look at the drip lines, Fiona. The timers run every morning as programmed.\nW1 (US): Did the city parks department turn down our water pressure?\nM (UK): Their main valve tested normal yesterday, though runoff collects fast at the bottom of the terrace.\nW2 (AU): That's because the sandy topsoil on the slope drains before shallow roots can absorb moisture. If we lay biodegradable moisture-retaining mats around each trunk and split irrigation into two shorter cycles, the saplings should recover.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What problem at the riverfront park are the speakers addressing?",
+        "options": {
+          "A": "Automated irrigation timers have stopped functioning.",
+          "B": "Young trees on a sloped area are drying out.",
+          "C": "Heavy rainfall has washed away newly laid walkway stones.",
+          "D": "Tree roots are damaging underground municipal water pipes."
+        },
+        "correct_option": "B",
+        "explanation": "Fiona (W1) báo các cây phong non trồng trên sườn dốc bậc thang có dấu hiệu cháy lá do thiếu ẩm ('show leaf scorch'), dù hệ thống tưới nhỏ giọt vẫn chạy.",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 39,
+        "content": "What does Jonas report about the municipal water supply?",
+        "options": {
+          "A": "A main valve needs to be replaced next week.",
+          "B": "Water pressure is restricted during morning hours.",
+          "C": "Line pressure tested normal during a recent check.",
+          "D": "City crews accidentally shut off the slope zone."
+        },
+        "correct_option": "C",
+        "explanation": "Khi Fiona hỏi thành phố có giảm áp lực nước không, Jonas (M) đáp van chính đã được kiểm tra hôm qua và hoàn toàn bình thường ('Their main valve tested normal yesterday').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What solution does Brianna propose?",
+        "options": {
+          "A": "Adding moisture-retaining mats and splitting watering cycles",
+          "B": "Relocating the maple saplings to the flat meadow below",
+          "C": "Replacing all drip lines with overhead sprinkler heads",
+          "D": "Removing the sandy soil and installing concrete retaining walls"
+        },
+        "correct_option": "A",
+        "explanation": "Brianna (W2) đề xuất đặt thảm giữ ẩm phân hủy sinh học quanh gốc và chia lịch tưới thành hai chu kỳ ngắn hơn ('lay biodegradable moisture-retaining mats around each trunk and split irrigation into two shorter cycles').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Owen, I just got off the phone with the Manchester planning office about CivicArch Studio's mixed-use complex on Portland Street.\nM (US): Has the design board signed off on our glazed terracotta facade panels yet?\nW (CA): Not quite—they asked us to bring two matte-finish alternatives to Friday's review because glare from the glossy glaze might bother drivers along the tram corridor.\nM (US): Got it. Rebecca Shaw already flagged street-level reflection as a potential sticking point during last week's internal critique.\nW (CA): Could you call our ceramic supplier for matte sample boards today? Once they arrive, I'll update our exterior elevations before Friday's session.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why did the planning office ask CivicArch Studio for alternative facade samples?",
+        "options": {
+          "A": "Terracotta panels exceeded the project's structural weight limit.",
+          "B": "The selected color did not match neighboring brick buildings.",
+          "C": "Shipping lead times from the ceramic factory were too long.",
+          "D": "Glossy surface glare could distract drivers near the tram line."
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ cho biết hội đồng quy hoạch yêu cầu hai mẫu bề mặt mờ vì độ chói từ lớp men bóng có thể gây khó chịu cho tài xế dọc hành lang xe điện ('glare from the glossy glaze might bother drivers along the tram corridor').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 42,
+        "content": "What does the man say about Rebecca Shaw?",
+        "options": {
+          "A": "She will lead Friday's presentation to the design board.",
+          "B": "She previously anticipated concerns about exterior glare.",
+          "C": "She designed the tram corridor intersection on Portland Street.",
+          "D": "She already ordered matte ceramic tiles from the supplier."
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nói Rebecca Shaw đã cảnh báo từ tuần trước rằng độ phản chiếu ở tầm đường phố có thể gây vướng mắc ('already flagged street-level reflection as a potential sticking point last week').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the woman ask the man to do today?",
+        "options": {
+          "A": "Schedule a site walk with the tram authority",
+          "B": "Revise the interior floor plans for Portland Street",
+          "C": "Request matte sample boards from the ceramic vendor",
+          "D": "Submit the final building permit application"
+        },
+        "correct_option": "C",
+        "explanation": "Ở lượt cuối, người nữ nhờ người nam gọi nhà cung cấp gốm để lấy bảng mẫu bề mặt mờ ngay trong ngày ('call our ceramic supplier for matte sample boards today').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Lena, we need to finalize the shelter retrofit package for MetroLine Transit's central tram interchange here in Gothenburg before tomorrow's board vote.\nW (AU): I pulled up the four vendor options. Remember, the municipal clean-energy grant mandates that each station canopy generate at least four and a half kilowatts of solar power.\nM (UK): Right, and the transit board capped our procurement budget at thirty-six thousand dollars per canopy.\nW (AU): That narrows it down quickly. Only one package meets both the output threshold and the cost ceiling.\nM (UK): Agreed. I'll forward those specifications to Diego Navarro right away so his engineering team can verify foundation anchor loads.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "MetroLine Transit — Station Canopy Retrofit Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Roof Type</th><th>Solar Output</th><th>Unit Cost</th></tr></thead><tbody><tr><td>Canopy A</td><td>Tempered Glass</td><td>3.2 kW</td><td>$28,500</td></tr><tr><td>Canopy B</td><td>Standing-Seam Metal</td><td>4.8 kW</td><td>$34,000</td></tr><tr><td>Canopy C</td><td>Polycarbonate</td><td>2.5 kW</td><td>$22,000</td></tr><tr><td>Canopy D</td><td>Laminated Timber</td><td>5.2 kW</td><td>$39,500</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Where do the speakers work?",
+        "options": {
+          "A": "At a municipal transit agency",
+          "B": "At a laminated timber mill",
+          "C": "At a city grant-auditing firm",
+          "D": "At a commercial glass manufacturer"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nói về việc chốt gói nâng cấp nhà chờ cho nút giao xe điện trung tâm của MetroLine Transit tại Gothenburg trước cuộc bỏ phiếu hội đồng ('MetroLine Transit's central tram interchange').",
+        "skill_tags": ["part3_detail", "part3_main_topic"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. How much does the qualifying canopy package cost per unit?",
+        "options": {
+          "A": "$22,000",
+          "B": "$28,500",
+          "C": "$39,500",
+          "D": "$34,000"
+        },
+        "correct_option": "D",
+        "explanation": "Trong hội thoại, gói mái che phải tạo ít nhất 4,5 kW điện mặt trời và giá không quá 36.000 USD. Đối chiếu bảng: Canopy D (5,2 kW) giá 39.500 USD vượt ngân sách; Canopy A (3,2 kW) và Canopy C (2,5 kW) không đủ công suất; chỉ Canopy B (4,8 kW) có giá 34.000 USD đáp ứng cả hai điều kiện.",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 46,
+        "content": "Why will the man contact Diego Navarro?",
+        "options": {
+          "A": "To negotiate a bulk discount on polycarbonate sheets",
+          "B": "To have his team check foundation anchor loads",
+          "C": "To request an extension on the clean-energy grant",
+          "D": "To reschedule tomorrow's transit board vote"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, người nam nói sẽ gửi thông số cho Diego Navarro ngay để nhóm kỹ thuật kiểm tra tải trọng neo móng ('verify foundation anchor loads').",
+        "skill_tags": ["part3_next_action", "part3_purpose"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hi, Daniel. I'm calling from the Copenhagen central library renovation site. The reading room ceiling grid is finally ready, so can TimberCraft Builders deliver our reclaimed birch acoustic baffles next Wednesday morning?\nM (CA): I wish we could meet that date, Nora. The custom acoustic felt backing won't even arrive from our supplier until Thursday morning.\nW (US): Oh, I thought the felt rolls were already in your workshop. Does each baffle need the felt bonded before leaving your shop?\nM (CA): Yes, we press and trim the felt onto the birch slats under heat, then cure the adhesive for twenty-four hours.\nW (US): Understood. I'll speak with our general contractor about shifting your ceiling installation slot to next Monday.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What type of building is being renovated?",
+        "options": {
+          "A": "A concert hall",
+          "B": "A municipal courthouse",
+          "C": "A public library",
+          "D": "A university dormitory"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ giới thiệu mình gọi từ công trường cải tạo thư viện trung tâm Copenhagen ('Copenhagen central library renovation site') với khu vực phòng đọc sách ('reading room').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the man imply when he says, \"The custom acoustic felt backing won't even arrive from our supplier until Thursday morning.\"?",
+        "options": {
+          "A": "The library's ceiling grid was installed too early.",
+          "B": "The custom woodwork cannot be delivered by Wednesday.",
+          "C": "The birch slats were damaged during heat pressing.",
+          "D": "Another carpenter will handle the felt installation on site."
+        },
+        "correct_option": "B",
+        "explanation": "Khi người nữ hỏi có thể giao các tấm tiêu âm gỗ bạch dương vào sáng thứ Tư không, người nam trả lời lớp nỉ tiêu âm đến sáng thứ Năm mới tới xưởng và còn cần 24 giờ ép keo, ngụ ý không thể giao hàng vào thứ Tư.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 49,
+        "content": "What does the woman offer to do?",
+        "options": {
+          "A": "Source acoustic felt from a local Copenhagen distributor",
+          "B": "Approve unlined birch baffles for the reading room",
+          "C": "Inspect the adhesive curing process at TimberCraft's shop",
+          "D": "Ask the general contractor to reschedule installation for Monday"
+        },
+        "correct_option": "D",
+        "explanation": "Ở lượt cuối, người nữ nói sẽ trao đổi với tổng thầu để dời lịch lắp đặt trần sang thứ Hai tuần sau ('speak with our general contractor about shifting your ceiling installation slot to next Monday').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Thanks for climbing up to the second floor, Rebecca and Anders. CivicArch Studio is converting this nineteenth-century Manchester brick warehouse into studio offices, and we're prepping for the mass-timber mezzanine.\nW (UK): Did the laser scan turn up any surprises on the east wall, Anders?\nM2 (CA): Actually, yes. Two cast-iron support columns sit four centimeters out of plumb, and several mortar joints around the arched windows are crumbling.\nW (UK): Good thing we scanned before fabricating. Diego, can your crew have a masonry specialist repoint those window arches first?\nM1 (US): Already on it—I scheduled a bricklayer for Monday. Once the mortar cures, Anders can mill custom steel shims so the timber beams sit dead level.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What construction project are the speakers working on?",
+        "options": {
+          "A": "Converting a historic brick warehouse into offices",
+          "B": "Building a new brick facade for a transit station",
+          "C": "Restoring roof trusses on an old Manchester church",
+          "D": "Expanding a timber manufacturing plant"
+        },
+        "correct_option": "A",
+        "explanation": "Diego (M1) nói CivicArch Studio đang chuyển đổi nhà kho gạch thế kỷ 19 tại Manchester thành văn phòng studio ('converting this nineteenth-century Manchester brick warehouse into studio offices').",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 51,
+        "content": "What did Anders discover during the laser scan?",
+        "options": {
+          "A": "Steel ledger plates were missing from the west wall.",
+          "B": "Floor joists had rotted beneath the arched windows.",
+          "C": "Two iron columns tilt slightly out of vertical alignment.",
+          "D": "The mezzanine timber beams were cut four centimeters short."
+        },
+        "correct_option": "C",
+        "explanation": "Anders (M2) báo cáo hai cột đỡ bằng gang bị nghiêng lệch phương thẳng đứng 4 cm ('Two cast-iron support columns sit four centimeters out of plumb') cùng với mạch vữa quanh cửa sổ vòm bị mục.",
+        "skill_tags": ["part3_detail", "part3_problem"]
+      },
+      {
+        "question_number": 52,
+        "content": "What has Diego already arranged for Monday?",
+        "options": {
+          "A": "Delivery of the mass-timber mezzanine beams",
+          "B": "Removal of the two cast-iron support columns",
+          "C": "A follow-up laser scan of the ground floor",
+          "D": "Masonry repair work on the window arches"
+        },
+        "correct_option": "D",
+        "explanation": "Khi Rebecca (W) hỏi liệu có thể cho thợ nề trát lại mạch vữa cửa sổ trước không, Diego (M1) đáp anh đã đặt lịch thợ xây gạch cho thứ Hai ('Already on it—I scheduled a bricklayer for Monday').",
+        "skill_tags": ["part3_detail", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Marcus, our community workshop for MetroLine Transit's Austin rapid-bus and permeable bike-path corridor starts promptly at six tonight in the civic auditorium.\nM (US): Did the Eastside Merchants Association formally withdraw their objection letter?\nW (AU): Not yet—their president just emailed requesting dedicated loading-zone maps between Eighth and Twelfth Streets, so delivery access is still their top concern.\nM (US): Fair enough. Fortunately, Keiko Mori ran fresh truck turning-radius simulations yesterday and printed large-scale diagrams showing unobstructed rear-alley access for every commercial block.\nW (AU): That will really help reassure business owners. Let's pin Keiko's diagrams on the front easel before residents start arriving at five-thirty.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What is the main purpose of the conversation?",
+        "options": {
+          "A": "To review bids for permeable bike-path paving",
+          "B": "To prepare materials for an evening public consultation",
+          "C": "To reschedule a transit corridor ribbon-cutting ceremony",
+          "D": "To investigate a delivery truck accident on Twelfth Street"
+        },
+        "correct_option": "B",
+        "explanation": "Hai người đang chuẩn bị cho buổi hội thảo cộng đồng lúc 6 giờ tối nay về tuyến xe buýt nhanh và đường xe đạp của MetroLine Transit tại Austin.",
+        "skill_tags": ["part3_purpose", "part3_main_topic"]
+      },
+      {
+        "question_number": 54,
+        "content": "What issue are local business owners most concerned about?",
+        "options": {
+          "A": "Commercial delivery and loading access along the corridor",
+          "B": "Noise generated by rapid-bus stations at night",
+          "C": "Higher property taxes near Eighth and Twelfth Streets",
+          "D": "Construction delays caused by permeable pavement curing"
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ cho biết chủ tịch hiệp hội thương nhân yêu cầu bản đồ khu vực bốc dỡ hàng hóa từ phố số 8 đến số 12, nên lối ra vào giao hàng vẫn là mối quan tâm hàng đầu ('delivery access is still their top concern').",
+        "skill_tags": ["part3_detail", "part3_problem"]
+      },
+      {
+        "question_number": 55,
+        "content": "What has Keiko Mori already prepared for the meeting?",
+        "options": {
+          "A": "A petition signed by Eastside residents",
+          "B": "Cost estimates for widening Twelfth Street",
+          "C": "Large diagrams illustrating rear-alley truck clearance",
+          "D": "Updated rapid-bus departure schedules"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nói Keiko Mori đã chạy mô phỏng bán kính quay đầu xe tải hôm qua và in sẵn sơ đồ khổ lớn cho thấy lối vào hẻm sau thông thoáng ở mọi dãy phố ('printed large-scale diagrams showing unobstructed rear-alley access').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (UK): Gavin, I'm putting together the commercial microgrid maintenance quote from Solis Energy Systems for the biomedical campus in Austin.\nM (AU): Let's check their operational requirements carefully. Their cold-storage labs run around the clock, so their facilities director insists on a guaranteed emergency response time under twelve hours.\nW (UK): Okay, that rules out our lower service tiers right away. What is their annual maintenance budget ceiling?\nM (AU): According to the request for proposals, they capped it at nine thousand dollars per year.\nW (UK): Perfect—only one package meets both the response-time requirement and the budget limit. I'll send them a draft service agreement with that tier's inspection schedule.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Solis Energy Systems — Commercial Microgrid Service Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Tier</th><th>Inspection Frequency</th><th>Response SLA</th><th>Annual Fee</th></tr></thead><tbody><tr><td>Essential</td><td>Annual</td><td>48 hours</td><td>$3,800</td></tr><tr><td>Standard</td><td>Semiannual</td><td>24 hours</td><td>$5,400</td></tr><tr><td>Priority</td><td>Quarterly</td><td>8 hours</td><td>$7,900</td></tr><tr><td>Enterprise</td><td>Monthly</td><td>4 hours</td><td>$11,200</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "What kind of facility does the client operate?",
+        "options": {
+          "A": "A solar panel assembly factory",
+          "B": "A municipal bus maintenance depot",
+          "C": "A commercial woodworking studio",
+          "D": "A biomedical research campus"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ nói cô đang lập báo giá bảo trì lưới điện vi mô cho khuôn viên y sinh tại Austin ('for the biomedical campus in Austin').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. How often will technicians inspect the microgrid under the qualifying plan?",
+        "options": {
+          "A": "Once a year",
+          "B": "Twice a year",
+          "C": "Four times a year",
+          "D": "Once a month"
+        },
+        "correct_option": "C",
+        "explanation": "Khách hàng yêu cầu thời gian phản hồi dưới 12 giờ (loại Essential 48 giờ và Standard 24 giờ) và ngân sách tối đa 9.000 USD/năm (loại Enterprise 11.200 USD). Gói duy nhất đạt chuẩn là Priority (phản hồi 8 giờ, phí 7.900 USD), có tần suất kiểm tra là Quarterly (hàng quý = bốn lần một năm).",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 58,
+        "content": "What will the woman send to the client?",
+        "options": {
+          "A": "A draft maintenance service contract",
+          "B": "A catalog of backup battery modules",
+          "C": "An application for a city energy rebate",
+          "D": "Instructions for shutting down cold-storage labs"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối người nữ nói cô sẽ gửi bản dự thảo hợp đồng dịch vụ kèm lịch kiểm tra của gói đó ('send them a draft service agreement').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Hannah, we're getting ready to plant the native sedge plugs in the new stormwater bioswales at Gothenburg's central plaza. Should I have GreenPath Landscaping release the nursery order for tomorrow morning?\nW (US): Hold on, Sam. The paving crew hasn't even finished grading the drainage channels yet.\nM (CA): Oh, I assumed the granite curbs and sub-base trenches were wrapped up on Monday.\nW (US): Heavy rain slowed down their trench compacting, so they need until late next week.\nM (CA): Wait—if the plants arrive early, we have nowhere shaded to store two thousand trays. I'll call the nursery right away to hold our delivery for ten days.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What landscaping feature are the speakers installing at the Gothenburg plaza?",
+        "options": {
+          "A": "Elevated timber planter boxes",
+          "B": "Stormwater drainage basins with native plants",
+          "C": "An ornamental fountain with granite steps",
+          "D": "Rooftop gardens on nearby transit shelters"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nhắc đến việc trồng các khóm cói bản địa vào các rãnh sinh học thu nước mưa mới tại quảng trường trung tâm Gothenburg ('plant the native sedge plugs in the new stormwater bioswales').",
+        "skill_tags": ["part3_main_topic", "part3_detail"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"The paving crew hasn't even finished grading the drainage channels yet.\"?",
+        "options": {
+          "A": "The plaza will require additional granite curbs.",
+          "B": "The paving crew should switch to an evening shift.",
+          "C": "The city inspector rejected the stormwater basin design.",
+          "D": "The plant shipment should not be delivered tomorrow."
+        },
+        "correct_option": "D",
+        "explanation": "Khi người nam hỏi có nên xuất đơn hàng cây từ vườn ươm cho sáng mai không, người nữ đáp đội lát nền còn chưa san gạt xong rãnh thoát nước, ngụ ý mặt bằng chưa sẵn sàng nên chưa thể nhận cây ngày mai.",
+        "skill_tags": ["part3_speaker_intent", "part3_problem"]
+      },
+      {
+        "question_number": 61,
+        "content": "What will the man do immediately?",
+        "options": {
+          "A": "Ask the nursery to postpone the plant delivery",
+          "B": "Build a temporary shaded storage shed on site",
+          "C": "Help the paving crew compact the drainage trenches",
+          "D": "Reduce the order from two thousand trays to one thousand"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nam nói sẽ gọi ngay cho vườn ươm để giữ lại lô hàng thêm 10 ngày ('call the nursery right away to hold our delivery for ten days').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Thanks for walking the Copenhagen convention center roof with me, Tariq and Fiona. Solis Energy Systems is ready to set the photovoltaic arrays next to GreenPath Landscaping's green roof.\nM (AU): Everything looks clean structurally, Keiko. Wait—Fiona, how tall do those sedum trays sit once they're fully saturated?\nW2 (CA): About twenty-two centimeters, plus up to fifteen centimeters of foliage growth in summer.\nW1 (UK): That could cast late-afternoon shadows across our lowest row of tilted solar panels and drop string output.\nM (AU): Let's raise the bottom solar stanchions by fifteen centimeters—our roof deck easily handles the load.\nW2 (CA): Sounds good, and I'll keep taller ornamental grasses strictly along the north perimeter behind the array.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "Why are the speakers meeting on the convention center roof?",
+        "options": {
+          "A": "To repair storm damage to rooftop drainage pipes",
+          "B": "To measure wind speeds for an upcoming permit filing",
+          "C": "To coordinate a combined solar and green-roof installation",
+          "D": "To train maintenance staff on cleaning solar panels"
+        },
+        "correct_option": "C",
+        "explanation": "Keiko (W1) mở đầu cuộc kiểm tra mái nhà trung tâm hội nghị Copenhagen để phối hợp lắp đặt hệ thống pin mặt trời của Solis Energy Systems bên cạnh mái xanh của GreenPath Landscaping.",
+        "skill_tags": ["part3_three_speakers", "part3_purpose"]
+      },
+      {
+        "question_number": 63,
+        "content": "What potential problem does Keiko point out?",
+        "options": {
+          "A": "Roof vegetation could shade the lower row of solar panels.",
+          "B": "Watering the sedum trays might corrode aluminum wiring.",
+          "C": "The roof deck cannot support extra solar mounting stanchions.",
+          "D": "Summer heat will wilt the plants near the north perimeter."
+        },
+        "correct_option": "A",
+        "explanation": "Khi biết khay cây và tán lá có thể cao tới 22 + 15 cm, Keiko (W1) lưu ý điều đó có thể đổ bóng cuối chiều lên hàng pin mặt trời thấp nhất và làm giảm công suất ('cast late-afternoon shadows across our lowest row of tilted solar panels').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 64,
+        "content": "What does Fiona agree to do?",
+        "options": {
+          "A": "Switch from sedum trays to shallow gravel beds",
+          "B": "Plant taller grasses only behind the solar array",
+          "C": "Trim the foliage every two weeks during summer",
+          "D": "Move the green roof to an adjacent municipal building"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, Fiona (W2) đồng ý giữ các loại cỏ trang trí cao dọc theo rìa phía bắc phía sau dãy pin ('keep taller ornamental grasses strictly along the north perimeter behind the array').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (US): Ava, I just met the city fire marshal inside the Calgary transit hub concourse to inspect our suspended cedar slat ceiling.\nW (AU): Great—did he approve the spacing between the wooden slats?\nM (US): He wants a twenty-millimeter clearance ring around every sprinkler escutcheon before signing off on our occupancy permit.\nW (AU): That's easy enough to fix before the inspection next Tuesday. Only half the concourse bays are hung so far.\nM (US): True, and the acoustic backing above the slats stays untouched. I'll update the field elevation sheet, and can you ask Jonas Berg to route wider circular cutouts on the remaining panels at the shop?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "Where are the speakers installing the cedar ceiling?",
+        "options": {
+          "A": "In a municipal library reading room",
+          "B": "In a Manchester brick warehouse",
+          "C": "In a technology hub reception lobby",
+          "D": "In a transit concourse in Calgary"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói anh vừa gặp thanh tra phòng cháy chữa cháy bên trong sảnh trung tâm giao thông Calgary để kiểm tra trần nan gỗ tuyết tùng ('Calgary transit hub concourse').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 66,
+        "content": "What did the fire marshal require before granting the occupancy permit?",
+        "options": {
+          "A": "Fire-retardant varnish on the acoustic backing",
+          "B": "Wider clearance around ceiling sprinkler heads",
+          "C": "Additional exit signs suspended above the bays",
+          "D": "Metal brackets replacing wooden ceiling hangers"
+        },
+        "correct_option": "B",
+        "explanation": "Khi người nữ hỏi thanh tra đã duyệt khoảng cách nan gỗ chưa, người nam đáp ông ấy yêu cầu khoảng hở 20 mm quanh mỗi chụp đầu phun nước chữa cháy trước khi ký giấy phép sử dụng ('twenty-millimeter clearance ring around every sprinkler escutcheon').",
+        "skill_tags": ["part3_detail", "part3_problem"]
+      },
+      {
+        "question_number": 67,
+        "content": "What does the man ask the woman to have Jonas Berg do?",
+        "options": {
+          "A": "Remove the installed acoustic backing in the concourse",
+          "B": "Schedule a follow-up walkthrough for next Wednesday",
+          "C": "Enlarge circular cutouts on the unfinished cedar panels",
+          "D": "Deliver extra sprinkler escutcheons to the Calgary shop"
+        },
+        "correct_option": "C",
+        "explanation": "Cuối hội thoại, người nam nhờ người nữ dặn Jonas Berg phay các lỗ tròn rộng hơn trên những tấm gỗ còn lại tại xưởng ('route wider circular cutouts on the remaining panels at the shop').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (CA): Henry, the Copenhagen harbor authority just sent an urgent notice affecting Thursday's crane schedule at our waterfront pavilion project.\nM (UK): Let me pull up CivicArch Studio's lift sheet. Which zone is restricted?\nW (CA): A dock-repair barge will block all crane staging on North Pier from seven to eleven in the morning, though the pier will reopen cleanly before noon.\nM (UK): Okay, so our afternoon glazing lift in Zone One is completely safe, and Zones Two and Three aren't on the pier at all.\nW (CA): Right—only that early morning Zone One lift needs to move. I'll call Anders Lind right now to push his beam lift to Friday morning.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "CivicArch Studio — Copenhagen Waterfront Site Crane Schedule (Thursday)",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time Slot</th><th>Crane Zone</th><th>Subcontractor</th><th>Task</th></tr></thead><tbody><tr><td>07:30–09:30</td><td>Zone 1 (North Pier)</td><td>TimberCraft Builders</td><td>Cross-laminated beam lift</td></tr><tr><td>09:45–11:45</td><td>Zone 2 (East Plaza)</td><td>Solis Energy Systems</td><td>Roof inverter &amp; array hoist</td></tr><tr><td>12:30–14:30</td><td>Zone 3 (South Promenade)</td><td>GreenPath Landscaping</td><td>Mature oak tree placement</td></tr><tr><td>14:45–16:45</td><td>Zone 1 (North Pier)</td><td>CivicArch Glazing Crew</td><td>Triple-pane curtain wall</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why will Thursday morning crane work on North Pier be disrupted?",
+        "options": {
+          "A": "A dock-repair barge will block pier access until eleven o'clock.",
+          "B": "High winds are forecast along the Copenhagen waterfront.",
+          "C": "A delivery truck broke down near the East Plaza entrance.",
+          "D": "Harbor inspectors closed the promenade for paving repairs."
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ báo sà lan sửa bến tàu sẽ chắn toàn bộ khu tập kết cần cẩu ở North Pier từ 7 giờ đến 11 giờ sáng ('dock-repair barge will block all crane staging on North Pier from seven to eleven in the morning').",
+        "skill_tags": ["part3_reason", "part3_problem"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which company's crane lift must be rescheduled?",
+        "options": {
+          "A": "Solis Energy Systems",
+          "B": "GreenPath Landscaping",
+          "C": "TimberCraft Builders",
+          "D": "CivicArch Glazing Crew"
+        },
+        "correct_option": "C",
+        "explanation": "Chỉ khu vực Zone 1 (North Pier) bị phong tỏa từ 07:00 đến 11:00 sáng. Trong bảng lịch trình, ca chiều tại Zone 1 (14:45–16:45, CivicArch Glazing Crew) không bị ảnh hưởng; chỉ ca sáng tại Zone 1 (07:30–09:30) của TimberCraft Builders phải dời lịch.",
+        "skill_tags": ["part3_graphic_lookup", "part3_detail"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Move the mature oak placement to East Plaza",
+          "B": "Ask the harbor authority to extend Thursday's permit",
+          "C": "Cancel the afternoon triple-pane glass installation",
+          "D": "Phone Anders Lind to move the beam lift to Friday"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nữ nói sẽ gọi ngay cho Anders Lind để dời lịch cẩu dầm gỗ sang sáng thứ Sáu ('call Anders Lind right now to push his beam lift to Friday morning').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

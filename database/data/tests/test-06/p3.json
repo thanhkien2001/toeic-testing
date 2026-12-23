@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Paul, have you seen the latest outpatient triage report for WellSpring Clinic's Minneapolis branch? Intake wait times jumped by twenty minutes ahead of Thursday's accreditation survey.\nM (UK): I noticed that spike, Elena. Did the new patient registration portal stall again during morning check-in?\nW (US): Not the portal itself—the bottleneck is external laboratory referrals. Because our imaging partners switched file formats, front-desk nurses have to manually transcribe diagnostic orders into the electronic health record.\nM (UK): That explains the queue. Fortunately, Dr. Miriam Al-Mansoor already authorized temporary overtime for two medical records clerks to clear the referral backlog before the inspectors arrive.\nW (US): That's a relief. I'll distribute an updated intake workflow checklist to the shift supervisors so everyone handles those referrals consistently.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why have outpatient intake wait times increased at the Minneapolis clinic?",
+        "options": {
+          "A": "The patient registration portal went offline during morning check-in",
+          "B": "Staff must manually transcribe incoming laboratory referrals",
+          "C": "Accreditation inspectors requested additional bedside interviews",
+          "D": "Several shift supervisors were reassigned to the imaging wing"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ giải thích điểm nghẽn đến từ giấy chuyển xét nghiệm bên ngoài: vì đối tác chẩn đoán đổi định dạng tệp nên y tá quầy tiếp nhận phải nhập thủ công các y lệnh vào hồ sơ bệnh án điện tử ('front-desk nurses have to manually transcribe diagnostic orders into the electronic health record').",
+        "skill_tags": ["part3_problem", "part3_reason"]
+      },
+      {
+        "question_number": 33,
+        "content": "What has Dr. Miriam Al-Mansoor already approved?",
+        "options": {
+          "A": "Purchasing an automated optical scanning module",
+          "B": "Postponing Thursday's clinical accreditation walkthrough",
+          "C": "Contracting a new regional diagnostic imaging partner",
+          "D": "Temporary overtime hours for medical records clerks"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam cho biết bác sĩ Miriam Al-Mansoor đã phê duyệt làm thêm giờ tạm thời cho hai nhân viên hồ sơ y tế để xử lý hết lượng giấy chuyển tồn đọng trước khi thanh tra đến ('already authorized temporary overtime for two medical records clerks').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Distribute an updated intake workflow checklist to supervisors",
+          "B": "Meet with imaging partners to standardize file formats",
+          "C": "Reassign nursing staff from outpatient triage to records",
+          "D": "Send an apology notice to scheduled morning patients"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ nói sẽ phát bảng kiểm quy trình tiếp nhận cập nhật cho các giám sát ca trực ('distribute an updated intake workflow checklist to the shift supervisors').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Claire, did you read the executive directive from BioNova Labs' Basel headquarters regarding monoclonal reagent Lot Forty-Two?\nW (CA): I did. Senior management wants us to clear the batch for clinical trial distribution tonight instead of waiting for the full seventy-two-hour thermal stability assay.\nM (AU): We saw how that played out in Osaka. When a batch bypassed complete stability verification there, three partner hospitals had to quarantine an entire trial cohort and discard compromised vials.\nW (CA): Exactly why I'm hesitant. Our preliminary cold-chain telemetry already flagged minor temperature drift during packaging, so skipping the final validation risks invalidating months of oncology data.\nM (AU): Agreed. If you draft a formal deviation justification explaining the three-day hold, I'll countersign it for Henrik Nyman before five o'clock.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Relocating cold-chain packaging operations to Osaka",
+          "B": "Recruiting additional partner hospitals for an oncology trial",
+          "C": "Whether to release a research reagent batch prior to full stability testing",
+          "D": "Replacing malfunctioning telemetry sensors in the Basel facility"
+        },
+        "correct_option": "C",
+        "explanation": "Hai nhà nghiên cứu bàn về chỉ thị của ban lãnh đạo muốn xuất lô thuốc thử đơn dòng Lot 42 ngay tối nay thay vì chờ đủ 72 giờ kiểm tra độ ổn định nhiệt ('clear the batch for clinical trial distribution tonight instead of waiting for the full seventy-two-hour thermal stability assay').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"We saw how that played out in Osaka.\"?",
+        "options": {
+          "A": "Releasing an insufficiently tested batch previously caused costly trial disruptions",
+          "B": "The Osaka laboratory uses a faster thermal verification protocol",
+          "C": "Partner hospitals in Osaka are willing to accept Lot Forty-Two immediately",
+          "D": "Temperature drift during packaging rarely damages monoclonal vials"
+        },
+        "correct_option": "A",
+        "explanation": "Khi nói 'We saw how that played out in Osaka', người nam ngụ ý việc bỏ qua kiểm định đầy đủ từng gây hậu quả nghiêm trọng trước đây, rồi nêu rõ ngay sau đó rằng ba bệnh viện đối tác ở Osaka đã phải cách ly cả nhóm thử nghiệm và hủy bỏ các lọ thuốc hỏng.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the man ask the woman to prepare before 5:00 P.M.?",
+        "options": {
+          "A": "A revised shipping manifest for Basel courier teams",
+          "B": "An inventory count of quarantined vials from prior studies",
+          "C": "A maintenance request for the cold-chain packaging line",
+          "D": "A formal deviation document justifying a three-day shipment delay"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam đề nghị người nữ soạn văn bản giải trình sai lệch chính thức về việc hoãn giao hàng ba ngày để anh ký xác nhận gửi Henrik Nyman ('draft a formal deviation justification explaining the three-day hold').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for stepping into the sterile compounding suite, Fiona and Carlos. CarePoint Pharmacy's automated Bristol line is rejecting eight percent of oncology admixtures as underweight.\nM (AU): I inspected the peristaltic pumps and gravimetric scales right after lunch, Grace. Mechanically, everything passes calibration. Strangely, false rejections only spike immediately after the ceiling air-handling unit switches to high purge mode.\nW2 (UK): That accounts for the drift. Sudden downward airflow from the HEPA vents presses directly onto the open load cells, skewing microgram measurements.\nW1 (US): Good catch. Fiona, please adjust the cleanroom ventilation purge cycle so it runs between compounding batches. Carlos, order protective acrylic draft shields for every gravimetric station in Bristol.\nM (AU): Will do—I'll file the equipment requisition with our sterile supplies vendor right away.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What problem at the Bristol pharmacy facility are the speakers addressing?",
+        "options": {
+          "A": "A peristaltic pump is leaking oncology medication onto the counter",
+          "B": "Automated compounding equipment is rejecting an excessive proportion of doses",
+          "C": "HEPA ceiling filters have exceeded their replacement schedule",
+          "D": "Sterile supply deliveries from the vendor arrived uncalibrated"
+        },
+        "correct_option": "B",
+        "explanation": "Grace (W1) báo dây chuyền pha chế tự động tại cơ sở Bristol đang loại bỏ tới 8% liều pha truyền ung thư vì báo thiếu trọng lượng ('rejecting eight percent of oncology admixtures as underweight').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 39,
+        "content": "According to the speakers, what is causing the inaccurate weight readings?",
+        "options": {
+          "A": "Worn mechanical bearings inside the gravimetric scales",
+          "B": "Inconsistent viscosity across oncology admixture batches",
+          "C": "Airflow surges from the ceiling ventilation system pressing on the scales",
+          "D": "Improper calibration performed during the afternoon shift"
+        },
+        "correct_option": "C",
+        "explanation": "Carlos (M) phát hiện lỗi chỉ tăng vọt ngay sau khi bộ xử lý không khí trần chuyển sang chế độ xả mạnh, và Fiona (W2) xác nhận luồng khí dội xuống từ cửa gió HEPA đè trực tiếp lên cảm biến cân ('Sudden downward airflow from the HEPA vents presses directly onto the open load cells').",
+        "skill_tags": ["part3_reason", "part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What does Grace ask Carlos to do?",
+        "options": {
+          "A": "Order protective draft enclosures for the compounding workstations",
+          "B": "Reprogram the cleanroom ventilation purge schedule",
+          "C": "Recalibrate the peristaltic pumps between shifts",
+          "D": "Suspend automated compounding until new load cells arrive"
+        },
+        "correct_option": "A",
+        "explanation": "Grace dặn Carlos đặt mua tấm chắn gió bằng acrylic cho tất cả các trạm cân trọng lượng tại Bristol ('order protective acrylic draft shields for every gravimetric station in Bristol').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Hi, this is Natalie calling from St. Jude Medical Supply regarding consignment six-zero-eight. Six MRI-compatible infusion pumps arrived from Osaka yesterday, yet Stockholm customs placed an administrative hold on them.\nM (US): Let me open the import file. Here's the issue: the manufacturer packed an outdated ISO factory sheet, omitting the signed European Medical Device Regulation conformity declaration.\nW (CA): That's a major problem—every day the pumps sit in bonded customs storage threatens our surgical wing's commissioning deadline.\nM (US): I understand how time-sensitive hospital rollouts are. I'll call Takumi Ito at the Osaka manufacturer's regulatory affairs office right now so he can transmit the certified conformity file electronically before Stockholm's four o'clock clearance cutoff.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why are the infusion pumps being held at customs in Stockholm?",
+        "options": {
+          "A": "Several pump batteries failed safety inspection upon arrival",
+          "B": "The shipping crate was mislabeled with an incorrect hospital address",
+          "C": "Import duties on medical electronics were underpaid",
+          "D": "Required European regulatory conformity documentation was missing"
+        },
+        "correct_option": "D",
+        "explanation": "Nhân viên nhập khẩu kiểm tra hồ sơ và thấy nhà sản xuất chỉ đóng kèm tờ ISO cũ mà bỏ sót bản tuyên bố tuân thủ Quy định Thiết bị Y tế châu Âu (MDR) đã ký ('omitting the signed European Medical Device Regulation conformity declaration').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 42,
+        "content": "What concern does the woman express?",
+        "options": {
+          "A": "St. Jude Medical Supply may incur penalty fees from the Osaka exporter",
+          "B": "Storage delays will jeopardize the surgical wing's commissioning schedule",
+          "C": "The MRI suite lacks compatible electrical outlets for the pumps",
+          "D": "Bonded warehouse temperatures could damage internal pump sensors"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ lo ngại mỗi ngày thiết bị bị giữ tại kho ngoại quan đều đe dọa hạn chót nghiệm thu đưa vào vận hành của khu phẫu thuật ('threatens our surgical wing's commissioning deadline').",
+        "skill_tags": ["part3_problem", "part3_detail"]
+      },
+      {
+        "question_number": 43,
+        "content": "How does the man plan to resolve the hold?",
+        "options": {
+          "A": "By requesting a temporary waiver from hospital administrators",
+          "B": "By dispatching a courier to collect paper originals in Stockholm",
+          "C": "By having the manufacturer transmit the signed certificate electronically",
+          "D": "By rerouting a duplicate shipment from a European warehouse"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam sẽ gọi Takumi Ito ở phòng pháp chế của nhà sản xuất tại Osaka để gửi bản chứng nhận hợp chuẩn điện tử trước giờ chốt thông quan lúc 4 giờ chiều ('transmit the certified conformity file electronically before Stockholm's four o'clock clearance cutoff').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Priya, Helvetia Diagnostics needs to relocate Audrey Laurent's live telemetry keynote at tomorrow's Basel medical symposium. It requires seating for at least one hundred eighty delegates and dual-screen bio-imaging projection.\nW (AU): Looking at the morning schedule, those two requirements eliminate two halls right away. Plus, the Genomic Assay Panel at ten-thirty just confirmed forty extra registrants from Minneapolis, so we cannot bump them.\nM (UK): What about the nine-thirty slot with dual-screen projection? Didn't the Oncology Trial Briefing chair notify us they're moving to an afternoon webinar due to flight disruptions?\nW (AU): Yes—that frees up the entire morning block. I'll instruct AV support to route Audrey's telemetry feed there.\nM (UK): Great. Please also print updated directional signs for the registration lobby so attendees don't head to the wrong wing.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Basel Medical Convention Center — Morning Workshop Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Hall</th><th>Capacity</th><th>Projection System</th><th>Assigned Session</th><th>Time Slot</th></tr></thead><tbody><tr><td>Hall A</td><td>140</td><td>Dual-Screen Bio-Imaging</td><td>Pediatric Formulary Update</td><td>08:30–10:30</td></tr><tr><td>Hall B</td><td>220</td><td>Single-Screen Standard</td><td>Robotic Surgery Ethics</td><td>09:00–11:30</td></tr><tr><td>Hall C</td><td>200</td><td>Dual-Screen Bio-Imaging</td><td>Oncology Trial Briefing</td><td>09:30–12:00</td></tr><tr><td>Hall D</td><td>250</td><td>Dual-Screen Bio-Imaging</td><td>Genomic Assay Panel</td><td>10:30–13:00</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "What requirements must the reassigned symposium hall satisfy?",
+        "options": {
+          "A": "Sufficient seating capacity and dual-screen bio-imaging projection",
+          "B": "Acoustic isolation booths and high-speed fiber cabling",
+          "C": "Ground-floor wheelchair access and adjacent catering space",
+          "D": "Afternoon availability and live webinar broadcasting gear"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nêu hai điều kiện cho bài thuyết trình của Audrey Laurent: sức chứa tối thiểu 180 đại biểu ('seating for at least one hundred eighty delegates') và hệ thống trình chiếu hình ảnh sinh học hai màn hình ('dual-screen bio-imaging projection').",
+        "skill_tags": ["part3_detail", "part3_reason"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. Which hall will Audrey Laurent's keynote demonstration be moved to?",
+        "options": {
+          "A": "Hall A",
+          "B": "Hall B",
+          "C": "Hall C",
+          "D": "Hall D"
+        },
+        "correct_option": "C",
+        "explanation": "Đối chiếu bảng: cần sức chứa từ 180 trở lên (loại Hall A chỉ có 140) và Dual-Screen Bio-Imaging (loại Hall B là Single-Screen). Còn Hall C (09:30–12:00, Oncology Trial Briefing) và Hall D (10:30–13:00, Genomic Assay Panel). Người nữ nói phiên lúc 10:30 không thể dời vì có thêm 40 người đăng ký, còn phiên lúc 09:30 (Oncology Trial Briefing) đã chuyển sang hội thảo trực tuyến buổi chiều, nên trống toàn bộ khung giờ — suy ra chuyển sang Hall C.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "What does the man ask the woman to do in addition to contacting AV support?",
+        "options": {
+          "A": "Update the online registration portal for Minneapolis delegates",
+          "B": "Confirm flight arrival times for Audrey Laurent",
+          "C": "Reserve a smaller seminar room for Robotic Surgery Ethics",
+          "D": "Print revised directional signs for the registration lobby"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam nhờ người nữ in biển chỉ dẫn cập nhật đặt tại sảnh đăng ký để người tham dự không đi nhầm khu ('print updated directional signs for the registration lobby').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Simon, did you get the urgent pharmacovigilance alert about our blood-pressure medication lot across CarePoint Pharmacy's Minneapolis locations?\nM (CA): Yes, I just opened the manufacturer's Class Two recall notice. Corporate compliance suggested waiting until Friday's routine inventory audit to pull those blister packs from our automated dispensing cabinets.\nW (US): By Friday, half those prescriptions will already be out the door.\nM (CA): You're completely right—patient safety can't wait three days. What's the fastest way to halt dispensing across all twelve branches immediately?\nW (US): I'll broadcast a mandatory recall bulletin to every branch manager right now while you lock those specific lot codes inside our central pharmacy dispensing software.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "Why did the woman contact Simon?",
+        "options": {
+          "A": "To schedule Friday's quarterly inventory audit in Minneapolis",
+          "B": "To coordinate an immediate medication recall across pharmacy branches",
+          "C": "To investigate an error in the automated dispensing software",
+          "D": "To request replenishment stock for blood-pressure blister packs"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ liên hệ với Simon về cảnh báo cảnh giác dược khẩn cấp và lệnh thu hồi loại II đối với lô thuốc huyết áp tại các chi nhánh CarePoint Pharmacy ở Minneapolis, nhằm phối hợp ngừng cấp phát ngay lập tức.",
+        "skill_tags": ["part3_purpose", "part3_problem"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the woman imply when she says, \"By Friday, half those prescriptions will already be out the door.\"?",
+        "options": {
+          "A": "Courier trucks are scheduled to return expired stock on Thursday",
+          "B": "Branch managers rarely complete routine audits before the weekend",
+          "C": "Demand for blood-pressure medication peaks midweek",
+          "D": "Postponing the removal risks dispensing recalled medication to patients"
+        },
+        "correct_option": "D",
+        "explanation": "Khi đáp 'By Friday, half those prescriptions will already be out the door', người nữ ngụ ý nếu đợi đến đợt kiểm kê thứ Sáu thì một nửa số đơn thuốc thuộc lô bị thu hồi đã được phát đến tay bệnh nhân, gây mất an toàn ('patient safety can't wait three days').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "What will the man do right away?",
+        "options": {
+          "A": "Block the affected lot codes in the central dispensing software",
+          "B": "Call the manufacturer to confirm alternative lot numbers",
+          "C": "Send a recall notice to every Minneapolis branch manager",
+          "D": "Manually inspect blister packs at the flagship pharmacy"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ sẽ gửi thông báo thu hồi khẩn cho quản lý các chi nhánh, còn người nam sẽ khóa các mã lô thuốc bị ảnh hưởng trong phần mềm cấp phát trung tâm ('you lock those specific lot codes inside our central pharmacy dispensing software').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Thanks for joining, Henrik and Audrey. WellSpring Clinic's corporate wellness screening participation in Stockholm dropped eighteen percent this quarter, even though we added registered dietitian consultations.\nM2 (UK): I surveyed three client HR directors yesterday, Simon. Employees aren't skipping screenings out of disinterest—our mandatory morning fasting blood draws collide with commuter schedules, and we offer no late-afternoon appointments.\nW (CA): Then let's pilot non-fasting lipid panels between three and six P.M. Clinical guidelines confirm modern cholesterol assays don't require twelve-hour fasting, and we can pair each visit with an instant digital wellness voucher.\nM1 (US): Smart pivot. Audrey, revise next month's phlebotomy staffing roster to cover late shifts. Henrik, pitch this afternoon pilot to our Stockholm HR contacts.\nM2 (UK): Gladly—they'll appreciate having flexible slots that fit normal workdays.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Hiring additional registered dietitians for the Stockholm clinic",
+          "B": "Updating clinical guidelines for twelve-hour fasting protocols",
+          "C": "How to reverse declining participation in a corporate wellness program",
+          "D": "Negotiating lower laboratory fees with corporate HR departments"
+        },
+        "correct_option": "C",
+        "explanation": "Ba người thảo luận nguyên nhân tỷ lệ tham gia chương trình khám sức khỏe doanh nghiệp tại Stockholm giảm 18% và giải pháp mở khung giờ chiều không cần nhịn ăn để thu hút nhân viên trở lại.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 51,
+        "content": "According to Henrik, why have employees been skipping recent screenings?",
+        "options": {
+          "A": "Morning fasting requirements conflict with their commuting hours",
+          "B": "HR directors failed to announce the new dietitian consultations",
+          "C": "Digital wellness vouchers expired before employees could redeem them",
+          "D": "Blood-draw stations were relocated outside central Stockholm"
+        },
+        "correct_option": "A",
+        "explanation": "Henrik (M2) cho biết sau khi khảo sát giám đốc nhân sự, nhân viên bỏ khám vì lịch lấy máu nhịn ăn buổi sáng trùng với giờ đi làm và không có lịch chiều muộn ('our mandatory morning fasting blood draws collide with commuter schedules').",
+        "skill_tags": ["part3_reason", "part3_detail"]
+      },
+      {
+        "question_number": 52,
+        "content": "What does Simon instruct Audrey to do?",
+        "options": {
+          "A": "Contact Stockholm HR directors to schedule afternoon pilots",
+          "B": "Modify the phlebotomy staffing schedule to cover late shifts",
+          "C": "Purchase portable cholesterol analyzers for corporate offices",
+          "D": "Design printed flyers promoting dietitian consultations"
+        },
+        "correct_option": "B",
+        "explanation": "Simon (M1) giao cho Audrey chỉnh sửa lịch phân công nhân viên lấy máu tháng tới để phủ các ca muộn ('revise next month's phlebotomy staffing roster to cover late shifts').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Kenji, are we ready for tomorrow's unannounced Good Laboratory Practice inspection at BioNova Labs' Osaka facility?\nM (US): Almost, Hannah. While reviewing the cold-storage binders, I noticed two ultra-low-temperature freezers logged brief thermal spikes during last week's backup generator test—and the night technician forgot to initial the paper chart recorders.\nW (AU): That's an audit red flag if regulators think the excursion went unreviewed. Did anyone verify whether the cell-line cryovials stayed safe?\nM (US): Fortunately, Takumi Ito had already exported the continuous wireless sensor logs and documented the five-minute defrost recovery inside our electronic deviation portal.\nW (AU): That saves us. Before inspectors arrive at eight, please print and bind those signed electronic audit trails behind the paper charts.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What compliance problem did the man discover in the cold-storage binders?",
+        "options": {
+          "A": "Backup generator fuel reserves were below regulatory minimums",
+          "B": "Cell-line cryovials were stored in an uncalibrated freezer",
+          "C": "Wireless temperature sensors lost connectivity during a power outage",
+          "D": "Paper temperature charts for two freezers were left uninitialed"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam phát hiện trong quá trình kiểm tra hồ sơ lưu trữ lạnh rằng hai tủ đông siêu sâu có tăng nhiệt nhẹ khi thử máy phát dự phòng và kỹ thuật viên ca đêm quên ký tắt xác nhận trên biểu đồ giấy ('forgot to initial the paper chart recorders').",
+        "skill_tags": ["part3_problem", "part3_detail"]
+      },
+      {
+        "question_number": 54,
+        "content": "What has Takumi Ito already completed?",
+        "options": {
+          "A": "Repaired the malfunctioning defrost valve on both freezers",
+          "B": "Rescheduled the Good Laboratory Practice inspection for next week",
+          "C": "Exported wireless sensor data and logged the deviation electronically",
+          "D": "Transferred sensitive cryovials to a secondary Osaka warehouse"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam cho biết Takumi Ito đã xuất dữ liệu cảm biến không dây liên tục và ghi nhận quá trình hồi nhiệt 5 phút trên cổng quản lý sai lệch điện tử ('already exported the continuous wireless sensor logs and documented the five-minute defrost recovery inside our electronic deviation portal').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 55,
+        "content": "What does the woman ask the man to do before 8:00 A.M. tomorrow?",
+        "options": {
+          "A": "Print and bind the certified electronic audit records",
+          "B": "Ask the night technician to backdate the paper charts",
+          "C": "Run another backup generator test with Takumi Ito",
+          "D": "Replace the paper chart recorders on both ultra-low freezers"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nữ dặn người nam in và đóng quyển các bản nhật ký kiểm toán điện tử đã ký đặt sau biểu đồ giấy trước khi thanh tra tới lúc 8 giờ ('print and bind those signed electronic audit trails behind the paper charts').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Claire, Dr. Miriam Al-Mansoor reviewed St. Jude Medical Supply's maintenance quotes for WellSpring Clinic's Bristol diagnostic wing. Since our emergency department runs overnight, we can't wait more than twelve hours for an engineer, and a temporary loaner unit must be guaranteed during off-site repairs.\nW (UK): Looking at the service table, those two clinical requirements eliminate the lower tiers immediately. Between the two premium options that include loaners and meet our response window, our capital committee capped annual service spending at fifteen thousand dollars per imaging bay.\nM (CA): Right—so the fastest tier exceeds our budget ceiling by twenty-five hundred dollars. Let's lock in the other qualifying package before Friday's price revision.\nW (UK): Agreed. I'll send the executed agreement to St. Jude's account desk and update our clinical asset registry.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "St. Jude Medical Supply — Clinical Equipment Service Tiers",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Tier</th><th>On-Site Response</th><th>Loaner Unit Included</th><th>Annual Fee</th></tr></thead><tbody><tr><td>Essential Care</td><td>48 hours</td><td>No</td><td>$6,400</td></tr><tr><td>Clinical Plus</td><td>24 hours</td><td>No</td><td>$9,200</td></tr><tr><td>Priority Shield</td><td>8 hours</td><td>Yes</td><td>$12,800</td></tr><tr><td>24/7 Stat</td><td>4 hours</td><td>Yes</td><td>$17,500</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "What requirement did Dr. Miriam Al-Mansoor specify for the service contract?",
+        "options": {
+          "A": "Quarterly calibration certificates signed by a hospital physicist",
+          "B": "A guaranteed loaner device whenever a unit undergoes off-site repair",
+          "C": "On-site coverage limited to daytime outpatient hours",
+          "D": "A multi-year discount locked in for all Bristol departments"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nêu điều kiện của bác sĩ Miriam Al-Mansoor: thời gian kỹ sư có mặt không quá 12 giờ và phải bảo đảm có thiết bị cho mượn tạm thời trong thời gian sửa chữa ngoài viện ('a temporary loaner unit must be guaranteed during off-site repairs').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. Which service tier will the clinic purchase?",
+        "options": {
+          "A": "Essential Care",
+          "B": "Clinical Plus",
+          "C": "24/7 Stat",
+          "D": "Priority Shield"
+        },
+        "correct_option": "D",
+        "explanation": "Đối chiếu bảng: cần phản hồi tối đa 12 giờ và Loaner Unit Included = Yes nên loại Essential Care (48h, No) và Clinical Plus (24h, No). Còn Priority Shield ($12,800) và 24/7 Stat ($17,500). Vì ủy ban vốn giới hạn ngân sách $15,000/năm ('capped annual service spending at fifteen thousand dollars') nên 24/7 Stat vượt trần $2,500, do đó chọn Priority Shield.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Request an extra $2,500 allocation from the capital committee",
+          "B": "Ask St. Jude Medical Supply to extend Friday's pricing deadline",
+          "C": "Submit the signed agreement and update the asset registry",
+          "D": "Schedule an initial preventive check for the emergency wing"
+        },
+        "correct_option": "C",
+        "explanation": "Ở câu cuối, người nữ nói sẽ gửi hợp đồng đã ký cho bộ phận phụ trách tài khoản của St. Jude và cập nhật sổ đăng ký tài sản lâm sàng ('send the executed agreement to St. Jude's account desk and update our clinical asset registry').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Nadia, insurance denials on Helvetia Diagnostics' outpatient MRI claims hit a six-month high in Basel because referring physicians keep omitting clinical necessity codes on electronic orders.\nW (US): I saw the reimbursement report. How is billing handling the backlog right now?\nM (AU): Carlos Mendez proposed hiring two temporary coding clerks to phone physicians' offices manually and gather the missing justifications.\nW (US): That's just bailing water out of a leaking boat. As long as our electronic order form lets doctors click submit without selecting a necessity code, incomplete referrals will keep piling up.\nM (AU): Fair point. If I ask clinical informatics to make that necessity field mandatory before submission, would your team review the pop-up dropdown list tomorrow?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "Why have outpatient MRI insurance claims been denied more frequently?",
+        "options": {
+          "A": "Referring physicians are omitting required clinical necessity codes",
+          "B": "Temporary billing clerks entered incorrect patient policy numbers",
+          "C": "Insurers updated reimbursement rates for Basel clinics without notice",
+          "D": "Diagnostic reports were uploaded past the payer submission window"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam giải thích tỷ lệ từ chối bồi hoàn bảo hiểm tăng cao vì các bác sĩ giới thiệu liên tục bỏ sót mã chỉ định cần thiết lâm sàng trên phiếu điện tử ('referring physicians keep omitting clinical necessity codes on electronic orders').",
+        "skill_tags": ["part3_problem", "part3_reason"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"That's just bailing water out of a leaking boat.\"?",
+        "options": {
+          "A": "Temporary coding clerks are too expensive for the current budget",
+          "B": "Manual follow-up calls will not fix the underlying software flaw",
+          "C": "Physicians' offices rarely return phone calls from billing staff",
+          "D": "The clinic should outsource all outpatient reimbursement claims"
+        },
+        "correct_option": "B",
+        "explanation": "Khi nói 'That's just bailing water out of a leaking boat', người nữ ngụ ý việc thuê nhân viên gọi điện bổ sung thủ công chỉ xử lý phần ngọn chứ không khắc phục lỗi gốc của phần mềm đặt lịch ('As long as our electronic order form lets doctors click submit without selecting a necessity code, incomplete referrals will keep piling up').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What solution does the man propose at the end of the conversation?",
+        "options": {
+          "A": "Hiring two permanent coding specialists for Carlos Mendez's team",
+          "B": "Requiring paper signatures on all outpatient MRI referrals",
+          "C": "Appealing denied claims directly with Basel insurance auditors",
+          "D": "Making the clinical necessity field mandatory before order submission"
+        },
+        "correct_option": "D",
+        "explanation": "Ở lượt cuối, người nam đề xuất yêu cầu bộ phận tin học lâm sàng đặt trường mã chỉ định lâm sàng là bắt buộc trước khi gửi phiếu ('make that necessity field mandatory before submission').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Takumi and Grace, we have an accreditation snag for BioNova Labs' pharmacology symposium in Osaka. The continuing medical education board flagged thirty poster abstracts because sponsor conflict-of-interest disclosures weren't attached.\nM (CA): I've been chasing those authors since noon, Fiona. Six presenters already emailed signed disclosures, which still leaves twenty-four outstanding ahead of tomorrow morning's booklet print deadline.\nW2 (AU): Rather than delaying the main conference booklet, let's ask our Osaka print vendor to hold just the poster index by four hours and link a QR addendum so every compliant abstract keeps its credit eligibility.\nW1 (UK): Smart compromise. Takumi, telephone the remaining twenty-four presenters this afternoon. Grace, coordinate that QR-linked digital supplement with the printer.\nM (CA): On it—I'll start dialing down the list right after this call.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "Why did the continuing education board flag thirty conference abstracts?",
+        "options": {
+          "A": "Poster summaries exceeded the symposium's word limit",
+          "B": "Several presenters had not paid their Osaka registration fees",
+          "C": "Required conflict-of-interest disclosure forms were missing",
+          "D": "Data tables contained unverified clinical trial results"
+        },
+        "correct_option": "C",
+        "explanation": "Fiona (W1) thông báo hội đồng đào tạo y khoa liên tục đánh dấu 30 tóm tắt nghiên cứu vì chưa đính kèm bản khai xung đột lợi ích của nhà tài trợ ('sponsor conflict-of-interest disclosures weren't attached').",
+        "skill_tags": ["part3_three_speakers", "part3_reason"]
+      },
+      {
+        "question_number": 63,
+        "content": "How many abstracts are still awaiting signed disclosures?",
+        "options": {
+          "A": "Twenty-four",
+          "B": "Six",
+          "C": "Thirty",
+          "D": "Four"
+        },
+        "correct_option": "A",
+        "explanation": "Takumi (M) cho biết trong số 30 bản, đã có 6 tác giả gửi bản ký qua email nên vẫn còn 24 bản chưa hoàn tất trước hạn in sáng mai ('still leaves twenty-four outstanding').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 64,
+        "content": "What does Fiona ask Grace to do?",
+        "options": {
+          "A": "Telephone the remaining presenters this afternoon",
+          "B": "Arrange a QR-linked digital supplement with the printing vendor",
+          "C": "Request a twenty-four-hour extension from the education board",
+          "D": "Remove unverified poster abstracts from the online schedule"
+        },
+        "correct_option": "B",
+        "explanation": "Fiona giao cho Grace làm việc với nhà in ở Osaka về phần phụ lục điện tử gắn mã QR ('coordinate that QR-linked digital supplement with the printer').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Marcus, CarePoint Pharmacy logged three cold-chain excursions on specialty biologic home deliveries in Minneapolis last week. Each parcel crossed eight degrees Celsius after couriers left boxes on unshaded porches when patients missed the doorbell.\nM (UK): That's unacceptable for temperature-sensitive biologics. Did Dr. Miriam Al-Mansoor weigh in during yesterday's clinical quality review?\nW (CA): Yes—she recommended replacing our standard gel packs with active phase-change thermal shippers and requiring live text confirmation from patients before courier dispatch.\nM (UK): Phase-change containers cost noticeably more per shipment, yet replacing a single spoiled biologic injection runs over four thousand dollars, so the upgrade pays for itself immediately.\nW (CA): Exactly. I'll launch a four-week cost-comparison pilot on our Minneapolis specialty routes and present the spoilage metrics next month.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What caused several biologic deliveries to exceed temperature thresholds last week?",
+        "options": {
+          "A": "Refrigeration compressors failed inside Minneapolis delivery vans",
+          "B": "Pharmacy technicians forgot to insert frozen gel packs",
+          "C": "Traffic delays extended courier transit times past midnight",
+          "D": "Couriers left insulated parcels unattended outdoors in direct sun"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ cho biết ba đơn giao thuốc sinh học bị vượt ngưỡng 8 độ C sau khi nhân viên giao hàng để kiện hàng ngoài hiên không có bóng râm khi bệnh nhân không nghe chuông cửa ('couriers left boxes on unshaded porches when patients missed the doorbell').",
+        "skill_tags": ["part3_problem", "part3_reason"]
+      },
+      {
+        "question_number": 66,
+        "content": "Why does the man support adopting phase-change thermal shippers despite higher unit costs?",
+        "options": {
+          "A": "Patients can return the containers for a pharmacy credit",
+          "B": "Standard gel packs are being discontinued by the supplier",
+          "C": "Replacing a spoiled biologic dose costs far more than the upgraded packaging",
+          "D": "Active containers eliminate the need for patient delivery confirmations"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nhận xét dù thùng giữ nhiệt chuyển pha đắt hơn cho mỗi đơn, nhưng chi phí thay thế chỉ một mũi thuốc sinh học hỏng đã hơn 4.000 đô la nên việc nâng cấp hoàn toàn xứng đáng ('replacing a single spoiled biologic injection runs over four thousand dollars, so the upgrade pays for itself immediately').",
+        "skill_tags": ["part3_reason", "part3_detail"]
+      },
+      {
+        "question_number": 67,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Initiate a four-week cost-comparison pilot on local specialty routes",
+          "B": "Ask Dr. Miriam Al-Mansoor to renegotiate courier contracts",
+          "C": "Discontinue home deliveries for temperature-sensitive injections",
+          "D": "Order enough phase-change shippers for every CarePoint region"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nữ nói sẽ triển khai thử nghiệm so sánh chi phí trong bốn tuần trên các tuyến giao thuốc chuyên khoa tại Minneapolis ('launch a four-week cost-comparison pilot on our Minneapolis specialty routes').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (AU): Elena, Henrik Nyman just sent installation specs for the rapid-PCR infectious disease analyzer we leased from Helvetia Diagnostics for WellSpring Clinic's Bristol annex. Because of its heating manifold, it requires a dedicated two-hundred-forty-volt circuit and at least Biosafety Level Two containment.\nW (UK): Checking our laboratory wing directory, Suite Three-Eighteen on the third floor meets both technical criteria, though our Cytology Unit is actively operating there through next quarter, so we can't relocate them.\nM (AU): Right, that narrows our options strictly to vacant rooms—and only one unoccupied suite has both the heavy power circuit and the required biosafety rating.\nW (UK): Yes, the renovated suite on the second floor satisfies both requirements. I'll schedule facilities electricians to inspect its emergency backup outlet before Tuesday's delivery.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "WellSpring Clinic (Bristol Annex) — Laboratory Wing Directory",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Suite</th><th>Floor</th><th>Power Supply</th><th>Biosafety Level</th><th>Current Occupant</th></tr></thead><tbody><tr><td>Suite 204</td><td>2nd Floor</td><td>240V Dedicated</td><td>BSL-2</td><td>Vacant (Renovated)</td></tr><tr><td>Suite 212</td><td>2nd Floor</td><td>120V Standard</td><td>BSL-2</td><td>Vacant (Storage)</td></tr><tr><td>Suite 305</td><td>3rd Floor</td><td>240V Dedicated</td><td>BSL-1</td><td>Vacant (Former Office)</td></tr><tr><td>Suite 318</td><td>3rd Floor</td><td>240V Dedicated</td><td>BSL-2</td><td>Cytology Unit</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "What installation requirements must the rapid-PCR analyzer's room meet?",
+        "options": {
+          "A": "Third-floor proximity and negative-pressure exhaust ducts",
+          "B": "A dedicated 240-volt power circuit and Biosafety Level Two containment",
+          "C": "Adjacent storage shelving and a 120-volt backup generator line",
+          "D": "Shared access with the Cytology Unit and chilled water lines"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nêu thông số lắp đặt từ Henrik Nyman: máy yêu cầu mạch điện riêng 240 vôn và mức an toàn sinh học tối thiểu cấp 2 ('requires a dedicated two-hundred-forty-volt circuit and at least Biosafety Level Two containment').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Where will the rapid-PCR analyzer be installed?",
+        "options": {
+          "A": "Suite 318",
+          "B": "Suite 305",
+          "C": "Suite 212",
+          "D": "Suite 204"
+        },
+        "correct_option": "D",
+        "explanation": "Đối chiếu bảng: cần 240V Dedicated (loại Suite 212 chỉ có 120V Standard) và BSL-2 (loại Suite 305 chỉ có BSL-1). Còn Suite 204 (tầng 2, Vacant (Renovated)) và Suite 318 (tầng 3, Cytology Unit). Người nữ nói Suite 318 đang được bộ phận Tế bào học sử dụng nên không thể dời, còn phòng đã cải tạo ở tầng 2 đáp ứng đủ cả hai điều kiện — tức Suite 204.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman arrange before Tuesday's equipment delivery?",
+        "options": {
+          "A": "Relocating storage supplies out of the second-floor annex",
+          "B": "Submitting a biosafety upgrade application to Henrik Nyman",
+          "C": "An electrical inspection of the suite's emergency backup outlet",
+          "D": "Training Cytology Unit staff on the Helvetia Diagnostics analyzer"
+        },
+        "correct_option": "C",
+        "explanation": "Ở câu cuối, người nữ cho biết sẽ đặt lịch thợ điện cơ sở kiểm tra ổ cắm dự phòng khẩn cấp của phòng trước ngày giao thiết bị thứ Ba ('schedule facilities electricians to inspect its emergency backup outlet before Tuesday's delivery').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

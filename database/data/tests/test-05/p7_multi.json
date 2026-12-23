@@ -1,0 +1,440 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule — ClearLedger Audit Q2 Review Plan (Meridian Trust Bank)",
+        "content": "<div class=\"doc-header\"><strong>CLEARLEDGER AUDIT — Q2 INTERNAL CONTROL &amp; TREASURY AUDIT SCHEDULE</strong><br><em>Client: Meridian Trust Bank (Zurich Headquarters) · Lead Firm: ClearLedger Audit (Frankfurt)</em></div><table class=\"toeic-table\"><thead><tr><th>Code</th><th>Audit Area</th><th>Review Window</th><th>Assigned Room</th><th>Lead Specialist</th></tr></thead><tbody><tr><td>AUD-01</td><td>Liquidity &amp; Reserve Ratios</td><td>Mon, May 11 · 9:00 A.M.–11:30 A.M.</td><td>Boardroom 4A</td><td>Tobias Weber</td></tr><tr><td>AUD-02</td><td>Cross-Border Wire Controls</td><td>Tue, May 12 · 1:30 P.M.–4:00 P.M.</td><td>Boardroom 4A</td><td>Ananya Rao</td></tr><tr><td>AUD-03</td><td>Commercial Loan Covenants</td><td>Wed, May 13 · 10:00 A.M.–12:30 P.M.</td><td>Conference Suite 6B</td><td>Tobias Weber</td></tr><tr><td>AUD-04</td><td>Vendor Settlement &amp; Tax Filings</td><td>Thu, May 14 · 2:00 P.M.–4:30 P.M.</td><td>Conference Suite 6B</td><td>Ananya Rao</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Audit Protocol &amp; Access Rules:</strong></p><ul><li>All digital ledger exports must be uploaded to the ClearLedger Secure Vault at least <strong>48 hours</strong> prior to the scheduled review window.</li><li>Signed paper authorizations must reach the 6th-floor Security Desk by 5:00 P.M. on the business day before each session.</li><li>Visiting ClearLedger auditors must present photo ID at Lobby Desk B to collect a temporary access badge, which is programmed only for the floor of their assigned review room.</li><li>A closing exit briefing is scheduled for <strong>Friday, May 15 at 11:00 A.M.</strong> in Executive Room 8C (mandatory for Treasury Compliance officers).</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Q2 Audit Logistics and Schedule Update",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> i.solberg@meridiantrust.ch<br><strong>To:</strong> t.weber@clearledgeraudit.de<br><strong>Date:</strong> Friday, May 8<br><strong>Subject:</strong> Preparations for Next Week's Q2 Audit in Zurich</div><p>Dear Tobias,</p><p>Our Treasury Compliance team is ready to welcome you and your colleagues to Zurich on Monday. Earlier this morning at 10:00 A.M., we completed uploading all digital ledger exports for <strong>Liquidity &amp; Reserve Ratios</strong> to the ClearLedger Secure Vault, and the paper authorizations are queued for courier drop-off.</p><p>Please note one room adjustment for midweek: Facilities has scheduled emergency network cabling work in Conference Suite 6B on Wednesday morning. Consequently, we have moved <strong>Wednesday's loan covenants review</strong> to <strong>Boardroom 4A</strong> during the same 10:00 A.M.–12:30 P.M. slot. Cabling work will finish by Wednesday evening, so Thursday's session in Suite 6B will proceed as originally listed.</p><p>In addition, Ms. Ananya Rao requested read-only access to our Frankfurt branch archive for her Tuesday afternoon review. Our IT security desk activated her credentials this morning. Please remind her to collect a <strong>fourth-floor temporary badge</strong> at Lobby Desk B when she arrives on Tuesday.</p><p>Finally, would it be possible to shift Friday's closing exit briefing from 11:00 A.M. to <strong>1:30 P.M.</strong>? I have an unexpected regulatory call with the Swiss banking authority at 10:30 A.M. that cannot be moved.</p><p>Best regards,<br>Ingrid Solberg<br>VP of Treasury Compliance, Meridian Trust Bank</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "What is one purpose of Ms. Solberg's email?",
+        "options": {
+          "A": "To request an extension on the digital ledger upload deadline",
+          "B": "To confirm audit preparations and inform Mr. Weber of a room change",
+          "C": "To cancel the Thursday vendor settlement audit session",
+          "D": "To ask ClearLedger Audit to replace Ms. Rao on Tuesday"
+        },
+        "correct_option": "B",
+        "explanation": "Email của bà Ingrid Solberg xác nhận đã tải xong dữ liệu sổ cái cho buổi kiểm toán thứ Hai, thông báo chuyển phòng cho buổi kiểm tra hợp đồng vay vào thứ Tư, xác nhận quyền truy cập cho cô Rao và xin dời giờ họp tổng kết thứ Sáu → chọn (B).",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 177,
+        "content": "Which audit module has been relocated to a different room?",
+        "options": {
+          "A": "AUD-01",
+          "B": "AUD-02",
+          "C": "AUD-04",
+          "D": "AUD-03"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 1 và văn bản 2: Email cho biết buổi rà soát hợp đồng vay ngày thứ Tư ('Wednesday's loan covenants review') được chuyển từ Conference Suite 6B sang Boardroom 4A. Tra bảng lịch trình ở văn bản 1, mục Commercial Loan Covenants vào thứ Tư 13/5 mang mã AUD-03 → chọn (D).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 178,
+        "content": "Why should Ms. Rao collect a fourth-floor access badge at Lobby Desk B on Tuesday?",
+        "options": {
+          "A": "Her Tuesday audit session is assigned to a room on the fourth floor",
+          "B": "The Frankfurt branch archive is stored in a fourth-floor vault",
+          "C": "Signed paper authorizations must be picked up on the fourth floor",
+          "D": "Conference Suite 6B is closed for network cabling work all week"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 1 và văn bản 2: Văn bản 1 quy định thẻ khách tạm thời chỉ mở được đúng tầng có phòng kiểm toán được phân công, và lịch trình cho thấy phiên AUD-02 ngày thứ Ba của cô Ananya Rao diễn ra tại Boardroom 4A (tầng 4) → chọn (A).",
+        "skill_tags": ["part7_cross_passage", "part7_inference"]
+      },
+      {
+        "question_number": 179,
+        "content": "Why does Ms. Solberg ask to move Friday's exit briefing to 1:30 P.M.?",
+        "options": {
+          "A": "Executive Room 8C is unavailable until the afternoon",
+          "B": "The Thursday session was extended into Friday morning",
+          "C": "She has a morning telephone call with a banking regulator",
+          "D": "ClearLedger auditors are flying back to Frankfurt at noon"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn cuối email nêu rõ lý do bà Solberg xin dời buổi họp tổng kết sang 1:30 P.M. là vì bà có cuộc gọi đột xuất với cơ quan quản lý ngân hàng Thụy Sĩ lúc 10:30 A.M. ('an unexpected regulatory call with the Swiss banking authority at 10:30 A.M.') → chọn (C).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 180,
+        "content": "What is indicated about the digital ledger exports for Liquidity & Reserve Ratios?",
+        "options": {
+          "A": "They were sent by courier to the 6th-floor Security Desk",
+          "B": "They were uploaded ahead of the 48-hour submission deadline",
+          "C": "They remain inaccessible to Mr. Weber until Monday morning",
+          "D": "They were delayed due to network cabling maintenance"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Phiên Liquidity & Reserve Ratios (AUD-01) bắt đầu lúc 9:00 A.M. thứ Hai 11/5, nên hạn chót nộp trước 48 giờ là 9:00 A.M. thứ Bảy 9/5. Email gửi thứ Sáu 8/5 xác nhận nhóm đã tải dữ liệu lên lúc 10:00 A.M. sáng hôm đó — sớm hơn hẳn hạn 48 giờ → chọn (B).",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Web Notice — Summit Towers Leasing: Chicago Loop Suites",
+        "content": "<div class=\"notice-box\"><p><strong>SUMMIT TOWERS LEASING — 350 NORTH WACKER DRIVE, CHICAGO</strong></p><p>Move-in-ready corporate suites in Chicago's West Loop financial district, with flexible expansion options for growing advisory and financial teams.</p></div><table class=\"toeic-table\"><thead><tr><th>Suite</th><th>Floor Area</th><th>Annual Base Rate</th><th>Layout Features</th></tr></thead><tbody><tr><td>Suite 1204</td><td>1,500 sq ft</td><td>$48 / sq ft</td><td>Open-plan floor, 1 conference room, 4 private offices</td></tr><tr><td>Suite 1508</td><td>2,400 sq ft</td><td>$45 / sq ft</td><td>Corner glass unit, 2 conference rooms, 6 private offices, kitchenette</td></tr><tr><td>Suite 1902</td><td>3,000 sq ft</td><td>$50 / sq ft</td><td>Executive reception, 2 boardrooms, 8 private offices, break lounge</td></tr></tbody></table><p><strong>Standard Leasing Terms &amp; Incentives:</strong></p><ul><li>Minimum lease commitment is <strong>24 months</strong>. Leases of <strong>36 months or longer</strong> receive <strong>2 months of free base rent</strong> (applied to months 1 and 2) plus a <strong>$10,000 tenant-improvement allowance</strong>.</li><li>Included in base rent: 24/7 lobby security, dual-carrier fiber Internet, and complimentary access to the <strong>20th-floor tenant lounge</strong>.</li><li>Reserved underground parking: <strong>$260 per vehicle per month</strong>, reduced to <strong>$220 per vehicle per month</strong> when leasing <strong>5 or more passes</strong>.</li><li>A security deposit equal to <strong>1.5 months of standard monthly base rent</strong> is due upon contract signing.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Chat — Summit Towers Leasing Desk (June 4)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Monica Alvarez (10:15 A.M.):</span> Good morning, Kevin! I'm the operations partner at Apex Advisory. We are opening a Chicago branch alongside our Vancouver office and would like to lease <strong>Suite 1508</strong> starting August 1 for a <strong>three-year term</strong>.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Kevin Brooks (10:18 A.M.):</span> Welcome to Chicago, Ms. Alvarez! Suite 1508 is open for an August 1 move-in. Because you are committing to a three-year contract, your firm will automatically receive both our free-rent incentive and the improvement allowance.</div><div class=\"chat-msg\"><span class=\"sender\">Monica Alvarez (10:21 A.M.):</span> Wonderful. Could we apply the improvement allowance toward modular desks and acoustic glass partitions?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Kevin Brooks (10:24 A.M.):</span> Yes, both are eligible, provided our building-approved contractor handles the glass partition installation. Will your staff need underground parking passes?</div><div class=\"chat-msg\"><span class=\"sender\">Monica Alvarez (10:26 A.M.):</span> Yes, six of our senior consultants will commute by car, so please include <strong>6 parking passes</strong> in the lease draft. Also, can we host an evening reception for 40 local clients in the 20th-floor lounge this September?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Kevin Brooks (10:30 A.M.):</span> Certainly—I'll add the 6 passes at the bulk rate. Tenants may reserve the 20th-floor lounge at no charge on weekday evenings after 6:00 P.M. by submitting a request at least 14 days ahead. I'll email the contract today; note that the security deposit is calculated on the standard monthly base rent before any free-rent promotion.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "Which amenity is included in the base rent for every Summit Towers suite?",
+        "options": {
+          "A": "Access to the 20th-floor tenant lounge",
+          "B": "Two reserved underground parking spaces",
+          "C": "A private break lounge with a kitchenette",
+          "D": "Complimentary modular desk installation"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Standard Leasing Terms & Incentives trong thông báo (văn bản 1) liệt kê các tiện ích đi kèm giá thuê cơ bản gồm: an ninh sảnh 24/7, cáp quang dự phòng và quyền sử dụng phòng chờ khách thuê tầng 20 ('complimentary access to the 20th-floor tenant lounge') → chọn (A).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 182,
+        "content": "How much will Apex Advisory pay per month for underground parking?",
+        "options": {
+          "A": "$1,560",
+          "B": "$1,100",
+          "C": "$1,440",
+          "D": "$1,320"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 1 và văn bản 2: Trong đoạn chat, cô Alvarez đặt 6 thẻ đỗ xe ('6 parking passes'). Theo văn bản 1, từ 5 thẻ trở lên được áp dụng mức giảm còn $220/xe/tháng → 6 × $220 = $1,320/tháng → chọn (D).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 183,
+        "content": "What security deposit amount must Apex Advisory pay when signing the lease?",
+        "options": {
+          "A": "$9,000",
+          "B": "$13,500",
+          "C": "$10,800",
+          "D": "$15,000"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Apex Advisory thuê Suite 1508 (2,400 sq ft với giá $45/sq ft/năm). Tiền thuê cơ bản hàng năm là 2,400 × $45 = $108,000, tương đương $9,000/tháng. Văn bản 1 và 2 xác nhận tiền đặt cọc bằng 1,5 tháng tiền thuê cơ bản tiêu chuẩn → 1,5 × $9,000 = $13,500 → chọn (B).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 184,
+        "content": "Why does Apex Advisory qualify for two months of free base rent?",
+        "options": {
+          "A": "It is relocating employees from its Vancouver headquarters",
+          "B": "It hired Summit Towers' approved contractor for renovations",
+          "C": "It is signing a lease commitment of 36 months",
+          "D": "It leased more than 2,500 square feet of office space"
+        },
+        "correct_option": "C",
+        "explanation": "Nối văn bản 1 và văn bản 2: Cô Alvarez chọn hợp đồng 3 năm (36 tháng). Theo điều khoản ở văn bản 1, hợp đồng từ 36 tháng trở lên được miễn 2 tháng tiền thuê cơ bản và nhận gói hỗ trợ cải tạo $10,000 → chọn (C).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 185,
+        "content": "What requirement applies if Apex Advisory holds a client reception in the 20th-floor lounge?",
+        "options": {
+          "A": "The event must take place on a weekday after 6:00 P.M. with 14 days' notice",
+          "B": "Guest attendance must not exceed 30 people",
+          "C": "The company must pay a separate evening security surcharge",
+          "D": "Catering must be ordered before August 1"
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (văn bản 2), ông Kevin Brooks nêu rõ khách thuê có thể đặt miễn phí phòng chờ tầng 20 vào buổi tối các ngày trong tuần sau 6:00 P.M. nếu gửi yêu cầu trước ít nhất 14 ngày → chọn (A).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — PeopleFirst HR Corporate Benefits & Payroll Plans (Dublin)",
+        "content": "<div class=\"doc-header\"><strong>PEOPLEFIRST HR — CORPORATE BENEFITS &amp; PAYROLL SOLUTIONS (IRELAND)</strong><br><em>Integrated health coverage and SEPA payroll administration for Dublin employers</em></div><table class=\"toeic-table\"><thead><tr><th>Plan Code</th><th>Package Name</th><th>Included Services</th><th>Monthly Rate / Employee</th><th>Annual Admin Fee</th></tr></thead><tbody><tr><td>BEN-10</td><td>Essential Health Tier</td><td>Primary GP visits, inpatient hospital care, 24/7 telehealth</td><td>€140</td><td>Waived</td></tr><tr><td>BEN-20</td><td>Executive Plus Health Tier</td><td>All BEN-10 benefits plus dental, optical, and specialist diagnostics</td><td>€210</td><td>Waived</td></tr><tr><td>PAY-05</td><td>Automated Payroll Sync</td><td>Direct SEPA salary disbursement &amp; statutory tax filings</td><td>€18</td><td>€300 flat</td></tr><tr><td>WEL-15</td><td>Mental Wellness &amp; Gym Stipend</td><td>Confidential counseling sessions &amp; partner fitness access</td><td>€45</td><td>Waived</td></tr></tbody></table><p><strong>Employer Billing &amp; Adjustment Policies:</strong></p><ul><li><strong>Volume Health Discount:</strong> Employers enrolling <strong>25 or more staff</strong> across <strong>BEN-10 and BEN-20 combined</strong> receive an automatic <strong>10% discount</strong> on those health plan monthly rates (this discount does not apply to PAY-05 or WEL-15).</li><li><strong>New-Hire Cutoff:</strong> Employees added before the <strong>15th of the month</strong> are billed for the full current month; additions submitted on or after the 15th take effect on the <strong>1st of the following month</strong>.</li><li><strong>Retroactive Corrections:</strong> Tier upgrades or roster corrections reported within <strong>10 business days</strong> of invoice issue are adjusted retroactively on the next monthly statement.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Email Invoice — July Statement #PF-8840 (ClearLedger Audit Dublin)",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> l.tran@peoplefirsthr.ie<br><strong>To:</strong> g.davies@clearledgeraudit.com<br><strong>Date:</strong> Friday, July 3<br><strong>Subject:</strong> July Billing Statement — Account #PF-8840 (ClearLedger Dublin)</div><p>Dear Mr. Gareth Davies,</p><p>Thank you for partnering with PeopleFirst HR. Below is your itemized July invoice covering your 30 Dublin office employees:</p><table class=\"toeic-table\"><thead><tr><th>Plan Code</th><th>Description</th><th>Enrolled Staff</th><th>Applied Monthly Rate</th><th>Line Total</th></tr></thead><tbody><tr><td>BEN-10</td><td>Essential Health Tier</td><td>20</td><td>€126</td><td>€2,520</td></tr><tr><td>BEN-20</td><td>Executive Plus Health Tier</td><td>10</td><td>€189</td><td>€1,890</td></tr><tr><td>PAY-05</td><td>Automated Payroll Sync</td><td>30</td><td>€18</td><td>€540</td></tr><tr><td>PAY-05</td><td>Annual Admin Fee (July Renewal)</td><td>—</td><td>—</td><td>€300</td></tr></tbody></table><p><strong>Total Amount Due for July:</strong> €5,250</p><p>Please contact our Dublin support desk if any roster updates are needed.<br>Best regards,<br>Linh Tran, Benefits Administrator</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Client Support Chat — ClearLedger Dublin Account Update (July 8)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Gareth Davies (2:10 P.M., Wed July 8):</span> Hi Linh! I reviewed Statement #PF-8840, and almost everything matches our records. However, two senior auditors listed under <strong>BEN-10</strong> transferred to executive roles on July 1 and should be on <strong>BEN-20</strong> instead.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Linh Tran (2:14 P.M., Wed July 8):</span> Good afternoon, Gareth! Your update is well within our 10-business-day correction window, so I will retroactively upgrade those two employees to BEN-20 for July and add the net rate difference to your August statement.</div><div class=\"chat-msg\"><span class=\"sender\">Gareth Davies (2:18 P.M., Wed July 8):</span> Thanks! Also, we are onboarding <strong>4 new junior analysts</strong> on <strong>Monday, July 20</strong>. If I submit their enrollment for BEN-10 and PAY-05 on their start date, will we be charged for July?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Linh Tran (2:21 P.M., Wed July 8):</span> Because July 20 falls after our mid-month cutoff, there will be no July charge for those four analysts. Lastly, is there anything else you would like to add for next month?</div><div class=\"chat-msg\"><span class=\"sender\">Gareth Davies (2:24 P.M., Wed July 8):</span> Yes—please activate <strong>WEL-15</strong> for <strong>10 team members</strong> starting August 1.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Linh Tran (2:27 P.M., Wed July 8):</span> All set! I have queued WEL-15 for 10 employees effective August 1.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the Web Page, what coverage is included in BEN-20 that is NOT part of BEN-10?",
+        "options": {
+          "A": "24/7 telehealth consultations",
+          "B": "Partner fitness center access",
+          "C": "Dental, optical, and specialist diagnostics",
+          "D": "Direct SEPA payroll disbursement"
+        },
+        "correct_option": "C",
+        "explanation": "Bảng dịch vụ trên trang web (văn bản 1) cho biết gói BEN-20 (Executive Plus Health Tier) bao gồm toàn bộ quyền lợi của BEN-10 cộng thêm nha khoa, nhãn khoa và chẩn đoán chuyên khoa ('dental, optical, and specialist diagnostics') → chọn (C).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 187,
+        "content": "Why did ClearLedger Audit receive discounted monthly rates on BEN-10 and BEN-20 in July?",
+        "options": {
+          "A": "It paid the €300 annual administration fee in advance",
+          "B": "It enrolled at least 25 employees across those two health plans",
+          "C": "It signed up for all four PeopleFirst HR plans simultaneously",
+          "D": "It submitted all employee rosters before the 15th of the month"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Hóa đơn tháng 7 cho thấy ClearLedger đăng ký 20 nhân viên ở BEN-10 và 10 nhân viên ở BEN-20 (tổng 30 nhân viên). Theo chính sách ở văn bản 1, công ty đăng ký từ 25 nhân viên trở lên gộp chung BEN-10 và BEN-20 sẽ được giảm 10% đơn giá hai gói bảo hiểm này → chọn (B).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 188,
+        "content": "What total retroactive charge for the two upgraded auditors will be added to ClearLedger Audit's August statement?",
+        "options": {
+          "A": "€70",
+          "B": "€140",
+          "C": "€189",
+          "D": "€126"
+        },
+        "correct_option": "D",
+        "explanation": "Nối cả 3 văn bản: Hai kiểm toán viên được nâng hạng truy thu cho tháng 7 từ BEN-10 lên BEN-20. Trên hóa đơn tháng 7 (văn bản 2), đơn giá sau giảm 10% của BEN-10 là €126 và của BEN-20 là €189 (chênh lệch €63/người). Với 2 nhân viên, khoản chênh lệch cộng thêm vào hóa đơn tháng 8 là 2 × €63 = €126 → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 189,
+        "content": "When will benefits and payroll coverage begin for the four newly hired junior analysts?",
+        "options": {
+          "A": "August 1",
+          "B": "July 15",
+          "C": "July 20",
+          "D": "September 1"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 1 và văn bản 3: Trong đoạn chat, ông Davies báo 4 chuyên viên phân tích mới bắt đầu và được đăng ký vào ngày 20/7; cô Linh xác nhận ngày này qua mốc giữa tháng nên không bị tính phí tháng 7. Tra chính sách ở văn bản 1, hồ sơ nộp từ ngày 15 trở đi sẽ có hiệu lực vào ngày 1 tháng sau — tức ngày 1/8 (August 1) → chọn (A).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 190,
+        "content": "How much will the newly requested WEL-15 add-on cost ClearLedger Audit each month starting in August?",
+        "options": {
+          "A": "€405",
+          "B": "€180",
+          "C": "€450",
+          "D": "€750"
+        },
+        "correct_option": "C",
+        "explanation": "Nối văn bản 1 và văn bản 3: Trong đoạn chat, ông Davies yêu cầu kích hoạt gói WEL-15 cho 10 nhân viên từ ngày 1/8. Tra bảng giá ở văn bản 1, WEL-15 có giá €45/nhân viên/tháng và không áp dụng mức giảm 10% (chỉ áp dụng cho BEN-10 và BEN-20) → 10 × €45 = €450/tháng → chọn (C).",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Conference Schedule — Pacific Rim Finance & Leadership Summit",
+        "content": "<div class=\"doc-header\"><strong>PACIFIC RIM CORPORATE FINANCE &amp; LEADERSHIP SUMMIT</strong><br><strong>Venue:</strong> Vancouver Convention Plaza · <strong>Date:</strong> Thursday, September 24</div><table class=\"toeic-table\"><thead><tr><th>Time</th><th>Session Title</th><th>Assigned Room</th><th>Speaker / Host</th><th>Capacity</th></tr></thead><tbody><tr><td>8:30 A.M. – 9:45 A.M.</td><td>Opening Keynote: Capital Resilience in Global Markets</td><td>Harborview Auditorium</td><td>Samuel Boateng</td><td>300 seats</td></tr><tr><td>10:00 A.M. – 11:15 A.M.</td><td>Workshop: Cross-Border Audit Standards</td><td>Cedar Room</td><td>Ananya Rao</td><td>60 seats</td></tr><tr><td>11:30 A.M. – 12:45 P.M.</td><td>Executive Networking Luncheon</td><td>Pacific Terrace</td><td>Summit Sponsors</td><td>250 guests</td></tr><tr><td>1:15 P.M. – 2:30 P.M.</td><td>Panel: Commercial Real Estate &amp; Hybrid Work</td><td>Maple Hall</td><td>Kevin Brooks</td><td>120 seats</td></tr><tr><td>2:45 P.M. – 4:00 P.M.</td><td>Roundtable: Treasury Automation &amp; AI</td><td>Oakwood Suite</td><td>Ingrid Solberg</td><td>50 seats</td></tr></tbody></table><p><em>Registration Note:</em> Standard Pass holders select one morning workshop and one afternoon session on a first-come, first-served basis. VIP Pass holders receive reserved front-row keynote seating and priority afternoon admission.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Summit Logistics & Room Updates (September 18)",
+        "content": "<div class=\"doc-header\"><strong>MEMORANDUM — APEX ADVISORY EVENTS TEAM</strong><br><strong>To:</strong> Summit Logistics Staff &amp; Session Facilitators<br><strong>From:</strong> Samuel Boateng, Conference Program Director<br><strong>Date:</strong> Friday, September 18<br><strong>Subject:</strong> Updated Room Assignments &amp; Catering Notes for September 24</div><p>Please note three operational updates ahead of next Thursday's summit in Vancouver:</p><ul><li><strong>Morning Workshop Relocation:</strong> Pre-registration for Ananya Rao's 10:00 A.M. workshop (<em>Cross-Border Audit Standards</em>) has reached <strong>92 attendees</strong>, well beyond our original room's seating limit. We have moved her session to <strong>Maple Hall</strong>, and the <strong>Cedar Room</strong> will instead serve as a quiet device-charging and press-interview lounge throughout the morning.</li><li><strong>Oakwood Suite Technical Setup:</strong> Between 1:00 P.M. and 2:15 P.M., audiovisual technicians will install dual simultaneous-translation booths inside the <strong>Oakwood Suite</strong>. All moderators and speakers must keep the suite clear until <strong>2:20 P.M.</strong></li><li><strong>Luncheon Seating Expansion:</strong> With confirmed registrations for the Executive Networking Luncheon now at <strong>242 guests</strong>, catering tables will extend across both the main Pacific Terrace deck and the covered North Patio annex.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Co-Presenter Equipment & Handout Coordination",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> a.rao@clearledgeraudit.com<br><strong>To:</strong> s.boateng@apexadvisory.ca<br><strong>Date:</strong> Monday, September 21<br><strong>Subject:</strong> Re: Updated Room Assignments &amp; Catering Notes for Sept 24</div><p>Hi Samuel,</p><p>Thank you for transferring my 10:00 A.M. workshop out of Cedar Room so all 92 attendees will have proper seating. My colleague <strong>Tobias Weber</strong> will join me for the final twenty minutes of the session, so could your AV team place a second lapel microphone and a rolling whiteboard in <strong>our reassigned room</strong> before 9:45 A.M.?</p><p>I also plan to attend Ingrid Solberg's 2:45 P.M. roundtable in the Oakwood Suite. After finishing lunch around 12:45 P.M., I hoped to stop by the Oakwood Suite at <strong>1:30 P.M.</strong> to leave printed case-study folders on the chairs before heading over to Kevin Brooks's real estate panel. Please let me know if that timing works.</p><p>Finally, two senior executives from Meridian Trust Bank contacted me this morning hoping to purchase last-minute passes for the Executive Networking Luncheon—could you confirm whether we still have room for them?</p><p>Best regards,<br>Ananya Rao<br>Senior Risk Strategist, ClearLedger Audit</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "Why was Ms. Rao's 10:00 A.M. workshop relocated from the Cedar Room?",
+        "options": {
+          "A": "The Cedar Room lacked simultaneous-translation booths",
+          "B": "More people registered than the Cedar Room could hold",
+          "C": "Mr. Weber requested a room closer to Harborview Auditorium",
+          "D": "Press interviews were scheduled in the Cedar Room all day"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Lịch trình (văn bản 1) cho thấy Cedar Room chỉ có sức chứa 60 chỗ ngồi, nhưng bản ghi nhớ (văn bản 2) cho biết đã có 92 người đăng ký buổi hội thảo lúc 10:00 A.M. của cô Rao nên phải chuyển sang phòng lớn hơn → chọn (B).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 192,
+        "content": "Where should the audiovisual team place the second lapel microphone and whiteboard requested by Ms. Rao?",
+        "options": {
+          "A": "Harborview Auditorium",
+          "B": "Cedar Room",
+          "C": "Oakwood Suite",
+          "D": "Maple Hall"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 2 và văn bản 3: Trong email (văn bản 3), cô Rao xin đặt thêm micro cài áo và bảng trắng tại phòng mới được chuyển sang cho hội thảo 10:00 A.M. ('our reassigned room'). Theo bản ghi nhớ (văn bản 2), hội thảo của cô Rao đã chuyển sang Maple Hall → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 193,
+        "content": "Why will Ms. Rao NOT be able to drop off her case-study folders in the Oakwood Suite at 1:30 P.M.?",
+        "options": {
+          "A": "Technicians will be installing translation equipment in that room",
+          "B": "Mr. Brooks's panel will still be underway inside the Oakwood Suite",
+          "C": "The Executive Networking Luncheon runs until 2:00 P.M.",
+          "D": "Only VIP Pass holders are allowed inside the Oakwood Suite"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 2 và văn bản 3: Email cho thấy cô Rao định ghé Oakwood Suite lúc 1:30 P.M. để đặt tài liệu. Tuy nhiên, bản ghi nhớ (văn bản 2) thông báo từ 1:00 P.M. đến 2:15 P.M. kỹ thuật viên lắp đặt cabin dịch song song trong Oakwood Suite và yêu cầu giữ phòng trống tới 2:20 P.M. → chọn (A).",
+        "skill_tags": ["part7_triple_cross", "part7_inference"]
+      },
+      {
+        "question_number": 194,
+        "content": "According to the memo, how will the Cedar Room be used on the morning of September 24?",
+        "options": {
+          "A": "As an overflow seating area for the Opening Keynote",
+          "B": "As a storage space for luncheon catering tables",
+          "C": "As a lounge for device charging and press interviews",
+          "D": "As a registration desk for Standard Pass holders"
+        },
+        "correct_option": "C",
+        "explanation": "Bản ghi nhớ (văn bản 2) ghi rõ mục đích mới của Cedar Room vào buổi sáng: 'the Cedar Room will instead serve as a quiet device-charging and press-interview lounge throughout the morning' → chọn (C).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 195,
+        "content": "Before adding the two Meridian Trust Bank executives, how many open seats remain for the Executive Networking Luncheon?",
+        "options": {
+          "A": "2 seats",
+          "B": "6 seats",
+          "C": "10 seats",
+          "D": "8 seats"
+        },
+        "correct_option": "D",
+        "explanation": "Nối cả 3 văn bản: Lịch trình (văn bản 1) nêu sức chứa của Executive Networking Luncheon tại Pacific Terrace là 250 khách. Bản ghi nhớ (văn bản 2) cho biết đã có 242 khách xác nhận tham dự → trước khi thêm 2 giám đốc từ Meridian Trust Bank (email văn bản 3), bữa trưa còn trống 250 - 242 = 8 chỗ → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Meridian Trust Bank Launches FastTrack 30 Onboarding",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — MERIDIAN TRUST BANK (FRANKFURT)</strong><br><em>Meridian Trust Bank and PeopleFirst HR Unveil 'FastTrack 30' Onboarding Program</em></div><p><strong>FRANKFURT</strong> — On Wednesday, March 4, <strong>Meridian Trust Bank</strong> introduced <em>FastTrack 30</em>, a structured 30-day onboarding program co-designed with <strong>PeopleFirst HR</strong> for newly hired banking analysts and compliance specialists at its Frankfurt regional hub.</p><p>Under the program, every incoming employee is paired with a cross-departmental peer mentor during their first week and completes three foundational workshops: <em>Regulatory Ethics</em>, <em>Digital Banking Systems</em>, and <em>Client Portfolio Modeling</em>. Initially, all three workshops are offered either as self-paced online modules or live hybrid seminars. On Day 1, recruits visit the dedicated <strong>IT &amp; Badge Express Desk on the 2nd floor</strong> to receive pre-configured laptops, security tokens, and building access cards within 30 minutes of arrival.</p><p>At the end of their first month, participants submit an anonymous pulse survey to <strong>gauge</strong> training clarity, mentor support, and workstation readiness so HR leaders can refine future cohorts.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — FastTrack 30 Program Adjustments",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> m.alvarez@meridiantrust.de<br><strong>To:</strong> onboarding-team@meridiantrust.de; l.tran@peoplefirsthr.de<br><strong>Date:</strong> Friday, March 20<br><strong>Subject:</strong> FastTrack 30 — Operational Changes Effective Monday, March 23</div><p>Dear Onboarding Team,</p><p>Thank you for smoothly welcoming the 18 recruits in our inaugural March cohort! After reviewing feedback from our first two weeks, we are implementing two immediate process updates effective <strong>Monday, March 23</strong>:</p><ul><li><strong>IT &amp; Badge Express Desk Move:</strong> Morning foot-traffic bottlenecks near the 2nd-floor elevators slowed several check-ins. We have relocated the IT &amp; Badge Express Desk upstairs to <strong>Room 310 on the 3rd floor</strong>, immediately beside the HR Welcome Lounge.</li><li><strong>In-Person Format for Portfolio Modeling:</strong> While <em>Regulatory Ethics</em> and <em>Digital Banking Systems</em> will remain self-paced online modules, the <strong>Client Portfolio Modeling</strong> workshop will transition to an <strong>exclusively live in-person seminar</strong> every Wednesday at 2:00 P.M., led by senior corporate lending analysts, because early trainees requested hands-on spreadsheet coaching.</li></ul><p>Please update all Day-1 welcome packets prior to Monday's arrivals.</p><p>Warm regards,<br>Monica Alvarez<br>Director of Talent Acquisition, Meridian Trust Bank</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Employee Feedback Form — FastTrack 30 Pulse Survey",
+        "content": "<div class=\"doc-header\"><strong>MERIDIAN TRUST BANK — FASTTRACK 30 PULSE SURVEY</strong><br><strong>Employee:</strong> Gareth Davies (Senior Financial Analyst) · <strong>Start Date:</strong> Monday, March 30<br><strong>Submitted:</strong> Wednesday, April 29 · <strong>Overall Rating:</strong> 4.5 / 5 Stars</div><p>My first month at the Frankfurt hub exceeded expectations. Following the updated directions in my welcome packet, I went straight up to <strong>Room 310</strong> beside the HR Welcome Lounge on my first morning and walked out with my laptop, security token, and access card in under 20 minutes.</p><p>My peer mentor, <strong>Ingrid Solberg</strong> from Treasury Compliance, introduced me to key department leads during week one, which made collaboration effortless. I completed the first two foundational modules online at my own pace, and attending the <strong>Wednesday afternoon live seminar</strong> was easily the highlight of the program—working through real spreadsheet scenarios with senior analysts helped far more than recorded videos.</p><p>My only minor suggestion is that the welcome lounge ran out of printed Frankfurt transit maps on my first morning; posting digital QR codes at the check-in counter would really assist new hires transferring from other cities.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the press release, the word \"gauge\" in paragraph 3 is closest in meaning to",
+        "options": {
+          "A": "delay",
+          "B": "simplify",
+          "C": "fund",
+          "D": "assess"
+        },
+        "correct_option": "D",
+        "explanation": "Trong đoạn 3 thông cáo báo chí, cụm 'to gauge training clarity, mentor support, and workstation readiness' nghĩa là dùng khảo sát nhanh để đánh giá/đo lường mức độ hiệu quả đào tạo → 'gauge' đồng nghĩa với 'assess' → chọn (D).",
+        "skill_tags": ["part7_vocab_in_context"]
+      },
+      {
+        "question_number": 197,
+        "content": "Which of the following is NOT mentioned in the press release as a feature of FastTrack 30?",
+        "options": {
+          "A": "Pairing new hires with a peer mentor during week one",
+          "B": "Reimbursing relocation expenses for international hires",
+          "C": "Issuing pre-configured laptops on the employee's first day",
+          "D": "Collecting feedback through an anonymous survey after 30 days"
+        },
+        "correct_option": "B",
+        "explanation": "Thông cáo báo chí (văn bản 1) có nhắc tới việc ghép cặp với cố vấn đồng cấp tuần đầu (A), cấp máy tính xách tay cài sẵn ngay ngày đầu (C) và khảo sát ẩn danh sau 30 ngày (D), nhưng KHÔNG hề đề cập việc hoàn trả chi phí chuyển chỗ ở cho nhân viên quốc tế → chọn (B).",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 198,
+        "content": "Why did Mr. Davies pick up his laptop and access card in Room 310 instead of on the 2nd floor?",
+        "options": {
+          "A": "The express desk had moved to the 3rd floor before his start date",
+          "B": "His peer mentor arranged an early pickup inside the HR Welcome Lounge",
+          "C": "The 2nd-floor desk only served Digital Banking Systems trainees",
+          "D": "Elevator repairs blocked access to the 2nd floor on March 30"
+        },
+        "correct_option": "A",
+        "explanation": "Nối cả 3 văn bản: Thông cáo (văn bản 1) ban đầu đặt quầy IT & Badge Express Desk ở tầng 2, nhưng email nội bộ (văn bản 2) thông báo dời quầy lên phòng 310 tầng 3 từ thứ Hai 23/3 để giảm ùn tắc. Ông Davies bắt đầu làm việc ngày 30/3 (văn bản 3) — một tuần sau khi đổi phòng — nên nhận thiết bị tại phòng 310 → chọn (A).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 199,
+        "content": "Which foundational workshop did Mr. Davies attend in person on a Wednesday afternoon?",
+        "options": {
+          "A": "Regulatory Ethics",
+          "B": "Digital Banking Systems",
+          "C": "Client Portfolio Modeling",
+          "D": "Treasury Compliance"
+        },
+        "correct_option": "C",
+        "explanation": "Nối cả 3 văn bản: Thông cáo (văn bản 1) liệt kê 3 khóa học nền tảng là Regulatory Ethics, Digital Banking Systems và Client Portfolio Modeling. Email nội bộ (văn bản 2) nêu rõ chỉ có Client Portfolio Modeling chuyển sang học trực tiếp vào 2:00 P.M. thứ Tư hàng tuần (còn hai khóa kia vẫn học trực tuyến tự chọn tốc độ). Trong khảo sát (văn bản 3), ông Davies cho biết đã học hai khóa đầu trực tuyến và dự buổi hội thảo trực tiếp chiều thứ Tư → chính là khóa Client Portfolio Modeling → chọn (C).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 200,
+        "content": "What improvement does Mr. Davies recommend in his pulse survey?",
+        "options": {
+          "A": "Extending the live portfolio modeling seminar by 30 minutes",
+          "B": "Assigning two peer mentors to employees from outside Frankfurt",
+          "C": "Sending laptops to new employees' homes prior to Day 1",
+          "D": "Providing digital QR codes for transit maps at the check-in counter"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn cuối khảo sát của ông Davies (văn bản 3) đề xuất: vì phòng chờ hết bản đồ giao thông in sẵn vào buổi sáng đầu tiên, nên đặt mã QR kỹ thuật số tại quầy check-in để hỗ trợ nhân viên mới chuyển từ thành phố khác tới → chọn (D).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — Rotterdam Terminal Gate Cutover",
+        "content": "<div class=\"notice-box\"><p><strong>HARBORLINK LOGISTICS — ROTTERDAM EUROPORT TERMINAL 4</strong><br><em>Mandatory Gate Automation &amp; Weighbridge Recalibration Notice</em></p><p>On <strong>Thursday, November 12, from 04:00 to 16:00 CET</strong>, HarborLink Logistics will migrate Main Gate A to optical-character-recognition (OCR) container scanning and recalibrate inbound customs weighbridges. During this twelve-hour window, all drayage carriers transporting standard dry containers must divert to <strong>Auxiliary Gate C (West Pier)</strong>, where manual seal inspection is expected to extend yard turnaround times by 35 to 45 minutes.</p><p><strong>Priority Exemption:</strong> Consignments carrying temperature-controlled pharmaceuticals or bonded hazardous materials retain express access through Gate A, Lane 1, provided dispatchers upload the revised T1 customs transit declaration to the HarborLink Portal <strong>at least six hours prior to truck arrival</strong>. Unregistered arrivals will be automatically redirected to Gate C and remain liable for standard demurrage fees if vessel cutoff windows are missed.</p><p>Terminal administration will waive overtime gate surcharges strictly for hauliers whose pre-booked Gate A appointment slots were displaced by the recalibration window. For urgent dispatch inquiries, contact Henrik Lindholm's Operations Control Desk at +31 10 555 0148.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Which shipments are exempt from the rerouting to Auxiliary Gate C on November 12?",
+        "options": {
+          "A": "Empty container chassis returning for overnight staging",
+          "B": "Standard dry containers with previously confirmed morning appointments",
+          "C": "Temperature-sensitive medical cargo and bonded hazardous freight with advance digital filings",
+          "D": "All drayage trucks scheduled to clear customs after 16:00 CET"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn Priority Exemption nêu rõ lô hàng dược phẩm kiểm soát nhiệt độ hoặc vật liệu nguy hiểm ngoại quan vẫn được đi qua Gate A, Lane 1 với điều kiện nộp trước tờ khai quá cảnh hải quan T1 lên cổng trực tuyến tối thiểu 6 giờ ('temperature-controlled pharmaceuticals or bonded hazardous materials ... provided dispatchers upload the revised T1 customs transit declaration ... at least six hours prior to truck arrival'). Phương án B là bẫy vì xe chở container khô có lịch hẹn trước chỉ được miễn phụ phí ngoài giờ chứ không được miễn chuyển luồng.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 148,
+        "content": "Under what condition will HarborLink Logistics waive overtime gate surcharges?",
+        "options": {
+          "A": "When a carrier's previously scheduled Gate A slot falls within the maintenance window",
+          "B": "When a dispatcher submits printed T1 declarations directly to Gate C staff",
+          "C": "When manual seal verification at West Pier exceeds forty-five minutes",
+          "D": "When a vessel's scheduled departure cutoff is postponed by port customs"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn cuối ghi rõ: 'Terminal administration will waive overtime gate surcharges strictly for hauliers whose pre-booked Gate A appointment slots were displaced by the recalibration window' — chỉ miễn phụ phí cho đơn vị vận tải có lịch hẹn đặt trước tại Gate A bị ảnh hưởng bởi khung giờ hiệu chuẩn.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — NorthGrid Cloud Bare-Metal Migration Bundle",
+        "content": "<p><strong>DECOMMISSION LEGACY SERVERS WITHOUT DOWNTIME — NORTHGRID CLOUD</strong></p><p>Outgrowing on-premises ERP clusters across regional branches? Headquartered in Seattle with newly expanded Tier-IV colocation facilities in <strong>Hamburg</strong> and <strong>Singapore</strong>, NorthGrid Cloud delivers dedicated bare-metal Kubernetes nodes, encrypted cross-region replication, and automated ISO 27001 and SOC 2 compliance audit trails built specifically for maritime logistics and industrial engineering firms.</p><ul><li><strong>Zero-Downtime Cutover:</strong> Dual-active database shadowing preserves live freight manifests during transition.</li><li><strong>Q4 Migration Incentive:</strong> Organizations executing a minimum <strong>24-month reserved-capacity contract</strong> by <strong>December 15</strong> receive up to <strong>$18,000 in data-transfer credits</strong> plus <strong>40 hours of complimentary migration-architecture engineering</strong>.</li><li><strong>Dedicated Sandbox Verification:</strong> Request an isolated staging environment at northgridcloud.com/enterprise-migration using code <strong>GRID-Q4SYNC</strong> (corporate domain validation required).</li></ul><p><em>Offer Terms: Promotional credits apply exclusively to inbound data ingestion and initial cutover replication completed within 90 days of contract activation; credits cannot be redeemed against recurring monthly compute invoices or third-party software licensing surcharges.</em></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is stated about the promotional credits advertised by NorthGrid Cloud?",
+        "options": {
+          "A": "They automatically offset standard monthly server rental charges.",
+          "B": "They are available to enterprises subscribing to month-to-month capacity plans.",
+          "C": "They reimburse third-party software licensing expenses during the first year.",
+          "D": "They are limited to data-transfer costs incurred during the initial onboarding period."
+        },
+        "correct_option": "D",
+        "explanation": "Phần Offer Terms nêu rõ: 'Promotional credits apply exclusively to inbound data ingestion and initial cutover replication completed within 90 days of contract activation; credits cannot be redeemed against recurring monthly compute invoices or third-party software licensing surcharges.' Do đó A, B, C đều trái với điều khoản; D diễn giải đúng phạm vi chi phí truyền dữ liệu trong giai đoạn chuyển đổi ban đầu.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 150,
+        "content": "What must a business do to qualify for the complimentary migration-architecture engineering hours?",
+        "options": {
+          "A": "Complete an on-site security inspection at the Seattle or Hamburg facility",
+          "B": "Commit to a multi-year reserved-capacity agreement before mid-December",
+          "C": "Shut down all legacy on-premises ERP clusters prior to requesting a sandbox",
+          "D": "Provision bare-metal servers across all three regional colocation hubs"
+        },
+        "correct_option": "B",
+        "explanation": "Mục Q4 Migration Incentive ghi rõ điều kiện nhận 40 giờ tư vấn kỹ thuật kiến trúc chuyển đổi miễn phí là: 'Organizations executing a minimum 24-month reserved-capacity contract by December 15' (ký hợp đồng công suất tối thiểu 24 tháng — tức nhiều năm — trước ngày 15/12).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — Hamburg Customs Inspection Hold",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Mateo Delgado (8:14 A.M.):</span> Claire, Hamburg Customs just placed a red-channel hold on Container VF-9042 inbound from Busan—the 18 pallets of Kova Robotics servo-actuators. The commercial invoice declares HS tariff code 8501.52, but the physical inspection officer suspects the integrated optical encoders place them in a higher-duty instrumentation bracket.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Claire Vance (8:17 A.M.):</span> That will jeopardize Friday's assembly-line handoff in Stuttgart if the container sits in port storage past tomorrow afternoon. Do we have Kova's technical specification sheet and binding tariff ruling from their Q2 European shipment?</div><div class=\"chat-msg\"><span class=\"sender\">Mateo Delgado (8:19 A.M.):</span> Checking our compliance repository now. I pulled the Q2 ruling, though it references the older Mk-II actuator. The Mk-III units inside VF-9042 only upgraded the outer thermal casing, not the optical encoder circuitry—I'll ask Kenzo Sato in Busan to email a signed engineering addendum confirming functional equivalence.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Claire Vance (8:22 A.M.):</span> Good call. Copy me as soon as you transmit the amended dossier to Customs—I'll alert the Stuttgart plant manager to keep Saturday's receiving bay on standby just in case.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why has Container VF-9042 been detained at the port of Hamburg?",
+        "options": {
+          "A": "A customs inspector questioned the tariff classification declared for the equipment.",
+          "B": "The commercial invoice was omitted from the shipping pouch sent from Busan.",
+          "C": "Several pallets of Mk-III servo-actuators suffered thermal damage during transit.",
+          "D": "The Stuttgart assembly plant requested a postponement until Saturday morning."
+        },
+        "correct_option": "A",
+        "explanation": "Mateo báo lúc 8:14 A.M.: 'The commercial invoice declares HS tariff code 8501.52, but the physical inspection officer suspects the integrated optical encoders place them in a higher-duty instrumentation bracket.' — cán bộ hải quan nghi ngờ mã phân loại thuế quan khai báo cho lô thiết bị.",
+        "skill_tags": ["part7_chat_purpose", "part7_paraphrase"]
+      },
+      {
+        "question_number": 152,
+        "content": "What does Mr. Delgado plan to request from Kenzo Sato?",
+        "options": {
+          "A": "A revised invoice applying the lower Q2 unit pricing for Mk-II actuators",
+          "B": "Approval to reroute the eighteen pallets through a different European port",
+          "C": "Signed technical documentation verifying that the newer model uses unchanged encoder circuitry",
+          "D": "A written guarantee covering weekend port storage fees in Hamburg"
+        },
+        "correct_option": "C",
+        "explanation": "Lúc 8:19 A.M., Mateo giải thích mẫu Mk-III 'only upgraded the outer thermal casing, not the optical encoder circuitry' và nói sẽ nhờ Kenzo Sato gửi 'a signed engineering addendum confirming functional equivalence' — tài liệu kỹ thuật có chữ ký xác nhận mạch mã hóa quang học không đổi để áp dụng phán quyết thuế quan quý 2.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Meridian SaaS Migration & Freeze Protocol",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Claire Vance &lt;c.vance@veltrofreight.com&gt;<br><strong>To:</strong> Regional Dispatch &amp; Billing Managers (Rotterdam, Hamburg, Singapore, Seattle)<br><strong>Cc:</strong> Nadia Okafor &lt;n.okafor@northgridcloud.com&gt;<br><strong>Date:</strong> October 6<br><strong>Subject:</strong> Mandatory Production Freeze &amp; Cutover Protocol — Meridian SaaS Rollout</div><p>Colleagues,</p><p>Following six months of parallel shadow-testing alongside NorthGrid Cloud, Veltro Freight will decommission its legacy on-premises billing platform (CargoLedger v4) and execute the final production cutover to <strong>Meridian Logistics Cloud</strong> over the weekend of <strong>October 17–19</strong>.</p><p>A strict transaction and schema freeze begins <strong>Friday, October 17 at 18:00 UTC</strong>. Any air-waybill amendments, demurrage waivers, or multi-currency invoice adjustments not finalized prior to that cutoff must be documented on standardized offline contingency forms and batch-uploaded once Meridian enters live operation at 06:00 UTC on Monday, October 20.</p><p>Please note an important data-retention distinction: only operational ledgers from the past <strong>36 months</strong> will be migrated into the active Meridian database. Archived billing records from earlier fiscal years will not be transferred into the live application; instead, they will remain accessible in read-only mode inside NorthGrid's encrypted cold-storage archive to satisfy statutory customs audits.</p><p>Because our Singapore and Rotterdam hubs handle the highest volume of automated Electronic Data Interchange (EDI) customs manifests, Nadia Okafor's infrastructure team will staff a dedicated live incident bridge for those two offices throughout Monday morning. Supervisors in Seattle and Hamburg should log routine role-permission or login queries through the internal ServiceDesk portal. Finally, all branch managers must certify by <strong>Wednesday, October 14 at 12:00 UTC</strong> that active personnel have enrolled their single-sign-on (SSO) security tokens; accounts lacking verified tokens will be provisionally suspended during cutover to preserve compliance.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "How should staff handle urgent invoice adjustments initiated on Saturday, October 18?",
+        "options": {
+          "A": "Enter them directly into CargoLedger v4 prior to Monday at 06:00 UTC",
+          "B": "Log them manually on backup forms for bulk entry once Meridian goes live",
+          "C": "Report them immediately to the live incident bridge staffed by Nadia Okafor's team",
+          "D": "Upload them into NorthGrid Cloud's encrypted cold-storage archive"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 nêu rõ lệnh đóng băng bắt đầu từ 18:00 UTC thứ Sáu 17/10; mọi điều chỉnh hóa đơn chưa chốt trước mốc đó 'must be documented on standardized offline contingency forms and batch-uploaded once Meridian enters live operation at 06:00 UTC on Monday, October 20'.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 154,
+        "content": "What is indicated about billing records from four years ago?",
+        "options": {
+          "A": "They will be permanently deleted after CargoLedger v4 is retired.",
+          "B": "Only supervisors in Singapore and Rotterdam will retain editing rights to them.",
+          "C": "Regional managers must convert them into EDI customs manifests by October 14.",
+          "D": "They will be stored outside the live Meridian system for read-only audit inspection."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 3 nêu chỉ sổ sách trong 36 tháng (3 năm) gần nhất được chuyển lên Meridian đang hoạt động; hồ sơ từ các năm tài chính trước đó (như cách đây 4 năm) 'will not be transferred into the live application; instead, they will remain accessible in read-only mode inside NorthGrid's encrypted cold-storage archive to satisfy statutory customs audits'.",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 155,
+        "content": "What will happen if an employee fails to register an SSO security token by October 14?",
+        "options": {
+          "A": "The employee's account access will be temporarily blocked during the cutover.",
+          "B": "The employee's regional branch will postpone its migration until November.",
+          "C": "The employee will be required to route manifests through the ServiceDesk portal.",
+          "D": "The employee will lose access to offline contingency forms permanently."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối email viết: 'accounts lacking verified tokens will be provisionally suspended during cutover to preserve compliance' — tài khoản chưa xác thực token SSO trước 14/10 sẽ bị tạm khóa trong quá trình chuyển đổi.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Crestline Marine Week 46 Sailing Schedule",
+        "content": "<p><strong>CRESTLINE MARINE — INTERNATIONAL CONTAINER SAILING ROSTER (WEEK 46)</strong></p><table class=\"toeic-table\"><thead><tr><th>Vessel / Voyage</th><th>Corridor</th><th>VGM &amp; Customs Cutoff</th><th>Scheduled Departure</th><th>Transit &amp; Operational Notes</th></tr></thead><tbody><tr><td>MV Crestline Borealis (CB-418)</td><td>Busan → Seattle</td><td>Nov 9 · 14:00 KST</td><td>Nov 11 · 06:00 KST</td><td>13 days · Direct Express; Reefer priority</td></tr><tr><td>MV Crestline Solis (CS-209)</td><td>Singapore → Rotterdam</td><td>Nov 10 · 18:00 SGT</td><td>Nov 12 · 22:00 SGT</td><td>21 days · Deep-sea; IMO Class 3 accepted</td></tr><tr><td>MV Crestline Vesper (CV-512)</td><td>Rotterdam → Hamburg</td><td>Nov 12 · 11:00 CET</td><td>Nov 13 · 08:00 CET</td><td>2 days · Coastal Feeder; 40-ft HC max</td></tr><tr><td>MV Crestline Meridian (CM-304)</td><td>Busan → Hamburg</td><td>Nov 13 · 16:00 KST</td><td>Nov 15 · 09:00 KST</td><td>27 days · Transships at Singapore (48-hr dwell)</td></tr></tbody></table><p><strong>Booking &amp; Compliance Terms:</strong></p><ul><li>Shippers booking refrigerated (reefer) units must reserve electrical plug capacity at least <strong>72 hours prior to the VGM &amp; Customs Cutoff</strong>; late reservations incur a $280/TEU expedited-stowage surcharge and are not guaranteed on coastal feeder voyages.</li><li>Under SOLAS rules, containers missing a Verified Gross Mass (VGM) filing by the cutoff timestamp are automatically rolled to the next weekly voyage at the shipper's expense.</li><li>Direct Express voyages are exempt from the Q4 transshipment handling surcharge. Multi-leg voyages transferring cargo in Singapore require <strong>dual-port manifest filing</strong> prior to initial gate-in at Busan.</li><li>Hazardous freight rated <strong>IMO Class 3 (flammable liquids)</strong> is strictly restricted to deep-sea sailings explicitly authorized in the roster above and requires advance sign-off from Crestline Marine's Fleet Safety Compliance Desk.</li></ul>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which vessel requires exporters to submit customs manifests for two ports before initial container gate-in?",
+        "options": {
+          "A": "MV Crestline Borealis",
+          "B": "MV Crestline Solis",
+          "C": "MV Crestline Meridian",
+          "D": "MV Crestline Vesper"
+        },
+        "correct_option": "C",
+        "explanation": "Kết hợp điều khoản thứ 3 ('Multi-leg voyages transferring cargo in Singapore require dual-port manifest filing prior to initial gate-in at Busan') với hàng 4 của bảng: tàu MV Crestline Meridian (CM-304) đi tuyến Busan → Hamburg và 'Transships at Singapore (48-hr dwell)'.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      },
+      {
+        "question_number": 157,
+        "content": "By what deadline must a shipper reserve power-plug capacity to avoid an extra surcharge for a refrigerated container on MV Crestline Borealis?",
+        "options": {
+          "A": "November 6 at 14:00 KST",
+          "B": "November 7 at 14:00 KST",
+          "C": "November 8 at 06:00 KST",
+          "D": "November 9 at 14:00 KST"
+        },
+        "correct_option": "A",
+        "explanation": "Điều khoản 1 quy định phải đặt ổ cắm điện container lạnh ít nhất 72 giờ (3 ngày) trước mốc VGM & Customs Cutoff ('at least 72 hours prior to the VGM & Customs Cutoff'). Tra hàng 1 của MV Crestline Borealis: VGM & Customs Cutoff là Nov 9 · 14:00 KST → trừ đi 72 giờ ra November 6 at 14:00 KST. (Phương án C là bẫy tính trừ 72 giờ từ giờ tàu khởi hành Nov 11 · 06:00).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "What is implied about shipping IMO Class 3 flammable liquids aboard MV Crestline Vesper?",
+        "options": {
+          "A": "It is permitted if Fleet Safety Compliance approves the manifest forty-eight hours early.",
+          "B": "It is prohibited on that voyage.",
+          "C": "It qualifies for a waiver on the Q4 transshipment surcharge.",
+          "D": "It requires temporary transshipment through Singapore."
+        },
+        "correct_option": "B",
+        "explanation": "Điều khoản 4 nêu rõ hàng nguy hiểm IMO Class 3 chỉ được phép trên các chuyến tàu viễn dương được ghi chú cụ thể trong lịch ('strictly restricted to deep-sea sailings explicitly authorized in the roster above'). Trong bảng, MV Crestline Vesper là tàu trung chuyển ven biển ('Coastal Feeder') và không được cấp phép IMO Class 3 (chỉ có MV Crestline Solis được ghi chú 'IMO Class 3 accepted') → suy ra bị cấm trên chuyến Vesper.",
+        "skill_tags": ["part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Data Center Cooling Retrofit & Power-Cap Policy",
+        "content": "<div class=\"doc-header\"><strong>INTERNAL MEMORANDUM</strong><br><strong>To:</strong> Site Reliability Engineers &amp; Colocation Tenant Liaisons, SG-2 Campus<br><strong>From:</strong> Farah Mansour, Director of Data Center Facilities, NorthGrid Cloud<br><strong>Date:</strong> August 24<br><strong>Subject:</strong> Direct-to-Chip Cooling Retrofit and Rack Power-Density Thresholds</div><p>Over the past eighteen months, enterprise adoption of high-throughput AI training and maritime-analytics workloads has pushed average cabinet power draw across our Singapore SG-2 campus from 12 kilowatts to nearly 32 kilowatts. [1] Conventional raised-floor air handlers can no longer dissipate thermal loads at that density without exhausting disproportionate chilled-water reserves. [2] Accordingly, beginning September 15, NorthGrid Cloud will retrofit Halls B and C with direct-to-chip closed-loop liquid cooling engineered jointly with Kova Robotics' thermal-automation unit.</p><p>Under the revised colocation policy, any tenant provisioning new server racks exceeding <strong>20 kilowatts per cabinet</strong> must deploy certified liquid-cooled manifolds rather than legacy air-cooled chassis. Existing deployments operating below that threshold may remain in air-cooled Hall A until their current lease renewal cycle, provided hot-aisle containment doors stay sealed during routine drive swaps. [3] Exceptions for temporary compute bursts during quarterly financial-model runs require written pre-authorization from the facilities desk at least five business days in advance and may not exceed seventy-two consecutive hours.</p><p>To safeguard our contractual 99.995% Tier-IV uptime SLA throughout the six-week plumbing installation, all coolant loops will be pressure-tested offline before live tie-in, and dual-bus electrical redundancy will remain uninterrupted across adjacent cages. [4] Tenant liaisons should circulate the updated hardware-compatibility matrix to affected accounts before September 4 so client procurement teams can adjust fourth-quarter server orders accordingly.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "What prompted NorthGrid Cloud to initiate the cooling retrofit in Halls B and C?",
+        "options": {
+          "A": "New municipal water-conservation statutes enacted in Singapore",
+          "B": "A recent violation of its contractual 99.995% uptime guarantee",
+          "C": "Tenant complaints regarding airflow noise in air-cooled Hall A",
+          "D": "A sharp surge in server power consumption driven by intensive enterprise workloads"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 giải thích nguyên nhân: 'enterprise adoption of high-throughput AI training and maritime-analytics workloads has pushed average cabinet power draw ... from 12 kilowatts to nearly 32 kilowatts' khiến hệ thống làm mát bằng khí cũ không thể tản nhiệt hiệu quả.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 160,
+        "content": "Which requirement applies to a tenant seeking a temporary power surge for quarterly financial modeling?",
+        "options": {
+          "A": "The tenant must relocate affected cabinets into Hall C before September 4.",
+          "B": "The tenant must postpone the workload until its current colocation lease renews.",
+          "C": "The tenant must conduct offline pressure testing on its server chassis.",
+          "D": "The tenant must secure written facilities approval at least one workweek ahead and cap the burst at three days."
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối đoạn 2 nêu điều kiện ngoại lệ: 'require written pre-authorization from the facilities desk at least five business days in advance and may not exceed seventy-two consecutive hours' — 'five business days' tương đương một tuần làm việc (one workweek) và 'seventy-two consecutive hours' tương đương 3 ngày (three days).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Tenants found operating unapproved air-cooled hardware above that limit will have excess rack circuits throttled automatically to prevent localized thermal shutdowns.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Cụm 'unapproved air-cooled hardware above that limit' tham chiếu trực tiếp đến ngưỡng giới hạn 20 kilowatts mỗi tủ rack và quy định cấm lắp đặt máy làm mát khí vượt ngưỡng vừa nêu ở đoạn 2; đồng thời câu này đặt ngay trước câu 'Exceptions for temporary compute bursts...' tạo mạch logic hoàn chỉnh (quy định → chế tài xử lý vi phạm tại [3] → ngoại lệ).",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — Busan Autonomous Crane Telemetry Incident",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Priya Nair (10:04 A.M.):</span> Heads up, team—the overnight firmware update on Yard Crane #7 in Busan is triggering intermittent LiDAR calibration warnings whenever harbor fog density exceeds 60%. The crane hasn't halted, but container-positioning accuracy drifted by four centimeters on two consecutive picks.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Kenzo Sato (10:07 A.M.):</span> Four centimeters is still inside the mechanical spreader's capture tolerance, yet it's double our contractual SLA ceiling for automated stacking. Did the telemetry trace confirm whether the drift began after we bumped the sensor polling rate up to 120 Hz?</div><div class=\"chat-msg\"><span class=\"sender\">Priya Nair (10:11 A.M.):</span> Spot on—packet drops spiked right after the 120 Hz profile engaged at 03:30. Rolling the sensor loop back to 80 Hz inside our staging simulator removes the jitter completely without penalizing lift cycle times.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Owen Gallagher (10:15 A.M.):</span> Hold off on touching production for a moment—HarborLink's terminal superintendent is escorting two port-authority safety auditors down to Yard Row B at 11:30. Let's not make this a live experiment.</div><div class=\"chat-msg\"><span class=\"sender\">Kenzo Sato (10:17 A.M.):</span> Agreed. We'll park Crane #7 on standby throughout the audit walkthrough, push the validated 80 Hz hotfix at 12:15 once the inspectors clear the apron, and complete twenty empty-box verification lifts before returning it to vessel discharge.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Owen Gallagher (10:19 A.M.):</span> Sounds solid—I'll call Henrik Lindholm's dispatch desk right now to divert incoming drayage trucks to Cranes #5 and #6 until 1:00 P.M.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "What technical issue did Ms. Nair report regarding Yard Crane #7?",
+        "options": {
+          "A": "Its mechanical spreader locked up completely during an overnight vessel offload.",
+          "B": "Dense fog combined with a faster sensor polling rate caused slight alignment inaccuracies.",
+          "C": "The staging simulator crashed while compiling the overnight firmware patch.",
+          "D": "Automated lift cycle times dropped by sixty percent after 03:30 A.M."
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp lời Priya (10:04 & 10:11 A.M.) và Kenzo (10:07 A.M.): khi sương mù vượt 60% và tần số quét cảm biến tăng lên 120 Hz, lỗi mất gói tin tăng vọt khiến độ chính xác định vị container lệch 4 cm ('container-positioning accuracy drifted by four centimeters'). Phương án A sai vì cần cẩu 'hasn't halted'; D bẫy con số 60% mật độ sương mù.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. Gallagher most likely mean when he writes, \"Let's not make this a live experiment\"?",
+        "options": {
+          "A": "HarborLink Logistics should permanently suspend automated stacking in Yard Row B.",
+          "B": "The port-authority inspectors should be invited to evaluate the staging simulator instead.",
+          "C": "The engineers should not modify the crane's active software while safety auditors are on site.",
+          "D": "The team should deploy the 120 Hz profile onto Cranes #5 and #6 to compare telemetry logs."
+        },
+        "correct_option": "C",
+        "explanation": "Ngay trước câu nói này lúc 10:15 A.M., Owen dặn 'Hold off on touching production for a moment—HarborLink's terminal superintendent is escorting two port-authority safety auditors down to Yard Row B at 11:30', và Kenzo đáp lại sẽ đưa cần cẩu #7 về chế độ chờ trong suốt buổi thanh tra rồi mới cập nhật bản vá lúc 12:15 → ý Owen là không nên thay đổi phần mềm đang vận hành khi thanh tra an toàn đang có mặt.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What is scheduled to happen with Yard Crane #7 between 12:15 P.M. and 1:00 P.M.?",
+        "options": {
+          "A": "Port-authority inspectors will conduct manual LiDAR sensor replacements.",
+          "B": "Incoming drayage trucks from Cranes #5 and #6 will be redirected to Crane #7.",
+          "C": "Engineers will dismantle the mechanical spreader to widen its capture tolerance.",
+          "D": "It will receive the 80 Hz software rollback and perform unloaded test lifts."
+        },
+        "correct_option": "D",
+        "explanation": "Lúc 10:17 A.M., Kenzo chốt kế hoạch lúc 12:15: 'push the validated 80 Hz hotfix at 12:15 ... and complete twenty empty-box verification lifts before returning it to vessel discharge' (trong khi Owen chuyển luồng xe tải sang cần cẩu #5 và #6 đến 1:00 P.M.). 'empty-box verification lifts' đồng nghĩa với 'unloaded test lifts'.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — Veltro Freight Customs & Drayage Settlement",
+        "content": "<div class=\"doc-header\"><strong>VELTRO FREIGHT GMBH — HAMBURG CUSTOMS &amp; SETTLEMENT DIVISION</strong><br><strong>Invoice #:</strong> VF-2026-8834 · <strong>Waybill #:</strong> VFB-77410<br><strong>Issue Date:</strong> September 28 · <strong>Payment Due:</strong> October 28 (Net 30)<br><strong>Bill To:</strong> Kova Robotics GmbH — Industrial Assembly Division (Attn: Kenzo Sato)</div><table class=\"toeic-table\"><thead><tr><th>Item Code</th><th>Service / Disbursement Description</th><th>Basis</th><th>Unit Rate</th><th>Amount (EUR)</th></tr></thead><tbody><tr><td>FRT-402</td><td>Sea-Air Multimodal Freight (Busan → Singapore → Hamburg)</td><td>4,000 kg</td><td>€2.20</td><td>€8,800.00</td></tr><tr><td>CUS-118</td><td>EU Import Customs Brokerage &amp; Dual-Tariff Filing</td><td>1 entry</td><td>€450.00</td><td>€450.00</td></tr><tr><td>DUT-901</td><td>Pass-Through EU Import Duty (HS 8501.52 — Paid on Client Behalf)</td><td>1 lot</td><td>€2,850.00</td><td>€2,850.00</td></tr><tr><td>DEM-204</td><td>Port of Hamburg Secondary Inspection Demurrage</td><td>2 days</td><td>€325.00</td><td>€650.00</td></tr><tr><td>DRY-310</td><td>Bonded Air-Ride Drayage — Hamburg Port to Assembly Plant</td><td>1 trip</td><td>€750.00</td><td>€750.00</td></tr></tbody></table><p><strong>Total Balance Due: €13,500.00</strong></p><p><strong>Settlement &amp; Dispute Terms:</strong> Wire remittances received in full by <strong>October 8</strong> qualify for a <strong>2% early-settlement discount</strong>, calculated strictly on Veltro Freight service fees (codes <strong>FRT-402</strong>, <strong>CUS-118</strong>, and <strong>DRY-310</strong>). Government pass-through duties (DUT-901) and port-authority demurrage (DEM-204) are non-discountable. Charge DEM-204 reflects two days of customs detention while awaiting a revised Certificate of Origin. Any billing dispute must be submitted in writing to Mateo Delgado's compliance desk (billing-eu@veltrofreight.com) within <strong>14 calendar days</strong> of the issue date. Should Hamburg Port Authority grant a retroactive demurrage waiver, Veltro Freight will apply an account credit toward future shipments rather than issuing a cash wire refund.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How much would Kova Robotics owe if it remitted full wire payment on October 6?",
+        "options": {
+          "A": "€10,000.00",
+          "B": "€13,230.00",
+          "C": "€13,300.00",
+          "D": "€13,500.00"
+        },
+        "correct_option": "C",
+        "explanation": "Thanh toán vào ngày 6/10 (trước hạn 8/10) được chiết khấu 2%, NHƯNG điều khoản quy định chiết khấu chỉ tính trên phí dịch vụ Veltro Freight gồm FRT-402 (€8,800) + CUS-118 (€450) + DRY-310 (€750) = €10,000 (không tính trên thuế nhập khẩu DUT-901 và phí lưu bãi DEM-204). Chiết khấu 2% của €10,000 là €200 → Số tiền phải trả: €13,500 − €200 = €13,300.00. (Phương án B €13,230 là bẫy lấy 2% trên toàn bộ €13,500).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "Why was the €650.00 demurrage charge incurred on this shipment?",
+        "options": {
+          "A": "The air-ride truck missed its scheduled unloading appointment at the assembly plant.",
+          "B": "Customs officials held the cargo for two days pending corrected origin documentation.",
+          "C": "The consignment exceeded the 4,000-kilogram multimodal freight weight cap.",
+          "D": "Kova Robotics failed to file a billing dispute within fourteen calendar days."
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn điều khoản giải thích trực tiếp mã phí DEM-204: 'Charge DEM-204 reflects two days of customs detention while awaiting a revised Certificate of Origin.' (Hải quan giữ hàng 2 ngày để chờ Giấy chứng nhận xuất xứ sửa đổi).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 167,
+        "content": "What will Veltro Freight do if Hamburg Port Authority retroactively waives the demurrage fee?",
+        "options": {
+          "A": "Apply an offsetting credit balance toward Kova Robotics' upcoming invoices",
+          "B": "Return €650.00 directly to Kova Robotics via bank wire transfer",
+          "C": "Recalculate the EU import duty under a lower Harmonized System tariff code",
+          "D": "Extend the early-settlement discount deadline through October 28"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối hóa đơn nêu rõ: 'Should Hamburg Port Authority grant a retroactive demurrage waiver, Veltro Freight will apply an account credit toward future shipments rather than issuing a cash wire refund.' (Ghi có vào tài khoản cho các lô hàng tương lai thay vì chuyển khoản hoàn tiền mặt).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — HarborLink Logistics & Kova Robotics Autonomous Corridor",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — HARBORLINK LOGISTICS &amp; KOVA ROBOTICS</strong><br><em>May 14 · Rotterdam &amp; Busan</em></div><p>HarborLink Logistics and industrial automation specialist Kova Robotics announced a $68 million joint initiative yesterday to retrofit three deep-water container berths across Rotterdam and Busan with autonomous straddle carriers and predictive customs-clearance analytics. Scheduled for phased commissioning over the next twenty-two months, the corridor is engineered to trim average vessel dwell times by 28 percent without requiring physical pier expansion.</p><p>Central to the deployment is Kova Robotics' Atlas-9 autonomous carrier fleet, which navigates congested terminal aprons using solid-state LiDAR and ultra-wideband beacon arrays. Rather than relying on localized terminal servers that struggle during peak sailing surges, all real-time fleet telemetry and predictive maintenance models will reside on NorthGrid Cloud's regional infrastructure. According to HarborLink COO Henrik Lindholm, consolidating fleet orchestration in the cloud allows terminal yards to absorb unexpected volume surges triggered by North Sea gales or Pacific typhoon diversions.</p><p>Maritime analysts note that the venture diverges from competing port-modernization efforts in two notable ways. First, HarborLink pledged not to displace existing unionized crane operators; instead, the firm has earmarked $4.5 million to retrain 210 equipment specialists as remote fleet supervisors and diagnostics technicians. Second, customs brokers connected to the shared compliance API can transmit pre-arrival cargo manifests up to forty-eight hours before docking, flagging tariff discrepancies long before containers touch the quay. Both partners confirmed, however, that Hamburg's inland rail terminal—originally earmarked for Phase One—will not join the network until municipal fiber-optic upgrades conclude late next year.</p><p>\"Port congestion rarely stems from a single malfunctioning crane; it compounds whenever yard machinery, drayage fleets, and customs desks operate in disconnected silos,\" said Priya Nair, Kova Robotics' Vice President of Autonomous Systems. \"Linking physical yard robotics with shared cloud diagnostics gives shippers dependable delivery windows even during peak retail seasons.\" Pilot operations featuring six Atlas-9 carriers are slated to launch in Busan this October, with full commercial handover scheduled for early 2028.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "A corporate acquisition aimed at lowering trans-Pacific bunker fuel expenses",
+          "B": "A labor disagreement triggered by automated crane trials at Busan Port",
+          "C": "A municipal fiber-optic construction tender led by the city of Hamburg",
+          "D": "A joint port-modernization initiative integrating autonomous vehicles and cloud analytics"
+        },
+        "correct_option": "D",
+        "explanation": "Toàn bài thông cáo công bố sáng kiến hợp tác trị giá 68 triệu USD giữa HarborLink Logistics và Kova Robotics nhằm nâng cấp các cầu cảng tại Rotterdam và Busan bằng xe nâng container tự hành (Atlas-9) kết hợp phân tích thông quan và điều phối trên nền tảng đám mây NorthGrid Cloud.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "The word \"absorb\" in paragraph 2, sentence 3, is closest in meaning to",
+        "options": {
+          "A": "accommodate",
+          "B": "comprehend",
+          "C": "soak up",
+          "D": "acquire"
+        },
+        "correct_option": "A",
+        "explanation": "Trong ngữ cảnh câu 3 đoạn 2 ('allows terminal yards to absorb unexpected volume surges triggered by North Sea gales or Pacific typhoon diversions'), động từ 'absorb' mang nghĩa tiếp nhận, đáp ứng/gánh được lượng hàng tăng đột biến → đồng nghĩa gần nhất với 'accommodate'. Các phương án B (tiếp thu kiến thức), C (thấm hút vật lý), D (thâu tóm doanh nghiệp) đều là nghĩa bẫy không khớp ngữ cảnh.",
+        "skill_tags": ["part7_vocabulary_in_context"]
+      },
+      {
+        "question_number": 170,
+        "content": "Which of the following is NOT mentioned as an element of the joint initiative?",
+        "options": {
+          "A": "Constructing extended concrete piers to berth larger vessels",
+          "B": "Retraining unionized crane operators for remote supervision roles",
+          "C": "Enabling customs brokers to file cargo manifests prior to vessel arrival",
+          "D": "Hosting live fleet-telemetry software on NorthGrid Cloud's infrastructure"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 1 khẳng định ngược lại hoàn toàn với phương án A: 'without requiring physical pier expansion' (không cần mở rộng cầu cảng vật lý). Trong khi đó, B (đoạn 3: retrain 210 equipment specialists), C (đoạn 3: transmit pre-arrival cargo manifests up to forty-eight hours before docking) và D (đoạn 2: reside on NorthGrid Cloud's regional infrastructure) đều được nêu rõ.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 171,
+        "content": "Why has Hamburg's inland rail terminal been postponed from Phase One of the rollout?",
+        "options": {
+          "A": "Unionized equipment technicians there have not yet finished diagnostics certification.",
+          "B": "Local telecommunications infrastructure upgrades will not finish until late next year.",
+          "C": "German port authorities restricted the use of solid-state LiDAR beacons on rail aprons.",
+          "D": "Pilot trials of the Atlas-9 carriers in Busan were delayed until early 2028."
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối đoạn 3 giải thích rõ lý do: 'Hamburg's inland rail terminal—originally earmarked for Phase One—will not join the network until municipal fiber-optic upgrades conclude late next year.' ('municipal fiber-optic upgrades' được diễn giải là 'local telecommunications infrastructure upgrades').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "newsletter",
+        "title": "Industry Newsletter — Digital Twins & Automated Customs Compliance",
+        "content": "<div class=\"doc-header\"><strong>GLOBAL SUPPLY CHAIN QUARTERLY · ISSUE 42</strong><br><em>Special Feature: Digital Twins and Automated Compliance Reshape Intercontinental Freight</em></div><p>For decades, multinational logistics planners relied on static spreadsheets and quarterly carrier scorecards to anticipate bottlenecks along major ocean corridors. [1] Today, however, compounding pressures—ranging from erratic canal water levels and shifting regional tariffs to stricter European Union carbon-disclosure mandates—have rendered retrospective reporting obsolete. In response, major freight operators are deploying cloud-hosted \"digital twins\": dynamic virtual replicas of physical shipping networks that continuously ingest live vessel transponders, warehouse robotics metrics, and customs-queue feeds.</p><p>At NorthGrid Cloud's Seattle engineering lab, Vice President Nadia Okafor leads simulation teams helping enterprise shippers stress-test contingency routes before committing capital to charter vessels. \"A conventional tracking dashboard merely alerts you that a container ship is already anchored outside Rotterdam,\" Ms. Okafor explains. \"A digital twin models the cascading impact forty-eight hours earlier—calculating whether rerouting high-priority components through Hamburg's rail link or splitting pallets onto air freight yields lower total landed cost.\" [2] Crucially, these simulations draw on anonymized customs-clearance latencies contributed by participating forwarders rather than proprietary rate tables, easing competitors' reluctance to join shared industry consortia.</p><p>Yet predictive software alone cannot remove border friction if underlying product classifications remain stale. Mateo Delgado, Head of Trade Compliance at Veltro Freight, emphasizes that nearly one-third of secondary customs holds across Singapore and northern Europe stem not from omitted paperwork, but from legacy ERP catalogs whose Harmonized System codes lag behind factory engineering revisions. [3] Whenever an upstream supplier substitutes a composite casing or alters an internal circuit board without notifying procurement teams, automated broker filings inadvertently trigger inspection flags and steep port demurrage penalties.</p><p>To close that gap between industrial design floors and port gates, Crestline Marine and Veltro Freight recently piloted an integrated bill-of-materials ledger connecting engineering CAD updates directly to customs-broker validation engines. Early results across twelve trans-Pacific sailings reduced documentary compliance holds by 61 percent and trimmed destination warehouse safety-stock buffers by nine days. [4] Industry observers caution, however, that smaller Tier-2 component suppliers frequently lack the IT budgets required to maintain standardized API connectors—suggesting that end-to-end supply-chain transparency will unfold as a gradual, multi-year transition rather than an overnight overhaul.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "According to Ms. Okafor, how does a digital twin differ from a conventional tracking dashboard?",
+        "options": {
+          "A": "It eliminates the need to collect live vessel-transponder and warehouse data.",
+          "B": "It publishes competing carriers' confidential freight rates to lower charter costs.",
+          "C": "It projects downstream routing trade-offs in advance rather than merely reporting active delays.",
+          "D": "It automatically books substitute air-freight space without planner approval."
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2 trích lời Nadia Okafor đối chiếu hai công cụ: bảng theo dõi truyền thống chỉ báo tàu đã mắc kẹt ngoài khơi Rotterdam ('merely alerts you that a container ship is already anchored'), trong khi bản sao số mô phỏng tác động dây chuyền trước 48 giờ và tính toán phương án định tuyến tối ưu tổng chi phí ('models the cascading impact forty-eight hours earlier—calculating whether rerouting ... or splitting pallets ... yields lower total landed cost').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 173,
+        "content": "Why have competing logistics providers grown more willing to join NorthGrid Cloud's shared simulation consortia?",
+        "options": {
+          "A": "European Union carbon regulations mandated shared cloud-hosting pools.",
+          "B": "NorthGrid Cloud subsidized API connector costs for Tier-2 component suppliers.",
+          "C": "Consortium members receive guaranteed berth priority at Rotterdam and Hamburg.",
+          "D": "The platform pools anonymized clearance-delay data without exposing sensitive pricing."
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối đoạn 2 nêu rõ nguyên nhân giúp các đối thủ bớt e ngại tham gia liên minh chung: 'these simulations draw on anonymized customs-clearance latencies contributed by participating forwarders rather than proprietary rate tables, easing competitors' reluctance to join shared industry consortia.' ('rate tables' được diễn giải là 'sensitive pricing').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 174,
+        "content": "According to Mr. Delgado, what accounts for nearly a third of secondary customs holds in Singapore and northern Europe?",
+        "options": {
+          "A": "Customs brokers failing to attach commercial invoices to ocean waybills",
+          "B": "Factory design changes that are not synchronized with outdated tariff-code catalogs",
+          "C": "Canal water-level fluctuations forcing unscheduled vessel diversions",
+          "D": "Excessive safety-stock buffers maintained at destination port warehouses"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 3 trích lời Mateo Delgado: gần 1/3 trường hợp bị kiểm tra hải quan cấp hai 'stem not from omitted paperwork, but from legacy ERP catalogs whose Harmonized System codes lag behind factory engineering revisions' — bắt nguồn từ thay đổi thiết kế kỹ thuật tại nhà máy không được cập nhật vào danh mục mã thuế quan cũ. (Phương án A bị bác bỏ trực tiếp bởi 'not from omitted paperwork').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Those gains have prompted three additional maritime carriers to request onboarding into the shared validation network next quarter.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "D",
+        "explanation": "Cụm 'Those gains' và 'the shared validation network' tham chiếu trực tiếp tới kết quả tích cực của chương trình thí điểm hệ thống xác thực giữa Crestline Marine và Veltro Freight ngay trước vị trí [4] ('reduced documentary compliance holds by 61 percent and trimmed destination warehouse safety-stock buffers by nine days'), đồng thời mở ra sự đối lập tự nhiên với câu 'Industry observers caution, however...' ngay sau [4].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

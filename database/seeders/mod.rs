@@ -1,8 +1,9 @@
-use laravel::db::Json;
+use std::path::PathBuf;
+
 use laravel::model::create;
 
 use crate::actions::tests::{ImportTestPayload, import_test_json, publish};
-use crate::models::{Test, TestDifficulty, TestStatus, User, UserRole};
+use crate::models::{Test, TestStatus, User, UserRole};
 
 const FULL_TEST_01_JSON: &str = include_str!("../data/toeic_2026_full_test_01.json");
 
@@ -14,7 +15,7 @@ pub async fn run() -> laravel::Result<()> {
         .is_none()
     {
         let _ = create!(User {
-            name: "Quản trị BảnThi",
+            name: "Quản trị Lexis",
             email: "admin@banthi.vn",
             password: "password123",
             role: UserRole::Admin,
@@ -24,22 +25,63 @@ pub async fn run() -> laravel::Result<()> {
         .await?;
     }
 
-    seed_demo_test().await?;
+    seed_all_tests_from_disk().await?;
     Ok(())
 }
 
+/// Fast single-test seeder used by automated feature tests.
 pub async fn seed_demo_test() -> laravel::Result<()> {
-    let slug = "de-thi-thu-toeic-2026-test-01";
+    let payload: ImportTestPayload = serde_json::from_str(FULL_TEST_01_JSON)
+        .map_err(|e| laravel::abort_with(500, format!("Lỗi parse JSON đề 01: {e}")))?;
+    upsert_and_publish_test(payload).await
+}
 
-    if let Some(existing) = Test::query().filter(Test::slug.eq(slug)).first().await? {
-        if existing.total_questions == 200 && existing.status == TestStatus::Published {
+/// Scans `database/data/toeic_2026_full_test_*.json`, strictly validates 200 questions each,
+/// and publishes every test into the database.
+pub async fn seed_all_tests_from_disk() -> laravel::Result<()> {
+    let data_dir = PathBuf::from("database/data");
+    let mut files: Vec<PathBuf> = std::fs::read_dir(&data_dir)
+        .map_err(|e| laravel::abort_with(500, format!("Không đọc được thư mục database/data: {e}")))?
+        .filter_map(|entry| entry.ok().map(|e| e.path()))
+        .filter(|path| {
+            path.file_name()
+                .and_then(|n| n.to_str())
+                .is_some_and(|n| n.starts_with("toeic_2026_full_test_") && n.ends_with(".json"))
+        })
+        .collect();
+
+    files.sort();
+
+    if files.is_empty() {
+        return seed_demo_test().await;
+    }
+
+    for path in files {
+        let raw = std::fs::read_to_string(&path).map_err(|e| {
+            laravel::abort_with(500, format!("Không đọc được tệp {}: {e}", path.display()))
+        })?;
+        let payload: ImportTestPayload = serde_json::from_str(&raw).map_err(|e| {
+            laravel::abort_with(500, format!("Lỗi parse JSON {}: {e}", path.display()))
+        })?;
+        upsert_and_publish_test(payload).await?;
+    }
+
+    Ok(())
+}
+
+async fn upsert_and_publish_test(payload: ImportTestPayload) -> laravel::Result<()> {
+    let slug = payload.slug.clone();
+    let expected_audio = payload.full_audio_url.clone();
+
+    if let Some(existing) = Test::query().filter(Test::slug.eq(slug.as_str())).first().await? {
+        if existing.total_questions == 200
+            && existing.status == TestStatus::Published
+            && existing.full_audio_url == expected_audio
+        {
             return Ok(());
         }
         existing.delete().await?;
     }
-
-    let payload: ImportTestPayload = serde_json::from_str(FULL_TEST_01_JSON)
-        .map_err(|e| laravel::abort_with(500, format!("Lỗi parse JSON đề 200 câu: {e}")))?;
 
     let test = import_test_json(payload).await?;
     let (_published, report) = publish(test, true).await?;
@@ -47,39 +89,8 @@ pub async fn seed_demo_test() -> laravel::Result<()> {
     if !report.is_valid {
         return Err(laravel::abort_with(
             500,
-            format!("Đề 200 câu không đạt Validator: {:?}", report.errors),
+            format!("Đề '{slug}' không đạt Validator 200 câu: {:?}", report.errors),
         ));
-    }
-
-    let slug2 = "de-thi-thu-toeic-2026-test-02";
-    if Test::query().filter(Test::slug.eq(slug2)).first().await?.is_none() {
-        let _ = create!(Test {
-            title: "Đề Thi Thử TOEIC 2026 — Bản Số 02 (Logistics & Công Nghệ)".to_owned(),
-            slug: slug2.to_owned(),
-            status: TestStatus::Draft,
-            source: "ai_generated".to_owned(),
-            category: "business-tech".to_owned(),
-            difficulty: TestDifficulty::Hard,
-            tags: Some(Json(vec![
-                "2026".into(),
-                "hard".into(),
-                "logistics".into(),
-                "ai-draft".into(),
-            ])),
-            meta_title: Some("Thi Thử TOEIC 2026 Bản Số 02 — Mức Khó 800+".to_owned()),
-            meta_description: Some(
-                "Bộ đề thi thử TOEIC nâng cao chuyên sâu chủ đề chuỗi cung ứng, phần mềm doanh nghiệp và các bài đọc ba Part 7."
-                    .to_owned(),
-            ),
-            summary: Some(
-                "Đang ở trạng thái Draft trong AI Studio chờ sinh 200 câu tiếp theo."
-                    .to_owned(),
-            ),
-            duration_minutes: 120u16,
-            total_questions: 0u16,
-            published_at: None::<laravel::time::Timestamp>,
-        })
-        .await?;
     }
 
     Ok(())

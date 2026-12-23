@@ -76,10 +76,10 @@ function formatTag(tag: string) {
             <div class="mx-auto max-w-6xl px-4 sm:px-6 py-10">
                 <Link
                     href="/de-thi-toeic"
-                    class="inline-flex items-center gap-1.5 font-mono text-xs text-[#34443E] hover:text-[#C84B28] mb-5"
+                    class="inline-flex items-center gap-1.5 text-xs font-bold text-[#34443E] hover:text-[#C84B28] mb-5"
                 >
                     <ArrowLeft class="w-3.5 h-3.5" />
-                    QUAY LẠI KHO ĐỀ THI
+                    Quay lại kho đề thi
                 </Link>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -107,25 +107,25 @@ function formatTag(tag: string) {
                             class="grid grid-cols-3 border-[1.5px] border-[#14231F] bg-[#FFFDF9] rounded-[4px] divide-x divide-[#DBD3C5]"
                         >
                             <div class="p-3.5">
-                                <div class="flex items-center gap-1.5 font-mono text-lg font-bold">
+                                <div class="flex items-center gap-1.5 text-lg font-extrabold tabular-nums">
                                     <Clock class="w-4 h-4 text-[#C84B28]" />
                                     {{ test.duration_minutes }}p
                                 </div>
-                                <div class="font-mono text-xs font-semibold font-bold uppercase text-[#34443E]">Thời lượng Full</div>
+                                <div class="text-xs font-bold text-[#34443E] mt-0.5">Thời lượng Full</div>
                             </div>
                             <div class="p-3.5">
-                                <div class="flex items-center gap-1.5 font-mono text-lg font-bold">
+                                <div class="flex items-center gap-1.5 text-lg font-extrabold tabular-nums">
                                     <FileText class="w-4 h-4 text-[#156153]" />
                                     {{ test.total_questions }}
                                 </div>
-                                <div class="font-mono text-xs font-semibold font-bold uppercase text-[#34443E]">Câu hỏi</div>
+                                <div class="text-xs font-bold text-[#34443E] mt-0.5">Câu hỏi</div>
                             </div>
                             <div class="p-3.5">
-                                <div class="flex items-center gap-1.5 font-mono text-lg font-bold">
+                                <div class="flex items-center gap-1.5 text-lg font-extrabold tabular-nums">
                                     <Users class="w-4 h-4 text-[#14231F]" />
                                     {{ test.attempt_count }}
                                 </div>
-                                <div class="font-mono text-xs font-semibold font-bold uppercase text-[#34443E]">Lượt đã nộp</div>
+                                <div class="text-xs font-bold text-[#34443E] mt-0.5">Lượt đã nộp</div>
                             </div>
                         </div>
 
@@ -134,14 +134,14 @@ function formatTag(tag: string) {
                             v-if="topSkills.length"
                             class="p-5 bg-[#FFFDF9] border border-[#DBD3C5] rounded-[4px] space-y-3"
                         >
-                            <h2 class="font-mono text-xs font-bold uppercase tracking-wider text-[#14231F]">
+                            <h2 class="text-xs font-extrabold tracking-normal text-[#14231F]">
                                 Trọng tâm kiến thức xuất hiện trong đề
                             </h2>
                             <div class="flex flex-wrap gap-2">
                                 <span
                                     v-for="[tag, count] in topSkills"
                                     :key="tag"
-                                    class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#F7F4EE] border border-[#DBD3C5] rounded-[3px] text-xs font-mono"
+                                    class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#F7F4EE] border border-[#DBD3C5] rounded-[3px] text-xs font-semibold tabular-nums"
                                 >
                                     <span>{{ formatTag(tag) }}</span>
                                     <strong class="text-[#C84B28]">×{{ count }}</strong>
@@ -154,7 +154,7 @@ function formatTag(tag: string) {
                             v-if="recentAttempts.length"
                             class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] space-y-3"
                         >
-                            <h2 class="font-mono text-xs font-bold uppercase tracking-wider text-[#14231F]">
+                            <h2 class="text-xs font-extrabold tracking-normal text-[#14231F]">
                                 Lượt thi gần đây của bạn trên đề này
                             </h2>
                             <div class="divide-y divide-[#DBD3C5]">
@@ -164,20 +164,20 @@ function formatTag(tag: string) {
                                     class="py-2.5 flex items-center justify-between gap-3 text-sm"
                                 >
                                     <div class="flex items-center gap-2.5">
-                                        <span class="font-mono text-xs px-2 py-0.5 bg-[#EFEAE0] rounded-[2px] uppercase">
-                                            {{ att.mode }}
+                                        <span class="text-xs font-bold px-2 py-0.5 bg-[#EFEAE0] rounded-[3px]">
+                                            {{ att.mode === 'full' ? 'Full Test' : 'Luyện tập' }}
                                         </span>
-                                        <span v-if="att.total_score" class="font-mono font-bold text-[#156153]">
+                                        <span v-if="att.total_score" class="font-extrabold tabular-nums text-[#156153]">
                                             {{ att.total_score }} / 990
                                         </span>
-                                        <span v-else-if="att.accuracy_percent" class="font-mono font-bold text-[#156153]">
+                                        <span v-else-if="att.accuracy_percent" class="font-extrabold tabular-nums text-[#156153]">
                                             {{ att.accuracy_percent }}% đúng
                                         </span>
-                                        <span v-else class="font-mono text-xs text-[#C84B28]">Đang làm dở</span>
+                                        <span v-else class="text-xs font-bold text-[#C84B28]">Đang làm dở</span>
                                     </div>
                                     <Link
                                         :href="att.status === 'completed' ? `/ket-qua/${att.id}` : `/attempts/${att.id}`"
-                                        class="font-mono text-xs font-bold underline hover:text-[#C84B28]"
+                                        class="text-xs font-bold underline hover:text-[#C84B28]"
                                     >
                                         {{ att.status === 'completed' ? 'Xem kết quả' : 'Tiếp tục làm →' }}
                                     </Link>
@@ -194,7 +194,7 @@ function formatTag(tag: string) {
                         <div class="grid grid-cols-2 border-b-[1.5px] border-[#14231F]">
                             <button
                                 type="button"
-                                class="py-3.5 px-4 font-mono text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer transition-colors"
+                                class="py-3.5 px-4 text-xs font-extrabold tracking-normal flex items-center justify-center gap-2 cursor-pointer transition-colors"
                                 :class="
                                     activeMode === 'full'
                                         ? 'bg-[#14231F] text-[#FFFDF9]'
@@ -207,7 +207,7 @@ function formatTag(tag: string) {
                             </button>
                             <button
                                 type="button"
-                                class="py-3.5 px-4 font-mono text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 border-l-[1.5px] border-[#14231F] cursor-pointer transition-colors"
+                                class="py-3.5 px-4 text-xs font-extrabold tracking-normal flex items-center justify-center gap-2 border-l-[1.5px] border-[#14231F] cursor-pointer transition-colors"
                                 :class="
                                     activeMode === 'practice'
                                         ? 'bg-[#14231F] text-[#FFFDF9]'
@@ -246,7 +246,7 @@ function formatTag(tag: string) {
                             <template v-else>
                                 <div class="space-y-4">
                                     <div>
-                                        <label class="block font-mono text-xs font-bold uppercase text-[#14231F] mb-2">
+                                        <label class="block text-xs font-bold text-[#14231F] mb-2">
                                             Chọn Part muốn luyện
                                         </label>
                                         <div class="space-y-1.5">
@@ -270,7 +270,7 @@ function formatTag(tag: string) {
                                                     <Square v-else class="w-4 h-4 text-[#9A9284]" />
                                                     {{ p.label }}
                                                 </span>
-                                                <span class="font-mono text-xs font-semibold">
+                                                <span class="text-xs font-bold tabular-nums">
                                                     {{ partCounts[String(p.part)] ?? 0 }} câu
                                                 </span>
                                             </button>
@@ -278,7 +278,7 @@ function formatTag(tag: string) {
                                     </div>
 
                                     <div>
-                                        <label class="block font-mono text-xs font-bold uppercase text-[#14231F] mb-2">
+                                        <label class="block text-xs font-bold text-[#14231F] mb-2">
                                             Giới hạn thời gian (tùy chọn)
                                         </label>
                                         <div class="grid grid-cols-5 gap-1.5">
@@ -286,7 +286,7 @@ function formatTag(tag: string) {
                                                 v-for="opt in [null, 15, 30, 45, 60]"
                                                 :key="String(opt)"
                                                 type="button"
-                                                class="py-1.5 font-mono text-xs rounded-[3px] border cursor-pointer"
+                                                class="py-1.5 text-xs font-bold tabular-nums rounded-[3px] border cursor-pointer"
                                                 :class="
                                                     customTimeMinutes === opt
                                                         ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
@@ -302,9 +302,9 @@ function formatTag(tag: string) {
                             </template>
 
                             <div class="pt-4 border-t border-[#DBD3C5] space-y-3">
-                                <div class="flex items-center justify-between font-mono text-xs text-[#34443E]">
+                                <div class="flex items-center justify-between text-xs font-semibold text-[#34443E]">
                                     <span>Số câu sẽ nạp vào phòng thi:</span>
-                                    <strong class="text-[#14231F] text-sm">{{ selectedQuestionTotal }} câu</strong>
+                                    <strong class="text-[#14231F] text-sm font-extrabold tabular-nums">{{ selectedQuestionTotal }} câu</strong>
                                 </div>
                                 <button
                                     type="button"

@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 """
-Multi-accent Neural TTS + FFmpeg audio pipeline for BảnThi TOEIC.
-Generates per-question / per-group MP3 clips and stitches full.mp3 with exact cue-points.
+Multi-accent Neural TTS + FFmpeg audio pipeline for Lexis TOEIC.
+Supports generating per-question / per-group MP3 clips and stitching full.mp3
+with exact cue-points for any test number (e.g. --tests 02 03 ... or --all).
+
+Includes strict pre-TTS Listening Alignment assertions:
+- Zero narrator fallback on Part 1-4 lines
+- Exact label verification (Part 1: A-D, Part 2: Q+A-C, Part 3/4: valid role+accent)
+- Distinct TTS voices for every speaker inside each Part 3 conversation
 """
 
+from __future__ import annotations
+
+import argparse
 import asyncio
 import json
-import os
 import re
 import subprocess
 import sys
@@ -17,47 +25,38 @@ import imageio_ffmpeg
 from mutagen.mp3 import MP3
 
 ROOT = Path(__file__).resolve().parent.parent
-JSON_PATH = ROOT / "database/data/toeic_2026_full_test_01.json"
-OUT_DIR = ROOT / "public/audio/test-01"
-TMP_DIR = ROOT / "storage/app/audio_build/test-01"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 NARRATOR = "en-US-AndrewNeural"
 
-VOICE_MAP = {
-    ("W", "US"): "en-US-JennyNeural",
-    ("W1", "US"): "en-US-JennyNeural",
-    ("W2", "US"): "en-US-AvaNeural",
-    ("M", "US"): "en-US-GuyNeural",
-    ("M1", "US"): "en-US-GuyNeural",
-    ("M2", "US"): "en-US-ChristopherNeural",
-    ("W", "UK"): "en-GB-HollieNeural",
-    ("W1", "UK"): "en-GB-HollieNeural",
-    ("W2", "UK"): "en-GB-HollieNeural",
-    ("M", "UK"): "en-GB-OliverNeural",
-    ("M1", "UK"): "en-GB-OliverNeural",
-    ("M2", "UK"): "en-GB-OliverNeural",
-    ("W", "AU"): "en-AU-NatashaNeural",
-    ("W1", "AU"): "en-AU-NatashaNeural",
-    ("W2", "AU"): "en-AU-NatashaNeural",
-    ("M", "AU"): "en-AU-WilliamMultilingualNeural",
-    ("M1", "AU"): "en-AU-WilliamMultilingualNeural",
-    ("M2", "AU"): "en-AU-WilliamMultilingualNeural",
-    ("W", "CA"): "en-CA-ClaraNeural",
-    ("W1", "CA"): "en-CA-ClaraNeural",
-    ("W2", "CA"): "en-CA-ClaraNeural",
-    ("M", "CA"): "en-CA-LiamNeural",
-    ("M1", "CA"): "en-CA-LiamNeural",
-    ("M2", "CA"): "en-CA-LiamNeural",
-}
+# Diverse US voice pools rotated per test so Tests 01..10 feature rich voice variety
+US_FEMALE_POOL = [
+    ("en-US-JennyNeural", "en-US-AvaNeural"),
+    ("en-US-AriaNeural", "en-US-EmmaNeural"),
+    ("en-US-MichelleNeural", "en-US-JennyNeural"),
+    ("en-US-AvaNeural", "en-US-AriaNeural"),
+    ("en-US-EmmaNeural", "en-US-MichelleNeural"),
+]
+
+US_MALE_POOL = [
+    ("en-US-GuyNeural", "en-US-ChristopherNeural"),
+    ("en-US-BrianNeural", "en-US-EricNeural"),
+    ("en-US-RogerNeural", "en-US-SteffanNeural"),
+    ("en-US-ChristopherNeural", "en-US-BrianNeural"),
+    ("en-US-EricNeural", "en-US-GuyNeural"),
+]
 
 PART2_VOICES = [
     ("en-US-JennyNeural", "en-GB-OliverNeural"),
     ("en-GB-HollieNeural", "en-US-GuyNeural"),
     ("en-AU-WilliamMultilingualNeural", "en-CA-ClaraNeural"),
     ("en-CA-LiamNeural", "en-AU-NatashaNeural"),
-    ("en-US-GuyNeural", "en-GB-HollieNeural"),
+    ("en-US-BrianNeural", "en-GB-HollieNeural"),
     ("en-AU-NatashaNeural", "en-US-ChristopherNeural"),
+    ("en-US-AriaNeural", "en-CA-LiamNeural"),
+    ("en-GB-OliverNeural", "en-US-EmmaNeural"),
+    ("en-CA-ClaraNeural", "en-US-EricNeural"),
+    ("en-US-MichelleNeural", "en-AU-WilliamMultilingualNeural"),
 ]
 
 PART1_VOICES = [
@@ -66,7 +65,11 @@ PART1_VOICES = [
     "en-AU-NatashaNeural",
     "en-CA-LiamNeural",
     "en-GB-HollieNeural",
-    "en-US-GuyNeural",
+    "en-US-BrianNeural",
+    "en-AU-WilliamMultilingualNeural",
+    "en-CA-ClaraNeural",
+    "en-US-AriaNeural",
+    "en-US-EricNeural",
 ]
 
 DIRECTIONS = {
@@ -76,24 +79,66 @@ DIRECTIONS = {
     4: "Part 4. Directions: You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk.",
 }
 
+
+def build_voice_map(test_num: int) -> dict[tuple[str, str], str]:
+    uf1, uf2 = US_FEMALE_POOL[(test_num - 1) % len(US_FEMALE_POOL)]
+    um1, um2 = US_MALE_POOL[(test_num - 1) % len(US_MALE_POOL)]
+    return {
+        ("W", "US"): uf1,
+        ("W1", "US"): uf1,
+        ("W2", "US"): uf2,
+        ("M", "US"): um1,
+        ("M1", "US"): um1,
+        ("M2", "US"): um2,
+        ("W", "UK"): "en-GB-HollieNeural",
+        ("W1", "UK"): "en-GB-HollieNeural",
+        ("W2", "UK"): "en-GB-HollieNeural",
+        ("M", "UK"): "en-GB-OliverNeural",
+        ("M1", "UK"): "en-GB-OliverNeural",
+        ("M2", "UK"): "en-GB-OliverNeural",
+        ("W", "AU"): "en-AU-NatashaNeural",
+        ("W1", "AU"): "en-AU-NatashaNeural",
+        ("W2", "AU"): "en-AU-NatashaNeural",
+        ("M", "AU"): "en-AU-WilliamMultilingualNeural",
+        ("M1", "AU"): "en-AU-WilliamMultilingualNeural",
+        ("M2", "AU"): "en-AU-WilliamMultilingualNeural",
+        ("W", "CA"): "en-CA-ClaraNeural",
+        ("W1", "CA"): "en-CA-ClaraNeural",
+        ("W2", "CA"): "en-CA-ClaraNeural",
+        ("M", "CA"): "en-CA-LiamNeural",
+        ("M1", "CA"): "en-CA-LiamNeural",
+        ("M2", "CA"): "en-CA-LiamNeural",
+    }
+
+
 SEM = asyncio.Semaphore(4)
+
+FALLBACK_VOICE = {
+    "en-AU-WilliamMultilingualNeural": "en-NZ-MitchellNeural",
+    "en-AU-NatashaNeural": "en-NZ-MollyNeural",
+    "en-GB-OliverNeural": "en-IE-ConnorNeural",
+    "en-GB-HollieNeural": "en-IE-EmilyNeural",
+    "en-CA-LiamNeural": "en-US-BrianNeural",
+    "en-CA-ClaraNeural": "en-US-JennyNeural",
+}
 
 
 async def synth_tts(text: str, voice: str, out_path: Path) -> Path:
     if out_path.exists() and out_path.stat().st_size > 200:
         return out_path
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    for attempt in range(4):
+    for attempt in range(6):
+        use_voice = voice if attempt < 4 else FALLBACK_VOICE.get(voice, "en-US-JennyNeural")
         try:
             async with SEM:
-                comm = edge_tts.Communicate(text=text.strip(), voice=voice, rate="+0%")
+                comm = edge_tts.Communicate(text=text.strip(), voice=use_voice, rate="+0%")
                 await comm.save(str(out_path))
             if out_path.exists() and out_path.stat().st_size > 200:
                 return out_path
         except Exception as exc:
-            if attempt == 3:
-                raise RuntimeError(f"TTS failed for {out_path.name}: {exc}") from exc
-            await asyncio.sleep(1.5 * (attempt + 1))
+            if attempt == 5:
+                raise RuntimeError(f"TTS failed for {out_path}: {exc}") from exc
+            await asyncio.sleep(2.0 * (attempt + 1))
     return out_path
 
 
@@ -128,9 +173,9 @@ def make_silence(duration_sec: float, out_path: Path) -> Path:
     return out_path
 
 
-def concat_mp3(parts: list[Path], out_path: Path) -> int:
+def concat_mp3(parts: list[Path], out_path: Path, tmp_dir: Path) -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    list_file = TMP_DIR / f"{out_path.stem}.concat.txt"
+    list_file = tmp_dir / f"{out_path.stem}.concat.txt"
     lines = [f"file '{p.resolve().as_posix()}'" for p in parts]
     list_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -165,43 +210,59 @@ def mp3_duration_ms(path: Path) -> int:
     return int(round(MP3(str(path)).info.length * 1000))
 
 
-def parse_labeled_lines(transcript: str) -> list[tuple[str, str]]:
-    """Parse lines like '(A) text', 'Q: text', 'W (US): text'."""
+def parse_labeled_lines_strict(transcript: str, mode: str) -> list[tuple[str, str]]:
+    """Strict parser that rejects any unparsed fallback line to guarantee zero audio misalignment."""
     results: list[tuple[str, str]] = []
     for raw in transcript.strip().splitlines():
         line = raw.strip()
         if not line:
             continue
-        m_opt = re.match(r"^\(([A-D])\)\s*(.+)$", line)
-        if m_opt:
-            results.append((m_opt.group(1), m_opt.group(2)))
-            continue
-        m_q = re.match(r"^Q:\s*(.+)$", line)
-        if m_q:
-            results.append(("Q", m_q.group(1)))
-            continue
-        m_spk = re.match(r"^([MW][12]?)\s*\(([A-Z]{2})\):\s*(.+)$", line)
-        if m_spk:
-            results.append((f"{m_spk.group(1)}:{m_spk.group(2)}", m_spk.group(3)))
-            continue
-        results.append(("NARRATOR", line))
+        if mode == "part1":
+            m_opt = re.match(r"^\(([A-D])\)\s+(.+)$", line)
+            if not m_opt:
+                raise ValueError(f"Invalid Part 1 line: {line!r}")
+            results.append((m_opt.group(1), m_opt.group(2).strip()))
+        elif mode == "part2":
+            m_q = re.match(r"^Q:\s+(.+)$", line)
+            if m_q:
+                results.append(("Q", m_q.group(1).strip()))
+                continue
+            m_opt = re.match(r"^\(([A-C])\)\s+(.+)$", line)
+            if m_opt:
+                results.append((m_opt.group(1), m_opt.group(2).strip()))
+                continue
+            raise ValueError(f"Invalid Part 2 line: {line!r}")
+        else:
+            m_spk = re.match(r"^([MW][12]?)\s*\(([A-Z]{2})\):\s+(.+)$", line)
+            if not m_spk:
+                raise ValueError(f"Invalid Part 3/4 line: {line!r}")
+            results.append((f"{m_spk.group(1)}:{m_spk.group(2)}", m_spk.group(3).strip()))
+
+    if mode == "part1" and [k for k, _ in results] != ["A", "B", "C", "D"]:
+        raise ValueError(f"Part 1 labels mismatch: {[k for k, _ in results]}")
+    if mode == "part2" and [k for k, _ in results] != ["Q", "A", "B", "C"]:
+        raise ValueError(f"Part 2 labels mismatch: {[k for k, _ in results]}")
+    if mode in ("part3", "part4") and not results:
+        raise ValueError("Empty Part 3/4 transcript")
     return results
 
 
-async def build_part1_item(q: dict, sil_06: Path, sil_10: Path, sil_35: Path) -> Path:
+async def build_part1_item(
+    q: dict, test_num: int, out_dir: Path, tmp_dir: Path, sil_06: Path, sil_10: Path, sil_35: Path
+) -> Path:
     n = q["question_number"]
-    out = OUT_DIR / f"p1_q{n:02d}.mp3"
+    out = out_dir / f"p1_q{n:02d}.mp3"
     if out.exists() and out.stat().st_size > 1000:
         return out
 
-    voice = PART1_VOICES[(n - 1) % len(PART1_VOICES)]
-    seg_dir = TMP_DIR / f"p1_q{n:02d}"
+    voice = PART1_VOICES[(n - 1 + test_num * 3) % len(PART1_VOICES)]
+    seg_dir = tmp_dir / f"p1_q{n:02d}"
     intro = await synth_tts(
         f"Number {n}. Look at the picture marked number {n} in your test book.",
         NARRATOR,
         seg_dir / "intro.mp3",
     )
-    lines = parse_labeled_lines(q["transcript"])
+    lines = parse_labeled_lines_strict(q["transcript"], "part1")
     opt_tasks = [
         synth_tts(f"{label}. {txt}", voice, seg_dir / f"opt_{label}.mp3")
         for label, txt in lines
@@ -212,21 +273,23 @@ async def build_part1_item(q: dict, sil_06: Path, sil_10: Path, sil_35: Path) ->
     for idx, f in enumerate(opt_files):
         seq.append(f)
         seq.append(sil_06 if idx < len(opt_files) - 1 else sil_35)
-    concat_mp3(seq, out)
+    concat_mp3(seq, out, tmp_dir)
     return out
 
 
-async def build_part2_item(q: dict, sil_05: Path, sil_10: Path, sil_35: Path) -> Path:
+async def build_part2_item(
+    q: dict, test_num: int, out_dir: Path, tmp_dir: Path, sil_05: Path, sil_10: Path, sil_35: Path
+) -> Path:
     n = q["question_number"]
-    out = OUT_DIR / f"p2_q{n:02d}.mp3"
+    out = out_dir / f"p2_q{n:02d}.mp3"
     if out.exists() and out.stat().st_size > 1000:
         return out
 
-    q_voice, a_voice = PART2_VOICES[(n - 7) % len(PART2_VOICES)]
-    seg_dir = TMP_DIR / f"p2_q{n:02d}"
+    q_voice, a_voice = PART2_VOICES[(n - 7 + test_num * 2) % len(PART2_VOICES)]
+    seg_dir = tmp_dir / f"p2_q{n:02d}"
     intro = await synth_tts(f"Number {n}.", NARRATOR, seg_dir / "intro.mp3")
 
-    lines = parse_labeled_lines(q["transcript"])
+    lines = parse_labeled_lines_strict(q["transcript"], "part2")
     tasks = []
     for label, txt in lines:
         if label == "Q":
@@ -239,37 +302,50 @@ async def build_part2_item(q: dict, sil_05: Path, sil_10: Path, sil_35: Path) ->
     for idx, f in enumerate(files[1:]):
         seq.append(f)
         seq.append(sil_05 if idx < len(files[1:]) - 1 else sil_35)
-    concat_mp3(seq, out)
+    concat_mp3(seq, out, tmp_dir)
     return out
 
 
 async def build_group_item(
-    part: int, g: dict, sil_04: Path, sil_10: Path, sil_45: Path
+    part: int,
+    g: dict,
+    voice_map: dict[tuple[str, str], str],
+    out_dir: Path,
+    tmp_dir: Path,
+    sil_04: Path,
+    sil_10: Path,
+    sil_45: Path,
 ) -> Path:
     idx = g["order_index"]
-    out = OUT_DIR / f"p{part}_g{idx:02d}.mp3"
+    out = out_dir / f"p{part}_g{idx:02d}.mp3"
     if out.exists() and out.stat().st_size > 1000:
         return out
 
-    seg_dir = TMP_DIR / f"p{part}_g{idx:02d}"
+    seg_dir = tmp_dir / f"p{part}_g{idx:02d}"
     q_nums = [q["question_number"] for q in g["questions"]]
     kind_word = "conversation" if part == 3 else "talk"
     intro_text = f"Questions {q_nums[0]} through {q_nums[-1]} refer to the following {kind_word}."
     if g.get("has_graphic"):
         intro_text = f"Questions {q_nums[0]} through {q_nums[-1]} refer to the following {kind_word} and graphic."
 
+    lines = parse_labeled_lines_strict(g["transcript"], f"part{part}")
+
+    # Guarantee distinct voices for distinct speakers inside the conversation
+    tag_to_voice: dict[str, str] = {}
+    for tag, _ in lines:
+        role, accent = tag.split(":", 1)
+        voice = voice_map.get((role, accent))
+        if not voice:
+            raise ValueError(f"Unknown voice mapping for {tag}")
+        tag_to_voice[tag] = voice
+    if part == 3 and len(set(tag_to_voice.values())) != len(tag_to_voice):
+        raise ValueError(f"Part 3 G{idx} speaker voice collision: {tag_to_voice}")
+
     intro_task = synth_tts(intro_text, NARRATOR, seg_dir / "intro.mp3")
-
-    lines = parse_labeled_lines(g["transcript"])
-    turn_tasks = []
-    for i, (tag, txt) in enumerate(lines):
-        if ":" in tag:
-            role, accent = tag.split(":", 1)
-            voice = VOICE_MAP.get((role, accent), "en-US-JennyNeural")
-        else:
-            voice = NARRATOR
-        turn_tasks.append(synth_tts(txt, voice, seg_dir / f"turn_{i:02d}.mp3"))
-
+    turn_tasks = [
+        synth_tts(txt, tag_to_voice[tag], seg_dir / f"turn_{i:02d}.mp3")
+        for i, (tag, txt) in enumerate(lines)
+    ]
     q_tasks = [
         synth_tts(
             f"Number {q['question_number']}. {q['content']}",
@@ -291,51 +367,75 @@ async def build_group_item(
     for qf in q_files:
         seq.extend([qf, sil_45])
 
-    concat_mp3(seq, out)
+    concat_mp3(seq, out, tmp_dir)
     return out
 
 
-async def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    TMP_DIR.mkdir(parents=True, exist_ok=True)
+async def process_test(test_num: int) -> None:
+    tag = f"{test_num:02d}"
+    json_path = ROOT / f"database/data/toeic_2026_full_test_{tag}.json"
+    out_dir = ROOT / f"public/audio/test-{tag}"
+    tmp_dir = ROOT / f"storage/app/audio_build/test-{tag}"
+    shared_dir = ROOT / "storage/app/audio_build/shared"
 
-    data = json.loads(JSON_PATH.read_text(encoding="utf-8"))
+    if not json_path.exists():
+        raise FileNotFoundError(f"Test JSON not found: {json_path}")
 
-    # Pre-generate reusable silence segments
-    sil_04 = make_silence(0.4, TMP_DIR / "sil_04.mp3")
-    sil_05 = make_silence(0.5, TMP_DIR / "sil_05.mp3")
-    sil_06 = make_silence(0.6, TMP_DIR / "sil_06.mp3")
-    sil_10 = make_silence(1.0, TMP_DIR / "sil_10.mp3")
-    sil_35 = make_silence(3.2, TMP_DIR / "sil_35.mp3")
-    sil_45 = make_silence(4.5, TMP_DIR / "sil_45.mp3")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    shared_dir.mkdir(parents=True, exist_ok=True)
 
-    print("1/4 Synthesizing Part Directions...")
-    dir_files = {}
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    voice_map = build_voice_map(test_num)
+
+    # Reusable shared silence & direction clips
+    sil_04 = make_silence(0.4, shared_dir / "sil_04.mp3")
+    sil_05 = make_silence(0.5, shared_dir / "sil_05.mp3")
+    sil_06 = make_silence(0.6, shared_dir / "sil_06.mp3")
+    sil_10 = make_silence(1.0, shared_dir / "sil_10.mp3")
+    sil_35 = make_silence(3.2, shared_dir / "sil_35.mp3")
+    sil_45 = make_silence(4.5, shared_dir / "sil_45.mp3")
+
+    print(f"[test-{tag}] 1/4 Preparing Part Directions...", flush=True)
+    dir_files: dict[int, Path] = {}
     for p_num, text in DIRECTIONS.items():
-        d_raw = await synth_tts(text, NARRATOR, TMP_DIR / f"dir_p{p_num}_raw.mp3")
-        d_out = OUT_DIR / f"directions_p{p_num}.mp3"
-        concat_mp3([d_raw, sil_10], d_out)
+        d_raw = await synth_tts(text, NARRATOR, shared_dir / f"dir_p{p_num}_raw.mp3")
+        d_out = out_dir / f"directions_p{p_num}.mp3"
+        if not (d_out.exists() and d_out.stat().st_size > 1000):
+            concat_mp3([d_raw, sil_10], d_out, tmp_dir)
         dir_files[p_num] = d_out
 
     parts_by_num = {b["part"]: b for b in data["parts"]}
 
-    print("2/4 Synthesizing Part 1 (6) & Part 2 (25) clips...")
+    print(f"[test-{tag}] 2/4 Synthesizing Part 1 (6) & Part 2 (25) clips...", flush=True)
     p1_files = await asyncio.gather(
-        *[build_part1_item(q, sil_06, sil_10, sil_35) for q in parts_by_num[1]["questions"]]
+        *[
+            build_part1_item(q, test_num, out_dir, tmp_dir, sil_06, sil_10, sil_35)
+            for q in parts_by_num[1]["questions"]
+        ]
     )
     p2_files = await asyncio.gather(
-        *[build_part2_item(q, sil_05, sil_10, sil_35) for q in parts_by_num[2]["questions"]]
+        *[
+            build_part2_item(q, test_num, out_dir, tmp_dir, sil_05, sil_10, sil_35)
+            for q in parts_by_num[2]["questions"]
+        ]
     )
 
-    print("3/4 Synthesizing Part 3 (13 multi-speaker dialogues) & Part 4 (10 talks)...")
+    print(f"[test-{tag}] 3/4 Synthesizing Part 3 (13) & Part 4 (10) groups...", flush=True)
     p3_files = await asyncio.gather(
-        *[build_group_item(3, g, sil_04, sil_10, sil_45) for g in parts_by_num[3]["groups"]]
+        *[
+            build_group_item(3, g, voice_map, out_dir, tmp_dir, sil_04, sil_10, sil_45)
+            for g in parts_by_num[3]["groups"]
+        ]
     )
     p4_files = await asyncio.gather(
-        *[build_group_item(4, g, sil_04, sil_10, sil_45) for g in parts_by_num[4]["groups"]]
+        *[
+            build_group_item(4, g, voice_map, out_dir, tmp_dir, sil_04, sil_10, sil_45)
+            for g in parts_by_num[4]["groups"]
+        ]
     )
 
-    print("4/4 Stitching full.mp3 & recording exact cue-points...")
+    print(f"[test-{tag}] 4/4 Stitching full.mp3 & syncing exact cue-points...", flush=True)
     master_seq: list[Path] = []
     cursor_ms = 0
 
@@ -348,27 +448,26 @@ async def main():
         master_seq.append(path)
         return start, end
 
-    # Part 1
+    url_prefix = f"/audio/test-{tag}"
+
     add_clip(dir_files[1])
     for q, f in zip(parts_by_num[1]["questions"], p1_files):
         s, e = add_clip(f)
-        q["audio_url"] = f"/audio/test-01/{f.name}"
+        q["audio_url"] = f"{url_prefix}/{f.name}"
         q["audio_start_ms"] = s
         q["audio_end_ms"] = e
 
-    # Part 2
     add_clip(dir_files[2])
     for q, f in zip(parts_by_num[2]["questions"], p2_files):
         s, e = add_clip(f)
-        q["audio_url"] = f"/audio/test-01/{f.name}"
+        q["audio_url"] = f"{url_prefix}/{f.name}"
         q["audio_start_ms"] = s
         q["audio_end_ms"] = e
 
-    # Part 3
     add_clip(dir_files[3])
     for g, f in zip(parts_by_num[3]["groups"], p3_files):
         s, e = add_clip(f)
-        url = f"/audio/test-01/{f.name}"
+        url = f"{url_prefix}/{f.name}"
         g["audio_url"] = url
         g["audio_start_ms"] = s
         g["audio_end_ms"] = e
@@ -377,11 +476,10 @@ async def main():
             q["audio_start_ms"] = s
             q["audio_end_ms"] = e
 
-    # Part 4
     add_clip(dir_files[4])
     for g, f in zip(parts_by_num[4]["groups"], p4_files):
         s, e = add_clip(f)
-        url = f"/audio/test-01/{f.name}"
+        url = f"{url_prefix}/{f.name}"
         g["audio_url"] = url
         g["audio_start_ms"] = s
         g["audio_end_ms"] = e
@@ -390,40 +488,36 @@ async def main():
             q["audio_start_ms"] = s
             q["audio_end_ms"] = e
 
-    full_mp3 = OUT_DIR / "full.mp3"
-    full_dur_ms = concat_mp3(master_seq, full_mp3)
+    full_mp3 = out_dir / "full.mp3"
+    full_dur_ms = concat_mp3(master_seq, full_mp3, tmp_dir)
 
-    data["full_audio_url"] = "/audio/test-01/full.mp3"
+    data["full_audio_url"] = f"{url_prefix}/full.mp3"
     data["full_audio_duration_ms"] = full_dur_ms
-    JSON_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    # Emit SQL sync script so live MySQL gets updated cleanly
-    sql_lines = [
-        "START TRANSACTION;",
-        f"SET @tid = (SELECT id FROM tests WHERE slug = '{data['slug']}' LIMIT 1);",
-        f"UPDATE tests SET full_audio_url = '/audio/test-01/full.mp3', full_audio_duration_ms = {full_dur_ms} WHERE id = @tid;",
-    ]
-    for part_num in (1, 2):
-        for q in parts_by_num[part_num]["questions"]:
-            sql_lines.append(
-                f"UPDATE questions SET audio_url = '{q['audio_url']}', audio_start_ms = {q['audio_start_ms']}, audio_end_ms = {q['audio_end_ms']} WHERE test_id = @tid AND question_number = {q['question_number']};"
-            )
-    for part_num in (3, 4):
-        for g in parts_by_num[part_num]["groups"]:
-            sql_lines.append(
-                f"UPDATE question_groups SET audio_url = '{g['audio_url']}', audio_start_ms = {g['audio_start_ms']}, audio_end_ms = {g['audio_end_ms']} WHERE test_id = @tid AND part = {part_num} AND order_index = {g['order_index']};"
-            )
-            for q in g["questions"]:
-                sql_lines.append(
-                    f"UPDATE questions SET audio_url = '{q['audio_url']}', audio_start_ms = {q['audio_start_ms']}, audio_end_ms = {q['audio_end_ms']} WHERE test_id = @tid AND question_number = {q['question_number']};"
-                )
-    sql_lines.append("COMMIT;")
-    sql_path = TMP_DIR / "sync_audio.sql"
-    sql_path.write_text("\n".join(sql_lines) + "\n", encoding="utf-8")
+    json_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
     size_mb = full_mp3.stat().st_size / (1024 * 1024)
-    print(f"DONE! full.mp3 = {size_mb:.2f} MB, duration = {full_dur_ms/60000:.2f} min")
-    print(f"SQL sync file ready: {sql_path}")
+    print(f"[test-{tag}] DONE! full.mp3 = {size_mb:.2f} MB, duration = {full_dur_ms/60000:.2f} min", flush=True)
+
+
+async def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--tests", nargs="+", type=int, help="Test numbers to synthesize, e.g. 2 3 4")
+    parser.add_argument("--all", action="store_true", help="Synthesize all toeic_2026_full_test_*.json")
+    args = parser.parse_args()
+
+    if args.all:
+        nums = sorted(
+            int(m.group(1))
+            for p in (ROOT / "database/data").glob("toeic_2026_full_test_*.json")
+            if (m := re.search(r"_(\d+)\.json$", p.name))
+        )
+    elif args.tests:
+        nums = args.tests
+    else:
+        nums = [1]
+
+    for num in nums:
+        await process_test(num)
 
 
 if __name__ == "__main__":

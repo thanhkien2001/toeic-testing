@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — Veranda Museum Sculpture Courtyard Closure",
+        "content": "<div class=\"notice-box\"><p><strong>VERANDA MUSEUM VIENNA — VISITOR NOTICE</strong></p><p>Please be advised that the East Sculpture Courtyard will be closed from <strong>Monday, May 12, through Thursday, May 15</strong>, while technicians install a new climate-controlled lighting canopy and re-level the stone walkways. During this four-day period, the museum's main exhibition halls, print library, and rooftop café will operate on their regular schedule from 10:00 A.M. to 6:00 P.M.</p><p>Visitors who purchased advance courtyard tour passes for those dates may exchange them for any future date or request a full refund at the main reception desk.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Why will the East Sculpture Courtyard be closed from May 12 to May 15?",
+        "options": {
+          "A": "To prepare for a private banquet reception",
+          "B": "To relocate several sculptures to another gallery",
+          "C": "To install lighting equipment and repair pathways",
+          "D": "To expand seating for the rooftop café"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo nêu rõ khu sân tượng đóng cửa trong lúc kỹ thuật viên lắp đặt hệ thống mái đèn và cân chỉnh lại lối đi đá ('install a new climate-controlled lighting canopy and re-level the stone walkways').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 148,
+        "content": "What can visitors with advance courtyard tour passes do?",
+        "options": {
+          "A": "Reschedule their tour or receive a full refund",
+          "B": "Use their passes for a free drink at the rooftop café",
+          "C": "Join a private tour of the print library instead",
+          "D": "Enter the courtyard after 6:00 P.M."
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn cuối ghi rõ: 'may exchange them for any future date or request a full refund at the main reception desk' (đổi sang ngày khác hoặc yêu cầu hoàn tiền toàn bộ).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — Harbor Roasters Autumn Coffee Subscription",
+        "content": "<p><strong>HARBOR ROASTERS — AUTUMN TASTING PASS</strong></p><p>Discover small-batch specialty coffee roasted weekly at our Melbourne dockside facility. Sign up for a quarterly <strong>Explorer Bean Subscription</strong> before <strong>October 31</strong> using promo code <strong>HARBOR20</strong> to receive 20% off your first shipment of three single-origin whole-bean bags.</p><p>Every new quarterly member also receives two complimentary passes to our Saturday morning cupping workshops, led by head roaster Liam O'Connor. Subscriptions may be paused or canceled anytime online with no penalty. <em>Offer valid for first-time subscribers within Australia only; cannot be combined with wholesale pricing.</em></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is offered to new quarterly subscribers who use the promo code?",
+        "options": {
+          "A": "Free installation of a home espresso grinder",
+          "B": "A permanent discount on wholesale coffee orders",
+          "C": "Complimentary shipping to international destinations",
+          "D": "Reduced pricing on their initial delivery and workshop passes"
+        },
+        "correct_option": "D",
+        "explanation": "Dùng mã HARBOR20 được giảm 20% đơn hàng đầu tiên ('20% off your first shipment') và mọi hội viên mới gói quý đều nhận 2 vé miễn phí tham gia buổi thử nếm cà phê sáng thứ Bảy ('two complimentary passes to our Saturday morning cupping workshops').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 150,
+        "content": "What restriction applies to the promotional offer?",
+        "options": {
+          "A": "Subscribers must maintain membership for one full year.",
+          "B": "It is available only to new customers in Australia.",
+          "C": "Workshops must be scheduled on weekday afternoons.",
+          "D": "Promo codes cannot be entered on the company website."
+        },
+        "correct_option": "B",
+        "explanation": "Dòng điều kiện cuối ghi rõ: 'Offer valid for first-time subscribers within Australia only' (chỉ áp dụng cho khách đăng ký lần đầu trong lãnh thổ Úc).",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — Aurelia Bistro Catering Arrival",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Elena Rossi (3:12 P.M.):</span> Hi Marco, our Aurelia Bistro van just arrived at Grandview Banquet Hall with the pastries and hot appetizers for the 5:30 P.M. theater gala. Are the kitchen warmers ready?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Marco Silva (3:14 P.M.):</span> Yes, we turned them on twenty minutes ago. However, the north loading dock is currently crowded with stage lighting trucks.</div><div class=\"chat-msg\"><span class=\"sender\">Elena Rossi (3:15 P.M.):</span> Thanks for letting me know. Should I have the driver pull up to the courtyard service gate on Oak Lane instead?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Marco Silva (3:17 P.M.):</span> Please do. I'll send two staff members down with rolling carts right away.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "What problem does Mr. Silva mention?",
+        "options": {
+          "A": "The kitchen warmers have not been turned on yet.",
+          "B": "The north loading dock is congested with other vehicles.",
+          "C": "The theater gala has been moved to a different venue.",
+          "D": "There are not enough rolling carts for the food trays."
+        },
+        "correct_option": "B",
+        "explanation": "Lúc 3:14 P.M., Marco báo: 'the north loading dock is currently crowded with stage lighting trucks' (bến bốc dỡ phía bắc đang bị xe tải thiết bị ánh sáng sân khấu chiếm chỗ).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 152,
+        "content": "At 3:17 P.M., what does Mr. Silva most likely mean when he writes, \"Please do\"?",
+        "options": {
+          "A": "Ms. Rossi should wait until the lighting trucks depart.",
+          "B": "The kitchen staff should begin plating the pastries early.",
+          "C": "The catering driver should use the Oak Lane service gate.",
+          "D": "Ms. Rossi should confirm the final guest count for the gala."
+        },
+        "correct_option": "C",
+        "explanation": "Ngay trước đó (3:15 P.M.), Elena hỏi: 'Should I have the driver pull up to the courtyard service gate on Oak Lane instead?' nên câu đáp 'Please do' có nghĩa là đồng ý cho tài xế chạy sang cổng dịch vụ đường Oak Lane.",
+        "skill_tags": ["part7_implied_meaning"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — SkyBridge Airlines Lounge Access Update",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Amara Diallo &lt;a.diallo@skybridgeair.com&gt;<br><strong>To:</strong> Victor Chen &lt;v.chen@pacificventures.com&gt;<br><strong>Date:</strong> March 18<br><strong>Subject:</strong> Lounge Update for Your Lisbon–Vienna Flight (SB412)</div><p>Dear Mr. Chen,</p><p>Thank you for flying as a SkyBridge Airlines Platinum member. We are writing regarding your upcoming departure on Flight SB412 from Lisbon International Airport to Vienna on March 29.</p><p>Because our flagship Horizon Lounge in Terminal 1 is undergoing acoustic ceiling upgrades until April 4, access to that lounge will be temporarily unavailable on your travel date. To ensure your pre-flight experience remains comfortable, we have automatically added a partner pass for the Atlantic Executive Lounge near Gate B14 to your digital boarding pass.</p><p>In addition, a €35 dining credit has been issued to your SkyBridge account for use at any participating airport café or bistro in Terminal 1. Should you wish to adjust your seat assignment or pre-order a special meal, please update your itinerary in our mobile app at least 24 hours before departure.</p><p>Warm regards,<br>Amara Diallo<br>Director of Passenger Experience, SkyBridge Airlines</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "What is the main purpose of the email?",
+        "options": {
+          "A": "To inform a frequent flyer of temporary lounge arrangements",
+          "B": "To notify a passenger that Flight SB412 has been rescheduled",
+          "C": "To invite a traveler to renew a Platinum membership",
+          "D": "To announce a new terminal opening at Lisbon International Airport"
+        },
+        "correct_option": "A",
+        "explanation": "Email thông báo Horizon Lounge đang nâng cấp đến ngày 4/4 nên hành khách hạng Platinum được cấp quyền vào phòng chờ đối tác Atlantic Executive Lounge cùng phiếu ăn €35.",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 154,
+        "content": "According to the email, how will Mr. Chen enter the Atlantic Executive Lounge?",
+        "options": {
+          "A": "By presenting a paper invitation mailed to his address",
+          "B": "By paying a discounted entry fee at Gate B14",
+          "C": "By calling customer support before arriving at the airport",
+          "D": "By using the partner pass linked to his digital boarding pass"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 2 nêu rõ: 'we have automatically added a partner pass for the Atlantic Executive Lounge near Gate B14 to your digital boarding pass.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 155,
+        "content": "What should Mr. Chen do if he wants to request a special in-flight meal?",
+        "options": {
+          "A": "Update his trip details in the airline's mobile app at least one day early",
+          "B": "Speak with staff at a participating Terminal 1 bistro",
+          "C": "Send a reply to Ms. Diallo before April 4",
+          "D": "Confirm his meal selection at the boarding gate"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 3 hướng dẫn: 'Should you wish to adjust your seat assignment or pre-order a special meal, please update your itinerary in our mobile app at least 24 hours before departure.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Grandview Banquet Hall Summer Performance Series",
+        "content": "<p><strong>GRANDVIEW BANQUET HALL &amp; LYRIC STAGE — MONTREAL SUMMER SERIES</strong></p><p>Enjoy an evening of live performance paired with chef-curated dining overlooking the St. Lawrence waterfront. All performances begin promptly at 7:30 P.M.; dinner service for package holders starts at 5:45 P.M. in the Grandview Conservatory.</p><table class=\"toeic-table\"><thead><tr><th>Date</th><th>Event Title</th><th>Venue Space</th><th>Ticket + Dinner</th><th>Performance Only</th></tr></thead><tbody><tr><td>July 11</td><td><em>Echoes of Autumn</em> (Chamber Play)</td><td>Lyric Studio</td><td>$95</td><td>$45</td></tr><tr><td>July 18</td><td>Montreal Jazz &amp; Culinary Gala</td><td>Grandview Ballroom</td><td>$130</td><td>$70</td></tr><tr><td>July 25</td><td><em>The Clockmaker's Son</em> (Musical)</td><td>Main Theater</td><td>$115</td><td>$60</td></tr><tr><td>August 1</td><td>Contemporary Dance Showcase</td><td>Main Theater</td><td>$105</td><td>$55</td></tr></tbody></table><p>Group discounts of 15% apply automatically to bookings of eight or more seats for any single date. Dietary requests for the dinner package—including vegan and gluten-free menus—must be submitted to event coordinator Chloe Bennett (c.bennett@grandviewhall.ca) at least 72 hours prior to the performance. Please note that latecomers will not be seated until intermission, and tickets for the July 18 gala include complimentary valet parking.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which event is scheduled to take place in the Grandview Ballroom?",
+        "options": {
+          "A": "Echoes of Autumn",
+          "B": "The Clockmaker's Son",
+          "C": "Montreal Jazz & Culinary Gala",
+          "D": "Contemporary Dance Showcase"
+        },
+        "correct_option": "C",
+        "explanation": "Tra bảng lịch diễn: sự kiện ngày July 18 là 'Montreal Jazz & Culinary Gala' diễn ra tại 'Grandview Ballroom'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 157,
+        "content": "What perk is included with tickets to the July 18 event?",
+        "options": {
+          "A": "A guided backstage tour before 5:45 P.M.",
+          "B": "Free valet parking",
+          "C": "An automatic 15% discount on individual seats",
+          "D": "Flexible seating for guests who arrive late"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối ghi rõ: 'tickets for the July 18 gala include complimentary valet parking' (dịch vụ đỗ xe miễn phí).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "If a guest purchases a dinner package for The Clockmaker's Son and needs a gluten-free meal, by what date must the guest contact Ms. Bennett?",
+        "options": {
+          "A": "July 11",
+          "B": "July 18",
+          "C": "July 20",
+          "D": "July 22"
+        },
+        "correct_option": "D",
+        "explanation": "Vở nhạc kịch 'The Clockmaker's Son' diễn ra ngày July 25. Yêu cầu ăn kiêng phải gửi trước ít nhất 72 giờ (3 ngày) ('at least 72 hours prior to the performance') → 25 - 3 = ngày July 22.",
+        "skill_tags": ["part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Aurelia Bistro Kyoto Inventory Protocol",
+        "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>To:</strong> All Kitchen &amp; Catering Staff, Aurelia Bistro Kyoto<br><strong>From:</strong> Haruto Sato, Executive Chef<br><strong>Date:</strong> April 2<br><strong>Subject:</strong> New Digital Inventory Logging Policy</div><p>Starting April 15, Aurelia Bistro will transition to a daily digital inventory system across both our dining room kitchen and off-site catering prep facility. [1] Under our previous paper-sheet process, duplicate orders of perishable herbs and seafood occurred frequently during busy banquet weekends. [2]</p><p>To ensure the transition runs smoothly, shift supervisors must complete the following steps each evening before 10:30 P.M.:</p><ul><li>Weigh and record all unopened dry goods and chilled proteins using the kitchen tablets.</li><li>Flag seasonal produce supplied by our Uji and Tamba partner farms that falls below a two-day supply threshold.</li><li>Log any banquet menu substitutions approved by Catering Manager Elena Rossi.</li></ul><p>[3] Our culinary operations team will host two brief hands-on training sessions in the prep room on April 9 and April 10 at 2:30 P.M. [4] Attendance at one session is mandatory for all full-time line cooks and sous chefs.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "Why is Aurelia Bistro replacing its paper inventory sheets?",
+        "options": {
+          "A": "Partner farms in Uji no longer issue printed receipts.",
+          "B": "The Kyoto dining room is adding outdoor seating.",
+          "C": "Catering Manager Elena Rossi requested automated menu printing.",
+          "D": "Staff often placed repeated orders for perishable ingredients."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 nêu lý do thay đổi quy trình giấy: 'duplicate orders of perishable herbs and seafood occurred frequently during busy banquet weekends' (thường xuyên đặt trùng các nguyên liệu dễ hỏng).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 160,
+        "content": "What are full-time line cooks required to do?",
+        "options": {
+          "A": "Attend one of the training sessions in April",
+          "B": "Place direct supply orders with local farms",
+          "C": "Approve menu substitutions for off-site banquets",
+          "D": "Complete evening inventory logs before 2:30 P.M."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối cùng ghi: 'Attendance at one session is mandatory for all full-time line cooks and sous chefs' (bắt buộc dự 1 trong 2 buổi tập huấn ngày 9 hoặc 10/4).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Eliminating these unnecessary over-orders is expected to cut weekly food spoilage by nearly thirty percent.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "B",
+        "explanation": "Cụm từ 'these unnecessary over-orders' (những đơn đặt dư thừa không cần thiết này) quy chiếu trực tiếp tới cụm 'duplicate orders of perishable herbs and seafood' nằm ngay trước vị trí [2].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Chat — Veranda Museum Exhibition Preview Coffee Service",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Yuna Park (10:08 A.M.):</span> Morning, everyone! We just finalized the RSVP count for Friday's ceramics exhibition preview at Veranda Museum—210 guests, up from our earlier estimate of 160.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Liam O'Connor (10:10 A.M.):</span> Great turnout! With 50 extra people, our single espresso cart from Harbor Roasters will create a long queue near the atrium entrance. I can bring a second pour-over station and an additional barista if we have another power outlet.</div><div class=\"chat-msg\"><span class=\"sender\">Victor Chen (10:12 A.M.):</span> There's a dedicated 20-amp outlet behind the marble pillar on the west side of the atrium, right beside the coat check. It's far enough from the gallery walls to meet conservation rules.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Yuna Park (10:14 A.M.):</span> Perfect. Liam, will your team need extra ceramic tasting cups from our café, or are you bringing compostable ones?</div><div class=\"chat-msg\"><span class=\"sender\">Liam O'Connor (10:15 A.M.):</span> We've got that covered. We packed 300 double-walled compostable cups stamped with the exhibition logo.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Victor Chen (10:17 A.M.):</span> Awesome—I'll reserve a loading bay slot for your van at 3:00 P.M. Friday and leave security badges at the staff entrance.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "Why does Mr. O'Connor offer to bring a second coffee station?",
+        "options": {
+          "A": "The original espresso cart requires electrical repairs.",
+          "B": "Museum conservation guidelines prohibit espresso carts in the atrium.",
+          "C": "More guests registered for the preview than originally expected.",
+          "D": "Ms. Park requested a separate station beside the coat check."
+        },
+        "correct_option": "C",
+        "explanation": "Yuna báo số khách tăng từ 160 lên 210, nên lúc 10:10 A.M. Liam nói: 'With 50 extra people, our single espresso cart... will create a long queue... I can bring a second pour-over station.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. O'Connor most likely mean when he writes, \"We've got that covered\"?",
+        "options": {
+          "A": "His team does not need the museum to supply extra cups.",
+          "B": "He has already arranged security badges for his baristas.",
+          "C": "His roastery will pay for the electrical setup near the pillar.",
+          "D": "He has placed protective covers over the ceramic exhibits."
+        },
+        "correct_option": "A",
+        "explanation": "Lúc 10:14 A.M. Yuna hỏi liệu nhóm của Liam có cần thêm ly gốm của bảo tàng không; Liam đáp 'We've got that covered' và giải thích họ đã đóng gói sẵn 300 ly giấy phân hủy sinh học có in logo triển lãm.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What will Mr. Chen arrange for Friday afternoon?",
+        "options": {
+          "A": "Printing logos on the exhibition brochures",
+          "B": "Moving the coat check away from the west pillar",
+          "C": "Confirming the final RSVP list with Ms. Park",
+          "D": "Booking a loading bay space and leaving security passes"
+        },
+        "correct_option": "D",
+        "explanation": "Tin nhắn cuối (10:17 A.M.) của Victor Chen viết: 'I'll reserve a loading bay slot for your van at 3:00 P.M. Friday and leave security badges at the staff entrance.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — Aurelia Bistro Off-Site Catering Order #AB-4092",
+        "content": "<div class=\"doc-header\"><strong>AURELIA BISTRO LISBON — CATERING INVOICE #AB-4092</strong><br><strong>Billed To:</strong> SkyBridge Airlines Regional Office (Attn: Amara Diallo)<br><strong>Event:</strong> Crew Appreciation Luncheon — Terminal 2 Conference Suite<br><strong>Invoice Date:</strong> June 4 &nbsp;|&nbsp; <strong>Event Date:</strong> June 12 &nbsp;|&nbsp; <strong>Terms:</strong> Net 15 Days</div><table class=\"toeic-table\"><thead><tr><th>Item Description</th><th>Qty</th><th>Unit Price</th><th>Subtotal</th></tr></thead><tbody><tr><td>Mediterranean Mezze &amp; Warm Flatbread Platter (serves 15)</td><td>4</td><td>€110.00</td><td>€440.00</td></tr><tr><td>Grilled Sea Bass &amp; Citrus Herb Rice Entrée</td><td>45</td><td>€24.00</td><td>€1,080.00</td></tr><tr><td>Roasted Vegetable Polenta Tart (Vegetarian Entrée)</td><td>15</td><td>€21.00</td><td>€315.00</td></tr><tr><td>Artisanal Pastry &amp; Espresso Service (Harbor Roasters Blend)</td><td>60</td><td>€9.00</td><td>€540.00</td></tr><tr><td>On-Site Attendants (2 staff × 4 hours)</td><td>8 hrs</td><td>€35.00</td><td>€280.00</td></tr><tr><td><strong>Total Amount</strong></td><td></td><td></td><td><strong>€2,655.00</strong></td></tr></tbody></table><p>A 30% deposit (€796.50) was received via corporate bank transfer on May 28; the remaining balance of <strong>€1,858.50</strong> is due by June 19. Final headcount adjustments may be submitted without penalty until 4:00 P.M. on June 9. Setup begins at 10:30 A.M. on June 12; complimentary linen rental and biodegradable serving ware are included at no extra charge. For billing inquiries, contact Elena Rossi at billing@aureliabistro.pt.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How many guests are expected to attend the SkyBridge Airlines luncheon?",
+        "options": {
+          "A": "45",
+          "B": "60",
+          "C": "75",
+          "D": "110"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng số suất món chính là 45 suất cá vược nướng + 15 suất chay = 60 khách (trùng khớp với 60 suất bánh ngọt & espresso và 4 khay khai vị phục vụ 15 người/khay).",
+        "skill_tags": ["part7_inference"]
+      },
+      {
+        "question_number": 166,
+        "content": "How much does SkyBridge Airlines still owe for this catering order?",
+        "options": {
+          "A": "€540.00",
+          "B": "€796.50",
+          "C": "€1,858.50",
+          "D": "€2,655.00"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hóa đơn là €2,655.00, đã đặt cọc 30% (€796.50) ngày 28/5 nên số dư còn phải thanh toán là €1,858.50 ('the remaining balance of €1,858.50 is due by June 19').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 167,
+        "content": "What is provided at no additional charge?",
+        "options": {
+          "A": "Table linens and biodegradable serving ware",
+          "B": "Two additional on-site catering attendants",
+          "C": "Last-minute guest count increases on June 12",
+          "D": "Rental of the Terminal 2 conference suite"
+        },
+        "correct_option": "A",
+        "explanation": "Phần ghi chú nêu rõ: 'complimentary linen rental and biodegradable serving ware are included at no extra charge.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — SkyBridge Airlines Unveils Nonstop Vienna–Kyoto Service",
+        "content": "<p><strong>SKYBRIDGE AIRLINES LAUNCHES NEW VIENNA–KYOTO ROUTE WITH ARTISANAL IN-FLIGHT MENU</strong></p><p><em>VIENNA, September 10</em> — SkyBridge Airlines announced today that it will inaugurate four weekly nonstop flights linking Vienna International Airport with the Kyoto–Osaka region starting November 3. Operating aboard the carrier's newest fuel-efficient twin-aisle aircraft, the route will trim nearly four hours off existing one-stop itineraries for business and leisure travelers alike.</p><p>To distinguish the new long-haul service, SkyBridge has partnered with two acclaimed hospitality brands. Executive Chef Haruto Sato of Aurelia Bistro designed a rotating seasonal menu featuring roasted duck with yuzu glaze, handmade soba noodles, and Austrian apple strudel, while Harbor Roasters developed a low-acidity dark roast specifically formulated to hold its aroma at high cabin altitudes.</p><p>\"Passengers on twelve-hour overnight flights notice every detail of cabin comfort,\" said Amara Diallo, SkyBridge's Director of Passenger Experience. \"In addition to quieter engines and wider economy legroom, we wanted the food and coffee to feel genuinely regional rather than generic airline fare.\"</p><p>Introductory round-trip fares go on sale September 15 through the SkyBridge website and authorized travel agencies. Members of the SkyBridge Rewards program who book before October 10 will earn double mileage credits and complimentary priority boarding on flights completed prior to March 31.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "A new nonstop airline route featuring upgraded dining options",
+          "B": "A corporate merger between an airline and a European restaurant group",
+          "C": "A runway expansion project at Vienna International Airport",
+          "D": "A revised luggage allowance for SkyBridge Rewards members"
+        },
+        "correct_option": "A",
+        "explanation": "Thông cáo báo chí công bố đường bay thẳng mới của SkyBridge Airlines nối Vienna với vùng Kyoto–Osaka (4 chuyến/tuần) kết hợp thực đơn cao cấp từ Aurelia Bistro và cà phê Harbor Roasters.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "What advantage of the new route is noted in the first paragraph?",
+        "options": {
+          "A": "Daily morning and late-evening departures",
+          "B": "Substantially shorter travel times than connecting flights",
+          "C": "Lower ticket taxes for regional business travelers",
+          "D": "Complimentary rail transfers between Osaka and Kyoto"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1 cho biết tuyến bay thẳng mới giúp rút ngắn gần 4 giờ so với các hành trình một chặng dừng hiện tại ('will trim nearly four hours off existing one-stop itineraries').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 170,
+        "content": "In paragraph 2, the word \"hold\" is closest in meaning to",
+        "options": {
+          "A": "host",
+          "B": "delay",
+          "C": "retain",
+          "D": "grip"
+        },
+        "correct_option": "C",
+        "explanation": "Trong ngữ cảnh 'formulated to hold its aroma at high cabin altitudes' (được điều chế để giữ được hương thơm ở độ cao khoang máy bay), 'hold' đồng nghĩa với 'retain' (giữ lại, duy trì).",
+        "skill_tags": ["part7_vocab_in_context"]
+      },
+      {
+        "question_number": 171,
+        "content": "Which of the following is NOT mentioned as a feature of the new service or promotion?",
+        "options": {
+          "A": "Quieter aircraft engines",
+          "B": "Double mileage credits for early loyalty bookings",
+          "C": "Priority boarding for qualifying rewards members",
+          "D": "Free airport lounge upgrades for economy passengers"
+        },
+        "correct_option": "D",
+        "explanation": "Bài có nhắc động cơ êm hơn ('quieter engines'), nhân đôi dặm bay ('double mileage credits') và ưu tiên lên máy bay ('complimentary priority boarding'), nhưng KHÔNG hề nhắc tới việc nâng hạng phòng chờ miễn phí cho khách phổ thông.",
+        "skill_tags": ["part7_not_true"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Industry Feature — How Cultural Venues Are Reinventing Evening Hospitality",
+        "content": "<p><strong>AFTER HOURS: HOW CULTURAL VENUES ARE REIMAGINING EVENING HOSPITALITY</strong><br><em>Hospitality &amp; Culture Quarterly — Autumn Issue</em></p><p>For decades, art museums and historic banquet halls operated on predictable daytime calendars, closing their doors promptly at five o'clock while surrounding theater districts came alive. [1] Today, facing rising building maintenance costs and shifting audience expectations, cultural directors from Vienna to Montreal are transforming quiet weekday evenings into vibrant culinary and performance showcases.</p><p>At Vienna's Veranda Museum, curator Yuna Park launched \"Gallery Nights,\" pairing late-hour access to rotating sculpture exhibits with chamber music recitals and curated tasting menus. [2] Since the program debuted eighteen months ago, Thursday evening attendance has climbed by 42 percent, with nearly half of ticket buyers visiting the museum for the first time.</p><p>Banquet venues are following a similar blueprint. Grandview Banquet Hall in Montreal recently renovated its riverside conservatory so it can host intimate acoustic theater alongside seasonal multi-course dinners. Operations director Marco Silva explains that combining live staging with fine dining stabilizes revenue during slower autumn and winter months when corporate conferences and weddings decline. [3] Local specialty suppliers—such as Melbourne-based Harbor Roasters, which trains venue baristas to craft espresso pairings for dessert courses—have also seen a surge in institutional contracts.</p><p>Still, blending hospitality with preservation demands careful planning. Event coordinator Chloe Bennett notes that strict humidity controls, low-heat induction kitchens, and sound-dampening draperies are essential to protect fragile artwork and historic woodwork. [4] When executed thoughtfully, however, after-hours programming turns traditional landmarks into self-sustaining neighborhood hubs.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "What is the article mainly about?",
+        "options": {
+          "A": "Declining ticket sales at traditional theaters across Europe",
+          "B": "Cultural venues expanding into evening dining and live events",
+          "C": "Public funding programs for restoring antique museum furniture",
+          "D": "Specialty coffee chains opening cafés inside international airports"
+        },
+        "correct_option": "B",
+        "explanation": "Toàn bài viết về xu hướng các bảo tàng và sảnh tiệc lịch sử (như Veranda Museum, Grandview Banquet Hall) mở rộng hoạt động buổi tối kết hợp ẩm thực và biểu diễn trực tiếp.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 173,
+        "content": "What outcome of Veranda Museum's \"Gallery Nights\" program is reported?",
+        "options": {
+          "A": "Daytime admission fees were reduced by nearly half.",
+          "B": "Chamber ensembles now perform every afternoon at five o'clock.",
+          "C": "Private wedding bookings doubled over eighteen months.",
+          "D": "Thursday evening visits rose sharply, attracting many newcomers."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 2 nêu kết quả: lượng khách tối thứ Năm tăng 42% và gần một nửa người mua vé là lần đầu đến bảo tàng ('Thursday evening attendance has climbed by 42 percent, with nearly half of ticket buyers visiting the museum for the first time').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 174,
+        "content": "According to Ms. Bennett, why are specialized kitchens and humidity controls needed?",
+        "options": {
+          "A": "To lower electricity costs during cold winter evenings",
+          "B": "To speed up espresso preparation during theater intermissions",
+          "C": "To safeguard delicate artworks and historic woodwork",
+          "D": "To comply with outdoor patio seating regulations"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn cuối dẫn lời Chloe Bennett: kiểm soát độ ẩm nghiêm ngặt, bếp từ tỏa nhiệt thấp và rèm tiêu âm là rất cần thiết để bảo vệ tác phẩm nghệ thuật mong manh và kết cấu gỗ lịch sử ('essential to protect fragile artwork and historic woodwork').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This steady off-peak income has already funded new acoustic panels and upgraded stage lighting throughout the building.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Cụm 'This steady off-peak income' (nguồn thu ổn định mùa thấp điểm này) liên kết trực tiếp với câu trước vị trí [3] về việc ổn định doanh thu trong các tháng thu đông vắng khách ('stabilizes revenue during slower autumn and winter months'), đồng thời nói tiếp về đầu tư âm thanh và ánh sáng sân khấu cho Grandview Banquet Hall.",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

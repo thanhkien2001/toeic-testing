@@ -96,7 +96,7 @@ function clearHighlights() {
                     v-for="(item, idx) in passages"
                     :key="idx"
                     type="button"
-                    class="px-2.5 py-1 rounded-[3px] font-mono text-xs font-semibold font-semibold border flex items-center gap-1.5 cursor-pointer transition-colors"
+                    class="px-2.5 py-1 rounded-[3px] text-xs font-bold border flex items-center gap-1.5 cursor-pointer transition-colors"
                     :class="
                         activeDocIdx === idx
                             ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
@@ -112,7 +112,7 @@ function clearHighlights() {
             <div class="flex items-center gap-1.5">
                 <button
                     type="button"
-                    class="px-2 py-1 rounded-[3px] font-mono text-xs font-semibold border flex items-center gap-1 cursor-pointer transition-colors"
+                    class="px-2.5 py-1 rounded-[3px] text-xs font-bold border flex items-center gap-1 cursor-pointer transition-colors"
                     :class="
                         highlightEnabled
                             ? 'bg-[#FBF2DE] border-[#C98A1A] text-[#14231F] font-bold'

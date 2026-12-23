@@ -1,0 +1,291 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-02-q01.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) A worker is sealing a cardboard carton with packing tape.\n(B) A woman in a safety vest is pointing a handheld scanner at a box.\n(C) Wooden pallets are being unloaded from the back of a freight truck.\n(D) Several employees are stacking shipping crates onto an upper rack.",
+      "explanation": "Trong ảnh, một nữ nhân viên mặc áo bảo hộ phản quang đang cầm thiết bị quét cầm tay hướng về phía thùng các-tông lớn đặt trên pallet gỗ ('pointing a handheld scanner at a box'). Chọn (B). (A) sai động từ 'sealing with packing tape', (C) bẫy bị động tiếp diễn 'are being unloaded' và không có xe tải, (D) sai vì trong ảnh chỉ có một người và không xếp thùng lên kệ cao.",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-02-q02.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) Technicians are inspecting network cables along a narrow corridor.\n(B) Server racks are being moved across a tiled floor.\n(C) Storage cartons have been piled up in the middle of an aisle.\n(D) Rows of equipment cabinets line both sides of a tiled walkway.",
+      "explanation": "Ảnh chụp hành lang phòng máy chủ không có người: hai dãy tủ thiết bị chạy dọc hai bên lối đi lát gạch ('Rows of equipment cabinets line both sides of a tiled walkway'). Chọn (D). (A) nhắc đến người không xuất hiện trong ảnh, (B) bẫy bị động tiếp diễn 'are being moved', (C) sai vì lối đi ở giữa hoàn toàn trống trải.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-02-q03.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) A traffic cone sits beside a yellow post at the entrance of an empty bay.\n(B) A cargo van is backing up toward a raised loading platform.\n(C) The doors inside the loading bay have been left wide open.\n(D) Shipping crates are being stacked near a concrete pillar.",
+      "explanation": "Ảnh chụp khu vực bốc dỡ hàng trống (không có người và xe): một chóp giao thông màu cam đặt ngay cạnh trụ kim loại màu vàng ở lối vào ('A traffic cone sits beside a yellow post at the entrance of an empty bay'). Chọn (A). (B) sai vì không có xe tải, (C) sai vì tất cả cửa bên trong đều đóng kín, (D) bẫy bị động tiếp diễn 'are being stacked' và không có thùng hàng.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-02-q04.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) A laptop computer has been folded closed on top of a pile of books.\n(B) Documents are being signed with a pen next to a keyboard.\n(C) An open laptop rests on a wooden desk beside a stack of books.\n(D) Several smartphones are lined up beneath a desk lamp.",
+      "explanation": "Ảnh chụp từ trên xuống mặt bàn gỗ không có người: một chiếc máy tính xách tay đang mở nằm trên mặt bàn gỗ bên cạnh chồng sách ('An open laptop rests on a wooden desk beside a stack of books'). Chọn (C). (A) sai trạng thái 'folded closed' và vị trí trên chồng sách, (B) bẫy bị động tiếp diễn 'are being signed', (D) sai số lượng vì trên bàn chỉ có một điện thoại.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-02-q05.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Large cranes overlook rows of shipping containers stacked along a pier.\n(B) Cargo containers are being lowered onto the deck of a moored vessel.\n(C) Dockworkers are inspecting freight crates beside the waterline.\n(D) Passenger ferries are crossing the harbor in front of the terminal.",
+      "explanation": "Ảnh chụp cảng container ven biển không có người và không có tàu cập bến: các cần cẩu lớn sừng sững phía trên những dãy container xếp chồng dọc cầu cảng ('Large cranes overlook rows of shipping containers stacked along a pier'). Chọn (A). (B) bẫy bị động tiếp diễn và không có tàu neo đậu, (C) không có công nhân bến cảng, (D) mặt nước phía trước hoàn toàn trống.",
+      "skill_tags": ["part1_outdoor_scene"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-02-q06.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) A fire has been lit inside the dark stone fireplace.\n(B) Visitors are browsing volumes along an upper balcony.\n(C) Open reference books are scattered across the wooden desk.\n(D) A decorative metal railing borders an upper level of bookshelves.",
+      "explanation": "Ảnh chụp nội thất thư viện gỗ hai tầng không có người: một lan can kim loại hoa văn chạy dọc tầng kệ sách phía trên ('A decorative metal railing borders an upper level of bookshelves'). Chọn (D). (A) sai vì lò sưởi không đốt lửa, (B) không có người trong phòng, (C) mặt bàn gỗ không có sách mở rải rác.",
+      "skill_tags": ["part1_interior_scene"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Who is overseeing the customs compliance audit for our Rotterdam shipments?\n(A) In the third-floor compliance wing.\n(B) Yes, the audit finished last quarter.\n(C) Henrik Lindholm took over that portfolio last week.",
+      "explanation": "Câu hỏi 'Who' hỏi người phụ trách cuộc kiểm toán tuân thủ hải quan → chọn (C) nêu tên Henrik Lindholm đã tiếp quản mảng đó tuần trước. (A) lặp từ 'compliance' nhưng trả lời địa điểm, (B) bẫy Yes/No cho câu hỏi Wh-.",
+      "skill_tags": ["part2_wh_who", "trap_word_repeat"]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Has NorthGrid Cloud completed the database migration for our European clients?\n(A) The final batch is still syncing as we speak.\n(B) Yes, it's been quite cloudy all morning.\n(C) To our primary data center in Hamburg.",
+      "explanation": "Câu hỏi Yes/No được trả lời gián tiếp bằng (A): lô dữ liệu cuối cùng vẫn đang đồng bộ ('still syncing'), ngầm báo quá trình di chuyển dữ liệu chưa xong. (B) bẫy gần âm 'Cloud' – 'cloudy', (C) trả lời sai sang địa điểm.",
+      "skill_tags": ["part2_indirect_response", "trap_similar_sound"]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Where did you archive the signed bills of lading from Crestline Marine?\n(A) Every vessel has to clear inspection first.\n(B) They're uploaded to the shared compliance drive.\n(C) No, Crestline Marine sent an electronic invoice.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi lưu trữ vận đơn đã ký → chọn (B) chỉ vị trí lưu trên ổ đĩa tuân thủ dùng chung ('shared compliance drive'). (A) bẫy liên tưởng chủ đề hàng hải, (C) bẫy Yes/No và lặp tên Crestline Marine.",
+      "skill_tags": ["part2_wh_where", "trap_word_repeat"]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Our SaaS rollout in Singapore is falling behind schedule because of legacy software conflicts.\n(A) I scheduled my flight to Singapore for Tuesday.\n(B) Let's bring Nadia Okafor's integration team onto the call.\n(C) The software license was renewed annually.",
+      "explanation": "Câu trần thuật nêu sự cố triển khai phần mềm SaaS tại Singapore bị chậm tiến độ → chọn (B) đề xuất giải pháp thực tế là mời nhóm tích hợp của Nadia Okafor tham gia cuộc họp. (A) và (C) bẫy lặp từ 'schedule', 'Singapore', 'software'.",
+      "skill_tags": ["part2_statement", "trap_word_repeat"]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: When will the container ship from Busan be assigned a berth at the terminal?\n(A) At Pier Four, near the refrigerated warehouse.\n(B) Congratulations on the birth of your nephew.\n(C) Port control hasn't released the afternoon docking schedule yet.",
+      "explanation": "Câu hỏi 'When' được trả lời gián tiếp bằng (C): bộ phận điều phối cảng chưa công bố lịch cập bến buổi chiều nên chưa rõ thời điểm. (A) trả lời nơi chốn, (B) bẫy từ đồng âm kinh điển 'berth' (vị trí cập tàu) – 'birth' (sự ra đời).",
+      "skill_tags": ["part2_wh_when", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Should we route the urgent robotics parts through Veltro Freight or HarborLink Logistics?\n(A) Whichever carrier can guarantee customs clearance by Thursday.\n(B) Yes, the parts are already packed in crates.\n(C) The factory tour starts at the main route.",
+      "explanation": "Câu hỏi lựa chọn 'A or B' được trả lời gián tiếp bằng điều kiện ưu tiên: chọn (A) 'hãng vận chuyển nào đảm bảo thông quan trước thứ Năm thì chọn hãng đó'. (B) bẫy Yes/No cho câu hỏi lựa chọn, (C) lặp từ 'route'.",
+      "skill_tags": ["part2_choice_question", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why was the server maintenance window pushed back to Sunday midnight?\n(A) Please keep the windows closed in the control room.\n(B) About four hours, if everything runs smoothly.\n(C) To avoid disrupting peak order processing in Asia.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do dời khung giờ bảo trì máy chủ → chọn (C) nêu mục đích tránh gián đoạn giờ cao điểm xử lý đơn hàng tại châu Á. (A) bẫy từ đa nghĩa 'window' (khung giờ vs cửa sổ), (B) trả lời thời lượng.",
+      "skill_tags": ["part2_wh_why", "trap_homonym"]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Didn't Kenzo Sato already sign off on the automated conveyor specifications?\n(A) The sign outside the loading bay needs repainting.\n(B) He's waiting for updated load-capacity metrics from engineering.\n(C) On the second floor of the Seattle assembly plant.",
+      "explanation": "Câu hỏi phủ định xác nhận xem Kenzo Sato đã phê duyệt thông số băng chuyền chưa → chọn (B) trả lời gián tiếp rằng anh ấy vẫn đang chờ số liệu tải trọng cập nhật từ bộ phận kỹ thuật (tức là chưa duyệt). (A) bẫy từ đa nghĩa 'sign off' – 'sign', (C) trả lời nơi chốn.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: How long does it take to recalibrate the optical sensors on Kova Robotics' packaging line?\n(A) Mateo Delgado ran the last diagnostic—I'd check with him.\n(B) No, the optical sensors are brand new.\n(C) Roughly twenty meters along the south wall.",
+      "explanation": "Câu hỏi 'How long' hỏi thời gian hiệu chỉnh cảm biến quang học → chọn (A) trả lời gián tiếp bằng cách gợi ý hỏi Mateo Delgado là người chạy chẩn đoán gần nhất. (B) bẫy Yes/No và lặp từ, (C) bẫy hiểu nhầm 'How long' sang chiều dài vật lý (20 mét).",
+      "skill_tags": ["part2_how_long", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Would you mind reviewing the tariff codes on this export declaration before noon?\n(A) Not at all—leave the folder on my desk.\n(B) Yes, the tariff rate on steel doubled last year.\n(C) At the customs office near the south pier.",
+      "explanation": "Câu yêu cầu lịch sự 'Would you mind...' → chọn (A) 'Not at all' (không phiền chút nào) và bảo để hồ sơ trên bàn. (B) bẫy lặp từ 'tariff' và dùng 'Yes' lệch nghĩa yêu cầu, (C) trả lời địa điểm.",
+      "skill_tags": ["part2_request", "trap_word_repeat"]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: The cooling units in Server Hall B are running five degrees above our threshold.\n(A) We have five new technicians starting next Monday.\n(B) The main conference hall seats three hundred guests.\n(C) I'll alert the facilities engineer immediately.",
+      "explanation": "Câu trần thuật cảnh báo hệ thống làm mát phòng máy chủ vượt ngưỡng 5 độ → chọn (C) phản hồi phù hợp bằng hành động báo ngay cho kỹ sư cơ sở vật chất. (A) bẫy lặp số 'five', (B) lặp từ 'hall'.",
+      "skill_tags": ["part2_statement", "trap_word_repeat"]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Which cloud region should we select for the backup failover cluster?\n(A) Because our uptime guarantee requires redundancy.\n(B) I'd go with whichever facility offers the lowest latency.\n(C) Claire Vance backed up her car into the garage.",
+      "explanation": "Câu hỏi 'Which' hỏi chọn khu vực máy chủ đám mây nào → chọn (B) trả lời gián tiếp dựa trên tiêu chí độ trễ thấp nhất ('whichever facility offers the lowest latency'). (A) trả lời cho 'Why', (C) bẫy từ đa nghĩa 'backup' (sao lưu) – 'backed up' (lùi xe).",
+      "skill_tags": ["part2_wh_which", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The freight surcharge from Hamburg went up again this month, didn't it?\n(A) The elevator only goes up to the tenth floor.\n(B) Unfortunately yes—fuel costs drove a six-percent hike.\n(C) I'm afraid I haven't been to Hamburg yet.",
+      "explanation": "Câu hỏi đuôi xác nhận phụ phí vận tải từ Hamburg vừa tăng → chọn (B) xác nhận đúng và giải thích nguyên nhân do chi phí nhiên liệu tăng 6%. (A) bẫy lặp cụm 'goes up', (C) lặp tên thành phố 'Hamburg'.",
+      "skill_tags": ["part2_tag_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Who is taking over vendor negotiations once Priya Nair transfers to Seattle?\n(A) By express air freight next Wednesday.\n(B) The transfer fee was waived under our contract.\n(C) Hasn't executive leadership circulated that memo yet?",
+      "explanation": "Câu hỏi 'Who' nhưng đáp án (C) trả lời gián tiếp bằng một câu hỏi ngược ('Ban lãnh đạo vẫn chưa gửi thông báo đó sao?') — dạng trả lời gián tiếp nâng cao đặc trưng của TOEIC Part 2. (A) trả lời phương thức/thời gian, (B) lặp từ 'transfer' khác nghĩa.",
+      "skill_tags": ["part2_wh_who", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Are the revised safety protocols taking effect next quarter or at the start of next year?\n(A) Neither—management moved the rollout up to this Monday.\n(B) A quarter of the warehouse staff attended the seminar.\n(C) Yes, safety inspections are conducted weekly.",
+      "explanation": "Câu hỏi lựa chọn 'next quarter or at the start of next year' → chọn (A) 'Neither' (không phải cả hai) và nêu rõ ban quản lý đã đẩy sớm lịch áp dụng sang thứ Hai tuần này. (B) bẫy từ đa nghĩa 'quarter' (quý vs một phần tư), (C) bẫy Yes/No.",
+      "skill_tags": ["part2_choice_question", "trap_homonym"]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Why didn't Owen Gallagher join the enterprise onboarding briefing?\n(A) At the corner of Fourth Avenue and Pine.\n(B) Actually, he dialed in remotely from the Rotterdam terminal.\n(C) Because the brief was printed on recycled paper.",
+      "explanation": "Câu hỏi 'Why' giả định Owen không dự họp, nhưng (B) phản hồi gián tiếp bằng cách đính chính tiền đề: thực ra anh ấy đã kết nối trực tuyến từ cảng Rotterdam. (A) trả lời nơi chốn, (C) bẫy gần âm 'briefing' – 'brief'.",
+      "skill_tags": ["part2_wh_why", "part2_indirect_response", "trap_similar_sound"]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why don't we consolidate the two Busan shipments into a single forty-foot container?\n(A) The container yard closes at six o'clock.\n(B) Because forty employees volunteered for overtime.\n(C) Good call—that should trim our port handling fees.",
+      "explanation": "Cấu trúc 'Why don't we...' đưa ra đề xuất gộp hai lô hàng Busan vào một container → chọn (C) đồng tình ('Good call') và nêu lợi ích tiết kiệm phí làm hàng tại cảng. (A) lặp từ 'container', (B) bẫy trả lời 'Because' cho câu đề nghị và lặp số 'forty'.",
+      "skill_tags": ["part2_suggestion", "trap_word_repeat"]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Where are we staging the spare circuit boards for Kova Robotics' urgent order?\n(A) The board of directors meets every Friday.\n(B) They're scheduled to arrive by Tuesday morning.\n(C) Farah Mansour reorganized Bay Six—she'll know the exact shelf.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi tập kết bo mạch dự phòng → chọn (C) trả lời gián tiếp bằng cách giới thiệu hỏi Farah Mansour vì cô ấy vừa sắp xếp lại Khu 6. (A) bẫy từ đa nghĩa 'board' (bo mạch vs hội đồng quản trị), (B) trả lời thời gian.",
+      "skill_tags": ["part2_wh_where", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Haven't the customs brokers submitted the revised certificates of origin yet?\n(A) They uploaded them to the portal twenty minutes ago.\n(B) No, the coffee beans originated in Colombia.\n(C) It's a very reasonable brokerage commission.",
+      "explanation": "Câu hỏi phủ định hỏi bên môi giới hải quan đã nộp giấy chứng nhận xuất xứ sửa đổi chưa → chọn (A) xác nhận họ vừa tải lên cổng hệ thống cách đây 20 phút. (B) và (C) bẫy từ cùng họ 'origin – originated', 'brokers – brokerage'.",
+      "skill_tags": ["part2_negative_question", "trap_similar_sound"]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: How did the engineering team resolve the power-draw spike in Rack Twelve?\n(A) Yes, the power went out during the storm.\n(B) By redistributing three high-load servers across adjacent cabinets.\n(C) Twelve engineers attended the safety seminar.",
+      "explanation": "Câu hỏi 'How' hỏi cách đội kỹ thuật xử lý sự cố tăng công suất đột biến → chọn (B) 'By redistributing...' nêu phương pháp phân bổ lại máy chủ tải cao sang các tủ kế bên. (A) bẫy Yes/No và lặp từ 'power', (C) lặp số 'Twelve' và từ 'engineers'.",
+      "skill_tags": ["part2_wh_how", "trap_word_repeat"]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Are all regional warehouses using the new inventory-tracking dashboard now?\n(A) Only the Seattle and Rotterdam hubs have switched over so far.\n(B) I left my car keys on the dashboard.\n(C) We tracked down the missing pallet yesterday.",
+      "explanation": "Câu hỏi Yes/No hỏi toàn bộ kho khu vực đã dùng bảng điều khiển mới chưa → chọn (A) trả lời gián tiếp mang nghĩa chưa hoàn toàn (hiện mới chỉ có trung tâm Seattle và Rotterdam chuyển sang). (B) bẫy đa nghĩa 'dashboard' (bảng điều khiển phần mềm vs bảng táp-lô ô tô), (C) lặp từ 'track'.",
+      "skill_tags": ["part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: When does our service-level agreement with NorthGrid Cloud come up for renewal?\n(A) It guarantees ninety-nine-point-nine percent uptime.\n(B) In the legal department's contract archive.\n(C) Right at the close of the third fiscal quarter.",
+      "explanation": "Câu hỏi 'When' hỏi thời điểm gia hạn thỏa thuận mức dịch vụ (SLA) → chọn (C) nêu mốc thời gian cụ thể là cuối quý tài chính thứ ba. (A) bẫy liên tưởng nội dung SLA, (B) trả lời nơi chốn.",
+      "skill_tags": ["part2_wh_when"]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Would you rather review the port congestion forecast now or wait until after the carrier briefing?\n(A) The morning weather forecast calls for heavy fog.\n(B) Let's wait so we have the latest arrival estimates first.\n(C) Yes, the briefing lasted nearly an hour.",
+      "explanation": "Câu hỏi lựa chọn 'now or wait until after...' → chọn (B) chốt phương án chờ để có số liệu ước tính tàu đến mới nhất trước. (A) bẫy lặp từ 'forecast' sang dự báo thời tiết, (C) bẫy Yes/No cho câu hỏi lựa chọn.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: What caused the cold-chain alert on HarborLink Logistics' refrigerated container?\n(A) A faulty door seal let warm air leak inside.\n(B) Yes, the seafood shipment needs refrigeration.\n(C) I caught a terrible cold on my trip to Busan.",
+      "explanation": "Câu hỏi 'What caused...' hỏi nguyên nhân cảnh báo chuỗi lạnh → chọn (A) nêu nguyên nhân kỹ thuật là gioăng cửa bị hỏng làm khí nóng lọt vào. (B) bẫy Yes/No, (C) bẫy đồng âm khác nghĩa 'cold-chain' (chuỗi lạnh) – 'caught a cold' (bị cảm lạnh).",
+      "skill_tags": ["part2_wh_what", "trap_homonym"]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Claire Vance still hasn't received access credentials for the enterprise analytics sandbox.\n(A) The children were playing in the sandbox outside.\n(B) Really? IT promised to provision her account before lunch.\n(C) She presented the annual analytics report in Singapore.",
+      "explanation": "Câu trần thuật thông báo Claire Vance vẫn chưa nhận được quyền truy cập môi trường thử nghiệm → chọn (B) bày tỏ ngạc nhiên và nhắc bộ phận IT đã hứa cấp tài khoản trước bữa trưa. (A) bẫy từ đa nghĩa 'sandbox' (môi trường thử nghiệm phần mềm vs hố cát), (C) lặp từ 'analytics'.",
+      "skill_tags": ["part2_statement", "trap_homonym"]
+    }
+  ]
+}

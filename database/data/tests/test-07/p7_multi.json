@@ -1,0 +1,494 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Hearthstone Bakery (Portland) — Weekend Group Orders",
+        "content": "<div class=\"doc-header\"><strong>HEARTHSTONE BAKERY — PORTLAND</strong><br><em>Weekend Pastry &amp; Bread Group Orders</em></div><p>Freshly baked every morning in Portland, our group boxes are ideal for apartment socials, book clubs, and neighborhood meetings.</p><table class=\"toeic-table\"><thead><tr><th>Item Name</th><th>Item Code</th><th>Contents</th><th>Price</th></tr></thead><tbody><tr><td>Morning Loaf Box</td><td>HB-101</td><td>2 sourdough loaves &amp; berry jam</td><td>$24</td></tr><tr><td>Almond Croissant Box</td><td>HB-202</td><td>10 flaky almond croissants</td><td>$30</td></tr><tr><td>Cinnamon Roll Tray</td><td>HB-303</td><td>12 warm cinnamon rolls</td><td>$36</td></tr><tr><td>Berry Tart Platter</td><td>HB-404</td><td>18 mini seasonal berry tarts</td><td>$45</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Weekend Order &amp; Delivery Policies:</strong></p><ul><li><strong>Saturday Cutoff:</strong> Orders for Saturday pickup or delivery must be placed by <strong>Thursday at 2:00 P.M.</strong> Any Saturday request received after 2:00 P.M. on Thursday is automatically moved to <strong>Sunday morning (9:00–11:00 A.M.)</strong>.</li><li><strong>Local Delivery:</strong> Orders totaling <strong>$100 or more</strong> qualify for <strong>free</strong> local delivery within Portland. Orders under $100 have a flat <strong>$12 delivery fee</strong>.</li><li><strong>Weekend Staffing Note:</strong> Head baker <strong>Noah Jenkins</strong> will be away at a regional food fair this Saturday morning. Assistant baker <strong>Tessa Morales</strong> will handle all Saturday pickups and deliveries until 11:00 A.M.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Weekend Pastry Order for Elm Street Apartments",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Emily Scott &lt;emily.scott@elmstreetliving.org&gt;<br><strong>To:</strong> Hearthstone Bakery &lt;orders@hearthstonebakery.com&gt;<br><strong>Date:</strong> Thursday, October 8, 3:45 P.M.<br><strong>Subject:</strong> Group Pastry Order for Saturday Social</div><p>Hello Hearthstone Bakery team,</p><p>I am organizing our monthly resident coffee social at Elm Street Apartments in Portland this weekend, and we would love to serve your pastries. Could you please prepare <strong>two boxes of HB-202</strong>, <strong>one Cinnamon Roll Tray</strong>, and <strong>one Morning Loaf Box</strong>?</p><p>Our social starts at 10:00 A.M. on Saturday, October 10, so we would like delivery to our main lobby at <strong>9:30 A.M. on Saturday</strong> if possible. Please let me know if our order arrives in time for Saturday morning and confirm the final amount we will owe on delivery.</p><p>Best regards,<br><strong>Emily Scott</strong><br>Resident Coordinator, Elm Street Apartments</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the Web page, who will manage Saturday morning orders until 11:00 A.M.?",
+        "options": {
+          "A": "Noah Jenkins",
+          "B": "Tessa Morales",
+          "C": "Emily Scott",
+          "D": "A regional fair organizer"
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo trên trang web (văn bản 1) cho biết thợ làm bánh chính Noah Jenkins đi dự hội chợ ẩm thực sáng thứ Bảy, nên trợ lý Tessa Morales sẽ phụ trách toàn bộ đơn hàng đến 11:00 A.M. → chọn (B).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 177,
+        "content": "Which item did Ms. Scott order two boxes of?",
+        "options": {
+          "A": "Morning Loaf Box",
+          "B": "Cinnamon Roll Tray",
+          "C": "Berry Tart Platter",
+          "D": "Almond Croissant Box"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), Emily Scott đặt 'two boxes of HB-202'. Tra bảng sản phẩm trên trang web (văn bản 1), mã HB-202 là Almond Croissant Box → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 178,
+        "content": "Why is Ms. Scott placing a bakery order?",
+        "options": {
+          "A": "For a resident coffee gathering at an apartment building",
+          "B": "For a staff meeting at a neighborhood library",
+          "C": "For a regional food fair in Portland",
+          "D": "For a school fundraising event"
+        },
+        "correct_option": "A",
+        "explanation": "Trong email (văn bản 2), Emily Scott viết cô đang tổ chức buổi gặp mặt uống cà phê hằng tháng cho cư dân tại khu căn hộ Elm Street Apartments ('monthly resident coffee social at Elm Street Apartments') → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 179,
+        "content": "Under Hearthstone Bakery's policy, when will Ms. Scott's order most likely be delivered?",
+        "options": {
+          "A": "Friday afternoon, October 9",
+          "B": "Saturday morning, October 10",
+          "C": "Sunday morning, October 11",
+          "D": "Monday morning, October 12"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Trang web (văn bản 1) quy định đơn giao thứ Bảy phải đặt trước 2:00 P.M. thứ Năm, nếu đặt muộn hơn sẽ tự động chuyển sang sáng Chủ nhật (9:00–11:00 A.M.). Email (văn bản 2) được gửi lúc 3:45 P.M. thứ Năm ngày 8/10 (trễ hạn 2:00 P.M.), nên đơn hàng sẽ được giao vào sáng Chủ nhật 11/10 → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 180,
+        "content": "How much will Ms. Scott pay in total for her order, including delivery?",
+        "options": {
+          "A": "$108",
+          "B": "$120",
+          "C": "$132",
+          "D": "$144"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Email đặt 2 hộp HB-202 (Almond Croissant Box: 2 × $30 = $60), 1 Cinnamon Roll Tray ($36) và 1 Morning Loaf Box ($24). Tổng tiền bánh: $60 + $36 + $24 = $120. Vì đơn từ $100 trở lên được miễn phí giao hàng tại Portland ($0), tổng cộng cô Scott trả $120 → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Pulse Fitness Studio (Auckland) — Membership Plans & Studio Notice",
+        "content": "<div class=\"notice-box\"><p><strong>PULSE FITNESS STUDIO — AUCKLAND</strong><br><strong>Autumn Membership Guide &amp; Facility Rules</strong></p><p>Whether you enjoy sunrise stretching or evening cycling, Pulse Fitness Studio has a flexible pass for your weekly routine.</p></div><table class=\"toeic-table\"><thead><tr><th>Pass Name</th><th>Price</th><th>Access Hours</th><th>Extra Benefits</th></tr></thead><tbody><tr><td>Morning Mover Pass</td><td>NZ$65 / month</td><td>Weekdays, 6:00 A.M.–11:00 A.M.</td><td>Free towel service</td></tr><tr><td>All-Day Unlimited</td><td>NZ$95 / month</td><td>All hours, 7 days a week</td><td>1 free guest pass per month</td></tr><tr><td>10-Class Flex Pack</td><td>NZ$140 (valid 4 months)</td><td>Any class time</td><td>Shareable with 1 family member</td></tr></tbody></table><p><strong>Important Studio Updates:</strong></p><ul><li><strong>Evening Locker Rule:</strong> Please empty all hallway lockers by <strong>9:30 P.M.</strong> every evening so staff can clean the changing area.</li><li><strong>Cycling Spin Schedule:</strong> Coach <strong>Maya Gupta</strong> leads high-energy Cycling Spin classes every <strong>Tuesday and Thursday at 6:30 P.M.</strong></li><li><strong>Autumn Referral Bonus:</strong> If a friend joins on any monthly pass before October 31 using your referral code, you receive a <strong>NZ$20 credit</strong> toward your next monthly bill.</li><li><strong>Student Discount:</strong> Full-time students receive 10% off monthly passes (not valid on the 10-Class Flex Pack).</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Member Support Chat — Pulse Fitness Studio (October 14)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Ji-Hoon Seo (4:10 P.M.):</span> Hi Maya! I currently have the Morning Mover Pass, and I would like to switch to the All-Day Unlimited pass starting November 1. My work hours changed, so I want to start taking your Tuesday 6:30 P.M. Cycling Spin class and also bring my brother once a month.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Maya Gupta (4:14 P.M.):</span> Welcome to the evening crew, Ji-Hoon! I will update your account so the All-Day Unlimited plan begins on November 1. That pass will cover my 6:30 P.M. spin class and includes one free guest visit each month for your brother.</div><div class=\"chat-msg\"><span class=\"sender\">Ji-Hoon Seo (4:17 P.M.):</span> Awesome! Also, my friend Oliver Grant signed up for the Morning Mover Pass yesterday, October 13, using my referral code. Since I am not a student, does that referral credit still apply to my November 1 bill?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Maya Gupta (4:21 P.M.):</span> Yes, definitely! Because Oliver joined on a monthly pass before October 31, the referral credit will be automatically taken off your November 1 payment. Just one quick reminder for your Tuesday spin classes: be sure to clear your hallway locker before 9:30 P.M.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the studio notice?",
+        "options": {
+          "A": "To announce a price increase for morning classes",
+          "B": "To hire a new Cycling Spin instructor in Auckland",
+          "C": "To explain membership passes and studio guidelines",
+          "D": "To advertise a weekend marathon event"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo (văn bản 1) giới thiệu bảng các gói thành viên (Morning Mover Pass, All-Day Unlimited, 10-Class Flex Pack) cùng các quy định và ưu đãi của phòng tập Pulse Fitness Studio → chọn (C).",
+        "skill_tags": [
+          "part7_main_purpose"
+        ]
+      },
+      {
+        "question_number": 182,
+        "content": "According to the notice, what must members do by 9:30 P.M. daily?",
+        "options": {
+          "A": "Remove their belongings from hallway lockers",
+          "B": "Return borrowed towels to the front desk",
+          "C": "Sign up for the next morning's spin class",
+          "D": "Check out any guest visitors"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Evening Locker Rule trong thông báo (văn bản 1) yêu cầu học viên dọn trống tủ đồ ở hành lang trước 9:30 P.M. mỗi tối ('empty all hallway lockers by 9:30 P.M.') để nhân viên vệ sinh → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 183,
+        "content": "Why does Mr. Seo need to upgrade from the Morning Mover Pass?",
+        "options": {
+          "A": "His current pass is valid for only four months.",
+          "B": "He wants to share his pass with three coworkers.",
+          "C": "Morning classes are canceled during autumn.",
+          "D": "His current pass does not cover evening classes or guest visits."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Trong đoạn chat (văn bản 2), Ji-Hoon Seo muốn học lớp đạp xe lúc 6:30 P.M. thứ Ba và dẫn em trai đi cùng mỗi tháng một lần. Tra bảng ở văn bản 1, gói Morning Mover Pass hiện tại của anh chỉ dùng được buổi sáng ngày thường (6:00–11:00 A.M.) và không có vé khách miễn phí, nên anh phải đổi sang All-Day Unlimited → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 184,
+        "content": "How much will Mr. Seo pay for his November 1 membership bill?",
+        "options": {
+          "A": "NZ$65",
+          "B": "NZ$75",
+          "C": "NZ$85",
+          "D": "NZ$95"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Gói All-Day Unlimited mà Ji-Hoon Seo nâng cấp từ ngày 1/11 có giá NZ$95/tháng (văn bản 1). Vì bạn anh là Oliver Grant đăng ký gói tháng trước 31/10 bằng mã giới thiệu, anh được giảm NZ$20 theo chương trình Autumn Referral Bonus (văn bản 1 & 2). Số tiền phải trả: NZ$95 − NZ$20 = NZ$75 → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 185,
+        "content": "What is stated about Oliver Grant?",
+        "options": {
+          "A": "He teaches Cycling Spin on Thursday evenings.",
+          "B": "He purchased a 10-Class Flex Pack.",
+          "C": "He joined Pulse Fitness Studio on October 13.",
+          "D": "He is Mr. Seo's younger brother."
+        },
+        "correct_option": "C",
+        "explanation": "Trong đoạn chat ngày 14/10 (văn bản 2), Ji-Hoon Seo nói bạn anh là Oliver Grant đã đăng ký gói Morning Mover Pass vào ngày hôm qua, tức 13/10 ('signed up for the Morning Mover Pass yesterday, October 13') → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Cedar Cycle Shop (Edinburgh) — Online Commuter Catalog",
+        "content": "<div class=\"doc-header\"><strong>CEDAR CYCLE SHOP — EDINBURGH</strong><br><em>Everyday Gear for City Riders</em></div><table class=\"toeic-table\"><thead><tr><th>Product Name</th><th>Item SKU</th><th>Price</th></tr></thead><tbody><tr><td>All-Weather Pannier Bag</td><td>CC-101</td><td>£55</td></tr><tr><td>USB Rechargeable Light Set</td><td>CC-204</td><td>£35</td></tr><tr><td>Steel Frame U-Lock</td><td>CC-308</td><td>£40</td></tr><tr><td>Commuter Safety Helmet</td><td>CC-412</td><td>£60</td></tr></tbody></table><p><strong>Online Order Policies:</strong></p><ul><li><strong>Bundle Discount:</strong> Orders containing <strong>three or more different accessories</strong> receive an automatic <strong>£15 discount</strong> off the subtotal.</li><li><strong>Local Delivery:</strong> Standard Edinburgh bike-courier delivery is <strong>£8</strong>, or <strong>FREE</strong> when the post-discount subtotal is <strong>£120 or more</strong>.</li><li><strong>Returns &amp; Exchanges:</strong> Unused items in original packaging may be returned or exchanged within <strong>21 days</strong> of the delivery date.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Order Invoice — Cedar Cycle Shop (#CC-8824)",
+        "content": "<div class=\"doc-header\"><strong>CEDAR CYCLE SHOP — ORDER RECEIPT</strong><br><strong>Order #:</strong> CC-8824 · <strong>Order Date:</strong> November 2 · <strong>Delivered:</strong> November 5<br><strong>Customer:</strong> Nina Kowalski (Edinburgh)</div><table class=\"toeic-table\"><thead><tr><th>Item Description</th><th>Qty</th><th>Price</th></tr></thead><tbody><tr><td>All-Weather Pannier Bag (CC-101)</td><td>1</td><td>£55</td></tr><tr><td>Steel Frame U-Lock (CC-308)</td><td>1</td><td>£40</td></tr><tr><td>Commuter Safety Helmet (CC-412)</td><td>1</td><td>£60</td></tr></tbody></table><p><strong>Payment Summary:</strong><br>Pre-Discount Subtotal: £155<br>Bundle Discount (3 different accessories): −£15<br>Post-Discount Subtotal: £140<br>Edinburgh Courier Delivery: £8<br><strong>Total Paid: £148</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Customer Support Chat — Cedar Cycle Shop (November 12)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Nina Kowalski (10:05 A.M.):</span> Good morning! My order #CC-8824 arrived on November 5, and I noticed two things. First, I was billed £8 for delivery even though my post-discount subtotal was over £120.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Jack Foster [Cedar Cycle Shop] (10:09 A.M.):</span> Hello Nina! I am so sorry about that—our checkout system should have given you free shipping on a £140 subtotal. I will definitely refund that £8 fee. What was the second item?</div><div class=\"chat-msg\"><span class=\"sender\">Nina Kowalski (10:12 A.M.):</span> I received a U-lock as a birthday gift yesterday, so my Steel Frame U-Lock from your shop is still unopened in its box. Instead of a straight return, could I exchange it for one USB Rechargeable Light Set?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Jack Foster [Cedar Cycle Shop] (10:16 A.M.):</span> Of course! Since you are exchanging it for another accessory, your order still has three different items, so you keep both the £15 bundle discount and free shipping. As soon as you drop off or mail back the unopened U-Lock before the exchange deadline, we will ship the Light Set and refund both the price difference and the £8 shipping error.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog page, how much is the discount for buying three or more different accessories?",
+        "options": {
+          "A": "£15",
+          "B": "£8",
+          "C": "£21",
+          "D": "£35"
+        },
+        "correct_option": "A",
+        "explanation": "Mục Bundle Discount trên trang danh mục (văn bản 1) nêu rõ đơn hàng có từ 3 phụ kiện khác nhau trở lên được tự động giảm £15 trên tổng tiền hàng → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 187,
+        "content": "Why was the £8 delivery charge on Invoice #CC-8824 an error?",
+        "options": {
+          "A": "The Steel Frame U-Lock always ships free of charge.",
+          "B": "All orders placed in November qualify for free courier delivery.",
+          "C": "The post-discount subtotal exceeded the £120 free-delivery minimum.",
+          "D": "Ms. Kowalski picked up her items directly at the Edinburgh store."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 1 và 2: Chính sách (văn bản 1) miễn phí giao hàng tại Edinburgh khi tổng tiền sau chiết khấu đạt từ £120 trở lên. Hóa đơn (văn bản 2) có tổng sau chiết khấu là £140 (vượt £120), nhưng vẫn tính £8 phí giao hàng → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 188,
+        "content": "What is the latest date Ms. Kowalski can return the unopened Steel Frame U-Lock for her exchange?",
+        "options": {
+          "A": "November 19",
+          "B": "November 21",
+          "C": "November 23",
+          "D": "November 26"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Trang web (văn bản 1) quy định hàng chưa sử dụng được đổi trả trong vòng 21 ngày kể từ ngày giao hàng. Hóa đơn (văn bản 2) ghi ngày giao là November 5. Cộng 21 ngày: 5 + 21 = November 26 → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 189,
+        "content": "How much money will Cedar Cycle Shop refund Ms. Kowalski in total after the exchange and shipping correction?",
+        "options": {
+          "A": "£5",
+          "B": "£13",
+          "C": "£20",
+          "D": "£48"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: (1) Tiền chênh lệch khi đổi từ Steel Frame U-Lock (£40) sang USB Rechargeable Light Set (£35) là £40 − £35 = £5. (2) Cộng thêm £8 phí giao hàng bị tính nhầm. Tổng tiền được hoàn lại: £5 + £8 = £13 → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 190,
+        "content": "Why will Ms. Kowalski keep her £15 bundle discount after the exchange?",
+        "options": {
+          "A": "Her updated order still includes three different accessories.",
+          "B": "Jack Foster manually waived the three-item rule for her.",
+          "C": "Her birthday gift counts toward the store's bundle policy.",
+          "D": "The USB Rechargeable Light Set is already discounted by £15."
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (văn bản 3), Jack Foster giải thích vì cô đổi sang một phụ kiện khác (USB Rechargeable Light Set), đơn hàng của cô vẫn giữ đủ 3 món khác nhau (Pannier Bag, Helmet, Light Set) nên vẫn giữ nguyên mức giảm £15 và miễn phí vận chuyển → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Riverview Library (Madison) — Autumn Community Weekend Schedule",
+        "content": "<div class=\"doc-header\"><strong>RIVERVIEW LIBRARY — MADISON</strong><br><em>Autumn Community Weekend (November 14–15)</em></div><table class=\"toeic-table\"><thead><tr><th>Session</th><th>Leader</th><th>Date &amp; Time</th><th>Room</th><th>Seat Limit</th></tr></thead><tbody><tr><td>Session 1: Children's Storytelling Hour</td><td>Emily Scott</td><td>Sat, Nov 14 · 10:00–11:30 A.M.</td><td>Oak Room (Floor 1)</td><td>30</td></tr><tr><td>Session 2: Local Gardening &amp; Composting</td><td>Tessa Morales</td><td>Sat, Nov 14 · 1:00–2:30 P.M.</td><td>Maple Hall (Floor 2)</td><td>40</td></tr><tr><td>Session 3: Bicycle Repair Basics</td><td>Jack Foster</td><td>Sun, Nov 15 · 10:00–11:30 A.M.</td><td>Courtyard Patio</td><td>25</td></tr><tr><td>Session 4: Beginner Bread Baking Talk</td><td>Noah Jenkins</td><td>Sun, Nov 15 · 2:00–3:30 P.M.</td><td>Maple Hall (Floor 2)</td><td>40</td></tr></tbody></table><p><strong>Visitor Information:</strong></p><ul><li>All sessions are free. Printed activity guides are handed out <strong>only in Floor 1 rooms</strong>; Floor 2 and outdoor sessions use online handouts.</li><li>Guests who attend <strong>two or more sessions</strong> over the weekend can pick up a free <strong>Riverview Library Canvas Tote Bag</strong> at the Main Desk.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Staff Memo — Weekend Room & Speaker Updates",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Library Staff &amp; Weekend Session Leaders<br><strong>FROM:</strong> Maya Gupta, Program Director<br><strong>DATE:</strong> Thursday, November 12<br><strong>SUBJECT:</strong> Three Schedule Updates for This Weekend</div><p>Please take note of the following changes for our Autumn Community Weekend:</p><ul><li><strong>Session 2 Room Change:</strong> Sign-ups for <em>Local Gardening &amp; Composting</em> reached 48 people, which is over the 40-seat limit in Maple Hall. We are moving Session 2 to the <strong>Main Reading Room (Floor 2)</strong>, which seats 65 guests.</li><li><strong>Session 3 Weather Move:</strong> Because rain is forecast for Sunday morning, <em>Bicycle Repair Basics</em> is moving indoors from the Courtyard Patio to the <strong>Oak Room (Floor 1)</strong> at the same time. Printed activity guides will now be provided for that session.</li><li><strong>Session 4 Speaker Change:</strong> Baker <strong>Noah Jenkins</strong> has a Sunday afternoon flour delivery conflict and cannot attend. <strong>Tessa Morales</strong> has kindly agreed to step in and lead <em>Beginner Bread Baking Talk</em> in Maple Hall.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Weekend Plans & Room Question",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Oliver Grant &lt;oliver.grant@madisonmail.net&gt;<br><strong>To:</strong> Maya Gupta &lt;m.gupta@riverviewlibrary.org&gt;<br><strong>Date:</strong> Friday, November 13<br><strong>Subject:</strong> Questions About This Weekend's Library Events</div><p>Dear Maya,</p><p>I am excited for Riverview Library's Autumn Community Weekend! I registered for three sessions: <strong>Children's Storytelling Hour</strong> on Saturday morning with my niece, <strong>Local Gardening &amp; Composting</strong> on Saturday afternoon, and <strong>Bicycle Repair Basics</strong> on Sunday morning.</p><p>I have two quick questions before tomorrow. First, I heard the gardening session might be crowded—which room should I go to on Saturday afternoon? Second, since I like reading on paper, will printed activity guides be available at the Sunday morning bike repair workshop?</p><p>Also, my neighbor recommended Noah Jenkins's sourdough loaves, so I plan to stay until 3:30 P.M. on Sunday to ask Mr. Jenkins a few baking questions at his talk.</p><p>Thank you!<br><strong>Oliver Grant</strong></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the staff memo, why was Session 3 moved indoors?",
+        "options": {
+          "A": "More than 40 people registered for the workshop.",
+          "B": "Jack Foster requested a larger projector screen.",
+          "C": "The Courtyard Patio is closed for repairs.",
+          "D": "Rain is expected on Sunday morning."
+        },
+        "correct_option": "D",
+        "explanation": "Bản ghi nhớ (văn bản 2) ghi rõ: 'Because rain is forecast for Sunday morning, Bicycle Repair Basics is moving indoors from the Courtyard Patio to the Oak Room (Floor 1)' (do dự báo có mưa sáng Chủ nhật) → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will Mr. Grant attend Saturday afternoon's gardening session?",
+        "options": {
+          "A": "Oak Room (Floor 1)",
+          "B": "Main Reading Room (Floor 2)",
+          "C": "Maple Hall (Floor 2)",
+          "D": "Courtyard Patio"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Oliver Grant đăng ký buổi Local Gardening & Composting chiều thứ Bảy. Theo bảng lịch (văn bản 1), đây là Session 2 ban đầu đặt ở Maple Hall. Tuy nhiên, bản ghi nhớ (văn bản 2) thông báo chuyển Session 2 sang Main Reading Room (Floor 2) do có 48 người đăng ký → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 193,
+        "content": "Will Mr. Grant receive a printed activity guide at the Bicycle Repair Basics workshop?",
+        "options": {
+          "A": "Yes, because the session was moved to a Floor 1 room.",
+          "B": "Yes, because printed guides are provided for all Sunday sessions.",
+          "C": "No, because bike repair classes only offer online handouts.",
+          "D": "No, because Courtyard Patio sessions do not include handouts."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: Bảng lịch (văn bản 1) quy định tài liệu in chỉ phát tại các phòng tầng 1 (Floor 1). Bản ghi nhớ (văn bản 2) chuyển buổi Bicycle Repair Basics vào phòng Oak Room (Floor 1) và xác nhận sẽ có tài liệu in cho buổi này → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 194,
+        "content": "What schedule update is Mr. Grant unaware of in his email?",
+        "options": {
+          "A": "Children's Storytelling Hour has been shortened to one hour.",
+          "B": "The Saturday afternoon gardening workshop was canceled.",
+          "C": "Noah Jenkins will not be leading the Sunday afternoon baking talk.",
+          "D": "All sessions require a small fee at the door."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 2 và 3: Trong email (văn bản 3), Oliver Grant dự định ở lại đến 3:30 P.M. Chủ nhật để hỏi Noah Jenkins tại buổi nói chuyện làm bánh. Tuy nhiên, bản ghi nhớ (văn bản 2) thông báo Noah Jenkins bận giao hàng nên Tessa Morales sẽ dẫn buổi Session 4 (Beginner Bread Baking Talk) thay ông → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 195,
+        "content": "What free item can Mr. Grant collect at the Main Desk?",
+        "options": {
+          "A": "A sourdough starter jar",
+          "B": "A garden seed packet",
+          "C": "A bicycle repair manual",
+          "D": "A library canvas tote bag"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 3: Bảng thông tin (văn bản 1) nêu khách tham dự từ 2 buổi trở lên được nhận miễn phí 1 chiếc túi vải Riverview Library Canvas Tote Bag tại quầy Main Desk. Email (văn bản 3) cho thấy ông Grant đã đăng ký 3 buổi (và còn định dự thêm buổi thứ 4) → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Galway Community News — GreenVale Market Opens New Covered Pavilion",
+        "content": "<div class=\"doc-header\"><strong>GALWAY COMMUNITY NEWS</strong><br><em>Published October 20</em></div><p><strong>GreenVale Market</strong> in Galway will unveil its new wooden covered pavilion this Saturday, October 24, giving local shoppers a dry place to browse rain or shine. The market runs every Saturday from 8:00 A.M. to 2:00 P.M.</p><p>The new pavilion adds twelve booths featuring organic vegetable growers, handmade clothing makers, and artisan bakers. Market Coordinator <strong>Emily Scott</strong> said the expansion is designed to keep shoppers comfortable during Galway's wet autumn mornings and <strong>boost</strong> weekend foot traffic for small neighborhood businesses.</p><p>Visitors arriving by bicycle can use free bike parking beside the West Gate. Saturday highlights also include a free bread tasting table hosted by <strong>Hearthstone Bakery</strong> and live acoustic music from <strong>10:00 A.M. to 12:00 P.M.</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Opening Weekend Recap & Saturday Updates",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Emily Scott &lt;emily@greenvalemarket.ie&gt;<br><strong>To:</strong> All GreenVale Market Vendors<br><strong>Date:</strong> Monday, October 26<br><strong>Subject:</strong> Great Opening Weekend &amp; Changes for October 31</div><p>Dear Vendors,</p><p>Thank you for making our October 24 pavilion opening a huge success—over 1,400 visitors stopped by despite the late-morning rain shower! Based on Saturday's feedback, we are making three quick improvements before next Saturday, October 31:</p><ul><li><strong>More Bike Parking:</strong> The 15 bike stands at the West Gate filled up quickly during the mid-morning rush. We are installing <strong>15 additional bike stands</strong> by Friday afternoon so cyclists won't have to wait.</li><li><strong>Electrical Outlet Fix:</strong> At 11:15 A.M. on Saturday, a power strip at <strong>Stall 4 (Clover Knitwear)</strong> tripped, leaving their card reader offline for 20 minutes. An electrician replaced the faulty outlet this morning.</li><li><strong>Music Time Shift:</strong> Starting October 31, our live acoustic music set will run from <strong>10:30 A.M. to 12:30 P.M.</strong> instead of 10:00 A.M. to 12:00 P.M. to give lunch shoppers more time to enjoy the performance.</li></ul><p>See you Saturday,<br><strong>Emily Scott</strong>, Market Coordinator</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "form",
+        "title": "GreenVale Market — Visitor Feedback Form",
+        "content": "<div class=\"doc-header\"><strong>VISITOR FEEDBACK FORM — GREENVALE MARKET (GALWAY)</strong><br><strong>Visitor Name:</strong> Jack Foster · <strong>Visit Date:</strong> Saturday, October 24 · <strong>Rating:</strong> 4 / 5 Stars</div><p><strong>Comments:</strong> I rode my bicycle to the market and arrived at the West Gate at 10:45 A.M. Every bike stand was taken, so I waited about five minutes for a spot to open up. Once inside, I really enjoyed the new covered pavilion—it kept everyone dry when a rain shower started around 11:00 A.M., and the free bread samples at the tasting table were delicious!</p><p>My only small frustration happened around 11:20 A.M. when I tried to buy a wool scarf at Stall 4. Their card machine wasn't working, so I had to pay with cash instead. Still, I caught the last half hour of the live acoustic music before leaving at noon. I plan to come back next Saturday morning, October 31, arriving right at <strong>10:00 A.M.</strong> so I can hear the music right from the start!</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "According to the news article, which of the following is NOT mentioned as a Saturday offering at GreenVale Market?",
+        "options": {
+          "A": "Live acoustic music",
+          "B": "A bread tasting table",
+          "C": "Handmade clothing booths",
+          "D": "Evening cooking classes"
+        },
+        "correct_option": "D",
+        "explanation": "Bài báo (văn bản 1) có nhắc đến gian hàng quần áo thủ công ('handmade clothing makers'), quầy nếm bánh mì miễn phí ('bread tasting table') và nhạc acoustic trực tiếp ('live acoustic music'), nhưng không nhắc đến lớp học nấu ăn buổi tối (và chợ chỉ mở đến 2:00 P.M.) → chọn (D).",
+        "skill_tags": [
+          "part7_not_true"
+        ]
+      },
+      {
+        "question_number": 197,
+        "content": "In the news article, the word \"boost\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "increase",
+          "B": "delay",
+          "C": "replace",
+          "D": "inspect"
+        },
+        "correct_option": "A",
+        "explanation": "Trong ngữ cảnh 'keep shoppers comfortable... and boost weekend foot traffic' (giúp khách thoải mái và thúc đẩy/tăng lượng khách ghé thăm cuối tuần), từ 'boost' đồng nghĩa với 'increase' (tăng cường) → chọn (A).",
+        "skill_tags": [
+          "part7_vocab_in_context"
+        ]
+      },
+      {
+        "question_number": 198,
+        "content": "Why did Mr. Foster have to pay cash at Stall 4?",
+        "options": {
+          "A": "Clover Knitwear does not accept cards during rainy weather.",
+          "B": "He arrived after the market's 2:00 P.M. closing time.",
+          "C": "A tripped power strip knocked the stall's card reader offline.",
+          "D": "Wool scarves are sold only on a cash-only basis."
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Phiếu góp ý (văn bản 3) cho biết lúc 11:20 A.M. ngày 24/10, máy quẹt thẻ ở Stall 4 không hoạt động nên Jack Foster phải trả tiền mặt. Email nội bộ (văn bản 2) giải thích lúc 11:15 A.M. ngày thứ Bảy đó, ổ cắm điện tại Stall 4 (Clover Knitwear) bị nhảy át khiến máy quẹt thẻ mất kết nối trong 20 phút (từ 11:15 đến 11:35 A.M.) → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 199,
+        "content": "What improvement will Mr. Foster likely notice at the West Gate on October 31?",
+        "options": {
+          "A": "The covered pavilion will be moved closer to the street.",
+          "B": "Fifteen more bicycle stands will be available for riders.",
+          "C": "A second bread tasting table will open near the entrance.",
+          "D": "Electricians will be handing out free coffee to cyclists."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối văn bản 2 và 3: Phiếu góp ý (văn bản 3) cho biết Jack Foster phải đợi 5 phút vì giá để xe đạp ở West Gate kín chỗ. Email (văn bản 2) xác nhận chợ sẽ lắp thêm 15 giá để xe đạp nữa tại West Gate trước ngày thứ Bảy 31/10 → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 200,
+        "content": "What will most likely happen if Mr. Foster arrives at 10:00 A.M. on Saturday, October 31?",
+        "options": {
+          "A": "He will miss the first thirty minutes of the live music.",
+          "B": "He will find the covered pavilion closed until 10:30 A.M.",
+          "C": "He will wait thirty minutes for the live music to begin.",
+          "D": "He will arrive too late to visit Hearthstone Bakery's table."
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Bài báo (văn bản 1) cho biết nhạc sống ban đầu diễn ra từ 10:00 A.M. – 12:00 P.M., nên Jack Foster (văn bản 3) dự định đến đúng 10:00 A.M. ngày 31/10 để nghe từ đầu. Tuy nhiên, email nội bộ (văn bản 2) thông báo từ ngày 31/10, lịch nhạc sống chuyển sang 10:30 A.M. – 12:30 P.M. Vì vậy nếu đến lúc 10:00 A.M., anh sẽ phải đợi 30 phút nhạc mới bắt đầu → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  }
+]

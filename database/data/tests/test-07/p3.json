@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Noah, did the almond flour delivery arrive at Hearthstone Bakery this morning? We need it for the fifty croissants ordered by the city museum.\nM (UK): Not yet, Emily. I just called the driver, and his truck got stuck in traffic on the bridge near downtown Portland. He expects to reach our back door around ten o'clock.\nW (US): Oh no, the museum staff is picking up the boxes at eleven. That only gives us one hour to bake everything.\nM (UK): Don't worry. We still have two unopened bags of almond flour in the basement pantry, so we can start mixing the dough right away.\nW (US): Good catch! I'll preheat the second oven while you bring those bags upstairs.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why is the woman concerned about the museum's order?",
+        "options": {
+          "A": "The museum staff asked to double the number of croissants",
+          "B": "A needed ingredient delivery is delayed in traffic",
+          "C": "One of the bakery ovens stopped heating properly",
+          "D": "The bakery driver delivered the boxes to the wrong address"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ lo lắng vì đơn giao bột hạnh nhân chưa tới trong khi nhân viên bảo tàng sẽ đến lấy 50 chiếc bánh sừng bò lúc 11 giờ, còn xe giao hàng đang bị kẹt xe trên cầu ('his truck got stuck in traffic on the bridge').",
+        "skill_tags": ["part3_problem", "part3_reason"]
+      },
+      {
+        "question_number": 33,
+        "content": "How do the speakers solve the problem?",
+        "options": {
+          "A": "By asking the museum to pick up the order later",
+          "B": "By borrowing baking supplies from a nearby café",
+          "C": "By switching the recipe to plain wheat flour",
+          "D": "By using extra almond flour stored in the basement"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam cho biết tiệm vẫn còn hai bao bột hạnh nhân chưa mở trong tủ kho tầng hầm nên họ có thể trộn bột ngay lập tức ('two unopened bags of almond flour in the basement pantry').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Turn on an additional oven",
+          "B": "Call the delivery driver for an update",
+          "C": "Carry the flour bags up from the basement",
+          "D": "Pack the finished pastries into boxes"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ nói cô sẽ bật làm nóng trước chiếc lò nướng thứ hai trong khi người nam mang bột lên ('I'll preheat the second oven').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Tessa, the painters are finishing the front hallway at Riverview Library on Friday afternoon. Should we keep Saturday's neighborhood book club in the small study room?\nW (CA): Actually, thirty-five people signed up online this week, and our Edinburgh branch newsletter just featured the event.\nM (AU): That room only holds fifteen chairs.\nW (CA): Exactly. Let's move the meeting to the second-floor community hall instead. It has plenty of seating and a projector for the author's slides.\nM (AU): Great idea. I'll update the event page on our website and put a reminder sign on the study room door.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Hiring painters for the front hallway",
+          "B": "Ordering new chairs for a study room",
+          "C": "Moving a library event to a larger space",
+          "D": "Writing an article for a branch newsletter"
+        },
+        "correct_option": "C",
+        "explanation": "Hai nhân viên thư viện Riverview ở Edinburgh bàn việc chuyển câu lạc bộ sách thứ Bảy từ phòng học nhỏ sang hội trường cộng đồng ở tầng hai vì số người đăng ký quá đông.",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"That room only holds fifteen chairs.\"?",
+        "options": {
+          "A": "The study room is too small for the registered group",
+          "B": "The library needs to buy twenty additional chairs",
+          "C": "Several chairs were removed for hallway painting",
+          "D": "Online registration for the book club should be closed"
+        },
+        "correct_option": "A",
+        "explanation": "Ngay sau khi người nữ báo có 35 người đăng ký trực tuyến, người nam đáp 'That room only holds fifteen chairs', ngụ ý phòng học nhỏ không đủ chỗ cho tất cả người tham dự.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What will the man do?",
+        "options": {
+          "A": "Set up a projector on the second floor",
+          "B": "Send an e-mail to the guest author",
+          "C": "Check the fresh paint in the front hallway",
+          "D": "Update the website and post a door sign"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nam nói sẽ cập nhật trang sự kiện trên website và dán biển nhắc nhở trên cửa phòng học ('update the event page on our website and put a reminder sign on the study room door').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for arriving early at GreenVale Market, everyone. Have you checked the weather report for Madison today?\nM (UK): Yes, Maya. Heavy rain is expected around noon, so shoppers won't want to stand in the open parking lot.\nW2 (US): Fortunately, the park office let us use the covered wooden pavilion near the fountain. Most of the vegetable and honey stands can easily fit under that roof.\nW1 (US): That's a big help, Nina. Jack, could you help the apple farmer move his crates under the pavilion before customers arrive at eight?\nM (UK): Sure thing. I'll grab a rolling cart from the storage shed and help him right now.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What problem do the speakers mention about today's market?",
+        "options": {
+          "A": "The storage shed lock is broken",
+          "B": "Heavy rain is expected around midday",
+          "C": "Several vegetable stands arrived late",
+          "D": "The parking lot is closed for repairs"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam (Jack) cho biết dự báo thời tiết ở Madison có mưa lớn vào khoảng trưa nên khách hàng sẽ không muốn đứng ở bãi đỗ xe ngoài trời ('Heavy rain is expected around noon').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 39,
+        "content": "What did the park office allow the market to use?",
+        "options": {
+          "A": "An indoor ticket booth",
+          "B": "Extra folding tables",
+          "C": "A covered wooden pavilion",
+          "D": "A larger parking area"
+        },
+        "correct_option": "C",
+        "explanation": "Nina (W2) thông báo văn phòng công viên đã cho phép chợ sử dụng khu nhà mái che bằng gỗ gần đài phun nước ('the covered wooden pavilion near the fountain').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What will Jack do right now?",
+        "options": {
+          "A": "Help a vendor move apple crates",
+          "B": "Open the market gates at eight o'clock",
+          "C": "Put up signs near the fountain",
+          "D": "Count the honey jars in the shed"
+        },
+        "correct_option": "A",
+        "explanation": "Maya nhờ Jack giúp người bán táo chuyển các thùng táo vào dưới mái che trước 8 giờ, và Jack đồng ý lấy xe đẩy để giúp ngay ('help the apple farmer move his crates under the pavilion').",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Hi, I'm interested in joining Pulse Fitness Studio here in Auckland. Do you offer evening spin and stretching classes after work?\nM (CA): Welcome! Yes, I'm Ji-Hoon, one of the front-desk coordinators. We have classes every weekday evening starting at five-thirty and seven o'clock.\nW (AU): That fits my schedule well. Do I need to bring my own yoga mat and bath towel?\nM (CA): We provide clean mats at no extra charge, though members usually bring their own towels. Also, first-time visitors get a free one-week trial pass.\nW (AU): Wonderful! Could I sign up for the trial pass and book tonight's seven o'clock stretching class?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why is the woman visiting Pulse Fitness Studio?",
+        "options": {
+          "A": "To apply for a front-desk coordinator job",
+          "B": "To return a borrowed yoga mat",
+          "C": "To cancel a weekend spin reservation",
+          "D": "To inquire about joining evening fitness classes"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ mở đầu bằng việc nói cô muốn tham gia phòng tập Pulse Fitness Studio ở Auckland và hỏi về các lớp đạp xe, giãn cơ buổi tối sau giờ làm.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 42,
+        "content": "What does the man say is provided free of charge?",
+        "options": {
+          "A": "Bath towels",
+          "B": "Exercise mats",
+          "C": "Water bottles",
+          "D": "Locker keys"
+        },
+        "correct_option": "B",
+        "explanation": "Ji-Hoon cho biết phòng tập cung cấp sẵn thảm tập sạch miễn phí, còn hội viên thường tự mang khăn tắm ('We provide clean mats at no extra charge').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the woman ask to do?",
+        "options": {
+          "A": "Tour the locker room",
+          "B": "Meet the spin instructor",
+          "C": "Sign up for a trial pass and an evening class",
+          "D": "Purchase a yearly membership"
+        },
+        "correct_option": "C",
+        "explanation": "Ở lượt cuối, người nữ hỏi đăng ký thẻ tập thử một tuần miễn phí và đặt chỗ cho lớp giãn cơ lúc 7 giờ tối nay ('sign up for the trial pass and book tonight's seven o'clock stretching class').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (US): Good morning. I ride my bicycle to work across Galway every day, and lately my gears have been clicking and my brakes feel a little loose.\nW (UK): I can help with that here at Cedar Cycle Shop. Do you need your bike back today, or can you leave it with us overnight?\nM (US): Leaving it overnight is fine—I can take the bus home tonight and pick it up tomorrow afternoon. I don't need new fenders or replacement cables, just a solid adjustment and a clean chain.\nW (UK): Perfect. That package will cover everything you need.\nM (US): Great, here are my keys and phone number so you can text me when it's ready.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Cedar Cycle Shop — Commuter Bike Service Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Services Included</th><th>Completion Time</th><th>Price</th></tr></thead><tbody><tr><td>Basic Safety Check</td><td>Tire inflation and brake pad inspection</td><td>Same day</td><td>$30</td></tr><tr><td>City Commuter Tune-Up</td><td>Brake adjustment, chain cleaning, and gear tuning</td><td>Next day</td><td>$55</td></tr><tr><td>Rain-Ready Special</td><td>Fender installation and chain lubrication</td><td>Two days</td><td>$70</td></tr><tr><td>Full Overhaul</td><td>Complete wheel, brake, and cable replacement</td><td>Three days</td><td>$120</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "What problem is the man having with his bicycle?",
+        "options": {
+          "A": "The gears are noisy and the brakes are loose",
+          "B": "Both tires have slow air leaks",
+          "C": "A rear fender fell off during his commute",
+          "D": "The bicycle lock key broke inside the frame"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nói bộ líp/số xe kêu lạch cạch và phanh hơi bị lỏng ('my gears have been clicking and my brakes feel a little loose').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. How much will the man pay for his service package?",
+        "options": {
+          "A": "$30",
+          "B": "$70",
+          "C": "$55",
+          "D": "$120"
+        },
+        "correct_option": "C",
+        "explanation": "Đối chiếu bảng: người nam cần chỉnh phanh, chỉnh số và làm sạch xích ('just a solid adjustment and a clean chain'), có thể lấy xe vào ngày mai ('Next day'), và không cần lắp chắn bùn hay thay dây cáp. Gói khớp hoàn toàn là City Commuter Tune-Up với giá $55.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "How will the man get home tonight?",
+        "options": {
+          "A": "By walking across town",
+          "B": "By riding a loaner bicycle",
+          "C": "By getting a ride from a coworker",
+          "D": "By taking the bus"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói anh có thể để xe qua đêm vì tối nay anh sẽ đi xe buýt về nhà ('I can take the bus home tonight').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Oliver, did you unpack the boxes of wool sweaters that arrived at our clothing boutique this morning?\nM (US): Yes, Nina, I just finished opening all four boxes. The colors look wonderful, especially the dark green cardigans, but none of the sweaters have price tags attached.\nW (CA): Oh, really? Our front display tables are already half empty.\nM (US): Understood. I'll print new barcode tags from the back-office computer right now so we can hang the sweaters before opening.\nW (CA): Thanks, Oliver. Once you bring out the first rack, I'll arrange them near the main entrance.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What issue did the man find with the new shipment?",
+        "options": {
+          "A": "Several boxes were damaged during delivery",
+          "B": "The sweaters arrived without price tags",
+          "C": "The supplier sent the wrong cardigan colors",
+          "D": "Some sizes were missing from the order"
+        },
+        "correct_option": "B",
+        "explanation": "Oliver báo đã mở cả bốn thùng áo len nhưng không chiếc áo nào có gắn nhãn giá ('none of the sweaters have price tags attached').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the woman imply when she says, \"Our front display tables are already half empty.\"?",
+        "options": {
+          "A": "The boutique should reduce the size of its front display area",
+          "B": "Customers did not like last week's autumn jackets",
+          "C": "She wants to move the entrance tables to the back room",
+          "D": "The new sweaters need to be placed on the sales floor quickly"
+        },
+        "correct_option": "D",
+        "explanation": "Khi nghe tin áo chưa có nhãn giá, Nina nói 'Our front display tables are already half empty' để ngụ ý hàng trưng bày phía trước đang vơi nhiều nên cần nhanh chóng đưa lô áo len mới ra bán trước giờ mở cửa.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "What will the man do next?",
+        "options": {
+          "A": "Print new barcode tags in the back office",
+          "B": "Call the clothing supplier to request tags",
+          "C": "Arrange the sweaters near the main entrance",
+          "D": "Unpack two more boxes from the stockroom"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt thứ tư, Oliver nói sẽ in ngay nhãn mã vạch mới từ máy tính trong văn phòng phía sau để kịp treo áo lên trước khi mở cửa ('print new barcode tags from the back-office computer right now').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (UK): Maya and Ji-Hoon, thanks for stopping by the apartment office. As you saw on the lobby notice, contractors are repainting the third-floor hallway this Thursday from nine to three.\nW (AU): I read the notice, Jack, and I'm glad the paint won't block our doors. Will the main elevator still be working while they paint?\nM1 (UK): Yes, the elevator will run normally. Only the west staircase will be closed so the paint can dry safely.\nM2 (CA): One question—my neighbor asked if residents need to move their bicycles from the hallway racks near the stairs.\nM1 (UK): Good point, Ji-Hoon. Please ask anyone on the third floor to store bikes inside their apartments on Thursday, and I'll tape an updated notice near the mailboxes.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Installing new bicycle racks in the lobby",
+          "B": "Scheduling routine elevator inspections",
+          "C": "Upcoming painting work in an apartment hallway",
+          "D": "Replacing old mailboxes on the ground floor"
+        },
+        "correct_option": "C",
+        "explanation": "Jack (M1) và hai cư dân Maya, Ji-Hoon trao đổi về thông báo sơn lại hành lang tầng ba tòa chung cư vào thứ Năm từ 9 giờ đến 3 giờ chiều.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 51,
+        "content": "Which area of the building will be closed on Thursday?",
+        "options": {
+          "A": "The west staircase",
+          "B": "The main elevator",
+          "C": "The apartment office",
+          "D": "The front lobby"
+        },
+        "correct_option": "A",
+        "explanation": "Jack cho biết thang máy chính vẫn chạy bình thường, chỉ có cầu thang bộ phía tây bị đóng để sơn khô an toàn ('Only the west staircase will be closed').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 52,
+        "content": "What does Jack say he will do?",
+        "options": {
+          "A": "Unlock a storage room for third-floor bikes",
+          "B": "Tape an updated notice near the mailboxes",
+          "C": "Meet the painting contractors at nine o'clock",
+          "D": "Deliver protective floor mats to residents"
+        },
+        "correct_option": "B",
+        "explanation": "Ở câu cuối, Jack nói anh sẽ dán thông báo cập nhật gần khu vực hòm thư ('tape an updated notice near the mailboxes').",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (UK): Jack, several regular customers at Hearthstone Bakery asked if we plan to open earlier on Saturday mornings. Right now our Auckland shop opens at eight.\nM (AU): I've heard the same request from neighborhood joggers and parents walking to the park. Moving Saturday opening to seven o'clock could bring in a lot more morning coffee sales.\nW (UK): Let's try seven o'clock starting next weekend. Also, should we add those new gluten-free blueberry muffins to the Saturday menu?\nM (AU): Definitely—we tested a batch yesterday and sold out before ten. Let's bake two trays this Saturday.\nW (UK): Sounds good. I'll change the opening hours on our front door sign before I leave today.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "Why do the speakers decide to open earlier on Saturdays?",
+        "options": {
+          "A": "A nearby park is hosting a weekend running race",
+          "B": "Morning bread deliveries will start arriving at six",
+          "C": "Another local bakery recently shortened its hours",
+          "D": "Regular customers have asked for earlier morning service"
+        },
+        "correct_option": "D",
+        "explanation": "Cả Emily và Jack đều nghe nhiều khách quen, người chạy bộ và phụ huynh đi dạo công viên hỏi về việc mở cửa sớm hơn vào sáng thứ Bảy.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 54,
+        "content": "What do the speakers say about the gluten-free blueberry muffins?",
+        "options": {
+          "A": "They take longer to bake than regular muffins",
+          "B": "They require a special order of fresh blueberries",
+          "C": "A test batch sold out quickly yesterday",
+          "D": "They will only be sold on weekday mornings"
+        },
+        "correct_option": "C",
+        "explanation": "Jack nói mẻ bánh nướng thử hôm qua đã bán hết sạch trước 10 giờ nên thứ Bảy này họ sẽ nướng hai khay ('we tested a batch yesterday and sold out before ten').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 55,
+        "content": "What will the woman do before leaving today?",
+        "options": {
+          "A": "Update the hours posted on the front door",
+          "B": "Order extra coffee cups for next weekend",
+          "C": "Bake two trays of blueberry muffins",
+          "D": "Send a text message to regular customers"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nữ nói sẽ sửa lại giờ mở cửa trên biển hiệu ở cửa trước trước khi ra về hôm nay ('change the opening hours on our front door sign before I leave today').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Excuse me, I'd like to sign up for one of the free community workshops here at Riverview Library.\nW (US): Of course! Here is our weekly schedule. Do you prefer morning or evening sessions?\nM (CA): I work full-time during the day from Monday through Friday, so I can only attend either on a weekday evening or on the weekend.\nW (US): That narrows it down to two options. However, our Saturday photography instructor, Noah Jenkins, is away this week, so his class has been canceled until next Saturday.\nM (CA): No problem—I've actually been updating my job application anyway, so the evening session will be very helpful. Which room do I go to?",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Riverview Library — Weekly Community Workshops",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Workshop</th><th>Day &amp; Time</th><th>Room</th><th>Instructor</th></tr></thead><tbody><tr><td>Basic Computer Skills</td><td>Tuesday, 10:00 A.M.</td><td>Room 104</td><td>Oliver Grant</td></tr><tr><td>Resume Writing Help</td><td>Wednesday, 6:00 P.M.</td><td>Room 202</td><td>Tessa Morales</td></tr><tr><td>Local Gardening Club</td><td>Thursday, 2:00 P.M.</td><td>Garden Patio</td><td>Maya Gupta</td></tr><tr><td>Digital Photo Editing</td><td>Saturday, 11:00 A.M.</td><td>Room 205</td><td>Noah Jenkins</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Why cannot the man attend daytime classes from Monday to Friday?",
+        "options": {
+          "A": "He takes a morning bus to another city",
+          "B": "He works full-time during those hours",
+          "C": "He volunteers at a community garden",
+          "D": "He has computer classes at a college"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam giải thích anh làm việc toàn thời gian vào ban ngày từ thứ Hai đến thứ Sáu nên chỉ tham gia được buổi tối trong tuần hoặc cuối tuần ('I work full-time during the day from Monday through Friday').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. Which room will the man go to for his workshop?",
+        "options": {
+          "A": "Room 104",
+          "B": "Room 205",
+          "C": "Garden Patio",
+          "D": "Room 202"
+        },
+        "correct_option": "D",
+        "explanation": "Đối chiếu bảng: loại hai lớp ban ngày thứ Ba (10:00 A.M.) và thứ Năm (2:00 P.M.). Lớp thứ Bảy (Digital Photo Editing của Noah Jenkins) tuần này bị hủy. Do đó người nam chọn lớp buổi tối viết hồ sơ xin việc (Resume Writing Help, tối thứ Tư 6:00 P.M.), diễn ra tại Room 202.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "Why is the Saturday workshop unavailable this week?",
+        "options": {
+          "A": "Room 205 is being cleaned",
+          "B": "Not enough people registered",
+          "C": "The instructor is out of town",
+          "D": "The library closes early on Saturdays"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ cho biết giảng viên lớp nhiếp ảnh thứ Bảy là Noah Jenkins đi vắng tuần này nên lớp bị hủy đến thứ Bảy tuần sau ('our Saturday photography instructor, Noah Jenkins, is away this week').",
+        "skill_tags": ["part3_detail", "part3_reason"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Noah, I just tried testing the wall speakers in Studio B at Pulse Fitness Studio, and no sound is coming out.\nM (UK): Oh no—your evening dance fitness class starts in ten minutes! Did you check if the amplifier cable is plugged in tightly?\nW (AU): Everything is plugged in, and the green power light is on, so the speaker itself might be broken. Half the class is already waiting in the lobby.\nM (UK): Let's not keep them waiting. We have a portable Bluetooth speaker behind the front desk that connects straight to your phone.\nW (AU): That will save the class! Could you bring it into Studio B while I let everyone in?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What problem is the woman experiencing in Studio B?",
+        "options": {
+          "A": "The wall speakers are not producing sound",
+          "B": "The studio lights will not turn on",
+          "C": "Her phone battery ran out before class",
+          "D": "An extension cable is missing from the wall"
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ báo cô vừa thử kiểm tra loa gắn tường ở Studio B nhưng không có âm thanh nào phát ra ('no sound is coming out').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"Half the class is already waiting in the lobby.\"?",
+        "options": {
+          "A": "Many students forgot to check in at the front desk",
+          "B": "They need to find a quick solution right away",
+          "C": "The lobby is too crowded for stretching exercises",
+          "D": "Today's dance class has fewer members than usual"
+        },
+        "correct_option": "B",
+        "explanation": "Lớp học sắp bắt đầu sau 10 phút và nửa lớp đã chờ ở sảnh; khi nói 'Half the class is already waiting in the lobby', người nữ ngụ ý họ không có thời gian sửa loa tường mà cần giải pháp thay thế ngay lập tức.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What does the woman ask Noah to do?",
+        "options": {
+          "A": "Move the class to another fitness room",
+          "B": "Call a technician to repair the amplifier",
+          "C": "Ask the waiting students to come back later",
+          "D": "Bring a portable speaker to Studio B"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nữ nhờ Noah mang chiếc loa Bluetooth di động vào Studio B trong lúc cô mở cửa cho học viên vào ('Could you bring it into Studio B while I let everyone in?').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Thanks for meeting before we open Cedar Cycle Shop today, Nina and Ji-Hoon. Are we ready for Saturday's free bicycle safety clinic for Portland commuters?\nW2 (AU): Almost, Emily. I checked our demo table and we have plenty of bike lights and safety vests, though we only have five spare helmets for riders to borrow.\nM (CA): I can ask the community center next door if they have extra helmets we can use for the afternoon. Also, do we need flyers for nearby apartment buildings?\nW1 (UK): Yes, please print thirty flyers and drop them off at the apartment lobbies along Oak Street.\nW2 (AU): And I'll set up two air pump stations by the sidewalk so people can check their tire pressure.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What are the speakers mainly organizing?",
+        "options": {
+          "A": "A discount sale on winter cycling jackets",
+          "B": "A group bicycle tour across Portland",
+          "C": "A free bicycle safety event for local commuters",
+          "D": "A repair class for neighborhood teenagers"
+        },
+        "correct_option": "C",
+        "explanation": "Emily (W1) mở đầu cuộc họp bàn công tác chuẩn bị cho buổi hướng dẫn an toàn xe đạp miễn phí vào thứ Bảy dành cho người đi làm bằng xe đạp ở Portland ('Saturday's free bicycle safety clinic for Portland commuters').",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 63,
+        "content": "What shortage does Nina mention?",
+        "options": {
+          "A": "There are only a few spare helmets available",
+          "B": "The shop ran out of rechargeable bike lights",
+          "C": "Not enough safety vests arrived from the supplier",
+          "D": "There is only one air pump working outside"
+        },
+        "correct_option": "A",
+        "explanation": "Nina (W2) báo bàn trưng bày có đủ đèn xe và áo phản quang, nhưng chỉ còn năm chiếc mũ bảo hiểm dự phòng để người tham gia mượn ('we only have five spare helmets for riders to borrow').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 64,
+        "content": "What does Emily ask Ji-Hoon to do?",
+        "options": {
+          "A": "Set up two tire pump stations on the sidewalk",
+          "B": "Deliver event flyers to nearby apartment lobbies",
+          "C": "Order extra helmets from the safety supplier",
+          "D": "Unlock the community center next door"
+        },
+        "correct_option": "B",
+        "explanation": "Khi Ji-Hoon hỏi có cần tờ rơi cho các tòa chung cư gần đó không, Emily nhờ anh in 30 tờ rơi và mang đặt tại sảnh các chung cư dọc đường Oak ('print thirty flyers and drop them off at the apartment lobbies along Oak Street').",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (US): Hi there. I bought this denim jacket at your boutique last Saturday, and it's a bit too tight across the shoulders. Could I exchange it for a larger size?\nW (CA): Of course! As long as you have your receipt and the tags are still on, we can exchange it right away. Let me check our rack for a large.\nM (US): Thank you, here's the receipt. By the way, if the sleeves on the large are slightly long, do you offer tailoring?\nW (CA): We don't do alterations inside the store, but our partner tailor next door gives our customers a twenty percent discount.\nM (US): That's very convenient. Let's try the large jacket first.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "Why did the man come to the boutique?",
+        "options": {
+          "A": "To pick up an altered denim coat",
+          "B": "To ask for a cash refund on a gift",
+          "C": "To apply a store discount coupon",
+          "D": "To exchange a jacket for a bigger size"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói chiếc áo khoác bò anh mua thứ Bảy tuần trước hơi chật vai và hỏi đổi sang cỡ lớn hơn ('exchange it for a larger size').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the woman require in order to process the exchange?",
+        "options": {
+          "A": "A store membership card",
+          "B": "The receipt and original tags",
+          "C": "Approval from the boutique manager",
+          "D": "The payment card used last Saturday"
+        },
+        "correct_option": "B",
+        "explanation": "Nhân viên cửa hàng cho biết chỉ cần khách có hóa đơn và mác áo vẫn còn nguyên thì có thể đổi ngay ('As long as you have your receipt and the tags are still on').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 67,
+        "content": "What does the woman say about tailoring services?",
+        "options": {
+          "A": "The boutique alters jacket sleeves for free",
+          "B": "Simple sleeve adjustments take three days",
+          "C": "A neighboring tailor offers customers a discount",
+          "D": "Denim jackets cannot be shortened"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ giải thích cửa hàng không sửa quần áo tại chỗ, nhưng tiệm may đối tác ngay bên cạnh giảm giá 20% cho khách của cửa hàng ('our partner tailor next door gives our customers a twenty percent discount').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (UK): Excuse me, I'm looking for Sunny Meadow Farm to buy apples here at GreenVale Market in Galway, but Stall 1 by the North Gate is empty.\nM (AU): Oh, they had to move today because of sidewalk repairs near the North Gate. They're temporarily sharing space right next to the stand that sells organic lettuce and herbs.\nW (UK): Great, thanks! And where can I pick up a loaf of fresh sourdough bread?\nM (AU): Hearthstone Bakery has sourdough loaves and rolls right by the central fountain.\nW (UK): Wonderful, I'll stop by the bakery first and then walk over to get my apples.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "GreenVale Market — Saturday Stall Directory",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Stall Number</th><th>Vendor Name</th><th>Main Products</th><th>Location</th></tr></thead><tbody><tr><td>Stall 1</td><td>Sunny Meadow Farm</td><td>Fresh apples and pears</td><td>North Gate</td></tr><tr><td>Stall 2</td><td>Hearthstone Bakery</td><td>Sourdough bread and rolls</td><td>Central Fountain</td></tr><tr><td>Stall 3</td><td>Bluebell Honey</td><td>Raw honey and beeswax</td><td>East Walkway</td></tr><tr><td>Stall 4</td><td>Emerald Greens</td><td>Organic lettuce and herbs</td><td>South Entrance</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why did Sunny Meadow Farm move from its usual spot?",
+        "options": {
+          "A": "Sidewalk repairs are taking place near the North Gate",
+          "B": "They ran out of apples early in the morning",
+          "C": "Their tent was damaged by strong winds",
+          "D": "They wanted a larger booth near the fountain"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam giải thích quầy Sunny Meadow Farm phải chuyển chỗ hôm nay vì vỉa hè gần cổng Bắc đang sửa chữa ('because of sidewalk repairs near the North Gate').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Where is Sunny Meadow Farm temporarily located today?",
+        "options": {
+          "A": "By the Central Fountain",
+          "B": "Along the East Walkway",
+          "C": "Near the South Entrance",
+          "D": "Outside the North Gate"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nói Sunny Meadow Farm hôm nay chuyển sang đứng cạnh quầy bán rau xà lách và rau thơm hữu cơ ('sharing space right next to the stand that sells organic lettuce and herbs'). Tra bảng: quầy bán 'Organic lettuce and herbs' (Emerald Greens, Stall 4) nằm ở South Entrance.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman probably do first?",
+        "options": {
+          "A": "Buy raw honey along the East Walkway",
+          "B": "Look for pears near the North Gate",
+          "C": "Ask Emerald Greens for fresh herbs",
+          "D": "Purchase bread at Hearthstone Bakery"
+        },
+        "correct_option": "D",
+        "explanation": "Ở câu cuối, người nữ nói cô sẽ ghé tiệm bánh mì trước rồi mới đi bộ qua lấy táo ('I'll stop by the bakery first and then walk over to get my apples'), tức đến Hearthstone Bakery mua bánh mì trước.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

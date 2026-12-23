@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, Mr. Brandt. This is Stephanie Ortiz calling from the service desk at AutoCare Motors in Munich. I'm updating you on the hybrid delivery van you brought in earlier this morning for its sixty-thousand-kilometer brake inspection. While testing the front wheels, our lead technician discovered a hairline crack in the left brake rotor that wasn't visible until the tire was removed. Because our local warehouse doesn't stock that heavy-duty part, we've ordered an expedited replacement from Stuttgart. The van won't be ready by five o'clock today as promised, so we've arranged a complimentary courtesy sedan for you. Please call me back to confirm whether you'll pick up the loaner car before we close at six.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is Ms. Ortiz calling Mr. Brandt?",
+        "options": {
+          "A": "To schedule a sixty-thousand-kilometer tire rotation",
+          "B": "To report a delay in repairing his vehicle",
+          "C": "To request payment for an expedited parts shipment",
+          "D": "To confirm the delivery address of a Munich warehouse"
+        },
+        "correct_option": "B",
+        "explanation": "Bà Ortiz gọi để thông báo chiếc xe tải giao hàng hybrid của ông Brandt sẽ không kịp hoàn thành lúc 5 giờ chiều nay như đã hứa do phải đặt linh kiện thay thế từ Stuttgart ('The van won't be ready by five o'clock today as promised').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "What issue did the technician find during the inspection?",
+        "options": {
+          "A": "A tire valve was leaking air overnight.",
+          "B": "The hybrid battery failed a voltage diagnostic test.",
+          "C": "A replacement brake pad from Stuttgart did not fit.",
+          "D": "One of the front brake rotors had a small crack."
+        },
+        "correct_option": "D",
+        "explanation": "Khi kiểm tra các bánh trước, kỹ thuật viên trưởng phát hiện một vết nứt mảnh ở đĩa phanh bên trái ('our lead technician discovered a hairline crack in the left brake rotor').",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does Ms. Ortiz ask Mr. Brandt to confirm?",
+        "options": {
+          "A": "Whether he plans to collect a temporary vehicle before six o'clock",
+          "B": "If he wants the cracked rotor shipped to his office",
+          "C": "When he can drop off the delivery van for inspection",
+          "D": "Whether AutoCare Motors should cancel the Stuttgart order"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối lời nhắn đề nghị ông Brandt gọi lại xác nhận xem ông có đến lấy xe mượn miễn phí trước giờ đóng cửa lúc 6 giờ hay không ('confirm whether you'll pick up the loaner car before we close at six').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Attention, Pacific Civic Transit passengers waiting at the San Francisco Bay Terminal. Due to road paving along Market Street this afternoon, all Route Fourteen airport express coaches will board at Bay Nine instead of their usual Bay Four departure lane. City commuter buses on Routes Seven and Twelve are unaffected and will continue loading on the upper plaza. To speed up boarding before the four-thirty rush, please open your mobile transit pass before stepping onto the curb, as cash fare boxes on express coaches are temporarily offline for software updates. Transit attendants near the luggage lockers can print paper boarding vouchers if your phone battery is low.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "What is the main purpose of the announcement?",
+        "options": {
+          "A": "To explain a permanent fare hike on city commuter routes",
+          "B": "To notify travelers that Market Street has reopened to traffic",
+          "C": "To announce a temporary boarding change and payment procedure for airport buses",
+          "D": "To warn passengers about delayed software updates at luggage lockers"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo cho hành khách biết xe buýt tốc hành ra sân bay Tuyến 14 tạm thời chuyển sang đón khách ở Cổng số 9 và hộp thu tiền mặt đang bảo trì nên hành khách cần dùng vé điện tử ('all Route Fourteen airport express coaches will board at Bay Nine... cash fare boxes on express coaches are temporarily offline').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 75,
+        "content": "What are Route Fourteen passengers instructed to do before boarding?",
+        "options": {
+          "A": "Have their digital transit pass ready on their phone",
+          "B": "Deposit exact cash into the onboard fare box",
+          "C": "Transfer to Route Seven on the upper plaza",
+          "D": "Check large suitcases at the terminal lockers"
+        },
+        "correct_option": "A",
+        "explanation": "Để lên xe nhanh trước giờ cao điểm 4 giờ 30, hành khách được yêu cầu mở sẵn thẻ đi xe trên điện thoại trước khi bước lên lề đường ('please open your mobile transit pass before stepping onto the curb').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 76,
+        "content": "Who should speak with a transit attendant near the luggage lockers?",
+        "options": {
+          "A": "Passengers reporting a lost phone near Bay Nine",
+          "B": "Travelers requesting refunds for canceled airport coaches",
+          "C": "Commuters asking when paving crews will finish on Market Street",
+          "D": "Riders needing a printed voucher because their phone is low on power"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối cho biết nhân viên hỗ trợ giao thông gần khu tủ giữ hành lý có thể in phiếu lên xe bằng giấy nếu điện thoại của hành khách sắp hết pin ('Transit attendants near the luggage lockers can print paper boarding vouchers if your phone battery is low').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Thanks for joining this Monday morning partner check-in at Halcyon Legal Group here in Ottawa. Before we assign research associates for the week, please review the active matter tracker displayed on the monitor. Under updated provincial corporate guidelines, every client file currently in the compliance audit stage must undergo an independent tax review before it can advance. Because we have two files in that stage right now, we'll prioritize the one with the earlier submission deadline first. Once that tax review wraps up on Wednesday, Camille Dubois will send the preliminary audit memo to the client's finance director.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "Halcyon Legal Group — Ottawa Client Briefing Tracker",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Client Matter</th><th>Lead Counsel</th><th>Filing Stage</th><th>Submission Deadline</th></tr></thead><tbody><tr><td>Northern Timber Lease</td><td>C. Dubois</td><td>Contract Drafting</td><td>May 18</td></tr><tr><td>Clearwater Zoning Appeal</td><td>C. Fraser</td><td>Compliance Audit</td><td>May 11</td></tr><tr><td>Boreal Logistics Merger</td><td>P. Deshmukh</td><td>Compliance Audit</td><td>May 14</td></tr><tr><td>Rideau Transit Bid</td><td>A. Williams</td><td>Final Sign-Off</td><td>May 22</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A provincial tax auditor",
+          "B": "A senior manager at a legal consulting firm",
+          "C": "An external corporate accountant",
+          "D": "A municipal zoning clerk"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói chủ trì buổi họp sáng thứ Hai của các luật sư thành viên tại Halcyon Legal Group ở Ottawa, rà soát hồ sơ khách hàng và phân công nhiệm vụ cho Camille Dubois ('partner check-in at Halcyon Legal Group... assign research associates... Camille Dubois will send the preliminary audit memo') → quản lý cấp cao tại công ty tư vấn pháp lý.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which client matter will undergo an independent tax review first?",
+        "options": {
+          "A": "Northern Timber Lease",
+          "B": "Boreal Logistics Merger",
+          "C": "Clearwater Zoning Appeal",
+          "D": "Rideau Transit Bid"
+        },
+        "correct_option": "C",
+        "explanation": "Mọi hồ sơ đang ở giai đoạn kiểm tra tuân thủ ('compliance audit stage') phải qua rà soát thuế độc lập, và nhóm sẽ ưu tiên hồ sơ có hạn nộp sớm hơn trước ('prioritize the one with the earlier submission deadline first'). Tra bảng: hai hồ sơ ở giai đoạn Compliance Audit là Clearwater Zoning Appeal (hạn May 11) và Boreal Logistics Merger (hạn May 14) → hạn sớm hơn là Clearwater Zoning Appeal.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What will Camille Dubois do on Wednesday?",
+        "options": {
+          "A": "Forward a preliminary audit memo to a client's finance director",
+          "B": "Submit a zoning appeal directly to the Ottawa city council",
+          "C": "Reassign research associates to the Rideau Transit Bid",
+          "D": "Draft a new timber lease agreement for Northern Timber"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối cho biết khi quá trình rà soát thuế kết thúc vào thứ Tư, bà Camille Dubois sẽ gửi bản ghi nhớ kiểm toán sơ bộ cho giám đốc tài chính của khách hàng ('Camille Dubois will send the preliminary audit memo to the client's finance director').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good evening, listeners, and welcome back to Evening Arts Radio here in Munich. This Friday marks the opening night of the Bavaria Autumn Symphony Series at the Isar Concert Hall. Guest conductor Lukas Brandt will lead a ninety-piece orchestra in an all-Beethoven program featuring international cellist Min-Jae Han. Because Mr. Han rarely performs outside Asia, the box office has been fielding calls from subscribers since dawn. Wait until Friday afternoon to check for seats, and you'll be listening to the encore from the sidewalk. Remember that Isar Concert Hall now prohibits large camera bags inside the main balcony. Visit our station's Web site for discounted student ticket codes.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the radio segment mainly about?",
+        "options": {
+          "A": "A traffic detour around the Isar Concert Hall",
+          "B": "A fundraiser to buy instruments for a youth orchestra",
+          "C": "A review of Min-Jae Han's latest solo recording",
+          "D": "An upcoming classical music performance in Munich"
+        },
+        "correct_option": "D",
+        "explanation": "Chương trình phát thanh tại Munich giới thiệu đêm khai mạc chuỗi hòa nhạc giao hưởng mùa thu Bavaria tại Nhà hát Isar vào thứ Sáu tuần này ('opening night of the Bavaria Autumn Symphony Series at the Isar Concert Hall').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"Wait until Friday afternoon to check for seats, and you'll be listening to the encore from the sidewalk\"?",
+        "options": {
+          "A": "Outdoor speakers will broadcast the concert for free on Friday.",
+          "B": "Tickets are likely to sell out before the day of the performance.",
+          "C": "The box office closes early on Friday afternoons for rehearsals.",
+          "D": "Latecomers are not permitted inside the hall until the encore."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'Wait until Friday afternoon to check for seats, and you'll be listening to the encore from the sidewalk' (đợi đến chiều thứ Sáu mới tìm vé thì bạn sẽ phải đứng ngoài vỉa hè nghe bản diễn thêm) hàm ý vé có nhu cầu rất cao và sẽ nhanh chóng bán hết trước ngày diễn.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "According to the speaker, what is NOT allowed in the main balcony?",
+        "options": {
+          "A": "Mobile phones",
+          "B": "Student discount vouchers",
+          "C": "Oversized camera bags",
+          "D": "Outside beverages"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói lưu ý Nhà hát Isar hiện cấm mang túi đựng máy ảnh cỡ lớn vào khu vực ban công chính ('Isar Concert Hall now prohibits large camera bags inside the main balcony').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Welcome to SilverLake Resort here just outside Perth, and thank you for joining this morning's guest orientation walk. Before we head down to the lakeside boat dock, please note that our western cedar trail is temporarily closed until noon while groundskeepers clear several fallen eucalyptus branches. Instead, we'll follow the paved waterfront promenade past the outdoor mineral pools to the conference boathouse. While walking along the water, please avoid feeding the black swans, as human snacks disrupt their natural diet. At ten-thirty, head chef Colin Fraser will host a complimentary regional pastry tasting on the Sunset Pavilion terrace overlooking the lake.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why is the western cedar trail closed this morning?",
+        "options": {
+          "A": "Maintenance staff are removing fallen tree limbs from the path.",
+          "B": "Heavy rain flooded the shoreline near the boat dock.",
+          "C": "Paving crews are resurfacing the path near the mineral pools.",
+          "D": "Guests are prohibited from disturbing nesting black swans nearby."
+        },
+        "correct_option": "A",
+        "explanation": "Lối đi gỗ tuyết tùng phía tây tạm đóng đến trưa để nhân viên chăm sóc khuôn viên dọn một số cành bạch đàn bị gãy rơi xuống đường ('groundskeepers clear several fallen eucalyptus branches').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "What does the speaker ask guests NOT to do along the waterfront?",
+        "options": {
+          "A": "Swim in the outdoor mineral pools before noon",
+          "B": "Photograph wildlife from the conference boathouse",
+          "C": "Leave walking shoes on the Sunset Pavilion terrace",
+          "D": "Give food to the swans living near the lake"
+        },
+        "correct_option": "D",
+        "explanation": "Hướng dẫn viên dặn du khách tránh cho thiên nga đen ăn vì đồ ăn vặt của con người làm xáo trộn chế độ ăn tự nhiên của chúng ('please avoid feeding the black swans, as human snacks disrupt their natural diet').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will happen at ten-thirty on the Sunset Pavilion terrace?",
+        "options": {
+          "A": "Resort guides will lead a kayak safety briefing.",
+          "B": "The resort's head chef will offer free local pastries.",
+          "C": "Groundskeepers will reopen the western cedar trail.",
+          "D": "A conference welcome packet will be distributed to guests."
+        },
+        "correct_option": "B",
+        "explanation": "Lúc 10 giờ 30, bếp trưởng Colin Fraser sẽ tổ chức buổi thưởng thức bánh ngọt đặc sản vùng miễn phí tại sân hiên Sunset Pavilion ('head chef Colin Fraser will host a complimentary regional pastry tasting on the Sunset Pavilion terrace').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Are dropped conference calls and surprise roaming fees slowing down your regional sales team? Upgrade your company's mobile network with Vanguard Telecom, trusted by over four thousand growing enterprises across North America and the Pacific. Every corporate subscription comes with unlimited domestic data, encrypted voice channels, and instant SIM activation for new hires. Even better, companies that sign a two-year contract before May thirty-first for the lowest-priced plan featuring twenty-four-seven priority support will receive free Wi-Fi hotspot routers for every employee—a savings of one hundred twenty dollars per device. Call Priya Deshmukh at our San Francisco business desk or visit vanguardtelecom.com to compare custom fleet options.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "Vanguard Telecom — Enterprise Mobility Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Name</th><th>Monthly Rate</th><th>International Roaming</th><th>Dedicated Support</th></tr></thead><tbody><tr><td>Starter Connect</td><td>$45</td><td>Not included</td><td>Business hours</td></tr><tr><td>Metro Business</td><td>$65</td><td>Included (15 countries)</td><td>Business hours</td></tr><tr><td>Global Pro</td><td>$90</td><td>Included (45 countries)</td><td>24/7 priority line</td></tr><tr><td>Executive Fleet</td><td>$130</td><td>Included (80 countries)</td><td>24/7 priority line</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "Who is this advertisement primarily aimed at?",
+        "options": {
+          "A": "Individual tourists buying prepaid airport SIM cards",
+          "B": "Software engineers building mobile security applications",
+          "C": "Business decision-makers managing employee mobile plans",
+          "D": "Residential customers bundling home internet and cable television"
+        },
+        "correct_option": "C",
+        "explanation": "Quảng cáo hướng tới các doanh nghiệp cần nâng cấp mạng di động cho đội ngũ kinh doanh, cung cấp gói cước công ty và kích hoạt SIM nhanh cho nhân viên mới ('slowing down your regional sales team? Upgrade your company's mobile network... Every corporate subscription... new hires').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the monthly rate of the plan that qualifies for free Wi-Fi hotspot routers?",
+        "options": {
+          "A": "$90",
+          "B": "$45",
+          "C": "$65",
+          "D": "$130"
+        },
+        "correct_option": "A",
+        "explanation": "Ưu đãi tặng bộ phát Wi-Fi miễn phí áp dụng cho gói cước có mức giá thấp nhất trong nhóm các gói có hỗ trợ ưu tiên 24/7 ('the lowest-priced plan featuring twenty-four-seven priority support'). Tra bảng: hai gói có '24/7 priority line' là Global Pro ($90) và Executive Fleet ($130) → gói giá thấp hơn là Global Pro với mức phí $90.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What is included with every Vanguard Telecom corporate subscription?",
+        "options": {
+          "A": "Complimentary international roaming in eighty countries",
+          "B": "Free smartphone upgrades after twelve months",
+          "C": "On-site installation by a San Francisco technician",
+          "D": "Encrypted voice calling and unlimited domestic data"
+        },
+        "correct_option": "D",
+        "explanation": "Mọi gói thuê bao doanh nghiệp của Vanguard Telecom đều đi kèm dữ liệu trong nước không giới hạn, kênh thoại mã hóa và kích hoạt SIM tức thì ('unlimited domestic data, encrypted voice channels, and instant SIM activation').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Good evening, colleagues, and welcome to the Asia-Pacific Precision Manufacturing Awards dinner here in Seoul. Tonight, I am honored to present our Industrial Innovation Medal to Mei-Ling Zhou, director of micro-optics production at Hanil Precision Works. Over the past decade, Mei-Ling redesigned laser-calibration sensors used in medical imaging devices and high-speed telecom switches. By introducing automated clean-room inspection cameras, her team cut microscopic lens defects by sixty percent while reducing factory energy consumption. Before Mei-Ling shares her keynote address on zero-waste automated assembly lines, please join me in congratulating her on this well-deserved recognition and welcoming her to the stage.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "Why is the speaker giving this talk?",
+        "options": {
+          "A": "To recruit optical engineers for a factory in Seoul",
+          "B": "To honor an award recipient and introduce the keynote speaker",
+          "C": "To announce a merger between two medical device manufacturers",
+          "D": "To thank factory workers for lowering electricity expenses"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói trao Huy chương Sáng tạo Công nghiệp cho bà Mei-Ling Zhou và mời bà lên sân khấu trình bày bài diễn văn chính ('present our Industrial Innovation Medal to Mei-Ling Zhou... Before Mei-Ling shares her keynote address... welcoming her to the stage').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "How did Ms. Zhou's team reduce microscopic lens defects?",
+        "options": {
+          "A": "By outsourcing sensor calibration to telecom suppliers",
+          "B": "By doubling manual inspection shifts in the assembly hall",
+          "C": "By replacing laser sensors with lower-speed mechanical switches",
+          "D": "By installing automated camera inspection systems in clean rooms"
+        },
+        "correct_option": "D",
+        "explanation": "Nhờ đưa hệ thống camera kiểm tra tự động trong phòng sạch vào sử dụng, nhóm của bà đã giảm 60% lỗi thấu kính siêu nhỏ ('By introducing automated clean-room inspection cameras, her team cut microscopic lens defects by sixty percent').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will Ms. Zhou speak about next?",
+        "options": {
+          "A": "Expanding medical imaging clinics across the Asia-Pacific region",
+          "B": "Training factory staff to repair laser-calibration tools",
+          "C": "Implementing automated assembly processes that minimize waste",
+          "D": "Sourcing raw optical glass from domestic suppliers"
+        },
+        "correct_option": "C",
+        "explanation": "Câu kết giới thiệu bài phát biểu chính của bà Mei-Ling Zhou về dây chuyền lắp ráp tự động không rác thải ('keynote address on zero-waste automated assembly lines').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling Vanguard Telecom's Business Fiber Support Center. Because heavy storms damaged several underground lines near Ottawa overnight, our technical agents are currently tied up handling urgent service disruptions. If you are calling simply to download a monthly invoice, update payment details, or adjust your router password, you can complete those tasks immediately through our mobile app instead of waiting on hold. To report a complete internet outage at an active office location, press two now to connect directly with our emergency dispatch desk. For all other inquiries, please remain on the line.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Who is this recorded message mainly intended for?",
+        "options": {
+          "A": "Business clients contacting Vanguard Telecom for internet support",
+          "B": "Field technicians repairing storm-damaged fiber cables in Ottawa",
+          "C": "Homeowners shopping for mobile data plans",
+          "D": "Job applicants interviewing for emergency dispatch roles"
+        },
+        "correct_option": "A",
+        "explanation": "Lời nhắn tự động mở đầu bằng việc chào mừng khách hàng gọi tới Trung tâm Hỗ trợ Cáp quang Doanh nghiệp của Vanguard Telecom ('Vanguard Telecom's Business Fiber Support Center').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"our technical agents are currently tied up handling urgent service disruptions\"?",
+        "options": {
+          "A": "Support staff will not return phone calls until next week.",
+          "B": "The company's mobile application is offline due to storm damage.",
+          "C": "Callers with non-urgent requests should expect long phone wait times.",
+          "D": "Emergency dispatch engineers are unavailable to visit Ottawa offices."
+        },
+        "correct_option": "C",
+        "explanation": "Sau khi nói nhân viên kỹ thuật đang bận xử lý các sự cố gián đoạn khẩn cấp ('our technical agents are currently tied up handling urgent service disruptions'), hệ thống khuyên người gọi làm các tác vụ thông thường qua ứng dụng thay vì chờ máy → hàm ý thời gian chờ điện thoại đang rất lâu đối với các yêu cầu không khẩn cấp.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "When should a caller press two?",
+        "options": {
+          "A": "When resetting a forgotten office router password",
+          "B": "When an active workplace has lost internet service entirely",
+          "C": "When updating corporate billing information",
+          "D": "When requesting a printed copy of a monthly invoice"
+        },
+        "correct_option": "B",
+        "explanation": "Người gọi báo cáo tình trạng mất kết nối Internet hoàn toàn tại một văn phòng đang hoạt động được hướng dẫn bấm phím 2 ('report a complete internet outage at an active office location, press two now').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Welcome back from lunch, everyone, for the afternoon technical workshops at our Precision Manufacturing and Telecom Summit. Before heading to your rooms, please note one schedule adjustment on your printed program. Facility electricians are replacing a faulty power panel inside Hall B until two-fifteen, so the first workshop assigned to Hall B has been moved upstairs to Room 310. The later afternoon session in Hall B will take place there as originally planned once electrical work finishes. Also, please pick up protective antistatic wristbands from the supply cart outside each classroom before entering the demonstration benches.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Precision Manufacturing & Telecom Summit — Afternoon Workshops",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Title</th><th>Instructor</th><th>Room</th></tr></thead><tbody><tr><td>1:00 – 2:00 P.M.</td><td>Automated Circuit Soldering</td><td>P. Deshmukh</td><td>Hall B</td></tr><tr><td>1:30 – 2:30 P.M.</td><td>5G Tower Signal Testing</td><td>A. Williams</td><td>Room 204</td></tr><tr><td>2:45 – 3:45 P.M.</td><td>Micro-Sensor Calibration</td><td>M. Han</td><td>Hall B</td></tr><tr><td>4:00 – 5:00 P.M.</td><td>Fiber-Optic Splicing Safety</td><td>C. Dubois</td><td>Lab 102</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why was a workshop moved to a different room?",
+        "options": {
+          "A": "More engineers registered for circuit soldering than expected.",
+          "B": "Catering carts are blocking the hallway outside Lab 102.",
+          "C": "An instructor requested larger demonstration benches upstairs.",
+          "D": "Electrical repair work is taking place in Hall B until two-fifteen."
+        },
+        "correct_option": "D",
+        "explanation": "Lý do chuyển phòng là thợ điện tòa nhà đang thay bảng điện bị lỗi bên trong Hall B đến 2 giờ 15 ('Facility electricians are replacing a faulty power panel inside Hall B until two-fifteen').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop has been relocated to Room 310?",
+        "options": {
+          "A": "Automated Circuit Soldering",
+          "B": "5G Tower Signal Testing",
+          "C": "Micro-Sensor Calibration",
+          "D": "Fiber-Optic Splicing Safety"
+        },
+        "correct_option": "A",
+        "explanation": "Chỉ buổi chuyên đề ĐẦU TIÊN xếp lịch tại Hall B được chuyển lên Phòng 310, còn buổi chiều muộn tại Hall B vẫn diễn ra bình thường ('the first workshop assigned to Hall B has been moved upstairs to Room 310'). Tra bảng: hai chuyên đề ở Hall B là Automated Circuit Soldering (1:00 – 2:00 P.M.) và Micro-Sensor Calibration (2:45 – 3:45 P.M.) → buổi đầu tiên là Automated Circuit Soldering.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What are participants reminded to do before entering the workshop rooms?",
+        "options": {
+          "A": "Sign a printed attendance sheet at the registration desk",
+          "B": "Turn off all personal wireless devices during demonstrations",
+          "C": "Collect protective wristbands from a cart in the hallway",
+          "D": "Return borrowed safety goggles to Lab 102 after the summit"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói nhắc người tham dự lấy vòng tay chống tĩnh điện bảo hộ từ xe đẩy dụng cụ đặt bên ngoài mỗi phòng học trước khi vào bàn thực hành ('pick up protective antistatic wristbands from the supply cart outside each classroom').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, everyone, and welcome to San Francisco for this year's Civic Mobility and Infrastructure Symposium, jointly sponsored by Pacific Civic Transit and Halcyon Legal Group. We actually had to move this opening session from our downtown hotel into this larger convention hall to fit everyone. Over the next two days, urban planners, legal advisors, and telecom specialists will share practical case studies on clean public transit and municipal procurement. In just a moment, Andre Williams, Pacific Civic Transit's operations director, will present our opening talk on expanding express bus lanes to the airport. Remember to stop by the courtyard tent during lunch for complimentary coffee and printed transit maps.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"We actually had to move this opening session from our downtown hotel into this larger convention hall to fit everyone\"?",
+        "options": {
+          "A": "The downtown hotel closed unexpectedly for building renovations.",
+          "B": "Turnout for the symposium exceeded original expectations.",
+          "C": "Guests must check out of the downtown hotel before lunch.",
+          "D": "The convention hall offers better audio equipment for speakers."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'We actually had to move this opening session from our downtown hotel into this larger convention hall to fit everyone' (chúng tôi thực sự phải chuyển phiên khai mạc từ khách sạn trung tâm sang hội trường lớn hơn này để đủ chỗ cho mọi người) hàm ý số lượng người tham dự hội thảo năm nay đông vượt dự kiến ban đầu.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What will Mr. Williams discuss in his opening talk?",
+        "options": {
+          "A": "Legal regulations governing downtown hotel construction",
+          "B": "Ways telecom specialists can reduce municipal energy costs",
+          "C": "New passenger ticket pricing for regional commuter trains",
+          "D": "Plans to extend express bus routes serving the airport"
+        },
+        "correct_option": "D",
+        "explanation": "Ông Andre Williams, Giám đốc vận hành của Pacific Civic Transit, sắp trình bày bài nói mở màn về việc mở rộng các làn xe buýt tốc hành ra sân bay ('present our opening talk on expanding express bus lanes to the airport').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "Where can attendees pick up complimentary coffee and printed maps at lunchtime?",
+        "options": {
+          "A": "At a tent located in the courtyard",
+          "B": "Inside the downtown hotel lobby",
+          "C": "At the registration desk near the main entrance",
+          "D": "On the upper floor of the convention hall"
+        },
+        "correct_option": "A",
+        "explanation": "Câu kết nhắc người tham dự ghé qua lều ở sân trong vào giờ nghỉ trưa để nhận cà phê miễn phí và bản đồ giao thông in sẵn ('stop by the courtyard tent during lunch for complimentary coffee and printed transit maps').",
+        "skill_tags": ["part4_location"]
+      }
+    ]
+  }
+]

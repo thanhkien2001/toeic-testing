@@ -1,0 +1,440 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Elmwood Hotel Room Rates & Guest Services",
+        "content": "<p><strong>ELMWOOD HOTEL — DOWNTOWN BOSTON</strong><br>140 Beacon Street, Boston · Stay comfortably in the heart of the city.</p><table class=\"toeic-table\"><thead><tr><th>Room Type</th><th>Nightly Rate (Sun–Thu)</th><th>Nightly Rate (Fri–Sat)</th><th>Included Perks</th></tr></thead><tbody><tr><td>Standard Queen</td><td>$140</td><td>$165</td><td>Free Wi-Fi, coffee maker</td></tr><tr><td>Deluxe King</td><td>$175</td><td>$205</td><td>Free Wi-Fi, hot breakfast for two</td></tr><tr><td>Business Suite</td><td>$220</td><td>$250</td><td>Free Wi-Fi, hot breakfast for two, work desk &amp; lounge access</td></tr></tbody></table><p><em>All listed room rates include local taxes.</em></p><ul><li><strong>Check-in &amp; Check-out:</strong> Check-in begins at 3:00 P.M., and standard check-out is at 11:00 A.M. Late check-out until 2:00 P.M. is available for a $25 fee, or <strong>free for Elmwood Rewards members</strong>.</li><li><strong>Parking &amp; Airport Shuttle:</strong> On-site garage parking is $30 per night. A complimentary airport shuttle departs from the front entrance every 30 minutes starting at 5:30 A.M.</li><li><strong>Changes &amp; Cancellations:</strong> Reservations may be modified or canceled at no charge up to 48 hours before check-in.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Reservation Inquiry (#EW-4092)",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> hannah.miller@clearpath.ca<br><strong>To:</strong> frontdesk@elmwoodhotel.com<br><strong>Date:</strong> Monday, May 4<br><strong>Subject:</strong> Request for Reservation #EW-4092</div><p>Dear Front Desk Team,</p><p>I recently booked a <strong>Deluxe King</strong> room at Elmwood Hotel in Boston for three nights, checking in on <strong>Monday, May 11</strong>, and checking out on <strong>Thursday, May 14</strong> (Reservation #EW-4092).</p><p>I will be in town for client meetings and am not renting a car, so I plan to take your airport shuttle when I arrive on Monday afternoon. Because my return flight on Thursday does not leave until 5:30 P.M., I would like to request a <strong>late check-out at 2:00 P.M.</strong> I joined the Elmwood Rewards program last month—my member number is ER-7715.</p><p>If possible, could you also assign me a quiet room on a higher floor away from the elevators?</p><p>Thank you very much,<br>Hannah Miller</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "What is included with a Standard Queen room?",
+        "options": {
+          "A": "Hot breakfast for two",
+          "B": "Access to the business lounge",
+          "C": "Free Wi-Fi and a coffee maker",
+          "D": "Complimentary garage parking"
+        },
+        "correct_option": "C",
+        "explanation": "Tra bảng giá phòng ở Văn bản 1 (Web Page), hàng 'Standard Queen' ghi rõ tiện ích đi kèm là 'Free Wi-Fi, coffee maker'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 177,
+        "content": "How often does the hotel's airport shuttle depart?",
+        "options": {
+          "A": "Every 30 minutes",
+          "B": "Every 45 minutes",
+          "C": "Once an hour",
+          "D": "Twice a day"
+        },
+        "correct_option": "A",
+        "explanation": "Văn bản 1 (mục Parking & Airport Shuttle) nêu rõ: 'A complimentary airport shuttle departs from the front entrance every 30 minutes starting at 5:30 A.M.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 178,
+        "content": "Why does Ms. Miller mention her Thursday flight time?",
+        "options": {
+          "A": "To reserve a rental car through the hotel",
+          "B": "To move her check-in date to Tuesday",
+          "C": "To request an early morning wake-up call",
+          "D": "To explain why she wants a late check-out"
+        },
+        "correct_option": "D",
+        "explanation": "Trong Văn bản 2 (Email), cô Miller viết: 'Because my return flight on Thursday does not leave until 5:30 P.M., I would like to request a late check-out at 2:00 P.M.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 179,
+        "content": "Based on both passages, what is the total cost of Ms. Miller's three-night stay?",
+        "options": {
+          "A": "$420",
+          "B": "$525",
+          "C": "$615",
+          "D": "$660"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối Văn bản 1 và 2: Cô Miller đặt phòng Deluxe King trong 3 đêm từ thứ Hai 11/5 đến thứ Năm 14/5 (tức các đêm thứ Hai, thứ Ba, thứ Tư — đều thuộc khung giá Sun–Thu là $175/đêm, đã gồm thuế). Tổng tiền phòng = 3 × $175 = $525. Cô không thuê xe (không tốn phí đậu xe), đi xe đưa đón sân bay miễn phí và là hội viên Elmwood Rewards nên được miễn phí trả phòng trễ → tổng cộng $525.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 180,
+        "content": "What is true about Ms. Miller's request for a 2:00 P.M. check-out?",
+        "options": {
+          "A": "It is only offered on weekends.",
+          "B": "It will add a $25 fee to her bill.",
+          "C": "It is free because she is a rewards member.",
+          "D": "It must be approved at least 48 hours in advance."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối Văn bản 1 và 2: Văn bản 1 quy định trả phòng trễ đến 2:00 P.M. được miễn phí cho hội viên Elmwood Rewards ('free for Elmwood Rewards members'). Văn bản 2 xác nhận cô Miller đã tham gia chương trình này (mã ER-7715) nên được miễn phí.",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Service Notice — Maple Rail Lakeshore Line",
+        "content": "<div class=\"notice-box\"><p><strong>MAPLE RAIL — TORONTO COMMUTER SERVICE UPDATE</strong></p><p>From <strong>Monday, June 15, through Friday, June 26</strong> (weekdays only), Maple Rail will adjust morning service on the <strong>Lakeshore Line</strong> into Toronto Union Station while crews complete track signal upgrades.</p><ul><li>The <strong>7:15 A.M. Express Train (#402)</strong> will depart 10 minutes earlier, at <strong>7:05 A.M.</strong>, and will skip Oakville Station. Riders boarding at Oakville should take the 7:20 A.M. local train instead.</li><li>Platform 4 at Toronto Union Station will be closed for flooring repairs. All morning Lakeshore Express trains will arrive at <strong>Platform 7</strong>.</li><li><strong>Monthly Commuter Pass</strong> holders who experience a delay of <strong>15 minutes or more</strong> during the upgrade period may claim a <strong>$10 travel credit</strong> within 7 days of the trip by contacting Customer Care online or by email.</li></ul><p>Weekend train schedules are not affected. For questions, reach us at support@maplerail.ca.</p></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Customer Support Chat — Maple Rail (Tuesday, June 16)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Sofia Reyes (8:25 A.M.):</span> Hi! I'm a Monthly Commuter Pass holder (Pass #MR-6180). I normally take the 7:15 A.M. Express Train #402 from Burlington into Toronto Union Station. I saw your service update and caught it at the new departure time this morning!</div><div class=\"chat-msg-alt\"><span class=\"sender\">Tom Baker (8:27 A.M.):</span> Good morning, Ms. Reyes! I'm glad you saw the schedule change. How can I help you today?</div><div class=\"chat-msg\"><span class=\"sender\">Sofia Reyes (8:28 A.M.):</span> Our train had to stop for 20 minutes outside Port Credit for a track signal check, so we arrived at Union Station 20 minutes late. Can I request the travel credit here in chat, or should I send an email?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Tom Baker (8:30 A.M.):</span> I apologize for the delay! Since your pass is active and the delay was longer than the minimum time, I can process the credit for you right here using Pass #MR-6180. It will appear in your Maple Rail account within two business days. Also, please remember that evening return trains still leave from their regular platforms—only morning Lakeshore Express arrivals have moved.</div><div class=\"chat-msg\"><span class=\"sender\">Sofia Reyes (8:32 A.M.):</span> Thanks so much for taking care of that!</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "Why is Maple Rail adjusting its morning schedule from June 15 to June 26?",
+        "options": {
+          "A": "To add more trains on weekends",
+          "B": "To open a new station in Port Credit",
+          "C": "To complete track signal upgrades",
+          "D": "To install new ticket machines at Burlington"
+        },
+        "correct_option": "C",
+        "explanation": "Văn bản 1 (Service Notice) nêu rõ lịch tàu buổi sáng thay đổi 'while crews complete track signal upgrades' (trong thời gian nâng cấp tín hiệu đường ray).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 182,
+        "content": "According to the notice, what should Oakville passengers do if they usually ride Train #402?",
+        "options": {
+          "A": "Board the 7:20 A.M. local train instead",
+          "B": "Arrive at Oakville Station by 7:05 A.M.",
+          "C": "Transfer to a shuttle bus at Burlington",
+          "D": "Wait on Platform 4 at Union Station"
+        },
+        "correct_option": "A",
+        "explanation": "Văn bản 1 thông báo tàu tốc hành #402 bỏ qua ga Oakville và hướng dẫn: 'Riders boarding at Oakville should take the 7:20 A.M. local train instead.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 183,
+        "content": "What time did Ms. Reyes's train depart on Tuesday, June 16?",
+        "options": {
+          "A": "7:00 A.M.",
+          "B": "7:05 A.M.",
+          "C": "7:15 A.M.",
+          "D": "7:20 A.M."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối Văn bản 1 và 2: Trong đoạn chat ngày 16/6 (Văn bản 2), cô Reyes cho biết mình đã kịp lên tàu Express Train #402 theo giờ khởi hành mới ('caught it at the new departure time'). Tra Văn bản 1, giờ khởi hành mới của tàu #402 là 7:05 A.M.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 184,
+        "content": "How much credit will Mr. Baker add to Ms. Reyes's account?",
+        "options": {
+          "A": "$5",
+          "B": "$7",
+          "C": "$10",
+          "D": "$15"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối Văn bản 1 và 2: Cô Reyes có vé tháng Monthly Commuter Pass (#MR-6180) và tàu bị trễ 20 phút vào ngày 16/6 (vượt mức tối thiểu 15 phút trong giai đoạn 15/6–26/6). Theo Văn bản 1, mức hoàn tín dụng là $10 ('a $10 travel credit').",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 185,
+        "content": "At which platform did Ms. Reyes's train arrive at Toronto Union Station on June 16?",
+        "options": {
+          "A": "Platform 1",
+          "B": "Platform 4",
+          "C": "Platform 6",
+          "D": "Platform 7"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối Văn bản 1 và 2: Cô Reyes đi chuyến tàu tốc hành buổi sáng Lakeshore Express (#402) vào ngày 16/6. Văn bản 1 nêu rõ sân ga 4 đang sửa sàn nên mọi chuyến Lakeshore Express buổi sáng đều cập bến tại Platform 7.",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — BrightDesk Supplies Office Catalog",
+        "content": "<p><strong>BRIGHTDESK SUPPLIES — DENVER OFFICE CATALOG</strong></p><table class=\"toeic-table\"><thead><tr><th>Item Code</th><th>Product</th><th>Unit Price</th><th>Bulk Discount (5+ units)</th></tr></thead><tbody><tr><td>BD-104</td><td>Copy Paper Box (10 reams)</td><td>$40.00</td><td>10% off ($36.00 each)</td></tr><tr><td>BD-218</td><td>Ergonomic Desk Lamp</td><td>$45.00</td><td>None</td></tr><tr><td>BD-305</td><td>Rolling File Cabinet</td><td>$120.00</td><td>None</td></tr><tr><td>BD-412</td><td>Dry-Erase Whiteboard (3 × 4 ft)</td><td>$60.00</td><td>None</td></tr></tbody></table><p><em>All prices include sales tax.</em></p><p><strong>Delivery:</strong> Orders over <strong>$250.00</strong> (after discounts) qualify for <strong>free standard two-business-day delivery</strong> within the Denver metro area. Orders of $250.00 or less incur a flat <strong>$15.00</strong> delivery fee.</p><p><strong>Missing or Damaged Items:</strong> Please report any issue within <strong>5 business days</strong> of delivery for a free replacement or full refund.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Order Confirmation #BD-5520",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> orders@brightdesksupplies.com<br><strong>To:</strong> mei.lin@peaklineaccounting.com<br><strong>Date:</strong> Wednesday, July 8<br><strong>Subject:</strong> Order Confirmation #BD-5520 — Peakline Accounting</div><p>Dear Ms. Lin,</p><p>Thank you for ordering from BrightDesk Supplies! Below is a summary of your order for delivery to <strong>Peakline Accounting, 820 Blake Street, Denver</strong>:</p><ul><li><strong>BD-104</strong> — Copy Paper Box (10 reams) × <strong>5 boxes</strong></li><li><strong>BD-218</strong> — Ergonomic Desk Lamp × <strong>2 units</strong></li><li><strong>BD-412</strong> — Dry-Erase Whiteboard (3 × 4 ft) × <strong>1 unit</strong></li></ul><p><strong>Shipping Method:</strong> Local Denver Courier<br><strong>Scheduled Delivery Date:</strong> Friday, July 10 (by 4:00 P.M.)</p><p>If you have any questions after your delivery arrives, please contact our support chat with your order number.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Support Chat — Delivery Follow-Up (Monday, July 13)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Mei Lin (9:15 A.M.):</span> Hello! Our order #BD-5520 arrived on Friday afternoon, July 10. All five boxes of copy paper and the whiteboard are here, but only one desk lamp was inside the shipment.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Lucas Green (9:17 A.M.):</span> Hi Ms. Lin, I am very sorry for that mistake! Let me check the packing slip for order #BD-5520. Yes, I see you ordered two lamps and only one was scanned out of our warehouse.</div><div class=\"chat-msg\"><span class=\"sender\">Mei Lin (9:19 A.M.):</span> We have a new accountant starting at our office tomorrow, so we'd prefer to receive the second lamp quickly rather than get a refund.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Lucas Green (9:21 A.M.):</span> No problem at all. Because you contacted us within the five-business-day window, I will send the missing lamp with our morning courier today—it will reach 820 Blake Street before 2:00 P.M. at no extra charge. We are also adding a $10 credit toward your next BrightDesk order.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog, how can a Denver customer qualify for free delivery?",
+        "options": {
+          "A": "By purchasing at least five units of every item",
+          "B": "By spending more than $250 after discounts",
+          "C": "By ordering a rolling file cabinet",
+          "D": "By placing an order before 2:00 P.M."
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 1 (Catalog) nêu rõ: 'Orders over $250.00 (after discounts) qualify for free standard two-business-day delivery within the Denver metro area.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 187,
+        "content": "Based on the catalog and the confirmation email, what is the total cost of Order #BD-5520?",
+        "options": {
+          "A": "$285.00",
+          "B": "$315.00",
+          "C": "$330.00",
+          "D": "$350.00"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối Văn bản 1 và 2: Đơn #BD-5520 gồm 5 thùng giấy BD-104 (đủ điều kiện giảm 10% từ 5 thùng trở lên → 5 × $36.00 = $180.00) + 2 đèn bàn BD-218 (2 × $45.00 = $90.00) + 1 bảng trắng BD-412 (1 × $60.00 = $60.00). Tổng tiền hàng = $180 + $90 + $60 = $330.00. Vì vượt mức $250.00 nên được miễn phí giao hàng ($0.00) và giá đã gồm thuế → tổng cộng $330.00.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 188,
+        "content": "What problem did Ms. Lin report on July 13?",
+        "options": {
+          "A": "The whiteboard arrived with a scratched surface.",
+          "B": "The courier delivered the boxes to the wrong street.",
+          "C": "Two boxes of copy paper were left out of the order.",
+          "D": "One of the ordered desk lamps was missing."
+        },
+        "correct_option": "D",
+        "explanation": "Trong Văn bản 3 (Support Chat), cô Mei Lin báo đủ 5 thùng giấy và bảng trắng, nhưng chỉ nhận được 1 đèn bàn thay vì 2 ('only one desk lamp was inside the shipment').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 189,
+        "content": "What are the item code and unit price of the product Mr. Green will send on July 13?",
+        "options": {
+          "A": "BD-218 — $45.00",
+          "B": "BD-104 — $36.00",
+          "C": "BD-305 — $120.00",
+          "D": "BD-412 — $60.00"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối cả 3 văn bản: Văn bản 3 cho biết ông Green sẽ giao bù chiếc đèn bàn bị thiếu trong ngày 13/7; đối chiếu Văn bản 2 và bảng giá ở Văn bản 1, đèn bàn Ergonomic Desk Lamp có mã là BD-218 và đơn giá là $45.00.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 190,
+        "content": "Why does Ms. Lin ask for a replacement instead of a refund?",
+        "options": {
+          "A": "Refunds take more than five business days to process.",
+          "B": "A new employee is starting at her office the next day.",
+          "C": "She wants to earn a $10 account credit.",
+          "D": "Another desk lamp in the office stopped working."
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 3 ghi lời cô Lin: 'We have a new accountant starting at our office tomorrow, so we'd prefer to receive the second lamp quickly rather than get a refund.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule — Sunview Travel Staff Training Day",
+        "content": "<p><strong>SUNVIEW TRAVEL — BRISBANE REGIONAL TRAINING DAY</strong><br><strong>Date:</strong> Tuesday, August 18 · <strong>Venue:</strong> Sunview Head Office, 45 Queen Street, Brisbane</p><table class=\"toeic-table\"><thead><tr><th>Time</th><th>Session</th><th>Presenter</th><th>Room</th></tr></thead><tbody><tr><td>9:00 A.M. – 10:15 A.M.</td><td>Opening Briefing: Fall Tour Packages</td><td>Rachel Patel</td><td>Harbor Hall</td></tr><tr><td>10:30 A.M. – 11:45 A.M.</td><td>Workshop A: Hotel Booking Software</td><td>Mark Silva</td><td>Room 204</td></tr><tr><td>10:30 A.M. – 11:45 A.M.</td><td>Workshop B: Group Flight Reservations</td><td>Claire Evans</td><td>Room 208</td></tr><tr><td>12:00 P.M. – 1:15 P.M.</td><td>Catered Staff Lunch</td><td>All Staff</td><td>Garden Terrace</td></tr><tr><td>1:30 P.M. – 2:45 P.M.</td><td>Customer Care &amp; Complaint Handling</td><td>Rachel Patel</td><td>Harbor Hall</td></tr></tbody></table><p><em>Note:</em> Please register for either Workshop A or Workshop B for the 10:30 A.M. slot. <strong>Laptops are required</strong> for both workshops.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Training Day Schedule Updates",
+        "content": "<div class=\"doc-header\"><strong>To:</strong> All Brisbane Staff, Sunview Travel<br><strong>From:</strong> Rachel Patel, Training Coordinator<br><strong>Date:</strong> Wednesday, August 12<br><strong>Subject:</strong> Important Updates for August 18 Training Day</div><p>Hello Everyone,</p><p>Please note two room updates for our upcoming training day next Tuesday:</p><ul><li><strong>Workshop Room Change:</strong> Because the air-conditioning unit in <strong>Room 208</strong> is scheduled for repair next week, <em>Workshop B: Group Flight Reservations</em> has been moved to <strong>Room 310</strong> on the third floor. The start time remains 10:30 A.M.</li><li><strong>Lunch Location:</strong> Rain is forecasted for Tuesday afternoon, so the <em>Catered Staff Lunch</em> will now be served indoors in the <strong>Main Lobby Café</strong> instead of on the Garden Terrace.</li></ul><p>If you wish to switch workshops or request a vegetarian lunch, please email me by <strong>Friday, August 14, at 5:00 P.M.</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Workshop Change & Lunch Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> ben.morris@sunviewtravel.com.au<br><strong>To:</strong> rachel.patel@sunviewtravel.com.au<br><strong>Date:</strong> Thursday, August 13<br><strong>Subject:</strong> Re: Important Updates for August 18 Training Day</div><p>Hi Rachel,</p><p>Thanks for sending those updates. Last week I signed up for Workshop A because I usually focus on hotel bookings. However, my team was just assigned two large corporate tour groups traveling to Sydney next month, so I would like to switch to <strong>Claire Evans's session</strong> instead.</p><p>Could you also put me down for the <strong>vegetarian lunch</strong> option?</p><p>Finally, I have a client phone call from <strong>2:00 P.M. to 2:30 P.M.</strong> on August 18, so I will have to step out during the final afternoon session. Will the presentation slides be emailed to staff afterward?</p><p>Best regards,<br>Ben Morris</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "What are staff members asked to bring to the 10:30 A.M. workshops?",
+        "options": {
+          "A": "Printed tour brochures",
+          "B": "Client reservation lists",
+          "C": "Office security badges",
+          "D": "Laptop computers"
+        },
+        "correct_option": "D",
+        "explanation": "Dòng chú thích cuối Văn bản 1 (Schedule) ghi rõ: 'Laptops are required for both workshops.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 192,
+        "content": "Why was the location of the Catered Staff Lunch changed?",
+        "options": {
+          "A": "The Garden Terrace is being repainted.",
+          "B": "Rain is expected on Tuesday afternoon.",
+          "C": "More employees registered than planned.",
+          "D": "The air-conditioning system broke down."
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 2 (Memo) giải thích: 'Rain is forecasted for Tuesday afternoon, so the Catered Staff Lunch will now be served indoors in the Main Lobby Café instead of on the Garden Terrace.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 193,
+        "content": "Based on all three documents, in which room will Mr. Morris attend a workshop at 10:30 A.M. on August 18?",
+        "options": {
+          "A": "Room 204",
+          "B": "Room 208",
+          "C": "Room 310",
+          "D": "Harbor Hall"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối cả 3 văn bản: Trong Văn bản 3, ông Morris xin chuyển sang buổi của Claire Evans; tra Văn bản 1, Claire Evans phụ trách 'Workshop B: Group Flight Reservations' (ban đầu ở Room 208); đối chiếu Văn bản 2, Workshop B đã được dời từ Room 208 sang Room 310 do sửa điều hòa.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 194,
+        "content": "Which session will Mr. Morris have to step out of?",
+        "options": {
+          "A": "Customer Care & Complaint Handling",
+          "B": "Opening Briefing: Fall Tour Packages",
+          "C": "Workshop A: Hotel Booking Software",
+          "D": "Workshop B: Group Flight Reservations"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối Văn bản 1 và 3: Ông Morris có cuộc gọi khách hàng từ 2:00 P.M. đến 2:30 P.M. nên phải ra ngoài giữa phiên chiều cuối cùng ('the final afternoon session'). Tra bảng lịch ở Văn bản 1, phiên từ 1:30 P.M. – 2:45 P.M. là 'Customer Care & Complaint Handling'.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 195,
+        "content": "What is true about Mr. Morris's request for a vegetarian lunch?",
+        "options": {
+          "A": "It was sent after the Friday deadline.",
+          "B": "It will be served on the Garden Terrace.",
+          "C": "It must be sent to Mark Silva for approval.",
+          "D": "It was submitted on time and will be served in the Main Lobby Café."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối Văn bản 2 và 3: Hạn đăng ký suất ăn chay là thứ Sáu 14/8 lúc 5:00 P.M., và ông Morris gửi email vào thứ Năm 13/8 (đúng hạn). Ngoài ra, theo Văn bản 2, bữa trưa đã được chuyển vào trong nhà tại Main Lobby Café.",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Local News Article — Oak Street Bakery Unveils Expanded Café",
+        "content": "<p><strong>OAK STREET BAKERY REOPENS WITH NEW CAFÉ SPACE IN LEEDS</strong></p><p>LEEDS (September 2) — Popular neighborhood shop <strong>Oak Street Bakery</strong> has finished a month-long renovation of its main store on Oak Street in central Leeds. Originally known for take-away sourdough loaves and pastries, the bakery now features a bright indoor seating area for 28 guests, free Wi-Fi, and a full espresso bar.</p><p>To celebrate the reopening on <strong>Saturday, September 5</strong>, the bakery is introducing two customer perks: a <strong>Morning Commuter Combo</strong> (any regular coffee and a freshly baked croissant for £5.50 before 9:30 A.M.) and a loyalty stamp card that awards a <strong>free loaf of bread after eight visits</strong>. Owner Claire Bennett said she hopes the cozy space will <em>draw</em> both nearby office workers and weekend shoppers.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Reopening Follow-Up & Reminders",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> david.kim@oakstreetbakery.co.uk<br><strong>To:</strong> staff@oakstreetbakery.co.uk<br><strong>Date:</strong> Monday, September 7<br><strong>Subject:</strong> Great Reopening Weekend + Quick Reminders</div><p>Hi Team,</p><p>Thank you all for your hard work during Saturday's reopening! Our new indoor café area stayed busy all morning, and the Morning Commuter Combo was our most popular order.</p><p>After reviewing our first two days, please keep these reminders in mind for this week:</p><ul><li><strong>Wi-Fi Cards:</strong> Several seated guests asked for the Wi-Fi password on Saturday. Please keep the printed password cards right beside the napkin holder at the counter so customers can easily spot them.</li><li><strong>Almond Croissants:</strong> Because almond croissants sold out by 9:00 A.M. on Saturday, our bakers will now prepare a second fresh batch at <strong>8:45 A.M.</strong> each morning.</li></ul><p>Finally, please remember to hand every customer a new loyalty stamp card when they pay at the register!</p><p>Best,<br>David Kim<br>Store Manager, Oak Street Bakery</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "form",
+        "title": "Customer Feedback Form — Oak Street Bakery",
+        "content": "<div class=\"doc-header\"><strong>Customer Name:</strong> Emma Brooks<br><strong>Date of Visit:</strong> Saturday, September 12 (around 9:10 A.M.)<br><strong>Overall Rating:</strong> 4 out of 5 stars</div><p><strong>Comments:</strong> I stopped by this morning to see the newly renovated café, and it looks lovely! I ordered the <strong>Morning Commuter Combo</strong>—the regular latte was smooth, and the almond croissant had just come out of the oven warm and flaky. I had no trouble connecting to the free Wi-Fi because the printed password card was sitting right next to the napkins at the counter.</p><p>My only small complaint is that the cashier forgot to offer me a loyalty stamp card at checkout. I did not realize it until I had already left the shop, so I hope to pick one up on my next visit!</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "According to the article, which of the following is NOT mentioned as a new feature or perk at Oak Street Bakery?",
+        "options": {
+          "A": "Free home delivery on weekends",
+          "B": "An indoor seating area for 28 guests",
+          "C": "Free Wi-Fi access for customers",
+          "D": "A full espresso bar"
+        },
+        "correct_option": "A",
+        "explanation": "Văn bản 1 (Article) liệt kê khu ngồi trong nhà cho 28 khách (B), Wi-Fi miễn phí (C), quầy espresso đầy đủ (D), combo buổi sáng và thẻ tích điểm, nhưng KHÔNG hề nhắc tới dịch vụ giao hàng tận nhà miễn phí vào cuối tuần (A).",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 197,
+        "content": "In the article, the word \"draw\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "sketch",
+          "B": "remove",
+          "C": "attract",
+          "D": "employ"
+        },
+        "correct_option": "C",
+        "explanation": "Trong câu 'she hopes the cozy space will draw both nearby office workers and weekend shoppers', động từ 'draw' mang nghĩa 'thu hút' khách hàng, đồng nghĩa gần nhất với 'attract'.",
+        "skill_tags": ["part7_vocabulary"]
+      },
+      {
+        "question_number": 198,
+        "content": "Based on the article and the feedback form, how much did Ms. Brooks pay for her order on September 12?",
+        "options": {
+          "A": "£4.00",
+          "B": "£4.50",
+          "C": "£5.00",
+          "D": "£5.50"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối Văn bản 1 và 3: Trên phiếu góp ý (Văn bản 3), cô Brooks ghé tiệm khoảng 9:10 A.M. ngày 12/9 (trước mốc 9:30 A.M.) và gọi 'Morning Commuter Combo' gồm latte cỡ thường và bánh sừng bò hạnh nhân. Theo Văn bản 1, giá gói combo này là £5.50.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 199,
+        "content": "According to the email and the feedback form, which of Mr. Kim's instructions was NOT followed during Ms. Brooks's visit?",
+        "options": {
+          "A": "Placing Wi-Fi password cards beside the napkin holder",
+          "B": "Giving customers a loyalty stamp card at checkout",
+          "C": "Baking a second batch of almond croissants at 8:45 A.M.",
+          "D": "Keeping the indoor seating area open on Saturdays"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối Văn bản 2 và 3: Trong email (Văn bản 2), ông Kim dặn 3 việc: đặt thẻ mật khẩu Wi-Fi cạnh hộp khăn giấy (cô Brooks thấy ngay), nướng mẻ bánh sừng bò thứ hai lúc 8:45 A.M. (9:10 A.M. bánh vẫn còn nóng giòn mới ra lò), và phát thẻ tích điểm cho khách khi thanh toán. Cô Brooks phản ánh thu ngân đã quên phát thẻ tích điểm ('the cashier forgot to offer me a loyalty stamp card at checkout').",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 200,
+        "content": "If Ms. Brooks picks up the card she missed and completes eight visits, what will she receive?",
+        "options": {
+          "A": "A free loaf of bread",
+          "B": "A free regular latte",
+          "C": "A £5.50 cash refund",
+          "D": "Two complimentary almond croissants"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối cả 3 văn bản: Cô Brooks bị thiếu thẻ tích điểm 'loyalty stamp card' (Văn bản 3 & 2). Tra Văn bản 1, thẻ tích điểm này tặng một ổ bánh mì miễn phí sau 8 lần ghé thăm ('awards a free loaf of bread after eight visits').",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,440 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule & Notice — Rotterdam Europort Terminal 4",
+        "content": "<p><strong>HARBORLINK LOGISTICS — ROTTERDAM EUROPORT (TERMINAL 4)</strong><br><strong>Weekly Berth Allocation &amp; Customs Inspection Schedule (October 12–15, 2026)</strong></p><table class=\"toeic-table\"><thead><tr><th>Vessel</th><th>Origin Port</th><th>Assigned Berth</th><th>Berthing Window (CET)</th><th>Customs Inspection Tier</th><th>Free Storage Period*</th></tr></thead><tbody><tr><td>MV Nordic Horizon</td><td>Busan</td><td>Berth 4A</td><td>Mon, Oct 12 · 06:00–14:00</td><td>Standard Automated</td><td>72 hours</td></tr><tr><td>MV Pacific Meridian</td><td>Singapore</td><td>Berth 4B</td><td>Tue, Oct 13 · 08:00–18:00</td><td>Enhanced Hazmat &amp; Cold-Chain</td><td>48 hours</td></tr><tr><td>MV Hanseatic Star</td><td>Hamburg</td><td>Berth 4C</td><td>Wed, Oct 14 · 05:00–13:00</td><td>Priority Green-Lane</td><td>96 hours</td></tr><tr><td>MV Cascadia Crest</td><td>Seattle</td><td>Berth 4D</td><td>Thu, Oct 15 · 10:00–20:00</td><td>Full Physical Audit</td><td>48 hours</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Mandatory Operational Directives &amp; Demurrage Tariff:</strong></p><ul><li><strong>Advance Filing Cutoff:</strong> Vessels assigned to <em>Enhanced Hazmat &amp; Cold-Chain</em> or <em>Full Physical Audit</em> must upload certified Electronic Manifests (e-Manifests) and Cold-Chain Temperature Logs at least <strong>24 hours prior to their scheduled berthing start time</strong>. Late submissions trigger an automatic <strong>18-hour reassignment to Overflow Berth 4E</strong>, strictly enforced with no manual waivers permitted under port customs regulations.</li><li><strong>Demurrage Charges:</strong> *Free Storage Periods are measured from container discharge, regardless of assigned berth. Beyond the free allowance, demurrage is billed at <strong>€145 per container for each 24-hour period (or fraction thereof)</strong>. Active <em>PortPass Premier</em> carriers receive a 20% discount (€116 per container per 24-hour period); membership discounts cannot be applied retroactively to voyages already in transit.</li><li><strong>Crane Advisory:</strong> Gantry Crane #7 (serving Berth 4B) is scheduled for laser-alignment calibration until <strong>11:00 CET on Tuesday, October 13</strong>, temporarily reducing Berth 4B discharge throughput by 40% during the morning shift.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Inbound Consignment & Berth Query",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Nadia Okafor &lt;n.okafor@crestlinemarine.com&gt;<br><strong>To:</strong> Henrik Lindholm &lt;h.lindholm@harborlink.eu&gt;<br><strong>Date:</strong> Monday, October 12, 2026 · 09:30 CET<br><strong>Subject:</strong> Urgent — Inbound Consignment from Singapore &amp; Inland Rail Transfer</div><p>Dear Mr. Lindholm,</p><p>I am writing regarding Crestline Marine's container vessel inbound from Singapore, which is carrying 60 refrigerated pharmaceutical containers bound for an inland rail transfer out of Rotterdam. An overnight server disruption at our Singapore customs brokerage delayed final verification of our documentation; consequently, our e-Manifest and certified cold-chain temperature logs were not uploaded to the HarborLink portal until <strong>09:15 CET today (October 12)</strong>.</p><p>We are concerned about both the documentation delay and the gantry crane calibration notice affecting our designated berth tomorrow morning. Could your operations desk confirm whether we can still complete discharge in time for our rail operator's Tuesday evening dispatch?</p><p>Additionally, please note our current pickup schedule from the terminal yard: our inland rail partner will collect <strong>50 of the 60 containers within 24 hours of discharge</strong>, whereas the remaining <strong>10 containers are scheduled for pickup exactly 72 hours after discharge</strong> due to an inland depot slot bottleneck. Although Crestline Marine plans to enroll in HarborLink's <em>PortPass Premier</em> program starting next month, our account currently remains on the Standard Carrier tier.</p><p>Thank you for your prompt assistance.<br><strong>Nadia Okafor</strong><br>Senior Fleet Coordinator, Crestline Marine</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the terminal notice, what is true about Gantry Crane #7 on Tuesday, October 13?",
+        "options": {
+          "A": "It will be completely shut down for the entire day.",
+          "B": "It will be relocated to Overflow Berth 4E to clear backlogs.",
+          "C": "Its morning unloading capacity will be temporarily reduced for calibration.",
+          "D": "It is reserved exclusively for vessels arriving from Busan."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo ở văn bản 1 ghi rõ: 'Gantry Crane #7 (serving Berth 4B) is scheduled for laser-alignment calibration until 11:00 CET on Tuesday, October 13, temporarily reducing Berth 4B discharge throughput by 40% during the morning shift.' Phương án C diễn đạt lại chính xác ý công suất bốc dỡ buổi sáng bị giảm tạm thời do hiệu chuẩn.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 177,
+        "content": "Which vessel is Ms. Okafor writing about in her email?",
+        "options": {
+          "A": "MV Pacific Meridian",
+          "B": "MV Nordic Horizon",
+          "C": "MV Hanseatic Star",
+          "D": "MV Cascadia Crest"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), Nadia Okafor nhắc đến con tàu xuất phát từ Singapore chở 60 container dược phẩm đông lạnh ('inbound from Singapore... refrigerated pharmaceutical containers'). Tra bảng lịch cập bến (văn bản 1), tàu có cảng đi Singapore và thuộc nhóm kiểm tra Enhanced Hazmat & Cold-Chain là MV Pacific Meridian (Berth 4B).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 178,
+        "content": "Under Terminal 4 policy, what is most likely to happen to Crestline Marine's vessel as a result of the server disruption in Singapore?",
+        "options": {
+          "A": "Its customs tier will be downgraded to Priority Green-Lane.",
+          "B": "It will receive a manual waiver from Mr. Lindholm's operations desk.",
+          "C": "Its free storage allowance will be shortened from 72 hours to 48 hours.",
+          "D": "It will be rerouted to Overflow Berth 4E with an 18-hour delay."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Tàu MV Pacific Meridian thuộc nhóm Enhanced Hazmat & Cold-Chain và có giờ cập bến dự kiến là 08:00 CET thứ Ba 13/10 → hạn chót nộp e-Manifest và hồ sơ nhiệt độ (trước 24 giờ) là 08:00 CET thứ Hai 12/10. Email cho biết hồ sơ mãi 09:15 CET ngày 12/10 mới được tải lên (trễ 1 giờ 15 phút). Theo quy định không miễn trừ của văn bản 1, nộp trễ sẽ bị tự động điều chuyển sang Overflow Berth 4E chậm 18 giờ.",
+        "skill_tags": ["part7_cross_passage", "part7_inference"]
+      },
+      {
+        "question_number": 179,
+        "content": "Why does Ms. Okafor mention next month in her email?",
+        "options": {
+          "A": "To request an extension of the current weekly berth schedule",
+          "B": "To indicate when Crestline Marine plans to join a carrier discount program",
+          "C": "To explain when the inland depot bottleneck will be resolved",
+          "D": "To schedule a routine maintenance check for refrigerated containers"
+        },
+        "correct_option": "B",
+        "explanation": "Trong đoạn cuối email, Nadia viết: 'Although Crestline Marine plans to enroll in HarborLink's PortPass Premier program starting next month, our account currently remains on the Standard Carrier tier.' Mục đích là nêu thời điểm công ty dự định tham gia chương trình ưu đãi PortPass Premier.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 180,
+        "content": "Assuming the remaining 10 containers are collected as currently scheduled, how much in demurrage fees will Crestline Marine incur?",
+        "options": {
+          "A": "€0",
+          "B": "€1,160",
+          "C": "€1,450",
+          "D": "€4,350"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 2 văn bản: (1) MV Pacific Meridian (từ Singapore) được miễn phí lưu bãi 48 giờ tính từ lúc dỡ hàng (không phụ thuộc cầu cảng). (2) 50 container lấy trong vòng 24 giờ → không mất phí. 10 container còn lại lấy sau đúng 72 giờ → vượt quá thời gian miễn phí 72 − 48 = 24 giờ (tức 1 chu kỳ 24 giờ tính phí). (3) Crestline Marine hiện ở hạng Standard Carrier (chưa tham gia PortPass Premier và ưu đãi không áp dụng hồi tố) nên chịu mức €145/container/24 giờ → 10 × 1 × €145 = €1,450.",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Service Advisory — NorthGrid Cloud Seattle Region (US-NW2)",
+        "content": "<div class=\"notice-box\"><p><strong>NORTHGRID CLOUD — MANDATORY INFRASTRUCTURE MAINTENANCE BULLETIN</strong><br><strong>Facility:</strong> Seattle Data Center Region US-NW2 (Server Hall B)<br><strong>Window:</strong> Saturday, November 14, 2026 · 01:00–05:00 PST<br><strong>Scope:</strong> High-voltage UPS switchgear cutover and bare-metal hypervisor firmware patching.</p></div><p>Service continuity during the Hall B maintenance window depends on your account's active SLA tier:</p><table class=\"toeic-table\"><thead><tr><th>SLA Tier</th><th>Monthly Rate</th><th>Hall B Maintenance Impact</th><th>Pre-Maintenance Schema Lock</th></tr></thead><tbody><tr><td>Standard Single-Zone</td><td>$4,800 / rack</td><td>Cold shutdown; up to 4 hours scheduled downtime (snapshot backup only)</td><td>None required</td></tr><tr><td>Enterprise Dual-Active</td><td>$8,200 / rack</td><td>Zero-downtime live failover to standby Hall C (within US-NW2)</td><td>Required 48 hours prior to maintenance</td></tr><tr><td>Sovereign Geo-Redundant</td><td>$12,500 / rack</td><td>Zero-downtime cross-region failover to Singapore (AP-SE1)</td><td>Required 12 hours prior to maintenance</td></tr></tbody></table><p><strong>Continuity &amp; Upgrade Options for Standard Single-Zone Accounts:</strong></p><ul><li><strong>Temporary Failover Bridge:</strong> Standard Single-Zone clients may reserve a one-time failover bridge mirroring traffic to standby Hall C during Saturday's window for <strong>$1,500 per rack</strong> (no database schema freeze required before midnight Friday). Portal tickets must be submitted by <strong>5:00 P.M. PST on Wednesday, November 11</strong>.</li><li><strong>Q4 Tier-Upgrade Incentive:</strong> Standard Single-Zone clients finalizing a permanent upgrade to Enterprise Dual-Active <strong>before December 1</strong> receive a full waiver of the <strong>$3,000 account provisioning fee</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Internal Engineering Chat — Veltro Freight (November 11, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Claire Vance (3:40 P.M. PST):</span> Team, we need to finalize our mitigation plan for NorthGrid's Seattle Hall B cutover this Saturday. Our real-time customs dispatch database runs across three production racks there, and Pacific transshipment manifests batch-process at 02:30 PST—a four-hour cold shutdown is completely unacceptable.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Owen Gallagher (3:44 P.M. PST):</span> Agreed. Since all three racks are currently on Standard Single-Zone, should I accelerate our planned permanent upgrade to Enterprise Dual-Active today, or just book the one-time Temporary Failover Bridge for Saturday night?</div><div class=\"chat-msg\"><span class=\"sender\">Kenzo Sato [NorthGrid Cloud Guest Architect] (3:49 P.M. PST):</span> Careful before triggering the Enterprise upgrade today—didn't your compliance team schedule a mandatory database schema migration for Veltro's new EU tariff module on Friday morning, November 13, at 09:00 PST?</div><div class=\"chat-msg\"><span class=\"sender\">Claire Vance (3:55 P.M. PST):</span> Good catch, Kenzo! Yes, European customs inspectors enforce those new tariff codes at noon Friday, so postponing Friday's schema migration is out of the question. That rules out moving to Enterprise Dual-Active before the weekend. Owen, open the portal ticket right now for the Temporary Failover Bridge across all three racks, and let's schedule our permanent Enterprise Dual-Active migration for Tuesday, November 24.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Owen Gallagher (4:02 P.M. PST):</span> On it—I'll submit the bridge request within fifteen minutes so we're comfortably ahead of today's deadline. Kenzo, will the temporary bridge route our traffic out to Singapore?</div><div class=\"chat-msg\"><span class=\"sender\">Kenzo Sato [NorthGrid Cloud Guest Architect] (4:08 P.M. PST):</span> No—it fails over locally to standby Hall C inside US-NW2, keeping latency under 2 milliseconds. Also, completing your permanent Enterprise upgrade on November 24 keeps you well within the window for our Q4 fee waiver.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the NorthGrid Cloud bulletin?",
+        "options": {
+          "A": "To announce the opening of a new server facility in Singapore",
+          "B": "To notify subscribers of an unexpected security breach in Hall B",
+          "C": "To advertise permanent price reductions across all three SLA tiers",
+          "D": "To inform clients of scheduled Seattle maintenance and continuity options"
+        },
+        "correct_option": "D",
+        "explanation": "Thông báo ở văn bản 1 công bố lịch bảo trì thiết bị điện UPS và firmware bắt buộc tại trung tâm dữ liệu Seattle US-NW2 (Hall B) vào ngày 14/11, đồng thời trình bày tác động theo từng gói SLA và các lựa chọn duy trì hoạt động (Temporary Failover Bridge, nâng cấp gói).",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 182,
+        "content": "Why does Ms. Vance decide NOT to complete the Enterprise Dual-Active upgrade before Saturday, November 14?",
+        "options": {
+          "A": "The upgrade requires routing database traffic overseas to Singapore.",
+          "B": "A mandatory Friday database update would breach that tier's pre-maintenance lock rule.",
+          "C": "Veltro Freight missed the Wednesday 5:00 P.M. cutoff for permanent tier upgrades.",
+          "D": "Enterprise Dual-Active does not support three production racks simultaneously."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Bảng ở văn bản 1 quy định gói Enterprise Dual-Active bắt buộc khóa thay đổi lược đồ (schema lock) 48 giờ trước khi bảo trì (tức từ 01:00 PST thứ Năm 12/11). Trong đoạn chat (văn bản 2), Kenzo và Claire xác nhận Veltro bắt buộc chạy cập nhật schema mã thuế EU lúc 09:00 PST thứ Sáu 13/11 và không thể hoãn — điều này vi phạm quy định khóa 48 giờ của gói Enterprise Dual-Active.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 183,
+        "content": "How much will Veltro Freight pay for the Temporary Failover Bridge during the November 14 maintenance window?",
+        "options": {
+          "A": "$1,500",
+          "B": "$3,000",
+          "C": "$4,500",
+          "D": "$4,800"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Văn bản 1 nêu phí Temporary Failover Bridge là $1,500 mỗi rack. Văn bản 2 cho biết Veltro Freight vận hành 3 rack sản xuất ('three production racks') tại Hall B và Claire yêu cầu đặt cầu nối cho cả 3 rack ('across all three racks') → 3 × $1,500 = $4,500.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 184,
+        "content": "What benefit will Veltro Freight receive by completing its permanent upgrade on November 24?",
+        "options": {
+          "A": "Exemption from a $3,000 account provisioning charge",
+          "B": "A free credit covering the Temporary Failover Bridge fee",
+          "C": "Waiver of the 48-hour schema lock for future maintenance",
+          "D": "A discounted monthly rate of $4,800 per rack"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối 2 văn bản: Văn bản 1 nêu ưu đãi Q4: khách hàng Standard Single-Zone hoàn tất nâng cấp lên Enterprise Dual-Active trước ngày 1/12 được miễn toàn bộ phí thiết lập tài khoản $3,000 ('full waiver of the $3,000 account provisioning fee'). Trong đoạn chat, Veltro chốt lịch nâng cấp vào 24/11 và Kenzo xác nhận vẫn đủ điều kiện hưởng ưu đãi miễn phí Q4.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 185,
+        "content": "What is confirmed about the Temporary Failover Bridge?",
+        "options": {
+          "A": "It imposes a 48-hour schema freeze starting Thursday morning.",
+          "B": "It transfers workloads across the Pacific to Singapore AP-SE1.",
+          "C": "It can still be requested on Friday morning before the tariff update.",
+          "D": "It redirects traffic locally to Hall C with latency below 2 milliseconds."
+        },
+        "correct_option": "D",
+        "explanation": "Ở tin nhắn cuối (4:08 P.M.), Kenzo Sato khẳng định cầu nối tạm thời chuyển dự phòng nội bộ sang Hall C ngay trong cụm US-NW2, giữ độ trễ dưới 2 mili-giây ('fails over locally to standby Hall C inside US-NW2, keeping latency under 2 milliseconds'), đồng thời khớp với mô tả ở văn bản 1.",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Web Page — Kova Robotics 2026 Industrial Automation Catalog",
+        "content": "<p><strong>KOVA ROBOTICS GMBH (HAMBURG) — 2026 ENTERPRISE HARDWARE PRICING</strong></p><table class=\"toeic-table\"><thead><tr><th>Model SKU</th><th>Product Description</th><th>Unit List Price</th><th>Factory Lead Time</th></tr></thead><tbody><tr><td>KR-400</td><td>Autonomous Pallet Mover (2,000 kg payload)</td><td>$28,000</td><td>4 weeks</td></tr><tr><td>KR-250</td><td>High-Speed Case Sorting Arm (fixed conveyor mount)</td><td>$19,500</td><td>3 weeks</td></tr><tr><td>KV-Dock</td><td>Rapid Inductive Charging Bay (supports up to 2 units)</td><td>$3,200</td><td>1 week</td></tr><tr><td>KV-Optic</td><td>LiDAR Collision-Avoidance Kit (mandatory for mobile units operating in aisles under 2.8 m)</td><td>$1,800</td><td>1 week</td></tr></tbody></table><p><strong>Commercial Terms &amp; Warranty Policy:</strong></p><ul><li><strong>Volume Pricing:</strong> Orders comprising <strong>5 or more robotics units</strong> (<em>KR-400</em> and/or <em>KR-250</em> combined) receive a <strong>10% volume discount on robotics units only</strong>. Accessories (<em>KV-Dock</em> and <em>KV-Optic</em>) do not count toward the 5-unit threshold and are always billed at list price.</li><li><strong>International Airfreight:</strong> Flat-rate consolidated airfreight from Hamburg to East Asia is <strong>$4,200</strong>, waived completely when the <strong>net equipment subtotal</strong> (after discounts, excluding freight and commissioning) exceeds <strong>$150,000</strong>.</li><li><strong>Commissioning &amp; Warranty:</strong> Every hardware order includes a <strong>12-month parts-and-labor warranty</strong>, strictly contingent upon on-site commissioning by a Kova-certified engineer (flat fee: <strong>$2,500</strong> per facility). Installation by unauthorized personnel voids all warranty coverage.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Purchase Order Confirmation #KR-2026-819",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Mateo Delgado &lt;m.delgado@kovarobotics.de&gt;<br><strong>To:</strong> Farah Mansour &lt;f.mansour@harborlink-kr.com&gt;<br><strong>Date:</strong> Tuesday, September 8, 2026<br><strong>Subject:</strong> Confirmed Quote &amp; Invoice Summary — PO #KR-2026-819 (Busan Annex)</div><p>Dear Ms. Mansour,</p><p>Thank you for confirming HarborLink Logistics' automation order for your Busan cold-storage annex. Below is the finalized summary for <strong>PO #KR-2026-819</strong>:</p><ul><li>4 × KR-400 Autonomous Pallet Movers ($112,000 gross)</li><li>2 × KR-250 High-Speed Case Sorting Arms ($39,000 gross)</li><li>3 × KV-Dock Rapid Inductive Charging Bays ($9,600 list)</li></ul><p>With six qualifying robotics units, your 10% volume discount (-$15,100) brings the robotics portion to <strong>$135,900</strong>. Adding the three charging bays yields a <strong>net equipment subtotal of $145,500</strong>. Because this subtotal falls slightly below our free-airfreight threshold, standard Hamburg-to-Busan airfreight (<strong>$4,200</strong>) and on-site commissioning (<strong>$2,500</strong>) have been added, bringing your current grand total to <strong>$152,200</strong>.</p><p>To streamline customs brokerage at Busan Port, all items will ship together in a single consolidated consignment once the longest-lead item clears Hamburg factory QA—currently projected for <strong>Tuesday, October 6</strong>. Penalty-free order amendments may be submitted until Friday, September 11.</p><p>Best regards,<br><strong>Mateo Delgado</strong><br>Regional Sales Engineer, Kova Robotics GmbH</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Internal Procurement Chat — HarborLink Busan Hub (September 9, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Farah Mansour (11:04 A.M.):</span> Priya, we just completed laser measurements inside the newly racked Zone 3 cold-storage annex, and the pallet aisles came in at <strong>2.5 meters wide</strong>—narrower than our preliminary CAD blueprints. I have to email Mateo Delgado today to add one <em>KV-Optic</em> collision-avoidance kit for each of our four mobile pallet movers on PO #KR-2026-819. (Our two stationary sorting arms sit on fixed conveyors, so they don't require the kit.)</div><div class=\"chat-msg-alt\"><span class=\"sender\">Priya Nair (11:08 A.M.):</span> That's going to tighten our Q3 capital budget! Two quick thoughts: first, can our own in-house electrical technicians handle installation so we can drop Kova's $2,500 commissioning fee? Second, will adding those kits push our consolidated shipment past October 6?</div><div class=\"chat-msg\"><span class=\"sender\">Farah Mansour (11:12 A.M.):</span> Definitely do not skip Kova's certified engineer—under their commercial terms, self-installation would forfeit our first-year defect protection, which is far too risky for a cold-storage deployment. As for the budget, take another look at Kova's shipping threshold: adding the four kits actually offsets more than half of their own cost on the final invoice!</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the Kova Robotics catalog, which items are eligible for the 10% volume discount?",
+        "options": {
+          "A": "KR-400 and KR-250 robotics units when at least five are ordered",
+          "B": "All hardware and accessories on orders exceeding $150,000",
+          "C": "KV-Dock charging bays purchased alongside pallet movers",
+          "D": "Any order containing four or more items shipped to East Asia"
+        },
+        "correct_option": "A",
+        "explanation": "Văn bản 1 quy định rõ mục Volume Pricing: đơn hàng từ 5 thiết bị robot trở lên (gồm KR-400 và/hoặc KR-250) được giảm 10% chỉ riêng cho các thiết bị robot; phụ kiện (KV-Dock, KV-Optic) không tính vào ngưỡng 5 chiếc và luôn tính giá niêm yết.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 187,
+        "content": "Why must HarborLink Logistics amend Order #KR-2026-819?",
+        "options": {
+          "A": "Its fixed conveyor sorting arms require extra charging bays.",
+          "B": "The preliminary invoice miscalculated the 10% robotics discount.",
+          "C": "Customs officials in Busan rejected the original shipping date.",
+          "D": "The measured aisles in Zone 3 are narrower than 2.8 meters."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 3: Văn bản 1 quy định bộ KV-Optic là bắt buộc cho các thiết bị di động hoạt động trong lối đi hẹp hơn 2,8 mét ('aisles under 2.8 m'). Trong văn bản 3, Farah đo thực tế khu Zone 3 chỉ rộng 2,5 mét nên buộc phải bổ sung KV-Optic cho 4 xe nâng pallet di động KR-400.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 188,
+        "content": "After adding the required KV-Optic kits for the pallet movers, what will the revised grand total of Order #KR-2026-819 be?",
+        "options": {
+          "A": "$154,480",
+          "B": "$155,200",
+          "C": "$158,800",
+          "D": "$159,400"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp cả 3 văn bản: (1) Theo văn bản 2, tổng giá trị thiết bị ròng (net equipment subtotal) ban đầu là $145,500. (2) Theo văn bản 3 & 1, cần thêm 4 bộ KV-Optic × $1,800 = $7,200 (phụ kiện không áp dụng chiết khấu 10%). (3) Tổng thiết bị ròng mới = $145,500 + $7,200 = $152,700. (4) Vì $152,700 vượt ngưỡng $150,000 của văn bản 1, phí vận chuyển hàng không $4,200 được miễn hoàn toàn! (5) Cộng thêm phí vận hành tại chỗ bắt buộc $2,500 → Tổng hóa đơn mới = $152,700 + $0 + $2,500 = $155,200 (chỉ tăng ròng $3,000 so với mức cũ $152,200, khớp lời Farah nói 'offsets more than half of their own cost').",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 189,
+        "content": "Why does Ms. Mansour reject Ms. Nair's proposal to have HarborLink's technicians install the robots?",
+        "options": {
+          "A": "HarborLink's technicians are unavailable during October.",
+          "B": "Self-installation incurs an additional customs fee in Busan.",
+          "C": "Unauthorized installation would void the 12-month warranty.",
+          "D": "Kova Robotics refuses to ship orders without prepayment of airfreight."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 1 và 3: Priya đề xuất dùng kỹ thuật viên nội bộ để tiết kiệm $2,500, nhưng Farah cảnh báo điều đó sẽ làm mất quyền bảo vệ hư hỏng năm đầu ('forfeit our first-year defect protection'). Tra văn bản 1: bảo hành 12 tháng linh kiện và nhân công phụ thuộc chặt chẽ vào việc kỹ sư có chứng chỉ của Kova trực tiếp vận hành; tự lắp đặt sẽ làm mất toàn bộ bảo hành ('voids all warranty coverage').",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 190,
+        "content": "What is implied about the projected October 6 dispatch date after the order is amended on September 9?",
+        "options": {
+          "A": "It will not be delayed because KV-Optic kits have a shorter factory lead time than KR-400 units.",
+          "B": "It will be moved forward by one week because airfreight has been waived.",
+          "C": "It will be pushed back by one week to allow extra QA testing in Hamburg.",
+          "D": "The KV-Optic kits will be shipped separately ahead of the pallet movers."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Văn bản 2 cho biết tất cả hàng đi chung một lô hợp nhất dựa trên món có thời gian sản xuất dài nhất (KR-400: 4 tuần từ 8/9 → 6/10) và cho phép sửa đơn miễn phạt đến 11/9. Văn bản 3 sửa đơn vào 9/9 để thêm KV-Optic, mà theo văn bản 1 KV-Optic chỉ mất 1 tuần sản xuất (xong khoảng 16/9, sớm hơn 6/10 rất nhiều) → ngày giao hàng dự kiến 6/10 không bị trễ.",
+        "skill_tags": ["part7_triple_cross", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Deployment Schedule — Veltro Freight Meridian ERP 4.0 Rollout",
+        "content": "<p><strong>VELTRO FREIGHT — GLOBAL SAAS CUTOVER SCHEDULE (MERIDIAN ERP 4.0)</strong></p><table class=\"toeic-table\"><thead><tr><th>Wave</th><th>Regional Hub</th><th>Cutover Dates (2026)</th><th>Primary Module</th><th>Lead Trainer</th><th>Assigned Bridge Room</th></tr></thead><tbody><tr><td>Wave 1</td><td>Seattle</td><td>Mon, Oct 19 – Wed, Oct 21</td><td>Core Freight &amp; Billing</td><td>R. Becker</td><td>Room 302 (West Wing)</td></tr><tr><td>Wave 2</td><td>Hamburg</td><td>Mon, Oct 26 – Wed, Oct 28</td><td>Customs &amp; Warehouse Ops</td><td>L. Weber</td><td>Room 114 (Harbor Annex)</td></tr><tr><td>Wave 3</td><td>Rotterdam</td><td>Mon, Nov 2 – Wed, Nov 4</td><td>Port EDI &amp; Fleet Dispatch</td><td>L. Weber</td><td>Room 208 (Port Plaza)</td></tr><tr><td>Wave 4</td><td>Singapore</td><td>Mon, Nov 9 – Wed, Nov 11</td><td>APAC Multi-Currency Finance</td><td>K. Sato</td><td>Room 405 (Marina Tower)</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Cutover Governance Rules:</strong></p><ul><li><strong>Legacy Lockout:</strong> Each hub's legacy database enters mandatory read-only lock at <strong>18:00 local time on the Sunday immediately preceding its cutover wave</strong>.</li><li><strong>Readiness Gate:</strong> Every regional hub must reach <strong>at least 95% staff completion</strong> on the <em>Meridian Sandbox Certification</em> no later than <strong>five business days prior to its scheduled Monday launch</strong>. Any hub failing this benchmark is automatically swapped with the next scheduled wave.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Wave 2 Progress & Mandatory Schedule Swap",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Regional Hub Directors &amp; Wave Deployment Leads<br><strong>FROM:</strong> Owen Gallagher, Enterprise Systems Rollout Lead<br><strong>DATE:</strong> Tuesday, October 27, 2026<br><strong>SUBJECT:</strong> Wave 2 Status &amp; Mandatory Wave 3 / Wave 4 Swap</div><p>Following a smooth launch in Seattle last week, our Hamburg deployment team is currently mid-cutover under L. Weber's supervision with no critical tickets open.</p><p>However, at the close of yesterday's mandatory readiness checkpoint (<strong>Monday, October 26</strong>), the Rotterdam hub stood at only <strong>86% Sandbox Certification completion</strong> after unforeseen dockside shift overlaps prevented thirty dispatchers from finishing the exam. By contrast, our Singapore hub has already achieved <strong>98% completion</strong> well ahead of its original deadline.</p><p>In strict accordance with our governance policy, <strong>Singapore is promoted into Wave 3 (Monday, November 2 – Wednesday, November 4)</strong>, and <strong>Rotterdam is shifted back to Wave 4 (Monday, November 9 – Wednesday, November 11)</strong>.</p><p><strong>Trainer Allocation Note:</strong> Earlier this month, the steering committee planned to have NorthGrid Cloud's <strong>Kenzo Sato</strong> fly to Europe to cover Rotterdam because L. Weber was committed to an urgent German customs API patch running through <strong>Friday, November 6</strong>. Since Rotterdam will now go live after Weber's patch wraps up, <strong>L. Weber will retain the Rotterdam cutover as originally published</strong>, allowing Mr. Sato to stay dedicated exclusively to Singapore without transcontinental travel.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Singapore Accelerated Cutover Logistics",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Priya Nair &lt;p.nair@veltrofreight.com&gt;<br><strong>To:</strong> Owen Gallagher &lt;o.gallagher@veltrofreight.com&gt;<br><strong>Cc:</strong> Kenzo Sato &lt;k.sato@northgridcloud.com&gt;<br><strong>Date:</strong> Wednesday, October 28, 2026<br><strong>Subject:</strong> Re: Mandatory Wave 3 / Wave 4 Swap — Singapore Command Center &amp; Ledger Lock</div><p>Hi Owen and Kenzo,</p><p>Thank you for the October 27 memo. Our Singapore finance and operations teams are ready to move up by one week, and we are relieved that Kenzo will remain on-site with us throughout the rollout. Moving forward to next week does create two logistical conflicts that we need to address immediately:</p><ul><li><strong>Bridge Room Relocation:</strong> Our originally listed bridge room in Marina Tower is already reserved on <strong>November 2 and 3</strong> for an external statutory financial audit. I have secured <strong>Conference Suite 610 (Marina Tower)</strong> as our replacement command center for all three cutover days.</li><li><strong>Month-End Close Conflict:</strong> Because our hub manages regional multi-currency accounting, October month-end reconciliation normally closes at <strong>21:00 SGT on the first Sunday of November</strong>. Under the accelerated schedule, our legacy database is now set to lock three hours before our accountants complete October's ledger entries. Kenzo, could NorthGrid Cloud authorize a one-time three-hour deferral of the read-only lock, or enable a parallel ledger import on Monday morning before go-live?</li></ul><p>Please advise by Thursday afternoon so I can notify our accounting leads.<br><strong>Priya Nair</strong><br>Regional Operations VP, Singapore</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the deployment schedule, what happens when a hub fails to reach 95% Sandbox Certification completion on time?",
+        "options": {
+          "A": "Its legacy database lock is postponed by 48 hours.",
+          "B": "Its cutover window is exchanged with the following wave.",
+          "C": "A backup trainer from NorthGrid Cloud is automatically assigned.",
+          "D": "Its deployment is canceled until the next fiscal quarter."
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 1 quy định ở mục Readiness Gate: 'Any hub failing this benchmark is automatically swapped with the next scheduled wave' (tự động hoán đổi lịch triển khai với đợt kế tiếp).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 192,
+        "content": "Why was the Rotterdam hub's launch moved to November 9–11?",
+        "options": {
+          "A": "Room 208 at Port Plaza was double-booked for an external audit.",
+          "B": "Hamburg's Wave 2 cutover ran behind schedule by several days.",
+          "C": "NorthGrid Cloud failed to complete a Dutch port EDI patch.",
+          "D": "Too few Rotterdam employees completed certification by the October 26 cutoff."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 2: Hạn chốt kiểm tra độ sẵn sàng của Wave 3 (khởi chạy thứ Hai 2/11) là 5 ngày làm việc trước đó — tức thứ Hai 26/10 — với yêu cầu tối thiểu 95%. Bản ghi nhớ (văn bản 2) cho biết Rotterdam chỉ đạt 86% tại mốc 26/10 nên bị đẩy lùi sang Wave 4 (9–11/11).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 193,
+        "content": "Unless NorthGrid Cloud grants Ms. Nair's request, when will Singapore's legacy database enter read-only lock?",
+        "options": {
+          "A": "Sunday, November 1, at 18:00 SGT",
+          "B": "Sunday, November 1, at 21:00 SGT",
+          "C": "Monday, November 2, at 18:00 SGT",
+          "D": "Sunday, November 8, at 18:00 SGT"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: (1) Văn bản 1 quy định khóa chỉ-đọc bắt đầu lúc 18:00 giờ địa phương vào ngày Chủ nhật ngay trước đợt triển khai. (2) Văn bản 2 đẩy Singapore lên Wave 3 bắt đầu thứ Hai ngày 2/11 → Chủ nhật ngay trước đó là Chủ nhật ngày 1/11 lúc 18:00 SGT. (3) Văn bản 3 xác nhận thêm rằng việc khóa diễn ra sớm hơn 3 giờ so với mốc chốt sổ 21:00 SGT Chủ nhật đầu tiên của tháng 11 (21:00 − 3 giờ = 18:00 SGT ngày 1/11).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 194,
+        "content": "Which room at Marina Tower is booked for an external financial audit on November 2 and 3?",
+        "options": {
+          "A": "Room 114",
+          "B": "Room 208",
+          "C": "Room 405",
+          "D": "Conference Suite 610"
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 1 và 3: Trong email (văn bản 3), Priya viết 'Our originally listed bridge room in Marina Tower is already reserved on November 2 and 3 for an external statutory financial audit' và đặt Conference Suite 610 làm phòng thay thế. Tra bảng văn bản 1, phòng cầu nối ban đầu của Singapore tại Marina Tower là Room 405.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 195,
+        "content": "Under the updated rollout plan, who will lead the cutover training in Rotterdam?",
+        "options": {
+          "A": "R. Becker",
+          "B": "L. Weber",
+          "C": "Kenzo Sato",
+          "D": "Owen Gallagher"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp văn bản 1 và 2: Dù trước đó ban chỉ đạo từng định cử Kenzo Sato bay sang châu Âu thay L. Weber (do bản vá API hải quan Đức kéo dài tới thứ Sáu 6/11), bản ghi nhớ (văn bản 2) nêu rõ vì Rotterdam bị lùi sang 9–11/11 (sau ngày 6/11) nên L. Weber vẫn giữ nguyên nhiệm vụ phụ trách Rotterdam như bảng lịch ban đầu.",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Trade Article — Maritime Weekly (August 18, 2026)",
+        "content": "<p><strong>CRESTLINE MARINE INAUGURATES AUTOMATED CUSTOMS CORRIDOR BETWEEN BUSAN AND HAMBURG</strong></p><p><strong>HAMBURG (August 18)</strong> — Maritime carrier Crestline Marine has officially launched <em>ClearWave Direct</em>, an end-to-end digital shipping corridor linking Busan and Hamburg designed to eliminate port-clearance bottlenecks. The service combines AI-assisted tariff pre-classification, blockchain-authenticated electronic bills of lading (eBLs), and automated gantry-to-rail transfers at Hamburg's Altenwerder Terminal. In pre-launch trials, participating exporters saw average port-clearance dwell times fall from <strong>38 hours to 11 hours</strong>.</p><p>Operating two weekly sailings departing Busan every <strong>Tuesday and Friday</strong>, <em>ClearWave Direct</em> waives all paper customs brokerage surcharges for industrial machinery and precision electronics classified under Harmonized System (HS) Chapters 84 and 85. To accelerate enterprise adoption during the initial rollout, Crestline Marine has also pledged to <strong>absorb</strong> ancillary terminal inspection fees for all pilot accounts through <strong>December 31, 2026</strong>.</p><p>\"Demand from precision-engineering shippers has already exceeded our third-quarter projections,\" said Chief Commercial Officer <strong>Henrik Lindholm</strong>. \"Once European Union eBL mutual-recognition protocols are finalized, we plan to extend <em>ClearWave Direct</em> to <strong>Rotterdam in Q1 2027</strong>.\"</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Crestline Marine Pilot Account Review",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Henrik Lindholm &lt;h.lindholm@crestlinemarine.com&gt;<br><strong>To:</strong> Nadia Okafor &lt;n.okafor@crestlinemarine.com&gt;<br><strong>Date:</strong> Monday, September 21, 2026<br><strong>Subject:</strong> Action Required — Veltro Freight Pilot Audit (ClearWave Direct)</div><p>Nadia,</p><p>Veltro Freight joined our <em>ClearWave Direct</em> pilot on August 25 and has now dispatched four consecutive Tuesday consignments of robotic actuators (HS Chapter 84) from Busan to Hamburg. Their compliance director, Farah Mansour, submitted a formal evaluation on Friday, and while she praised our clearance speeds, two operational snags require immediate follow-up.</p><p>First, our automated billing engine erroneously assessed <strong>$680 in ancillary terminal inspection fees</strong> on Veltro's September 15 shipment. Please issue a full credit memo before close of business today—as we announced publicly in <em>Maritime Weekly</em>, pilot accounts are exempt from those charges through year-end. Second, a downstream rail handoff stalled temporarily earlier this month because Veltro's Hamburg customs broker had not yet upgraded from API v2.9 to v3.2 for eBL schema parsing. Please check in with Ms. Mansour once her broker completes the patch next week.</p><p>Veltro plans to shift <strong>35% of its Netherlands-bound freight</strong> onto <em>ClearWave Direct</em> as soon as our next European port opens, so keeping this account spotless is a top priority.</p><p>Best,<br><strong>Henrik</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Client Feedback Form — ClearWave Direct Pilot Evaluation",
+        "content": "<div class=\"doc-header\"><strong>Client Organization:</strong> Veltro Freight (Customs &amp; Compliance Division)<br><strong>Respondent:</strong> Farah Mansour, Director of Customs &amp; Compliance<br><strong>Submission Date:</strong> Friday, September 18, 2026<br><strong>Shipments Reviewed:</strong> 4 Tuesday consignments (Aug 25 – Sept 15) · HS Chapter 84 Precision Actuators</div><table class=\"toeic-table\"><thead><tr><th>Evaluation Metric</th><th>Rating</th><th>Summary Notes</th></tr></thead><tbody><tr><td>Customs Dwell Time</td><td>5 / 5</td><td>Averaged <strong>9.5 hours</strong> at Hamburg across all four arrivals, outperforming published trial targets.</td></tr><tr><td>Tariff Pre-Classification</td><td>5 / 5</td><td>Zero manual customs holds; HS Chapter 84 paper-brokerage surcharges were waived accurately.</td></tr><tr><td>Billing &amp; Fee Transparency</td><td>2 / 5</td><td>Invoice <strong>#CW-9042</strong> (Sept 15 sailing) unexpectedly included a $680 ancillary terminal inspection charge.</td></tr><tr><td>Gantry-to-Rail EDI Handoff</td><td>3 / 5</td><td>Consignment #3 (Sept 8) stalled 4 hours at rail transfer due to an eBL field mismatch; resolved manually by Hamburg clerks.</td></tr></tbody></table><p><strong>Additional Comments:</strong> <em>ClearWave Direct</em> has meaningfully reduced our Busan–Hamburg transit buffer. Once Invoice #CW-9042 is credited and our local broker finishes upgrading to API v3.2 next week, we expect to begin booking Friday departures as well—and to transition our Rotterdam cargo into the program as soon as service launches there.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the article, the word \"absorb\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "soak up",
+          "B": "comprehend",
+          "C": "pay for",
+          "D": "consolidate"
+        },
+        "correct_option": "C",
+        "explanation": "Trong ngữ cảnh tài chính - thương mại ('pledged to absorb ancillary terminal inspection fees for all pilot accounts'), động từ 'absorb' mang nghĩa chịu chi phí / thanh toán thay cho khách hàng (= pay for / cover the cost of), không phải thấm hút (soak up), thấu hiểu (comprehend) hay hợp nhất (consolidate).",
+        "skill_tags": ["part7_inference"]
+      },
+      {
+        "question_number": 197,
+        "content": "According to the article, which of the following is NOT mentioned as part of the ClearWave Direct service?",
+        "options": {
+          "A": "AI-assisted tariff pre-classification",
+          "B": "Blockchain-authenticated electronic bills of lading",
+          "C": "Automated transfers from port gantries to rail",
+          "D": "Temperature-controlled warehouse storage in Hamburg"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 bài báo liệt kê 3 thành phần của ClearWave Direct: (A) AI-assisted tariff pre-classification, (B) blockchain-authenticated electronic bills of lading (eBLs), và (C) automated gantry-to-rail transfers tại cảng Altenwerder (Hamburg). Kho lạnh bảo quản kiểm soát nhiệt độ tại Hamburg (D) hoàn toàn không được nhắc tới.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 198,
+        "content": "Why does Mr. Lindholm instruct Ms. Okafor to issue a credit memo for Invoice #CW-9042?",
+        "options": {
+          "A": "Pilot accounts are exempt from ancillary terminal inspection fees through December 31.",
+          "B": "Consignment #3 experienced a four-hour delay caused by Crestline Marine's port clerks.",
+          "C": "Veltro Freight was wrongly billed paper customs brokerage surcharges on HS Chapter 84 cargo.",
+          "D": "The September 15 vessel missed its scheduled Tuesday departure from Busan."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Biểu mẫu phản hồi (văn bản 3) báo hóa đơn #CW-9042 của chuyến tàu ngày 15/9 bị tính nhầm $680 phí kiểm tra cảng phụ trợ (ancillary terminal inspection charge). Email (văn bản 2) chỉ đạo Nadia lập phiếu ghi có hoàn tiền ngay vì theo cam kết đã công bố trên Maritime Weekly (văn bản 1), Crestline Marine chịu toàn bộ phí kiểm tra cảng phụ trợ cho tài khoản thí điểm đến hết 31/12/2026.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 199,
+        "content": "What is indicated about Veltro Freight's four pilot consignments?",
+        "options": {
+          "A": "They were all dispatched on Friday sailings out of Busan.",
+          "B": "They cleared Hamburg customs faster than the 11-hour trial average reported in the article.",
+          "C": "They suffered repeated customs holds due to inaccurate HS tariff codes.",
+          "D": "They were shipped to Rotterdam before being transferred to Hamburg by rail."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối văn bản 1 và 3: Bài báo (văn bản 1) cho biết thời gian lưu cảng thông quan trung bình trong giai đoạn thử nghiệm là 11 giờ. Bảng đánh giá của Farah (văn bản 3) ghi nhận 4 lô hàng của Veltro Freight chỉ mất trung bình 9,5 giờ tại Hamburg ('Averaged 9.5 hours... outperforming published trial targets') — nhanh hơn mức trung bình 11 giờ. Các phương án khác sai: tàu khởi hành thứ Ba (không phải thứ Sáu), không có lệnh giữ hàng do mã HS, và tuyến đi là Busan–Hamburg.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 200,
+        "content": "When will Veltro Freight most likely begin shipping its Rotterdam-bound cargo through ClearWave Direct?",
+        "options": {
+          "A": "In late September 2026, once the API v3.2 patch finishes",
+          "B": "In October 2026, after Invoice #CW-9042 is credited",
+          "C": "In the first quarter of 2027",
+          "D": "Before December 31, 2026, to keep the pilot fee waiver"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp cả 3 văn bản: Trong văn bản 3, Farah viết Veltro sẽ chuyển hàng đi Rotterdam vào chương trình ngay khi dịch vụ mở tại cảng đó ('as soon as service launches there'); văn bản 2 nhắc Veltro định chuyển 35% lượng hàng đi Hà Lan ngay khi cảng châu Âu tiếp theo mở cửa; và bài báo (văn bản 1) nêu rõ Crestline Marine dự kiến mở rộng ClearWave Direct tới Rotterdam vào quý 1 năm 2027 ('Rotterdam in Q1 2027').",
+        "skill_tags": ["part7_triple_cross", "part7_inference"]
+      }
+    ]
+  }
+]

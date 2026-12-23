@@ -21,7 +21,11 @@ const difficultyLabel = computed(() => {
     return 'Chuẩn ETS 650+';
 });
 
-const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).padStart(2, '0'));
+const paddedIssue = computed(() => {
+    const match = props.test.slug.match(/test-(\d+)$/);
+    if (match) return match[1].padStart(2, '0');
+    return String(props.issueNumber ?? props.test.id).padStart(2, '0');
+});
 </script>
 
 <template>
@@ -31,10 +35,9 @@ const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).pa
 
         <div class="flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4">
             <div class="space-y-3">
-                <!-- Dossier Serial & Seal -->
                 <div class="flex items-center justify-between gap-2">
-                    <span class="font-mono text-xs font-bold tracking-widest text-[#34443E]">
-                        BỘ ĐỀ № {{ paddedIssue }}
+                    <span class="text-xs font-extrabold tabular-nums text-[#34443E]">
+                        Đề số {{ paddedIssue }}
                     </span>
                     <span
                         class="seal-tag"
@@ -42,8 +45,8 @@ const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).pa
                             test.difficulty === 'hard'
                                 ? 'text-[#C84B28] bg-[#C84B28]/8'
                                 : test.difficulty === 'easy'
-                                  ? 'text-[#A06A0C] bg-[#FBF2DE]'
-                                  : 'text-[#156153] bg-[#E3F1ED]'
+                                  ? 'text-[#8F5D0A] bg-[#FBF0D6]'
+                                  : 'text-[#11574A] bg-[#E0F0EB]'
                         "
                     >
                         {{ difficultyLabel }}
@@ -72,7 +75,7 @@ const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).pa
                     <span
                         v-for="tag in test.tags.slice(0, 4)"
                         :key="tag"
-                        class="px-2 py-0.5 text-xs font-semibold font-mono bg-[#F7F4EE] border border-[#DBD3C5] text-[#34443E] rounded-[2px]"
+                        class="px-2 py-0.5 text-xs font-semibold bg-[#F7F4EE] border border-[#DBD3C5] text-[#34443E] rounded-[3px]"
                     >
                         #{{ tag }}
                     </span>
@@ -81,7 +84,7 @@ const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).pa
 
             <!-- Metadata Ledger + CTA -->
             <div class="pt-4 border-t border-[#DBD3C5] flex items-center justify-between gap-3">
-                <div class="flex items-center gap-3.5 text-xs font-mono text-[#34443E]">
+                <div class="flex items-center gap-3.5 text-xs font-bold tabular-nums text-[#34443E]">
                     <span class="inline-flex items-center gap-1">
                         <Clock class="w-3.5 h-3.5 text-[#14231F]" />
                         {{ test.duration_minutes }}p
@@ -99,9 +102,9 @@ const paddedIssue = computed(() => String(props.issueNumber ?? props.test.id).pa
                 <Link
                     :href="`/de-thi-toeic/${test.slug}`"
                     prefetch
-                    class="inline-flex items-center gap-1 font-mono text-xs font-bold uppercase tracking-wider text-[#14231F] group-hover:text-[#C84B28] transition-colors"
+                    class="inline-flex items-center gap-1 text-xs font-extrabold text-[#111E1A] group-hover:text-[#C84B28] transition-colors"
                 >
-                    Mở đề
+                    Làm đề
                     <ArrowUpRight class="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
             </div>

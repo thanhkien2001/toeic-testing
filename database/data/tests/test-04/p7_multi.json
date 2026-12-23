@@ -1,0 +1,440 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — SkyBridge Airlines Lisbon–Vienna Schedule",
+        "content": "<div class=\"doc-header\"><strong>SKYBRIDGE AIRLINES — SUMMER ROUTE SCHEDULE (EFFECTIVE MAY 1)</strong><br><em>Direct Flights: Lisbon (LIS) to Vienna (VIE)</em></div><table class=\"toeic-table\"><thead><tr><th>Flight</th><th>Departure (LIS)</th><th>Arrival (VIE)</th><th>Terminal &amp; Gate Zone</th><th>Aircraft</th></tr></thead><tbody><tr><td>SB 402</td><td>06:45</td><td>11:15</td><td>Terminal 1 · Gates A1–A12</td><td>A320neo</td></tr><tr><td>SB 418</td><td>10:30</td><td>15:00</td><td>Terminal 1 · Gates A1–A12</td><td>A321neo</td></tr><tr><td>SB 434</td><td>14:20</td><td>18:50</td><td>Terminal 2 · Gates B1–B10</td><td>B737 MAX</td></tr><tr><td>SB 450</td><td>19:10</td><td>23:40</td><td>Terminal 2 · Gates B1–B10</td><td>A320neo</td></tr></tbody></table><p><strong>Fare Categories &amp; Policies:</strong></p><ul><li><strong>Economy Saver:</strong> 1 cabin bag (8 kg); no checked luggage included; €65 fee for flight modifications.</li><li><strong>Economy Flex:</strong> 1 cabin bag (8 kg) plus 1 checked bag (23 kg); one free flight change (fare difference applies only when moving to a higher cabin); priority boarding.</li><li><strong>Business Horizon:</strong> 2 checked bags (32 kg each); unlimited free changes and refunds; complimentary access to the <strong>Tagus Executive Lounge</strong> (located in <strong>Terminal 1 only</strong>, past security near Gate A4).</li></ul><div class=\"notice-box\"><p><strong>Airport Notice:</strong> Baggage drop counters close exactly <strong>50 minutes</strong> before scheduled departure. Complimentary airside shuttle buses operate between Terminal 1 and Terminal 2 every 8 minutes; passengers transferring between terminals should allow at least <strong>25 minutes</strong>.</p></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — SkyBridge Airlines Flight Change Confirmation",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> booking-care@skybridgeair.com<br><strong>To:</strong> m.silva@lusitanaconsulting.pt<br><strong>Date:</strong> Thursday, May 14<br><strong>Subject:</strong> Flight Change Confirmation — Ref #SB-99241</div><p>Dear Mr. Marco Silva,</p><p>Thank you for contacting SkyBridge Airlines regarding your upcoming trip from Lisbon to Vienna on <strong>Monday, May 18</strong>. As requested, we have moved your <strong>Economy Flex</strong> reservation from <strong>Flight SB 450</strong> to the <strong>14:20 afternoon departure</strong> on the same date so that you can arrive in Vienna in time for your 8:30 P.M. client dinner.</p><p>Because your fare tier permits one complimentary schedule change and you remained in the same cabin class, no modification fee or fare difference has been charged. Your revised flight departs from the same terminal as your original booking, so please drop off your checked suitcase at Counter Row 4 no later than <strong>1:30 P.M.</strong></p><p>Additionally, in appreciation of your SkyBridge Silver membership, we have added a one-time complimentary pass to the <strong>Tagus Executive Lounge</strong> to your boarding pass for May 18. If you decide to relax in the lounge before your flight, we strongly advise arriving early enough to account for transfer time to your departure gate.</p><p>Safe travels,<br>Sofia Almeida<br>Passenger Care Team, SkyBridge Airlines</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "What is the main purpose of the email?",
+        "options": {
+          "A": "To notify a passenger of a mechanical delay on Flight SB 450",
+          "B": "To confirm a passenger's rebooking onto an earlier flight",
+          "C": "To offer a paid cabin upgrade to Business Horizon",
+          "D": "To announce a revised checked-baggage weight limit"
+        },
+        "correct_option": "B",
+        "explanation": "Email từ bộ phận chăm sóc hành khách của SkyBridge Airlines xác nhận đã đổi chuyến bay cho ông Marco Silva từ chuyến SB 450 sang chuyến buổi chiều lúc 14:20 cùng ngày 18/5 → chọn (B).",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 177,
+        "content": "Which flight number will Mr. Silva board on May 18?",
+        "options": {
+          "A": "SB 402",
+          "B": "SB 418",
+          "C": "SB 450",
+          "D": "SB 434"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 1 và văn bản 2: Email cho biết ông Silva đã đổi từ SB 450 sang chuyến khởi hành lúc 14:20 ('the 14:20 afternoon departure'). Tra bảng lịch bay ở văn bản 1, chuyến 14:20 mang số hiệu SB 434 → chọn (D).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 178,
+        "content": "Why did Mr. Silva ask to change his flight?",
+        "options": {
+          "A": "He wants to reach Vienna in time for an evening meal with a client",
+          "B": "He needs to attend a morning seminar in Lisbon",
+          "C": "He prefers traveling on a B737 MAX aircraft",
+          "D": "His original ticket did not permit checked luggage"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 1 của email nêu rõ lý do đổi chuyến: 'so that you can arrive in Vienna in time for your 8:30 P.M. client dinner' (kịp bữa tối lúc 20:30 với khách hàng tại Vienna) → chọn (A).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 179,
+        "content": "Why does Ms. Almeida advise Mr. Silva to allow extra time if he uses the Tagus Executive Lounge?",
+        "options": {
+          "A": "The lounge closes at 1:30 P.M. for scheduled cleaning",
+          "B": "Silver members must wait at a separate security checkpoint",
+          "C": "The lounge is located in a different terminal from his departure gate",
+          "D": "Shuttle buses between terminals operate only once per hour"
+        },
+        "correct_option": "C",
+        "explanation": "Nối văn bản 1 và văn bản 2: Chuyến mới SB 434 (lúc 14:20) khởi hành từ Nhà ga số 2 (Terminal 2), trong khi mục chính sách ở văn bản 1 nêu rõ Tagus Executive Lounge chỉ nằm ở Nhà ga số 1 (Terminal 1 only) và hành khách cần ít nhất 25 phút đi xe buýt trung chuyển giữa hai nhà ga → chọn (C).",
+        "skill_tags": ["part7_cross_passage", "part7_inference"]
+      },
+      {
+        "question_number": 180,
+        "content": "Based on both documents, what is true about Mr. Silva's Economy Flex ticket?",
+        "options": {
+          "A": "It allows two checked suitcases weighing up to 32 kilograms each",
+          "B": "It includes priority boarding and one 23-kilogram checked bag",
+          "C": "It required a €65 processing charge for the schedule change",
+          "D": "It provides unlimited free refunds after check-in"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Email xác nhận ông Silva mua hạng vé Economy Flex. Tra chính sách hạng vé ở văn bản 1, Economy Flex bao gồm 1 hành lý ký gửi 23 kg, 1 lần đổi chuyến miễn phí và ưu tiên lên máy bay ('priority boarding') → chọn (B).",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Flyer — Aurelia Bistro Kyoto Catering Services",
+        "content": "<div class=\"notice-box\"><p><strong>AURELIA BISTRO KYOTO — SEASONAL CATERING &amp; PRIVATE DINING</strong></p><p>Situated along the Kamo River in central Kyoto, Aurelia Bistro brings Executive Chef <strong>Haruto Sato's</strong> Italian-Japanese seasonal cuisine directly to corporate retreats, symposiums, and private receptions.</p></div><p><strong>Catering Packages (Minimum 20 Guests):</strong></p><ul><li><strong>Botanical Lunch Box — ¥3,200 per guest:</strong> Seasonal bento with miso-glazed vegetables and matcha financier (drop-off delivery only).</li><li><strong>Riverside Buffet — ¥5,800 per guest:</strong> Four hot entrées, artisan salads, seasonal dessert station, ceramic chafing ware, and <strong>2 hours</strong> of on-site staff setup and service.</li><li><strong>Chef's Tasting Banquet — ¥9,500 per guest:</strong> Five-course plated dinner with a dedicated on-site kitchen team and sommelier wine pairing.</li></ul><p><strong>Booking &amp; Delivery Terms:</strong></p><ul><li>Orders for <strong>40 or more guests</strong> automatically receive a <strong>10% group discount</strong> on the per-guest food rate.</li><li>Vegetarian, vegan, and gluten-free dishes are prepared at <strong>no extra charge</strong> when dietary counts are confirmed at least <strong>5 business days</strong> before the event.</li><li>Delivery within central Kyoto wards is free; venues outside central Kyoto incur a flat <strong>¥8,000</strong> transport surcharge.</li><li>A <strong>25% deposit</strong> is due upon confirmation to secure your event date.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Chat — Aurelia Bistro Catering Desk (June 2)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Yuna Park (11:04 A.M.):</span> Hello Chef Sato! I'm coordinating an architecture symposium at the Arashiyama Pavilion on Friday, June 12, and we would like to book the <strong>Riverside Buffet</strong> for <strong>50 guests</strong>.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Haruto Sato (11:08 A.M.):</span> Good morning, Ms. Park! We still have an opening on June 12. Because Arashiyama sits just outside the central Kyoto wards, our standard transport surcharge will apply, though your guest count qualifies for our bulk rate reduction.</div><div class=\"chat-msg\"><span class=\"sender\">Yuna Park (11:11 A.M.):</span> That fits our budget well. Six attendees are vegetarian and two require gluten-free meals—will there be an extra fee for separate trays?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Haruto Sato (11:14 A.M.):</span> Not at all, provided you send your finalized dietary count by <strong>Friday, June 5</strong>. I will email a formal quote shortly so you can submit the initial deposit and lock in the date.</div><div class=\"chat-msg\"><span class=\"sender\">Yuna Park (11:16 A.M.):</span> Great! One last request—could your servers stay one extra hour beyond the standard buffet service window? Our keynote speaker sometimes runs over time.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Haruto Sato (11:19 A.M.):</span> Certainly. Extended staffing is ¥6,000 per additional hour, and I'll list that clearly as a separate item on your quote.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is included with the Chef's Tasting Banquet that is NOT listed for the Riverside Buffet?",
+        "options": {
+          "A": "Ceramic chafing dishes",
+          "B": "Complimentary delivery to outer Kyoto wards",
+          "C": "Wine pairing led by a sommelier",
+          "D": "Separate gluten-free meal options"
+        },
+        "correct_option": "C",
+        "explanation": "Tờ rơi nêu gói Chef's Tasting Banquet gồm bữa tối 5 món, đội bếp tại chỗ và phục vụ rượu vang theo món do chuyên gia rượu vang đảm nhận ('sommelier wine pairing'), điểm này không có trong gói Riverside Buffet → chọn (C).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 182,
+        "content": "How much will Ms. Park pay for transportation to the Arashiyama Pavilion?",
+        "options": {
+          "A": "¥8,000",
+          "B": "¥6,000",
+          "C": "¥5,800",
+          "D": "¥0"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 1 và văn bản 2: Trong đoạn chat, Chef Sato báo Arashiyama nằm ngoài các quận trung tâm Kyoto nên áp dụng phụ phí vận chuyển tiêu chuẩn. Tra tờ rơi ở văn bản 1, phụ phí ngoài trung tâm Kyoto là ¥8,000 cố định → chọn (A).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 183,
+        "content": "After the group discount, what per-guest food rate will Ms. Park's organization pay for the Riverside Buffet?",
+        "options": {
+          "A": "¥9,500",
+          "B": "¥8,550",
+          "C": "¥5,800",
+          "D": "¥5,220"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 1 và văn bản 2: Cô Park đặt gói Riverside Buffet (giá gốc ¥5,800/khách) cho 50 khách. Theo văn bản 1, đơn từ 40 khách trở lên được giảm 10% giá suất ăn: ¥5,800 × 90% = ¥5,220/khách → chọn (D).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 184,
+        "content": "How many total hours of on-site buffet staffing is Ms. Park requesting?",
+        "options": {
+          "A": "2 hours",
+          "B": "3 hours",
+          "C": "4 hours",
+          "D": "5 hours"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Gói Riverside Buffet tiêu chuẩn đã gồm 2 giờ phục vụ tại chỗ ('2 hours of on-site staff setup and service'), và trong đoạn chat cô Park yêu cầu nhân viên ở lại thêm 1 giờ nữa ('one extra hour') → tổng cộng 3 giờ → chọn (B).",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 185,
+        "content": "Why must Ms. Park send the finalized dietary count by Friday, June 5?",
+        "options": {
+          "A": "To waive the transport surcharge to Arashiyama",
+          "B": "To qualify for the 10 percent group discount",
+          "C": "To obtain vegetarian and gluten-free dishes at no extra cost",
+          "D": "To reduce the required confirmation deposit"
+        },
+        "correct_option": "C",
+        "explanation": "Nối văn bản 1 và văn bản 2: Ngày 5/6 cách ngày sự kiện 12/6 đúng 5 ngày làm việc, đáp ứng quy định của tờ rơi để chuẩn bị món chay và không chứa gluten mà không tính phụ phí ('no extra charge') → chọn (C).",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Harbor Roasters Wholesale Catalog (Q3)",
+        "content": "<div class=\"doc-header\"><strong>HARBOR ROASTERS — MELBOURNE WHOLESALE BEAN CATALOG</strong><br><em>Small-batch specialty coffee roasted every Monday &amp; Wednesday in Port Melbourne</em></div><p>All wholesale coffee beans are packed in <strong>2 kg resealable valve bags</strong> for peak freshness.</p><table class=\"toeic-table\"><thead><tr><th>Code</th><th>Blend / Single Origin</th><th>Roast Profile</th><th>Price per 2 kg Bag</th><th>Tasting Notes</th></tr></thead><tbody><tr><td>HR-101</td><td>Docklands House Espresso</td><td>Medium-Dark</td><td>AUD $56</td><td>Dark chocolate, roasted hazelnut</td></tr><tr><td>HR-204</td><td>Yarra Valley Decaf (Swiss Water)</td><td>Medium</td><td>AUD $64</td><td>Caramel, toasted almond</td></tr><tr><td>HR-312</td><td>Sidamo Floral Reserve</td><td>Light</td><td>AUD $72</td><td>Jasmine, bergamot, white peach</td></tr><tr><td>HR-408</td><td>Southern Cross Cold Brew Blend</td><td>Medium-Dark</td><td>AUD $60</td><td>Brown sugar, cocoa nibs</td></tr></tbody></table><p><strong>Wholesale Shipping &amp; Quality Terms:</strong></p><ul><li><strong>Free courier delivery</strong> across greater Melbourne on orders totaling <strong>AUD $400 or more</strong> (orders under AUD $400 incur a flat AUD $25 delivery fee).</li><li>Orders placed before <strong>2:00 P.M. Tuesday</strong> ship on <strong>Wednesday</strong>; orders received after 2:00 P.M. Tuesday ship the following <strong>Monday</strong>.</li><li><strong>Quality Guarantee:</strong> Any stale, mislabeled, or damaged bag reported within 7 days of delivery is replaced free of charge on the next dispatch or refunded in full.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Email Invoice — Order #HR-5518 Confirmation",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> c.bennett@harborroasters.com.au<br><strong>To:</strong> liam@flinderslaneespresso.com.au<br><strong>Date:</strong> Tuesday, July 7 · 11:25 A.M.<br><strong>Subject:</strong> Wholesale Order Confirmed — Invoice #HR-5518</div><p>Dear Mr. Liam O'Connor (Flinders Lane Espresso),</p><p>Thank you for submitting your July wholesale bean order! Your coffee has been scheduled for our upcoming roast and dispatch cycle. Please review your itemized invoice below:</p><table class=\"toeic-table\"><thead><tr><th>Code</th><th>Product</th><th>Qty (2 kg Bags)</th><th>Unit Price</th><th>Line Total</th></tr></thead><tbody><tr><td>HR-101</td><td>Docklands House Espresso</td><td>5</td><td>AUD $56</td><td>AUD $280</td></tr><tr><td>HR-312</td><td>Sidamo Floral Reserve</td><td>2</td><td>AUD $72</td><td>AUD $144</td></tr><tr><td>HR-204</td><td>Yarra Valley Decaf (Swiss Water)</td><td>1</td><td>AUD $64</td><td>AUD $64</td></tr></tbody></table><p><strong>Subtotal:</strong> AUD $488 · <strong>Melbourne Courier Shipping:</strong> AUD $0 (Free) · <strong>Total Paid:</strong> AUD $488</p><p>Best regards,<br>Chloe Bennett<br>Wholesale Account Manager, Harbor Roasters</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Client Chat — Delivery Follow-Up (July 9)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Liam O'Connor (9:12 A.M., Thu July 9):</span> Hi Chloe, yesterday's shipment (#HR-5518) arrived right on time, and the Docklands House Espresso pulls wonderfully. However, when we opened the box, both bags of <strong>Sidamo Floral Reserve</strong> had split seams near the valve and spilled beans into the carton. Everything else—including the single bag of decaf—arrived in great shape.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Chloe Bennett (9:18 A.M., Thu July 9):</span> I'm very sorry about that, Liam! That is fully covered under our quality guarantee. Would you like fresh replacements sent on our Monday, July 13 dispatch, or would you prefer a full refund for those two bags?</div><div class=\"chat-msg\"><span class=\"sender\">Liam O'Connor (9:21 A.M., Thu July 9):</span> Let's go with the refund for the Sidamo bags since our weekend pour-over feature begins tomorrow and I'll pick up a backup single origin locally. Also, could you add <strong>three bags of HR-408</strong> to our standing order for next week? Iced coffee orders have been surging!</div><div class=\"chat-msg-alt\"><span class=\"sender\">Chloe Bennett (9:25 A.M., Thu July 9):</span> Consider it done! I have processed the refund back to your business card just now, and I've added three bags of Cold Brew Blend to Monday's roast list.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog, what roast profile does Docklands House Espresso have?",
+        "options": {
+          "A": "Medium-Dark",
+          "B": "Light",
+          "C": "Medium",
+          "D": "Extra Dark"
+        },
+        "correct_option": "A",
+        "explanation": "Tra bảng danh mục sản phẩm ở văn bản 1, dòng HR-101 (Docklands House Espresso) có mức rang là Medium-Dark → chọn (A).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 187,
+        "content": "Why did Order #HR-5518 ship on Wednesday, July 8?",
+        "options": {
+          "A": "Mr. O'Connor paid an additional AUD $25 express fee",
+          "B": "All orders containing decaf beans qualify for next-day dispatch",
+          "C": "Harbor Roasters roasts wholesale coffee every Tuesday evening",
+          "D": "The order was submitted before the Tuesday afternoon deadline"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 1 và văn bản 2: Danh mục nêu đơn đặt trước 14:00 thứ Ba sẽ giao vào thứ Tư ('before 2:00 P.M. Tuesday ship on Wednesday'). Hóa đơn ghi thời điểm xác nhận đơn là 11:25 A.M. thứ Ba ngày 7/7 (trước hạn 14:00) → giao ngày thứ Tư 8/7 (khớp lời Liam sáng thứ Năm 9/7 gọi là 'yesterday's shipment') → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 188,
+        "content": "How many kilograms of undamaged coffee beans did Flinders Lane Espresso receive from Order #HR-5518?",
+        "options": {
+          "A": "6 kg",
+          "B": "10 kg",
+          "C": "12 kg",
+          "D": "16 kg"
+        },
+        "correct_option": "C",
+        "explanation": "Nối cả 3 văn bản: Hóa đơn (văn bản 2) gồm 5 túi Docklands + 2 túi Sidamo + 1 túi Decaf = 8 túi. Đoạn chat (văn bản 3) báo 2 túi Sidamo bị rách, còn lại 5 + 1 = 6 túi nguyên vẹn. Theo văn bản 1, mỗi túi bán buôn nặng 2 kg → 6 × 2 kg = 12 kg → chọn (C).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 189,
+        "content": "How much will the three newly requested bags of HR-408 cost before any delivery fee?",
+        "options": {
+          "A": "AUD $180",
+          "B": "AUD $192",
+          "C": "AUD $205",
+          "D": "AUD $216"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 1 và văn bản 3: Ông Liam đặt thêm 3 túi mã HR-408 cho tuần sau. Tra danh mục ở văn bản 1, HR-408 (Southern Cross Cold Brew Blend) có giá AUD $60/túi → 3 × AUD $60 = AUD $180 (chưa tính phí giao hàng) → chọn (A).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 190,
+        "content": "What action has Ms. Bennett taken regarding the damaged Sidamo Floral Reserve bags?",
+        "options": {
+          "A": "She scheduled two replacement bags for the July 13 roast",
+          "B": "She exchanged them for three bags of Cold Brew Blend",
+          "C": "She issued a partial credit of AUD $72 on the next invoice",
+          "D": "She refunded AUD $144 to Mr. O'Connor's business card"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 2 và văn bản 3: Ông Liam chọn hoàn tiền cho 2 túi Sidamo bị rách và cô Chloe xác nhận đã hoàn tiền vào thẻ doanh nghiệp ('processed the refund back to your business card'). Tra hóa đơn ở văn bản 2, tổng tiền 2 túi Sidamo (HR-312) là AUD $144 → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Event Schedule — Montreal Performing Arts Gala (October 17)",
+        "content": "<div class=\"doc-header\"><strong>MONTREAL PERFORMING ARTS GALA &amp; THEATER FORUM</strong><br><strong>Venue:</strong> Grandview Banquet Hall, 420 Rue Saint-Paul, Montreal · <strong>Date:</strong> Saturday, October 17</div><table class=\"toeic-table\"><thead><tr><th>Time</th><th>Program Session</th><th>Assigned Room</th><th>Host / Facilitator</th><th>Capacity</th></tr></thead><tbody><tr><td>1:00 P.M. – 2:15 P.M.</td><td>Keynote: Modern Stage Acoustics</td><td>Belvedere Theater</td><td>Claire Bouchard</td><td>220 seats</td></tr><tr><td>2:30 P.M. – 3:45 P.M.</td><td>Panel: Funding Regional Playhouses</td><td>Saint-Laurent Salon</td><td>Amara Diallo</td><td>90 seats</td></tr><tr><td>4:00 P.M. – 5:15 P.M.</td><td>Lighting &amp; Set Design Workshop</td><td>Maplewood Studio</td><td>David Tremblay</td><td>45 seats</td></tr><tr><td>6:00 P.M. – 7:00 P.M.</td><td>Cocktail Reception &amp; Silent Auction</td><td>Glass Atrium</td><td>Guild Committee</td><td>250 guests</td></tr><tr><td>7:15 P.M. – 9:45 P.M.</td><td>Annual Awards Banquet &amp; Chamber Concert</td><td>Grand Ballroom</td><td>Victor Chen (Venue Host)</td><td>200 guests</td></tr></tbody></table><p><em>Note:</em> All gala passes include the opening keynote, evening cocktail reception, and awards banquet. Because breakout seating is limited, registrants must pre-select one afternoon session (2:30 P.M. or 4:00 P.M.).</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — Venue Adjustments for October 17",
+        "content": "<div class=\"doc-header\"><strong>MEMORANDUM — GRANDVIEW BANQUET HALL</strong><br><strong>To:</strong> Event Operations Staff &amp; Montreal Performing Arts Guild Partners<br><strong>From:</strong> Victor Chen, Venue Operations Director<br><strong>Date:</strong> Monday, October 12<br><strong>Subject:</strong> Facility &amp; Room Updates for Saturday's Gala</div><p>Please review the following operational adjustments for the Montreal Performing Arts Gala on October 17:</p><ul><li><strong>Lighting Workshop Room Change:</strong> Enrollment for David Tremblay's 4:00 P.M. session has reached <strong>68 registered participants</strong>. To accommodate everyone comfortably, we are relocating the Lighting &amp; Set Design Workshop from Maplewood Studio to the <strong>Saint-Laurent Salon</strong>. Maplewood Studio will instead serve as the quiet green room and instrument-tuning space for the evening chamber ensemble.</li><li><strong>Glass Atrium Ventilation Work:</strong> Routine ceiling-vent calibration in the Glass Atrium will conclude at <strong>5:30 P.M.</strong> Please ensure that auction staff do not move display tables or easels into the Atrium before <strong>5:35 P.M.</strong></li><li><strong>Ballroom Audio &amp; Doors:</strong> Our audiovisual crew will conduct chamber concert sound checks in the Grand Ballroom from 4:30 P.M. to 5:30 P.M. Ballroom doors will open to dinner guests promptly at 7:00 P.M.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Revised Setup Plan & Final Banquet Headcount",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> a.diallo@montrealartsguild.ca<br><strong>To:</strong> v.chen@grandviewbanquet.ca<br><strong>Date:</strong> Tuesday, October 13<br><strong>Subject:</strong> Re: Facility &amp; Room Updates for Saturday's Gala</div><p>Hi Victor,</p><p>Thank you for sending yesterday's memo and arranging a larger venue for David's workshop—having 68 people sign up was a wonderful surprise! Since my panel finishes in that very same room just fifteen minutes before David's session begins, could your technical staff keep the projection screen lowered and add two wireless handheld microphones for his lighting demonstrations?</p><p>Also, our silent auction volunteers had originally planned to begin placing bidding easels in the Glass Atrium at 5:00 P.M. In light of your maintenance window, I have asked our volunteer coordinator to stage the easels in the lobby corridor until <strong>5:40 P.M.</strong> and double the setup team so every display is ready before guests arrive at 6:00 P.M.</p><p>Finally, one of our corporate sponsors added four extra seats to our table list this morning, bringing our confirmed banquet dinner count to <strong>196 guests</strong>. Could you confirm that this still fits comfortably within the ballroom limit?</p><p>Best regards,<br>Amara Diallo<br>Program Chair, Montreal Performing Arts Guild</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "Why was the Lighting & Set Design Workshop moved to a different room?",
+        "options": {
+          "A": "Maplewood Studio is undergoing ceiling-vent maintenance",
+          "B": "Sign-ups exceeded Maplewood Studio's seating capacity",
+          "C": "Mr. Tremblay needed a room closer to the Grand Ballroom",
+          "D": "The keynote speaker requested Maplewood Studio for rehearsal"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 2: Lịch trình (văn bản 1) cho biết Maplewood Studio chỉ có sức chứa 45 chỗ, nhưng bản ghi nhớ (văn bản 2) báo đã có tới 68 người đăng ký buổi workshop lúc 4:00 P.M. nên phải chuyển sang phòng lớn hơn → chọn (B).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will BOTH Ms. Diallo's panel and Mr. Tremblay's workshop now be held?",
+        "options": {
+          "A": "Belvedere Theater",
+          "B": "Maplewood Studio",
+          "C": "Saint-Laurent Salon",
+          "D": "Grand Ballroom"
+        },
+        "correct_option": "C",
+        "explanation": "Nối cả 3 văn bản: Theo lịch trình (văn bản 1), buổi thảo luận của cô Amara Diallo diễn ra từ 2:30–3:45 P.M. tại Saint-Laurent Salon. Theo bản ghi nhớ (văn bản 2), buổi workshop của ông Tremblay lúc 4:00 P.M. được dời sang Saint-Laurent Salon (khớp email văn bản 3 xác nhận hai buổi diễn ra nối tiếp trong cùng một phòng cách nhau 15 phút) → chọn (C).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 193,
+        "content": "How will Maplewood Studio be used on October 17?",
+        "options": {
+          "A": "As a green room and tuning area for the chamber musicians",
+          "B": "As a storage space for silent auction bidding easels",
+          "C": "As an extra dining hall for corporate sponsors",
+          "D": "As the registration desk for afternoon breakouts"
+        },
+        "correct_option": "A",
+        "explanation": "Bản ghi nhớ (văn bản 2) ghi rõ: 'Maplewood Studio will instead serve as the quiet green room and instrument-tuning space for the evening chamber ensemble' → chọn (A).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 194,
+        "content": "Why did Ms. Diallo instruct the silent auction volunteers to wait until 5:40 P.M. before entering the Glass Atrium?",
+        "options": {
+          "A": "The chamber concert sound check takes place inside the Atrium",
+          "B": "Afternoon workshop attendees leave through the Atrium at 5:30 P.M.",
+          "C": "The extra volunteers cannot arrive at the venue until 5:40 P.M.",
+          "D": "Ventilation calibration prevents earlier setup in the Atrium"
+        },
+        "correct_option": "D",
+        "explanation": "Nối văn bản 2 và văn bản 3: Bản ghi nhớ thông báo việc hiệu chỉnh lỗ thông gió trần ở Glass Atrium kết thúc lúc 5:30 P.M. và cấm mang bàn/giá trưng bày vào trước 5:35 P.M. Vì vậy trong email, cô Diallo cho tình nguyện viên đợi đến 5:40 P.M. → chọn (D).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 195,
+        "content": "What is implied about the Grand Ballroom for the Awards Banquet?",
+        "options": {
+          "A": "Four guests will need to be moved to the Glass Atrium",
+          "B": "The updated dinner guest count still leaves four seats open",
+          "C": "The ballroom doors will open earlier to seat the extra sponsors",
+          "D": "The guild had originally reserved only 150 banquet seats"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 1 và văn bản 3: Lịch trình (văn bản 1) cho biết sức chứa tối đa của Grand Ballroom là 200 khách. Email (văn bản 3) báo số khách xác nhận sau khi nhà tài trợ thêm 4 ghế là 196 khách → vẫn còn dư 200 - 196 = 4 chỗ trống → chọn (B).",
+        "skill_tags": ["part7_triple_cross", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Veranda Museum Opens 'Light & Form'",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — VERANDA MUSEUM VIENNA</strong><br><em>Veranda Museum Unveils Autumn Glass &amp; Architecture Retrospective</em></div><p><strong>VIENNA</strong> — On Friday, September 4, the <strong>Veranda Museum</strong> opened <em>Light &amp; Form: Alpine Glasswork and Civic Architecture</em>, its largest seasonal exhibition in a decade. Curated by Chief Curator <strong>Elena Rossi</strong>, the showcase spans four gallery wings and brings together 110 blown-glass installations, architectural sketches, and interactive projection rooms by artists from across Central Europe.</p><p>To make the retrospective widely accessible, every standard <strong>€18</strong> admission ticket includes a complimentary multilingual audio guide (available in German, English, Italian, and Japanese). Guests may also take advantage of extended <strong>Thursday evening hours until 9:00 P.M.</strong>, accompanied by live acoustic cello performances in the museum's sculpture courtyard.</p><p>Because the retrospective has already <strong>drawn</strong> strong interest from both local residents and international tour groups, museum officials encourage visitors to book timed-entry slots online at least 48 hours in advance. The exhibition runs through Sunday, November 29, and a companion illustrated catalog is sold in the museum bookshop.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Week-One Operations Update",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> e.rossi@verandamuseum.at<br><strong>To:</strong> visitor-services@verandamuseum.at<br><strong>Date:</strong> Friday, September 11<br><strong>Subject:</strong> Light &amp; Form — First-Week Adjustments</div><p>Hello Visitor Services Team,</p><p>Congratulations on a wonderful opening week for <em>Light &amp; Form</em>—we welcomed over 6,400 visitors since opening day, and Thursday evening's live courtyard music received enthusiastic feedback.</p><p>After reviewing our first week of visitor comment cards, I would like to implement two immediate operational adjustments:</p><ul><li><strong>East Wing Crowd Control:</strong> Several guests noted congestion inside the <strong>East Wing (Interactive Projections)</strong> between 2:00 P.M. and 4:00 P.M. Starting tomorrow, Saturday, September 12, please assign an additional gallery attendant to the East Wing doorway to meter entry to <strong>25 visitors per 15-minute cycle</strong>.</li><li><strong>Second Audio-Guide Kiosk:</strong> Our audio-guide counter beside the main coat check saw long lines during peak periods when only two staff members were handing out headsets. Beginning <strong>Monday, September 14</strong>, we will open a second audio-guide pickup kiosk just inside the <strong>West Courtyard doorway</strong> and add directional floor signs leading from the ticket desk.</li></ul><p>Thank you all for acting quickly on these enhancements!</p><p>Warm regards,<br>Elena Rossi, Chief Curator</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Online Visitor Survey — Veranda Museum Feedback",
+        "content": "<div class=\"doc-header\"><strong>VERANDA MUSEUM — VISITOR FEEDBACK FORM</strong><br><strong>Visitor:</strong> Hannah Berger (Zurich) · <strong>Date of Visit:</strong> Thursday, September 17<br><strong>Ticket:</strong> Standard Admission (€18, booked online) · <strong>Rating:</strong> 4.5 / 5 Stars</div><p>My husband and I visited <em>Light &amp; Form</em> during the late evening opening and were captivated by the blown-glass sculptures in the North and South Wings. When we arrived at 6:15 P.M., the main coat-check counter had a brief queue, so we followed the new floor signs to the <strong>West Courtyard doorway</strong> and collected two complimentary English headsets in under two minutes!</p><p>The metered group entry into the <strong>projection wing</strong> worked wonderfully—we never felt rushed or crowded, and the attendant at the doorway explained the lighting sequence clearly. Afterward, we relaxed for half an hour listening to the cellist in the sculpture courtyard.</p><p>My only minor disappointment was that the museum bookshop closed at <strong>7:30 P.M.</strong> before we finished viewing the last gallery wing, so we missed buying the illustrated catalog on-site. It would be terrific if the shop stayed open until the galleries close on late nights!</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the press release, the word \"drawn\" in paragraph 3 is closest in meaning to",
+        "options": {
+          "A": "sketched",
+          "B": "selected",
+          "C": "arranged",
+          "D": "attracted"
+        },
+        "correct_option": "D",
+        "explanation": "Trong đoạn 3 thông cáo báo chí, cụm 'has already drawn strong interest' mang nghĩa là triển lãm đã thu hút sự quan tâm lớn từ người dân địa phương và du khách quốc tế → 'drawn' đồng nghĩa với 'attracted' (bẫy 'sketched' ăn theo chi tiết bản vẽ kiến trúc ở đoạn 1) → chọn (D).",
+        "skill_tags": ["part7_vocab_in_context"]
+      },
+      {
+        "question_number": 197,
+        "content": "What is NOT mentioned in the press release about the Light & Form exhibition?",
+        "options": {
+          "A": "Its closing date",
+          "B": "The cost of a standard admission ticket",
+          "C": "The operating hours of the museum bookshop",
+          "D": "Live musical performances on Thursday evenings"
+        },
+        "correct_option": "C",
+        "explanation": "Thông cáo báo chí (văn bản 1) có nêu ngày bế mạc (29/11), giá vé tiêu chuẩn (€18) và biểu diễn cello tối thứ Năm, nhưng KHÔNG đề cập giờ mở/đóng cửa của hiệu sách bảo tàng (chi tiết hiệu sách đóng cửa lúc 7:30 P.M. chỉ xuất hiện trong đánh giá ở văn bản 3) → chọn (C).",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 198,
+        "content": "What is indicated about Ms. Berger's visit to the East Wing?",
+        "options": {
+          "A": "She waited in a long queue near the coat check to enter it",
+          "B": "She entered as part of a timed group limited to 25 visitors",
+          "C": "She arrived between 2:00 P.M. and 4:00 P.M. during peak congestion",
+          "D": "She felt the attendant rushed her group through the projections"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 2 và văn bản 3: Email nội bộ (văn bản 2) cho biết East Wing là khu Interactive Projections và từ ngày 12/9 áp dụng quy định điều tiết 25 khách mỗi lượt 15 phút. Trong đánh giá ngày 17/9 (văn bản 3), bà Berger khen trải nghiệm vào khu trình chiếu theo nhóm được điều tiết ('metered group entry into the projection wing') rất thoải mái → chọn (B).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 199,
+        "content": "Why was Ms. Berger able to pick up her audio guides in under two minutes?",
+        "options": {
+          "A": "She used the second pickup kiosk that opened on September 14",
+          "B": "She purchased a priority ticket that bypassed the coat check",
+          "C": "She reserved her headsets 48 hours ahead through the website",
+          "D": "She visited in the morning before international tour groups arrived"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 2 và văn bản 3: Email của bà Elena Rossi thông báo mở thêm quầy phát tai nghe thứ hai ngay cửa West Courtyard cùng biển chỉ dẫn dưới sàn kể từ thứ Hai 14/9. Bà Berger đến tham quan vào thứ Năm 17/9, đi theo biển chỉ dẫn mới tới cửa West Courtyard và nhận 2 tai nghe tiếng Anh miễn phí trong chưa đầy 2 phút → chọn (A).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 200,
+        "content": "Until what time does Ms. Berger suggest keeping the museum bookshop open on Thursdays?",
+        "options": {
+          "A": "6:15 P.M.",
+          "B": "7:30 P.M.",
+          "C": "9:00 P.M.",
+          "D": "9:45 P.M."
+        },
+        "correct_option": "C",
+        "explanation": "Nối văn bản 1 và văn bản 3: Bà Berger tham quan vào tối thứ Năm 17/9 và bày tỏ mong muốn hiệu sách mở cửa đến tận giờ đóng cửa phòng trưng bày vào các buổi tối mở muộn ('until the galleries close on late nights'). Tra thông cáo báo chí ở văn bản 1, giờ mở cửa kéo dài tối thứ Năm kết thúc lúc 9:00 P.M. → chọn (C).",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  }
+]

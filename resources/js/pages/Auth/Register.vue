@@ -20,7 +20,7 @@ function submit() {
         <section class="mx-auto max-w-md px-4 py-14">
             <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[6px_6px_0_#14231F] p-6 sm:p-8 space-y-6">
                 <div class="space-y-1">
-                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#156153]">LẬP HỒ SƠ MỤC TIÊU</span>
+                    <span class="text-xs font-extrabold text-[#156153]">Lập hồ sơ mục tiêu</span>
                     <h1 class="font-serif text-3xl font-bold">Tạo tài khoản Lexis TOEIC</h1>
                     <p class="text-sm text-[#34443E]">
                         Theo dõi biểu đồ tăng điểm, lưu câu sai và đồng bộ lịch sử thi trên mọi thiết bị.
@@ -29,7 +29,7 @@ function submit() {
 
                 <form class="space-y-4" @submit.prevent="submit">
                     <div>
-                        <label class="block font-mono text-xs font-bold uppercase mb-1.5">Họ và tên</label>
+                        <label class="block text-xs font-bold mb-1.5">Họ và tên</label>
                         <input
                             v-model="form.name"
                             type="text"
@@ -40,7 +40,7 @@ function submit() {
                     </div>
 
                     <div>
-                        <label class="block font-mono text-xs font-bold uppercase mb-1.5">Email</label>
+                        <label class="block text-xs font-bold mb-1.5">Email</label>
                         <input
                             v-model="form.email"
                             type="email"
@@ -51,7 +51,7 @@ function submit() {
                     </div>
 
                     <div>
-                        <label class="block font-mono text-xs font-bold uppercase mb-1.5">Mật khẩu</label>
+                        <label class="block text-xs font-bold mb-1.5">Mật khẩu</label>
                         <input
                             v-model="form.password"
                             type="password"
@@ -63,8 +63,8 @@ function submit() {
 
                     <div>
                         <div class="flex items-center justify-between mb-1.5">
-                            <label class="font-mono text-xs font-bold uppercase">Mục tiêu điểm TOEIC</label>
-                            <span class="font-mono text-sm font-bold text-[#156153]">{{ form.target_score }} / 990</span>
+                            <label class="text-xs font-bold">Mục tiêu điểm TOEIC</label>
+                            <span class="text-sm font-extrabold tabular-nums text-[#156153]">{{ form.target_score }} / 990</span>
                         </div>
                         <input
                             v-model.number="form.target_score"

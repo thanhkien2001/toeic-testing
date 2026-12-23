@@ -118,7 +118,7 @@ const flaggedCount = computed(() =>
 const unansweredCount = computed(() => props.questions.length - answeredCount.value);
 
 const formattedClock = computed(() => {
-    if (remainingSeconds.value === null) return 'TỰ DO';
+    if (remainingSeconds.value === null) return 'Tự do';
     const total = Math.max(0, remainingSeconds.value);
     const h = Math.floor(total / 3600);
     const m = Math.floor((total % 3600) / 60);
@@ -342,8 +342,8 @@ onBeforeUnmount(() => {
                     <div class="font-serif text-sm font-bold truncate max-w-[240px] lg:max-w-[340px]">
                         {{ test.title }}
                     </div>
-                    <div class="font-mono text-xs font-semibold font-bold uppercase text-[#34443E]">
-                        {{ attempt.mode === 'full' ? 'Full Test Chuẩn 120p' : 'Practice Mode' }} · {{ answeredCount }}/{{ questions.length }} câu
+                    <div class="text-xs font-bold tabular-nums text-[#34443E]">
+                        {{ attempt.mode === 'full' ? 'Full Test chuẩn 120p' : 'Chế độ luyện tập' }} · {{ answeredCount }}/{{ questions.length }} câu
                     </div>
                 </div>
             </div>
@@ -354,16 +354,16 @@ onBeforeUnmount(() => {
                     v-for="p in availableParts"
                     :key="p"
                     type="button"
-                    class="px-2.5 py-1 rounded-[3px] font-mono text-xs border transition-colors cursor-pointer"
+                    class="px-2.5 py-1 rounded-[3px] text-xs font-bold tabular-nums border transition-colors cursor-pointer"
                     :class="
                         activePart === p
-                            ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F] font-bold'
+                            ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
                             : 'bg-[#F7F4EE] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
                     "
                     @click="activePart = p"
                 >
                     P{{ p }}
-                    <span class="opacity-70 ml-0.5">
+                    <span class="opacity-75 ml-0.5">
                         {{ partAnsweredCount(p) }}/{{ (questionsByPart[p] ?? []).length }}
                     </span>
                 </button>
@@ -372,7 +372,7 @@ onBeforeUnmount(() => {
             <!-- Right Telemetry: Auto-save + Timer + Submit -->
             <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                 <span
-                    class="hidden md:inline-flex items-center gap-1.5 font-mono text-xs font-semibold px-2 py-1 rounded-[3px] border"
+                    class="hidden md:inline-flex items-center gap-1.5 text-xs font-bold tabular-nums px-2.5 py-1 rounded-[3px] border"
                     :class="
                         saveState === 'offline'
                             ? 'bg-[#FBF2DE] border-[#C98A1A] text-[#A06A0C]'
@@ -391,7 +391,7 @@ onBeforeUnmount(() => {
                 </span>
 
                 <div
-                    class="px-3 py-1 rounded-[3px] border-[1.5px] font-mono text-sm font-bold tabular-nums flex items-center gap-1.5"
+                    class="px-3 py-1 rounded-[3px] border-[1.5px] text-sm font-extrabold tabular-nums flex items-center gap-1.5"
                     :class="
                         isTimeLow
                             ? 'bg-[#C84B28] text-white border-[#14231F] animate-pulse'
@@ -413,7 +413,7 @@ onBeforeUnmount(() => {
 
                 <button
                     type="button"
-                    class="btn-stamp btn-stamp-primary px-3.5 py-1.5 text-xs font-mono uppercase"
+                    class="btn-stamp btn-stamp-primary px-3.5 py-1.5 text-xs"
                     @click="showSubmitModal = true"
                 >
                     <Send class="w-3.5 h-3.5" />
@@ -439,10 +439,10 @@ onBeforeUnmount(() => {
                 v-for="p in availableParts"
                 :key="p"
                 type="button"
-                class="px-2.5 py-1 rounded-[3px] font-mono text-xs border shrink-0 cursor-pointer"
+                class="px-2.5 py-1 rounded-[3px] text-xs font-bold tabular-nums border shrink-0 cursor-pointer"
                 :class="
                     activePart === p
-                        ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F] font-bold'
+                        ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
                         : 'bg-[#FFFDF9] text-[#34443E] border-[#DBD3C5]'
                 "
                 @click="activePart = p"
@@ -481,7 +481,7 @@ onBeforeUnmount(() => {
                                 <button
                                     v-if="attempt.mode === 'practice'"
                                     type="button"
-                                    class="btn-stamp btn-stamp-teal px-3 py-1 text-xs font-mono"
+                                    class="btn-stamp btn-stamp-teal px-3 py-1 text-xs"
                                     @click="audioRef?.playSegment(group.audio_url, group.audio_start_ms, group.audio_end_ms)"
                                 >
                                     Nghe đoạn này
@@ -525,10 +525,10 @@ onBeforeUnmount(() => {
                 class="hidden lg:flex w-64 shrink-0 flex-col bg-[#FFFDF9] border-l-[1.5px] border-[#14231F]"
             >
                 <div class="p-4 border-b border-[#DBD3C5] space-y-2">
-                    <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#14231F]">
-                        Phiếu Điều Hướng ({{ answeredCount }}/{{ questions.length }})
+                    <div class="text-xs font-extrabold tabular-nums text-[#14231F]">
+                        Phiếu điều hướng ({{ answeredCount }}/{{ questions.length }})
                     </div>
-                    <div class="grid grid-cols-3 gap-1.5 text-xs font-semibold font-bold font-mono">
+                    <div class="grid grid-cols-3 gap-1.5 text-xs font-bold">
                         <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-[2px] bg-[#156153] inline-block" /> Đã tô</span>
                         <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-[2px] bg-[#C98A1A] inline-block" /> Cắm cờ</span>
                         <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-[2px] border border-[#14231F] inline-block" /> Trống</span>
@@ -537,8 +537,8 @@ onBeforeUnmount(() => {
 
                 <div class="flex-1 overflow-y-auto exam-scroll p-3.5 space-y-4">
                     <div v-for="p in availableParts" :key="p" class="space-y-1.5">
-                        <div class="font-mono text-xs font-semibold font-bold text-[#34443E] flex justify-between">
-                            <span>PART {{ p }}</span>
+                        <div class="text-xs font-extrabold tabular-nums text-[#34443E] flex justify-between">
+                            <span>Part {{ p }}</span>
                             <span>{{ partAnsweredCount(p) }}/{{ (questionsByPart[p] ?? []).length }}</span>
                         </div>
                         <div class="grid grid-cols-5 gap-1.5">
@@ -546,7 +546,7 @@ onBeforeUnmount(() => {
                                 v-for="q in questionsByPart[p] ?? []"
                                 :key="q.id"
                                 type="button"
-                                class="h-8 rounded-[3px] font-mono text-xs font-bold border transition-colors cursor-pointer relative"
+                                class="h-8 rounded-[3px] text-xs font-extrabold tabular-nums border transition-colors cursor-pointer relative"
                                 :class="[
                                     answers[q.id]?.is_flagged
                                         ? 'bg-[#FBF2DE] border-[#C98A1A] text-[#14231F]'
@@ -576,18 +576,18 @@ onBeforeUnmount(() => {
         >
             <div class="w-72 max-w-[85vw] bg-[#FFFDF9] h-full flex flex-col border-l-[1.5px] border-[#14231F]">
                 <div class="p-4 border-b border-[#DBD3C5] flex items-center justify-between">
-                    <span class="font-mono text-xs font-bold">PHIẾU ĐIỀU HƯỚNG</span>
+                    <span class="text-xs font-extrabold">Phiếu điều hướng</span>
                     <button type="button" @click="showMobileNav = false"><X class="w-4 h-4" /></button>
                 </div>
                 <div class="flex-1 overflow-y-auto p-3.5 space-y-4">
                     <div v-for="p in availableParts" :key="p" class="space-y-1.5">
-                        <div class="font-mono text-xs font-semibold font-bold text-[#34443E]">PART {{ p }}</div>
+                        <div class="text-xs font-extrabold text-[#34443E]">Part {{ p }}</div>
                         <div class="grid grid-cols-5 gap-1.5">
                             <button
                                 v-for="q in questionsByPart[p] ?? []"
                                 :key="q.id"
                                 type="button"
-                                class="h-8 rounded-[3px] font-mono text-xs font-bold border"
+                                class="h-8 rounded-[3px] text-xs font-extrabold tabular-nums border"
                                 :class="
                                     answers[q.id]?.is_flagged
                                         ? 'bg-[#FBF2DE] border-[#C98A1A]'
@@ -642,7 +642,7 @@ onBeforeUnmount(() => {
                     </div>
                 </div>
 
-                <div class="grid grid-cols-3 gap-2 text-center font-mono text-xs">
+                <div class="grid grid-cols-3 gap-2 text-center text-xs font-bold tabular-nums">
                     <div class="p-3 bg-[#E3F1ED] border border-[#156153]/30 rounded-[4px]">
                         <div class="text-lg font-bold text-[#156153]">{{ answeredCount }}</div>
                         <div>Đã làm</div>

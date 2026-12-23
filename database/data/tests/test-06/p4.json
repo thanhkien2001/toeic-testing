@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, Mr. Nyman. This is Grace Osei calling from the regulatory compliance team at St. Jude Medical Supply in Minneapolis. I'm following up on your hospital's purchase order for twelve dual-channel infusion pumps scheduled for delivery this Friday. During our final pre-dispatch quality audit, our biomedical engineers noticed that the manufacturer's serial-level calibration certificates were omitted from the shipping packet. Because hospital accreditation guidelines strictly prohibit clinical deployment without traceable documentation, we've held the pallets in our cleanroom staging bay rather than releasing them incomplete. We expect the certified records from our Swiss supplier by noon tomorrow. Could you please confirm whether your receiving dock can accept a Saturday morning courier drop-off?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why has the shipment been delayed?",
+        "options": {
+          "A": "Several infusion pumps failed a pre-dispatch durability test.",
+          "B": "Required verification paperwork was missing from the consignment.",
+          "C": "The receiving dock at the hospital lacked cleanroom storage space.",
+          "D": "The purchase order listed an incorrect quantity of medical devices."
+        },
+        "correct_option": "B",
+        "explanation": "Người gọi cho biết trong quá trình kiểm tra chất lượng trước khi xuất kho, kỹ sư phát hiện hồ sơ hiệu chuẩn theo số sê-ri của nhà sản xuất bị thiếu khỏi gói chứng từ vận chuyển ('serial-level calibration certificates were omitted from the shipping packet').",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 72,
+        "content": "Why did the company decide not to ship the equipment as originally scheduled?",
+        "options": {
+          "A": "Local courier services do not handle temperature-sensitive hardware.",
+          "B": "A Swiss customs inspection suspended outbound medical exports.",
+          "C": "Engineers needed extra time to recalibrate the dual-channel pumps.",
+          "D": "Healthcare standards forbid putting uncertified devices into clinical use."
+        },
+        "correct_option": "D",
+        "explanation": "Người nói giải thích quy định kiểm định bệnh viện nghiêm cấm đưa thiết bị vào sử dụng lâm sàng nếu thiếu tài liệu truy xuất nguồn gốc ('hospital accreditation guidelines strictly prohibit clinical deployment without traceable documentation').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does Ms. Osei ask Mr. Nyman to do?",
+        "options": {
+          "A": "Verify whether a weekend delivery window is feasible",
+          "B": "Submit an amended purchase order to the compliance team",
+          "C": "Contact the Swiss manufacturer directly for updated serial numbers",
+          "D": "Arrange for clinic technicians to inspect the cleanroom staging bay"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối lời nhắn đề nghị ông Nyman xác nhận xem bến nhận hàng của bệnh viện có thể tiếp nhận chuyến giao bằng chuyển phát nhanh vào sáng thứ Bảy hay không ('confirm whether your receiving dock can accept a Saturday morning courier drop-off').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): May I have your attention, please, valued patrons of CarePoint Pharmacy's Bristol flagship store. To accommodate the installation of automated robotic dispensing units in our sterile compounding suite, the main prescription counter on the ground floor will suspend operations at four o'clock this afternoon. Customers dropping off new specialty prescriptions or collecting refrigerated biologics should take the central atrium escalators to the mezzanine wellness lounge, where a temporary fulfillment desk has been established. Our clinical pharmacists remain available there for confidential medication-therapy consultations until closing at nine. Standard over-the-counter aisles and the blood-pressure screening station on the ground level are completely unaffected by this upgrade.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Why is the ground-floor prescription counter closing early today?",
+        "options": {
+          "A": "An inventory audit of refrigerated biologics is taking place.",
+          "B": "Several clinical pharmacists are attending an off-site seminar.",
+          "C": "Automated dispensing machinery is being installed in the facility.",
+          "D": "Electrical maintenance has disrupted power to the ground level."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo nêu rõ quầy kê đơn tầng trệt tạm ngưng hoạt động lúc 4 giờ chiều để phục vụ việc lắp đặt các thiết bị cấp phát thuốc robot tự động trong phòng pha chế vô trùng ('To accommodate the installation of automated robotic dispensing units in our sterile compounding suite').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 75,
+        "content": "Where should customers go to pick up refrigerated medications after four o'clock?",
+        "options": {
+          "A": "To a temporary counter in the mezzanine wellness lounge",
+          "B": "To the sterile compounding suite behind the atrium escalators",
+          "C": "To the blood-pressure screening station on the main floor",
+          "D": "To an affiliated CarePoint Pharmacy branch across Bristol"
+        },
+        "correct_option": "A",
+        "explanation": "Khách hàng nhận thuốc sinh học bảo quản lạnh được hướng dẫn đi thang cuốn sảnh trung tâm lên khu nghỉ dưỡng sức khỏe ở tầng lửng, nơi có bàn cấp phát tạm thời ('take the central atrium escalators to the mezzanine wellness lounge, where a temporary fulfillment desk has been established').",
+        "skill_tags": ["part4_location"]
+      },
+      {
+        "question_number": 76,
+        "content": "What service will remain available on the ground floor?",
+        "options": {
+          "A": "Sterile compounding for custom pediatric dosages",
+          "B": "Private consultations regarding medication therapy",
+          "C": "Drop-off processing for new specialty prescriptions",
+          "D": "Self-service blood-pressure checks and nonprescription aisles"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối xác nhận các lối hàng thuốc không kê đơn thông thường và trạm đo huyết áp ở tầng trệt hoàn toàn không bị ảnh hưởng bởi đợt nâng cấp ('Standard over-the-counter aisles and the blood-pressure screening station on the ground level are completely unaffected').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Good morning, everyone. Before we finalize next week's lab roster here at BioNova Labs in Basel, please review the assay validation summary on your screen. As you know, our European regulatory filing requires clearing every protocol whose backlog exceeds thirty batches before the end of the month. However, our ultra-low-temperature freezer suite is undergoing mandatory sensor recalibration through Wednesday. Consequently, we must temporarily hold off on the sub-zero protocol and allocate weekend overtime first to the remaining high-backlog assay. Afterward, Carlos Mendez will inspect the chromatographic reagent stock to make sure we don't run short of analytical solvents mid-run.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "BioNova Labs — Assay Validation Queue (Q3)",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Assay Protocol</th><th>Lead Scientist</th><th>Incubation Temp.</th><th>Sample Backlog</th></tr></thead><tbody><tr><td>BN-104 (Peptide Stability)</td><td>M. Al-Mansoor</td><td>25°C</td><td>14 batches</td></tr><tr><td>BN-209 (Cryo-Viability)</td><td>T. Ito</td><td>-80°C</td><td>38 batches</td></tr><tr><td>BN-312 (Lipid Nanoparticle)</td><td>A. Laurent</td><td>4°C</td><td>42 batches</td></tr><tr><td>BN-405 (Enzyme Kinetics)</td><td>C. Mendez</td><td>37°C</td><td>29 batches</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A laboratory operations manager",
+          "B": "A European pharmaceutical regulator",
+          "C": "An external freezer repair technician",
+          "D": "A chemical supply sales representative"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói điều phối lịch trực phòng thí nghiệm tuần tới tại BioNova Labs, phân bổ làm thêm giờ cuối tuần và giao nhiệm vụ kiểm tra tồn kho thuốc thử cho Carlos Mendez ('finalize next week's lab roster... allocate weekend overtime') → quản lý vận hành phòng thí nghiệm.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which assay protocol will be prioritized for overtime first?",
+        "options": {
+          "A": "BN-104",
+          "B": "BN-209",
+          "C": "BN-312",
+          "D": "BN-405"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói nêu hồ sơ pháp lý châu Âu yêu cầu xử lý xong các quy trình có lượng tồn đọng vượt quá 30 lô ('exceeds thirty batches'). Trong bảng có hai quy trình vượt 30 lô là BN-209 (38 lô, -80°C) và BN-312 (42 lô, 4°C). Vì khu tủ đông siêu lạnh đang hiệu chuẩn cảm biến nên phải tạm hoãn quy trình dưới 0°C (sub-zero: BN-209 ở -80°C) và ưu tiên làm thêm giờ cho quy trình tồn đọng cao còn lại là BN-312.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What will Carlos Mendez do after the meeting?",
+        "options": {
+          "A": "Recalibrate sensors inside the ultra-low-temperature freezer suite",
+          "B": "Verify inventory levels of chromatography chemicals",
+          "C": "Submit the European regulatory filing ahead of schedule",
+          "D": "Reassign lab technicians to the sub-zero validation queue"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối cho biết sau cuộc họp, Carlos Mendez sẽ kiểm tra lượng thuốc thử sắc ký để đảm bảo không thiếu dung môi phân tích giữa chừng ('Carlos Mendez will inspect the chromatographic reagent stock to make sure we don't run short of analytical solvents mid-run').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Welcome back to Clinical Horizons, the weekly podcast profiling breakthroughs in healthcare administration and diagnostic technology. Today we're reporting from Osaka, where municipal hospitals have struggled with rising emergency-room bottlenecks and delayed pathology turnarounds. When a diagnostic lab falls behind, the entire hospital feels the pulse. Joining me right after a brief underwriter announcement is Dr. Miriam Al-Mansoor, chief scientific officer at Helvetia Diagnostics. She'll explain how her team's automated specimen-sorting hub cut regional blood-panel turnaround times by thirty-five percent without expanding hospital laboratory footprints. Listeners can also access our white paper on decentralized hospital diagnostics through the show's Web site.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the main purpose of this podcast segment?",
+        "options": {
+          "A": "To criticize municipal hospital budgeting policies in Osaka",
+          "B": "To recruit pathology technicians for Helvetia Diagnostics",
+          "C": "To announce a regional blood-donation campaign",
+          "D": "To introduce an upcoming interview with a diagnostics executive"
+        },
+        "correct_option": "D",
+        "explanation": "Người dẫn chương trình giới thiệu khách mời sắp lên sóng ngay sau phần thông báo tài trợ ngắn là Tiến sĩ Miriam Al-Mansoor, Giám đốc khoa học tại Helvetia Diagnostics ('Joining me right after a brief underwriter announcement is Dr. Miriam Al-Mansoor').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"When a diagnostic lab falls behind, the entire hospital feels the pulse\"?",
+        "options": {
+          "A": "Laboratory staff are routinely asked to assist with emergency-room triage.",
+          "B": "Delays in test processing disrupt patient care across all hospital departments.",
+          "C": "Hospitals must monitor cardiac patients more frequently during lab outages.",
+          "D": "Diagnostic facilities require larger physical footprints to remain efficient."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'When a diagnostic lab falls behind, the entire hospital feels the pulse' (khi phòng xét nghiệm chậm tiến độ, cả bệnh viện đều cảm nhận ngay tác động) theo sau nhận xét về tắc nghẽn phòng cấp cứu và chậm kết quả bệnh lý, hàm ý sự chậm trễ xử lý xét nghiệm làm gián đoạn hoạt động chăm sóc bệnh nhân trên toàn bệnh viện.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "According to the speaker, what did Dr. Al-Mansoor's team accomplish?",
+        "options": {
+          "A": "It doubled the square footage of municipal hospital laboratories.",
+          "B": "It eliminated the need for emergency-room specimen collection.",
+          "C": "It accelerated test-result delivery without adding laboratory space.",
+          "D": "It published a free handbook for hospital underwriters."
+        },
+        "correct_option": "C",
+        "explanation": "Hệ thống phân loại mẫu bệnh phẩm tự động của nhóm bà đã cắt giảm 35% thời gian trả kết quả xét nghiệm máu trong khu vực mà không cần mở rộng diện tích phòng thí nghiệm ('cut regional blood-panel turnaround times by thirty-five percent without expanding hospital laboratory footprints').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome to WellSpring Clinic's newly accredited sterile-compounding and translational pharmacy wing here in Stockholm. Before we step past the airlock, please remove any wristwatches or loose jewelry and seal your outer coats inside the pressurized locker vestibule—even microscopic lint fibers can compromise ISO-certified preparation hoods. Inside the central corridor, you'll observe blue floor demarcations indicating negative-pressure containment zones; never prop open an adjoining door while those overhead status indicators glow amber. Our first stop will be the automated compounding bay, where robotic arms formulate customized oncology infusions. Afterward, lead pharmacologist Takumi Ito will host a live stability-assay briefing in Observation Suite Two.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why must visitors remove jewelry and seal outer coats before entering?",
+        "options": {
+          "A": "To prevent tiny particles from contaminating sterile workspaces",
+          "B": "To comply with metal-detector screening at the airlock entrance",
+          "C": "To avoid snagging clothing on robotic compounding arms",
+          "D": "To protect personal belongings from chemical spills in the corridor"
+        },
+        "correct_option": "A",
+        "explanation": "Hướng dẫn viên giải thích ngay cả những sợi xơ vải cực nhỏ cũng có thể làm hỏng độ vô trùng của tủ pha chế đạt chuẩn ISO ('even microscopic lint fibers can compromise ISO-certified preparation hoods').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "What are visitors warned not to do near the blue floor markings?",
+        "options": {
+          "A": "Step across the painted boundary without protective footwear",
+          "B": "Photograph active oncology preparation hoods",
+          "C": "Speak loudly near the pressurized locker vestibule",
+          "D": "Leave connecting doors propped open during amber alerts"
+        },
+        "correct_option": "D",
+        "explanation": "Dọc hành lang trung tâm có vạch xanh chỉ vùng cách ly áp suất âm; khách được nhắc tuyệt đối không chèn mở cửa thông phòng khi đèn trạng thái phía trên sáng màu hổ phách ('never prop open an adjoining door while those overhead status indicators glow amber').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will take place in Observation Suite Two?",
+        "options": {
+          "A": "Staff will demonstrate how to calibrate robotic infusion arms.",
+          "B": "A pharmacologist will lead a presentation on drug stability testing.",
+          "C": "Visitors will receive their ISO sterile-compounding credentials.",
+          "D": "Clinic directors will discuss accreditation rules for new Stockholm wings."
+        },
+        "correct_option": "B",
+        "explanation": "Sau khu pha chế tự động, dược lý học trưởng Takumi Ito sẽ chủ trì buổi báo cáo trực tiếp về thử nghiệm độ ổn định thuốc tại Phòng Quan sát số 2 ('lead pharmacologist Takumi Ito will host a live stability-assay briefing in Observation Suite Two').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Are unexpected analyzer downtimes and manual temperature logs slowing down your hospital network's pathology labs? Upgrade to Helvetia Diagnostics' Fleet Care Program, the integrated maintenance and cold-chain telemetry service built for high-volume clinical facilities. Every subscription includes twenty-four-seven reagent monitoring and automated compliance reporting approved by international accreditation boards. Better yet, through November thirtieth, healthcare organizations signing a two-year agreement receive complimentary on-site biosafety cabinet certification—a value normally billed separately—when selecting the lowest-priced tier guaranteeing a technician response time of four hours or less. Visit helvetiadiagnostics.com today to schedule a complimentary laboratory workflow audit with our engineering team.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "Helvetia Diagnostics — Clinical Fleet Care Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Service Tier</th><th>Annual Fee</th><th>Response SLA</th><th>Covered Analyzers</th></tr></thead><tbody><tr><td>Essential</td><td>$4,200</td><td>24 hours</td><td>Up to 5</td></tr><tr><td>Clinical Plus</td><td>$7,600</td><td>12 hours</td><td>Up to 15</td></tr><tr><td>Enterprise Lab</td><td>$11,800</td><td>4 hours</td><td>Up to 35</td></tr><tr><td>Regional Network</td><td>$18,500</td><td>2 hours</td><td>Unlimited</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "Who is this advertisement primarily intended for?",
+        "options": {
+          "A": "Independent software developers building patient billing apps",
+          "B": "University students applying for biomedical engineering internships",
+          "C": "Administrators overseeing busy hospital or clinical laboratories",
+          "D": "Retail customers purchasing home blood-glucose monitoring kits"
+        },
+        "correct_option": "C",
+        "explanation": "Quảng cáo đặt câu hỏi về tình trạng máy xét nghiệm ngừng hoạt động tại phòng xét nghiệm bệnh lý của mạng lưới bệnh viện và nhấn mạnh dịch vụ được thiết kế cho các cơ sở lâm sàng lưu lượng lớn ('hospital network's pathology labs... built for high-volume clinical facilities').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the annual fee of the plan that qualifies for complimentary biosafety cabinet certification?",
+        "options": {
+          "A": "$7,600",
+          "B": "$11,800",
+          "C": "$4,200",
+          "D": "$18,500"
+        },
+        "correct_option": "B",
+        "explanation": "Ưu đãi chứng nhận tủ an toàn sinh học miễn phí áp dụng cho gói có mức giá thấp nhất trong các gói cam kết thời gian phản hồi của kỹ thuật viên từ 4 giờ trở xuống ('lowest-priced tier guaranteeing a technician response time of four hours or less'). Tra bảng: các gói đáp ứng <= 4 giờ là Enterprise Lab (4 giờ, $11,800) và Regional Network (2 giờ, $18,500) → gói thấp giá hơn là $11,800.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can prospective clients arrange on the company's Web site?",
+        "options": {
+          "A": "A sixty-day free trial of the Regional Network plan",
+          "B": "Express shipping for replacement reagent cartridges",
+          "C": "Online certification training for laboratory technicians",
+          "D": "A free evaluation of their laboratory operations"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối mời khách truy cập trang web để đặt lịch kiểm toán/đánh giá quy trình vận hành phòng thí nghiệm miễn phí cùng đội kỹ sư ('schedule a complimentary laboratory workflow audit with our engineering team').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Good evening, esteemed colleagues and guests. Tonight, it is my distinct honor to present the Community Health Stewardship Award to Fiona McAllister, Vice President of Clinical Operations at CarePoint Pharmacy. Over the past eight years, Fiona has redefined how neighborhood pharmacies collaborate with primary-care clinics. Rather than limiting pharmacists to routine dispensing, she launched an integrated corporate wellness and chronic-care counseling network across Minneapolis—reducing hospital readmissions among diabetic and hypertensive patients by twenty-two percent. Before she delivers tonight's keynote address on preventive pharmacotherapy, please join me in congratulating Fiona and welcoming her to the stage.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the main purpose of the speaker's remarks?",
+        "options": {
+          "A": "To announce a merger between CarePoint Pharmacy and a hospital group",
+          "B": "To explain new municipal guidelines for diabetes screening",
+          "C": "To recruit clinical pharmacists for a corporate wellness program",
+          "D": "To honor an industry leader and introduce her upcoming speech"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói trao giải thưởng Community Health Stewardship Award cho Fiona McAllister và mời bà lên sân khấu trình bày bài diễn văn chính ('present the Community Health Stewardship Award to Fiona McAllister... Before she delivers tonight's keynote address... welcoming her to the stage').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "How did Ms. McAllister's initiative reduce hospital readmissions?",
+        "options": {
+          "A": "By pairing retail pharmacy services with ongoing chronic-condition counseling",
+          "B": "By offering discounted home delivery for emergency surgical supplies",
+          "C": "By replacing neighborhood pharmacies with automated dispensing kiosks",
+          "D": "By requiring Minneapolis employers to subsidize all prescription copayments"
+        },
+        "correct_option": "A",
+        "explanation": "Thay vì chỉ giới hạn dược sĩ ở việc phát thuốc thông thường, bà đã triển khai mạng lưới tư vấn bệnh mạn tính và chăm sóc sức khỏe doanh nghiệp tích hợp ('launched an integrated corporate wellness and chronic-care counseling network... reducing hospital readmissions').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will most likely happen immediately after this introduction?",
+        "options": {
+          "A": "Guests will attend a networking reception for primary-care physicians.",
+          "B": "Award organizers will distribute grants to local wellness clinics.",
+          "C": "Ms. McAllister will give a presentation on preventive drug therapy.",
+          "D": "CarePoint Pharmacy executives will unveil a new retail store design."
+        },
+        "correct_option": "C",
+        "explanation": "Câu kết dẫn trực tiếp sang bài diễn văn chính của Fiona McAllister về dược trị liệu dự phòng ('Before she delivers tonight's keynote address on preventive pharmacotherapy, please join me in congratulating Fiona and welcoming her to the stage').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling St. Jude Medical Supply's North American Order Support Center, serving hospital procurement offices and retail pharmacies. Because updated federal serialization standards for sterile injectables took effect earlier today, we are experiencing an exceptionally high volume of inquiries. Wait times on our general procurement desk are currently exceeding thirty-five minutes. For real-time pallet tracking or to download lot-traceability certificates, please sign into the St. Jude Partner Portal using your eight-digit facility code. If your clinic requires an emergency replacement for a malfunctioning cold-storage unit, press two now to reach our urgent dispatch coordinator. Otherwise, please stay on the line.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why is the support center receiving a high volume of calls?",
+        "options": {
+          "A": "Severe weather has disrupted freight deliveries across North America.",
+          "B": "New government tracking regulations for injectable supplies went into effect today.",
+          "C": "An outage temporarily disabled the St. Jude Partner Portal overnight.",
+          "D": "Several order coordinators are attending a compliance training workshop."
+        },
+        "correct_option": "B",
+        "explanation": "Lời nhắn tự động nêu nguyên nhân lượng yêu cầu tăng vọt là do các tiêu chuẩn đánh số sê-ri liên bang cập nhật đối với thuốc tiêm vô trùng đã có hiệu lực từ đầu ngày hôm nay ('updated federal serialization standards for sterile injectables took effect earlier today').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"Wait times on our general procurement desk are currently exceeding thirty-five minutes\"?",
+        "options": {
+          "A": "Helpline representatives will disconnect calls that last over thirty-five minutes.",
+          "B": "Facility codes expire if not entered within thirty-five minutes of dialing.",
+          "C": "Standard pallet tracking updates are refreshed every thirty-five minutes.",
+          "D": "Callers should consider checking order details online rather than staying on hold."
+        },
+        "correct_option": "D",
+        "explanation": "Ngay sau khi cảnh báo thời gian chờ ở bộ phận mua sắm chung đang vượt quá 35 phút ('Wait times on our general procurement desk are currently exceeding thirty-five minutes'), hệ thống lập tức hướng dẫn người gọi đăng nhập St. Jude Partner Portal để theo dõi kiện hàng và tải chứng nhận → hàm ý khuyên nên tra cứu trực tuyến thay vì chờ máy.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "Who is instructed to press two?",
+        "options": {
+          "A": "Facilities needing immediate assistance with broken refrigeration equipment",
+          "B": "Pharmacists requesting lot-traceability certificates for sterile injectables",
+          "C": "New hospital clients trying to register an eight-digit facility code",
+          "D": "Procurement officers inquiring about routine freight delivery times"
+        },
+        "correct_option": "A",
+        "explanation": "Những phòng khám cần thay thế khẩn cấp thiết bị bảo quản lạnh bị hỏng được hướng dẫn bấm phím 2 để kết nối điều phối viên khẩn cấp ('requires an emergency replacement for a malfunctioning cold-storage unit, press two now').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Welcome back from lunch for the afternoon portion of WellSpring Clinic's Corporate Wellness and Clinical Safety Symposium. Before we break into workshops, please note one room adjustment on your printed schedule. Facilities technicians are replacing a high-efficiency filtration cartridge in Room 302 until two-forty-five, so the earlier session assigned to that room has been relocated down the corridor to Room 310. The later workshop scheduled for Room 302 will go ahead there as listed once air-quality verification concludes. Also, remember to submit your digital continuing-education attestation through the symposium app before five o'clock, as paper attendance certificates are no longer issued at the reception desk.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "WellSpring Clinic — Afternoon Workshop Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Session</th><th>Facilitator</th><th>Room</th></tr></thead><tbody><tr><td>1:00 – 2:00 P.M.</td><td>Biometric Screening Protocols</td><td>S. Kwak</td><td>Room 302</td></tr><tr><td>2:15 – 3:15 P.M.</td><td>Ergonomic Risk Assessment</td><td>G. Osei</td><td>Room 305</td></tr><tr><td>3:30 – 4:30 P.M.</td><td>Pharmacist Burnout Prevention</td><td>F. McAllister</td><td>Room 302</td></tr><tr><td>4:45 – 5:30 P.M.</td><td>HIPAA Data Governance</td><td>H. Nyman</td><td>Hall B</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has a room change been announced?",
+        "options": {
+          "A": "Enrollment for the afternoon workshops exceeded Room 302's capacity.",
+          "B": "Catering staff are still clearing luncheon equipment from the corridor.",
+          "C": "Air-filtration maintenance is being performed in one of the workshop rooms.",
+          "D": "Audio-visual projectors in Room 302 failed an inspection during lunch."
+        },
+        "correct_option": "C",
+        "explanation": "Lý do đổi phòng là kỹ thuật viên cơ sở vật chất đang thay lõi lọc hiệu suất cao trong Phòng 302 đến 2 giờ 45 ('replacing a high-efficiency filtration cartridge in Room 302 until two-forty-five').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop has been moved to Room 310?",
+        "options": {
+          "A": "Biometric Screening Protocols",
+          "B": "Ergonomic Risk Assessment",
+          "C": "Pharmacist Burnout Prevention",
+          "D": "HIPAA Data Governance"
+        },
+        "correct_option": "A",
+        "explanation": "Chỉ chuyên đề SỚM HƠN được xếp tại Phòng 302 mới chuyển sang Phòng 310 do việc bảo trì kết thúc lúc 2:45 ('the earlier session assigned to that room has been relocated down the corridor to Room 310', còn chuyên đề sau giữ nguyên). Đối chiếu bảng: chuyên đề đầu tiên tại Room 302 lúc 1:00 – 2:00 P.M. là Biometric Screening Protocols.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "How can participants obtain credit for attending the workshops?",
+        "options": {
+          "A": "By having facilitator Simon Kwak sign their printed agenda",
+          "B": "By submitting an electronic verification form via the event app",
+          "C": "By picking up a stamped paper certificate at the reception desk",
+          "D": "By attending the closing governance panel in Hall B"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói dặn người tham dự nộp bản xác nhận đào tạo liên tục điện tử qua ứng dụng hội thảo trước 5 giờ vì chứng nhận giấy không còn được phát tại quầy lễ tân ('submit your digital continuing-education attestation through the symposium app before five o'clock').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, distinguished delegates, and welcome to the twelfth annual European Biomedical and Clinical Pharmacy Forum here in Basel, jointly sponsored by BioNova Labs and Helvetia Diagnostics. We had to stream the opening remarks to three satellite lounges just to accommodate everyone who registered. Over the next three days, hospital directors, regulatory specialists, and research clinicians from twenty-eight nations will examine accelerated drug approvals and precision diagnostics. Shortly, conference chair Audrey Laurent will moderate our opening keynote panel on cross-border clinical trial harmonization. Please note that simultaneous interpretation receivers may be checked out at the main foyer desk with a conference badge, and tonight's welcome dinner begins at seven-thirty.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"We had to stream the opening remarks to three satellite lounges just to accommodate everyone who registered\"?",
+        "options": {
+          "A": "Live audio equipment inside the main auditorium malfunctioned earlier today.",
+          "B": "The number of conference attendees far exceeded the primary hall's seating capacity.",
+          "C": "Delegates are required to watch the morning keynote remotely from their hotels.",
+          "D": "Event sponsors divided attendees into three separate regional workshops."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'We had to stream the opening remarks to three satellite lounges just to accommodate everyone who registered' (chúng tôi phải truyền trực tiếp bài phát biểu khai mạc tới ba phòng chờ phụ chỉ để đủ chỗ cho toàn bộ người đăng ký) hàm ý số lượng đại biểu tham dự vượt xa sức chứa của hội trường chính.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What topic will Audrey Laurent's panel focus on?",
+        "options": {
+          "A": "Joint sponsorship strategies for European pharmaceutical startups",
+          "B": "Cost-containment measures for public hospital pharmacies",
+          "C": "Standardizing clinical trial procedures across different countries",
+          "D": "Training research clinicians to operate precision diagnostic hardware"
+        },
+        "correct_option": "C",
+        "explanation": "Chủ tịch hội nghị Audrey Laurent sắp điều phối phiên tọa đàm mở màn về việc hài hòa hóa thử nghiệm lâm sàng xuyên biên giới ('moderate our opening keynote panel on cross-border clinical trial harmonization').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "What do attendees need in order to borrow interpretation receivers?",
+        "options": {
+          "A": "A refundable security deposit paid at the foyer desk",
+          "B": "Confirmation of their registration for tonight's welcome dinner",
+          "C": "A government-issued passport from one of twenty-eight nations",
+          "D": "Their official event identification badge"
+        },
+        "correct_option": "D",
+        "explanation": "Thiết bị nghe phiên dịch song song có thể mượn tại quầy tiền sảnh chính bằng thẻ đại biểu hội nghị ('simultaneous interpretation receivers may be checked out at the main foyer desk with a conference badge').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, Mr. Weber. This is Monica Alvarez calling from ClearLedger Audit with an update on Meridian Trust Bank's third-quarter review here in Chicago. We have completed reconciling your commercial loan portfolio, and all branch cash counts look accurate. However, the automated September wire-transfer summary you sent yesterday arrived without the required client authorization codes, which prevents us from signing off on compliance. Could you please have your operations analyst re-export that spreadsheet with the full verification column? Once it is ready, upload the revised file to our encrypted audit portal before three P.M. Thursday so we can deliver the final report ahead of Friday's board meeting. Thank you.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is the speaker calling Mr. Weber?",
+        "options": {
+          "A": "To schedule a quarterly board meeting in Chicago",
+          "B": "To request a corrected financial document",
+          "C": "To announce a change in commercial loan interest rates",
+          "D": "To confirm receipt of a branch cash delivery"
+        },
+        "correct_option": "B",
+        "explanation": "Monica Alvarez gọi từ ClearLedger Audit để yêu cầu xuất lại và tải lên bảng tổng hợp chuyển khoản đã chỉnh sửa: 're-export that spreadsheet with the full verification column' và 'upload the revised file to our encrypted audit portal'.",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "What issue does the speaker identify with the September summary?",
+        "options": {
+          "A": "It was uploaded to the wrong portal folder.",
+          "B": "Several loan balances were calculated incorrectly.",
+          "C": "Required authorization codes were missing from the file.",
+          "D": "The file format could not be opened by her team."
+        },
+        "correct_option": "C",
+        "explanation": "Người nói nêu rõ sự cố của tệp tổng hợp tháng Chín là thiếu mã xác thực khách hàng bắt buộc: 'the automated September wire-transfer summary you sent yesterday arrived without the required client authorization codes'.",
+        "skill_tags": ["part4_problem"]
+      },
+      {
+        "question_number": 73,
+        "content": "What is Mr. Weber asked to do before three P.M. Thursday?",
+        "options": {
+          "A": "Submit an updated spreadsheet through a secure portal",
+          "B": "Contact commercial loan clients for signatures",
+          "C": "Attend a compliance briefing at ClearLedger Audit",
+          "D": "Send a printed copy of the cash count report"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối yêu cầu ông Weber tải tệp đã chỉnh sửa lên cổng kiểm toán mã hóa trước 3 giờ chiều thứ Năm: 'upload the revised file to our encrypted audit portal before three P.M. Thursday'.",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Attention, passengers at Platform Four of Frankfurt Central Station. The ten-twenty Express Shuttle to the Riverfront Financial District, stopping directly outside Meridian Trust Bank and the International Convention Center, will depart five minutes behind schedule due to a routine signal check near the main tunnel. If you are traveling to this morning's European Banking Forum, please have your conference pass or standard rail ticket ready for inspection before boarding. Note that the shuttle will skip the Westgate Plaza stop today because of street repaving. Passengers needing Westgate Plaza should transfer to Line Seven at the Riverfront concourse. Thank you for riding with MetroLink.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Where most likely is this announcement being made?",
+        "options": {
+          "A": "Inside a corporate bank lobby",
+          "B": "In a convention center auditorium",
+          "C": "On board a city tour bus",
+          "D": "At a train station platform"
+        },
+        "correct_option": "D",
+        "explanation": "Thông báo mở đầu trực tiếp hướng tới hành khách tại sân ga số 4 nhà ga trung tâm Frankfurt: 'Attention, passengers at Platform Four of Frankfurt Central Station.'",
+        "skill_tags": ["part4_location"]
+      },
+      {
+        "question_number": 75,
+        "content": "Why will the ten-twenty shuttle leave five minutes late?",
+        "options": {
+          "A": "A signal inspection is taking place near a tunnel.",
+          "B": "Additional passengers are boarding for a banking forum.",
+          "C": "Ticket scanners at Platform Four are being repaired.",
+          "D": "Roadwork has blocked the main station entrance."
+        },
+        "correct_option": "A",
+        "explanation": "Lý do khởi hành trễ 5 phút được nêu rõ: 'will depart five minutes behind schedule due to a routine signal check near the main tunnel.'",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 76,
+        "content": "According to the speaker, what must passengers going to Westgate Plaza do?",
+        "options": {
+          "A": "Purchase a separate conference pass",
+          "B": "Wait for the next express shuttle at Platform Four",
+          "C": "Switch to another transit line at the Riverfront concourse",
+          "D": "Walk directly from the International Convention Center"
+        },
+        "correct_option": "C",
+        "explanation": "Tàu tốc hành hôm nay bỏ qua trạm Westgate Plaza nên hành khách cần đổi sang tuyến số 7 tại sảnh Riverfront: 'Passengers needing Westgate Plaza should transfer to Line Seven at the Riverfront concourse.'",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (AU): Good morning, team, I'm Ingrid Solberg, and let's review our Dublin hiring pipeline for PeopleFirst HR before noon interviews begin. First, congratulations to Gareth Davies for finalizing the new employee welcome guide—every incoming hire will now receive it electronically a week before day one. Now, please look at the recruitment table on the screen. The department head for the role with the fewest screened applicants just notified me that their budget review is still pending, so we are postponing final-round interviews for that position by two weeks. All other searches remain on schedule. After this meeting, Linh Tran will send revised calendar invitations to the affected candidates.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "PeopleFirst HR — Q3 Recruitment Pipeline",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Position</th><th>Department</th><th>Applicants Screened</th><th>Target Start Date</th></tr></thead><tbody><tr><td>Senior Payroll Specialist</td><td>Finance</td><td>14</td><td>October 7</td></tr><tr><td>Corporate Leasing Analyst</td><td>Real Estate</td><td>9</td><td>October 14</td></tr><tr><td>Compliance Auditor</td><td>Risk</td><td>18</td><td>October 21</td></tr><tr><td>Onboarding Coordinator</td><td>Human Resources</td><td>11</td><td>November 4</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "What achievement by Gareth Davies does the speaker mention?",
+        "options": {
+          "A": "Approving a revised departmental budget",
+          "B": "Recruiting eighteen applicants for the risk team",
+          "C": "Organizing noon interviews in Dublin",
+          "D": "Completing a digital orientation guide for new hires"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói chúc mừng Gareth Davies đã hoàn tất tài liệu chào mừng nhân viên mới gửi bản điện tử trước ngày nhận việc: 'congratulations to Gareth Davies for finalizing the new employee welcome guide—every incoming hire will now receive it electronically a week before day one.'",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which position will have its final-round interviews postponed?",
+        "options": {
+          "A": "Senior Payroll Specialist",
+          "B": "Corporate Leasing Analyst",
+          "C": "Compliance Auditor",
+          "D": "Onboarding Coordinator"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói cho biết vị trí có ít ứng viên đã sàng lọc nhất ('the role with the fewest screened applicants') bị hoãn phỏng vấn vòng cuối 2 tuần. Đối chiếu cột Applicants Screened trong bảng: Corporate Leasing Analyst có ít nhất (9 ứng viên).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What will Linh Tran do after the meeting?",
+        "options": {
+          "A": "Email new interview schedules to candidates",
+          "B": "Screen additional resumes for the finance team",
+          "C": "Update the recruitment table on the shared drive",
+          "D": "Meet with department heads about budget approvals"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối nêu nhiệm vụ của Linh Tran sau cuộc họp là gửi lại thư mời lịch mới cho các ứng viên bị ảnh hưởng: 'After this meeting, Linh Tran will send revised calendar invitations to the affected candidates.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Welcome back to Pacific Commerce Weekly, coming to you live from Vancouver. Today we're examining a surprising rebound in downtown commercial office leasing. Earlier this morning, Summit Towers Leasing released its quarterly occupancy figures, revealing that its newly renovated thirty-story waterfront property is already eighty-eight percent leased ahead of next month's ribbon-cutting. Managing director Samuel Boateng attributes this surge to financial and advisory firms seeking energy-efficient suites close to rapid transit. With vacancy rates for modern Class A offices dropping below four percent downtown, prime square footage doesn't stay on the market for long. Stay tuned—after this brief message, we'll speak with an urban architect about flexible floor plans.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the main topic of this broadcast segment?",
+        "options": {
+          "A": "Transit construction delays in downtown Vancouver",
+          "B": "Energy rebates for residential apartment owners",
+          "C": "Rising demand for updated commercial office space",
+          "D": "A merger between two regional accounting firms"
+        },
+        "correct_option": "C",
+        "explanation": "Bản tin mở đầu bằng chủ đề sự phục hồi mạnh của thị trường cho thuê văn phòng thương mại trung tâm: 'Today we're examining a surprising rebound in downtown commercial office leasing.'",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"prime square footage doesn't stay on the market for long\"?",
+        "options": {
+          "A": "Office renovation projects frequently miss their deadlines.",
+          "B": "Leasing contracts at Summit Towers are unusually short.",
+          "C": "Commercial tenants must relocate before next month's ceremony.",
+          "D": "Desirable office spaces are being rented out very quickly."
+        },
+        "correct_option": "D",
+        "explanation": "Ngay trước câu trích dẫn, người nói nêu tỷ lệ trống của văn phòng hạng A xuống dưới 4% và tòa nhà mới đã cho thuê 88% trước ngày khai trương, ngụ ý những mặt bằng văn phòng đẹp được thuê hết rất nhanh.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "What will listeners most likely hear after the brief message?",
+        "options": {
+          "A": "A live broadcast from a ribbon-cutting ceremony",
+          "B": "An interview about adaptable office layouts",
+          "C": "A summary of Samuel Boateng's career",
+          "D": "A weather and traffic update for Vancouver"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối giới thiệu nội dung tiếp theo sau quảng cáo là cuộc trò chuyện với một kiến trúc sư đô thị về mặt bằng văn phòng linh hoạt: 'after this brief message, we'll speak with an urban architect about flexible floor plans.'",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome, everyone, to your first morning at Apex Advisory's Zurich headquarters here inside Summit Towers. Before we begin our onboarding tour of floors twelve through fourteen, please tap your temporary visitor badge at each elevator security turnstile; your permanent photo ID cards will be printed this afternoon. As we walk past the atrium, notice the quiet focus pods on your left—anyone may reserve them for confidential client calls through our internal booking app. Photography is restricted inside the client file archive on floor thirteen to protect financial privacy. After we tour the rooftop cafeteria, we will return to Boardroom B for your payroll and health-benefits enrollment workshop.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Who most likely is the audience for this talk?",
+        "options": {
+          "A": "Prospective commercial office tenants",
+          "B": "Visiting bank auditors from ClearLedger",
+          "C": "Building security contractors",
+          "D": "Newly hired company employees"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói chào đón người nghe vào buổi sáng đầu tiên tại trụ sở Zurich, tham gia tour định hướng ('onboarding tour') và sau đó dự buổi đăng ký lương và bảo hiểm y tế → nhân viên mới.",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 84,
+        "content": "Why is photography prohibited on floor thirteen?",
+        "options": {
+          "A": "Construction on the security turnstiles is unfinished.",
+          "B": "Clients are attending confidential meetings in focus pods.",
+          "C": "Sensitive financial records are stored there.",
+          "D": "Photo ID badges are currently being printed in that area."
+        },
+        "correct_option": "C",
+        "explanation": "Việc chụp ảnh bị hạn chế tại kho lưu trữ hồ sơ khách hàng ở tầng 13 nhằm bảo vệ quyền riêng tư tài chính: 'Photography is restricted inside the client file archive on floor thirteen to protect financial privacy.'",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 85,
+        "content": "Where will the group go after visiting the rooftop cafeteria?",
+        "options": {
+          "A": "To Boardroom B for a benefits registration session",
+          "B": "To the main lobby to collect temporary visitor badges",
+          "C": "To the IT desk to install the room-booking app",
+          "D": "To floor twelve for a private client call"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối nêu lộ trình sau khi tham quan căng-tin tầng thượng: 'we will return to Boardroom B for your payroll and health-benefits enrollment workshop.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Spending too many hours every pay period reconciling timesheets, tax deductions, and insurance enrollments? Let PeopleFirst HR simplify your back-office operations. Our cloud-based platform connects automated payroll processing directly with medical, dental, and retirement plan providers—eliminating manual spreadsheet errors. Best of all, businesses that enroll in our plan offering custom health benefits sync before November thirtieth will receive waived setup fees and six months of dedicated support from an account specialist. Whether your team operates from one office or across multiple cities, our tools scale effortlessly. Visit peoplefirsthr.com today to request a free software demonstration and download our compliance checklist.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "price_list",
+        "title": "PeopleFirst HR — Corporate Payroll & Benefits Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Tier</th><th>Employee Limit</th><th>Key Feature</th><th>Monthly Fee</th></tr></thead><tbody><tr><td>Starter</td><td>Up to 25</td><td>Automated Direct Deposit</td><td>$180</td></tr><tr><td>Growth</td><td>Up to 75</td><td>Tax Filing &amp; Onboarding Portal</td><td>$340</td></tr><tr><td>Enterprise</td><td>Up to 200</td><td>Custom Health Benefits Sync</td><td>$620</td></tr><tr><td>Global</td><td>Unlimited</td><td>Multi-Currency Payroll Support</td><td>$950</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "What service is being advertised?",
+        "options": {
+          "A": "A commercial office leasing brokerage",
+          "B": "An integrated payroll and benefits platform",
+          "C": "A corporate tax auditing firm",
+          "D": "A health insurance clinic for small businesses"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn quảng cáo giới thiệu nền tảng đám mây của PeopleFirst HR kết nối xử lý bảng lương tự động với các nhà cung cấp bảo hiểm y tế, nha khoa và hưu trí: 'connects automated payroll processing directly with medical, dental, and retirement plan providers'.",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the monthly cost of the plan that includes waived setup fees before November thirtieth?",
+        "options": {
+          "A": "$180",
+          "B": "$340",
+          "C": "$620",
+          "D": "$950"
+        },
+        "correct_option": "C",
+        "explanation": "Bài nói nêu doanh nghiệp đăng ký gói có tính năng đồng bộ phúc lợi y tế tùy chỉnh ('our plan offering custom health benefits sync') trước ngày 30/11 sẽ được miễn phí thiết lập. Tra bảng: gói Enterprise có 'Custom Health Benefits Sync' với phí $620/tháng.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can listeners do on the company's Web site?",
+        "options": {
+          "A": "Compare medical insurance deductibles",
+          "B": "Speak immediately with a tax attorney",
+          "C": "Submit employee timesheets for free",
+          "D": "Schedule a complimentary product demo"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối khuyến khích truy cập website để yêu cầu buổi giới thiệu phần mềm miễn phí: 'Visit peoplefirsthr.com today to request a free software demonstration'.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (CA): Good evening, colleagues and distinguished guests, and welcome to the Annual Financial Leadership Awards here in Dublin. Tonight, it is an honor to introduce the recipient of our Corporate Governance Award, Ananya Rao. Over the past fifteen years at Meridian Trust Bank, Ananya has transformed how regional branches conduct internal controls and quarterly risk audits. Notably, she spearheaded the bank's green-bond lending initiative, which financed over forty energy-efficient commercial office projects across Europe last year. Beyond her executive duties, Ananya mentors early-career finance analysts through a nonprofit scholarship program she co-founded. Please join me in welcoming Ananya Rao to the podium.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "Why is the speaker giving this talk?",
+        "options": {
+          "A": "To introduce an award recipient at a ceremony",
+          "B": "To present Meridian Trust Bank's quarterly earnings",
+          "C": "To announce a new branch opening in Dublin",
+          "D": "To recruit finance analysts for a scholarship program"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói mở đầu bài phát biểu giới thiệu người nhận giải thưởng Quản trị Doanh nghiệp tại lễ trao giải ở Dublin: 'it is an honor to introduce the recipient of our Corporate Governance Award, Ananya Rao.'",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "What does the speaker say Ms. Rao's green-bond initiative accomplished last year?",
+        "options": {
+          "A": "It reduced internal audit costs by forty percent.",
+          "B": "It funded more than forty sustainable office developments.",
+          "C": "It merged three regional bank branches in Europe.",
+          "D": "It created a new software tool for quarterly risk reviews."
+        },
+        "correct_option": "B",
+        "explanation": "Sáng kiến trái phiếu xanh do bà Rao dẫn dắt đã tài trợ hơn 40 dự án văn phòng thương mại tiết kiệm năng lượng trên khắp châu Âu năm ngoái: 'financed over forty energy-efficient commercial office projects across Europe last year.'",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "According to the speaker, how does Ms. Rao support young professionals?",
+        "options": {
+          "A": "By leading paid internship workshops at Summit Towers",
+          "B": "By reviewing university business textbooks",
+          "C": "By sponsoring travel grants to financial conferences",
+          "D": "By mentoring analysts through a scholarship organization"
+        },
+        "correct_option": "D",
+        "explanation": "Ngoài công việc điều hành, bà Rao hướng dẫn các chuyên viên phân tích tài chính trẻ thông qua chương trình học bổng phi lợi nhuận mà bà đồng sáng lập: 'mentors early-career finance analysts through a nonprofit scholarship program she co-founded.'",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Thank you for calling Meridian Trust Bank's Commercial Client Helpline. Our specialist desks operate Monday through Friday from seven A.M. to seven P.M. Eastern Time. If you are calling regarding corporate credit cards, wire authorizations, or payroll direct-deposit batches, press one. For commercial mortgage statements or quarterly audit confirmation letters, press two to connect with our documentation team. Please note that same-day processing closes strictly at three P.M.—after three o'clock, our hands are tied until tomorrow. To download account statements twenty-four hours a day, visit meridiantrust.com. Press nine to hear these options again.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why would a caller press two?",
+        "options": {
+          "A": "To report a lost corporate credit card",
+          "B": "To authorize a payroll direct-deposit batch",
+          "C": "To check the helpline's Friday operating hours",
+          "D": "To request audit letters or mortgage records"
+        },
+        "correct_option": "D",
+        "explanation": "Lời nhắn tự động hướng dẫn: 'For commercial mortgage statements or quarterly audit confirmation letters, press two to connect with our documentation team.'",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"after three o'clock, our hands are tied until tomorrow\"?",
+        "options": {
+          "A": "The helpline switches to an automated menu at three P.M.",
+          "B": "Customer service desks close for the day at three P.M.",
+          "C": "Requests submitted past three P.M. cannot be processed the same day.",
+          "D": "Online account statements are unavailable after three P.M."
+        },
+        "correct_option": "C",
+        "explanation": "Ngay trước câu trích dẫn, lời nhắn nêu rõ hạn chót xử lý trong ngày là 3 giờ chiều ('same-day processing closes strictly at three P.M.'), còn tổng đài làm việc tới 7 giờ tối — nên câu thành ngữ ngụ ý mọi yêu cầu sau 3 giờ chiều phải chờ tới ngày hôm sau mới xử lý được.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "How can a caller listen to the menu choices again?",
+        "options": {
+          "A": "By pressing nine on the telephone keypad",
+          "B": "By visiting meridiantrust.com",
+          "C": "By staying on the line for a specialist",
+          "D": "By calling back after seven P.M."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối hướng dẫn nghe lại các lựa chọn: 'Press nine to hear these options again.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Good morning, everyone, and welcome to ClearLedger Audit's orientation day. Before we dive into our morning sessions, please note one change to the printed schedule in your welcome folder. Kevin Brooks is delayed at the airport due to morning fog, so his scheduled morning workshop is moving to three-forty-five this afternoon in the same room. In the meantime, our nine o'clock slot will be used for completing your direct-deposit forms and verifying emergency contact information. Everything else on your itinerary remains unchanged. Finally, lunch vouchers for the ground-floor café are tucked inside your badge holders—please hand yours to the cashier before ordering.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "ClearLedger Audit — New-Hire Orientation Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Session Topic</th><th>Presenter</th><th>Room</th></tr></thead><tbody><tr><td>9:00 – 10:00</td><td>IT Security &amp; Laptop Setup</td><td>Kevin Brooks</td><td>Room 204</td></tr><tr><td>10:15 – 11:30</td><td>Payroll &amp; Health Benefits</td><td>Linh Tran</td><td>Room 208</td></tr><tr><td>1:00 – 2:15</td><td>Quarterly Audit Software</td><td>Tobias Weber</td><td>Training Lab</td></tr><tr><td>2:30 – 3:30</td><td>Client Confidentiality Rules</td><td>Monica Alvarez</td><td>Boardroom C</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why was the morning schedule adjusted?",
+        "options": {
+          "A": "Room 204 is undergoing technical maintenance.",
+          "B": "Bad weather delayed a presenter's flight.",
+          "C": "Direct-deposit forms were printed incorrectly.",
+          "D": "The ground-floor café ran out of lunch vouchers."
+        },
+        "correct_option": "B",
+        "explanation": "Lý do thay đổi lịch buổi sáng được nêu rõ: 'Kevin Brooks is delayed at the airport due to morning fog'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which session will take place at 3:45 P.M. instead of its listed time?",
+        "options": {
+          "A": "IT Security & Laptop Setup",
+          "B": "Payroll & Health Benefits",
+          "C": "Quarterly Audit Software",
+          "D": "Client Confidentiality Rules"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói thông báo buổi hướng dẫn buổi sáng của Kevin Brooks được dời sang 3:45 chiều ('his scheduled morning workshop is moving to three-forty-five this afternoon'). Tra bảng: Kevin Brooks phụ trách buổi 'IT Security & Laptop Setup' lúc 9:00 – 10:00.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What are attendees instructed to do before ordering lunch?",
+        "options": {
+          "A": "Sign an attendance sheet in Room 208",
+          "B": "Confirm their emergency contacts with Linh Tran",
+          "C": "Give a voucher from their badge holder to the cashier",
+          "D": "Reserve a table at the ground-floor café online"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối dặn học viên đưa phiếu ăn trưa đặt trong bao thẻ cho thu ngân trước khi gọi món: 'lunch vouchers for the ground-floor café are tucked inside your badge holders—please hand yours to the cashier before ordering.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, executives, and welcome to the Midwest Corporate Networking Summit here in Chicago, co-hosted by Apex Advisory and Summit Towers Leasing. Over the next two days, more than four hundred banking leaders, HR directors, and commercial property specialists will exchange strategies on hybrid workplace leasing and talent retention. Tonight's networking reception begins at six o'clock in the Grand Atrium, featuring live jazz and regional hors d'oeuvres. Before heading to your first breakout panel, please stop by the main lobby kiosk to scan the QR code on your printed confirmation—you'll receive an instant digital directory of all registered attendees. Have a productive summit!",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "Who is most likely attending this conference?",
+        "options": {
+          "A": "Hospitality chefs and jazz musicians",
+          "B": "Corporate finance, HR, and real estate professionals",
+          "C": "Architecture students from local universities",
+          "D": "Municipal transit safety inspectors"
+        },
+        "correct_option": "B",
+        "explanation": "Bài phát biểu chào mừng nêu rõ thành phần tham dự gồm hơn 400 lãnh đạo ngân hàng, giám đốc nhân sự và chuyên gia bất động sản thương mại: 'more than four hundred banking leaders, HR directors, and commercial property specialists'.",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 99,
+        "content": "What is scheduled for six o'clock tonight?",
+        "options": {
+          "A": "A keynote panel on talent retention",
+          "B": "A guided tour of Summit Towers",
+          "C": "An awards dinner for banking executives",
+          "D": "A networking reception in the Grand Atrium"
+        },
+        "correct_option": "D",
+        "explanation": "Tiệc giao lưu tối nay bắt đầu lúc 6 giờ tại Grand Atrium: 'Tonight's networking reception begins at six o'clock in the Grand Atrium'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "Why should attendees visit the main lobby kiosk?",
+        "options": {
+          "A": "To pick up printed confirmation receipts",
+          "B": "To register for tonight's jazz performance",
+          "C": "To download a list of conference participants",
+          "D": "To reserve a private breakout room"
+        },
+        "correct_option": "C",
+        "explanation": "Đại biểu được hướng dẫn ghé quầy ở sảnh chính quét mã QR để nhận danh bạ điện tử của toàn bộ người tham dự: 'you'll receive an instant digital directory of all registered attendees.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  }
+]

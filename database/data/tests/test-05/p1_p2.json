@@ -1,0 +1,291 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-05-q01.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) A woman is adjusting the blinds on an office window.\n(B) A monitor is being mounted onto a white wall.\n(C) A woman is pointing at a chart displayed on a screen.\n(D) Several coworkers are seated around a conference table.",
+      "explanation": "Trong ảnh, một người phụ nữ mặc vest đang đứng trong phòng họp và giơ tay chỉ vào biểu đồ cột hiển thị trên màn hình gắn tường ('pointing at a chart displayed on a screen') → chọn (C). (A) sai vì cô ấy không chạm vào rèm cửa sổ, (B) dùng bẫy bị động tiếp diễn 'is being mounted' dù màn hình đã lắp sẵn, (D) sai vì không có ai ngồi quanh bàn họp.",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-05-q02.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) A woman is seated at a desk writing.\n(B) A woman is hanging a framed picture on a wall.\n(C) Some books are being stacked inside a cabinet.\n(D) A woman is turning off a lamp on the table.",
+      "explanation": "Trong ảnh, một người phụ nữ đang ngồi trên ghế tại bàn làm việc và cúi xuống cầm bút viết ('seated at a desk writing') → chọn (A). Tranh khung đã treo sẵn trên tường bên phải (B), sách nằm trên bàn chứ không có ai xếp vào tủ 'are being stacked' (C), và đèn treo từ trần chứ không đặt trên bàn (D).",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-05-q03.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) Potted plants have been placed on top of the wooden table.\n(B) A flat-screen monitor is being removed from the wall.\n(C) Folding chairs are stacked neatly in a corner of the room.\n(D) Chairs are arranged along both sides of a rectangular table.",
+      "explanation": "Ảnh chụp một căn phòng hiện đại với các ghế đệm xám được xếp ngay ngắn dọc hai bên chiếc bàn gỗ hình chữ nhật ('arranged along both sides of a rectangular table') → chọn (D). Chậu cây đặt dưới sàn sát tường phải chứ không ở trên bàn (A), (B) bẫy bị động tiếp diễn 'is being removed', và ghế đặt quanh bàn chứ không phải ghế gấp xếp chồng (C).",
+      "skill_tags": ["part1_interior_scene"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-05-q04.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) One of the men is shaking hands with a colleague.\n(B) Several men in uniforms are talking with one another indoors.\n(C) A large welcome banner is being hung above a doorway.\n(D) The men have lined up in a row to sign in at a desk.",
+      "explanation": "Trong ảnh, nhiều người đàn ông mặc đồng phục đang đứng trò chuyện với nhau trong sảnh trong nhà ('talking with one another indoors') → chọn (B). Không ai bắt tay nhau (A), biểu ngữ 'WELCOME' dựng đứng trên sàn chứ không đang được treo trên cửa 'is being hung' (C), và không có bàn ký tên (D).",
+      "skill_tags": ["part1_group_action"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-05-q05.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) Glass jars are being wiped down with a cloth.\n(B) All of the wooden shelves have been cleared of merchandise.\n(C) Various tins, boxes, and jars are displayed on wooden shelves.\n(D) Cardboard cartons are piled in a neat stack on the floor.",
+      "explanation": "Ảnh chụp hệ thống kệ gỗ bày đầy nhiều loại hộp thiếc, hộp giấy và hũ thủy tinh ('Various tins, boxes, and jars are displayed on wooden shelves') → chọn (C). (A) bẫy bị động tiếp diễn 'are being wiped down', (B) sai hoàn toàn vì kệ rất đầy đồ, và (D) sai vì đồ đặt trên kệ chứ không chất trên sàn.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-05-q06.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Some people are seated in a spacious lobby.\n(B) A large chandelier is being lowered from the ceiling.\n(C) Guests are forming a long line in front of the reception counter.\n(D) Workers are polishing the marble floor near the columns.",
+      "explanation": "Trong ảnh chụp đại sảnh rộng nhiều tầng, một số người đang ngồi trên ghế sofa tại khu vực tiếp khách ở giữa sảnh ('Some people are seated in a spacious lobby') → chọn (A). Đèn chùm treo cố định chứ không đang được hạ xuống 'is being lowered' (B), quầy lễ tân bên phải không có hàng khách xếp hàng (C), và không có nhân công đánh bóng sàn đá (D).",
+      "skill_tags": ["part1_group_action"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who is leading the third-quarter audit for Meridian Trust Bank?\n(A) Tobias Weber from ClearLedger Audit.\n(B) By the end of next Friday.\n(C) Yes, the quarterly report is ready.",
+      "explanation": "Câu hỏi 'Who' hỏi người phụ trách cuộc kiểm toán quý ba cho Meridian Trust Bank → chọn (A) nêu rõ tên và công ty 'Tobias Weber from ClearLedger Audit'. (B) chỉ thời gian, (C) là bẫy trả lời Yes/No kết hợp lặp từ 'quarter/quarterly'.",
+      "skill_tags": ["part2_wh_who", "trap_word_repeat"]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Where will the new-hire onboarding orientation be held tomorrow?\n(A) Twelve new analysts are joining.\n(B) It starts promptly at nine o'clock.\n(C) In the Maple Conference Room on the fourth floor.",
+      "explanation": "Câu hỏi 'Where' hỏi địa điểm tổ chức buổi định hướng nhân viên mới → chọn (C) chỉ địa điểm cụ thể 'In the Maple Conference Room on the fourth floor'. (A) nêu số lượng, (B) nêu giờ giấc.",
+      "skill_tags": ["part2_wh_where"]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: When is the deadline to update our dental and health benefits?\n(A) Through the PeopleFirst HR portal.\n(B) No later than five o'clock this Friday.\n(C) Yes, the new plan covers vision care.",
+      "explanation": "Câu hỏi 'When' hỏi hạn chót cập nhật phúc lợi nha khoa và sức khỏe → chọn (B) 'No later than five o'clock this Friday'. (A) chỉ phương thức/nơi thực hiện, (C) là câu trả lời Yes/No.",
+      "skill_tags": ["part2_wh_when"]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Did Summit Towers Leasing send over the revised floor plan yet?\n(A) On the fourteenth floor overlooking the lake.\n(B) Yes, Monica Alvarez emailed it to me an hour ago.\n(C) A five-year commercial lease.",
+      "explanation": "Câu hỏi Yes/No 'Did...' xác nhận việc gửi sơ đồ mặt bằng chỉnh sửa → chọn (B) xác nhận 'Yes' và nêu Monica Alvarez đã gửi email một giờ trước. (A) bẫy lặp từ 'floor', (C) lặp từ 'lease'.",
+      "skill_tags": ["part2_yes_no", "trap_word_repeat"]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: How long is the keynote panel at the Frankfurt Finance Summit?\n(A) Over two hundred executives registered.\n(B) The main ballroom near the lobby.\n(C) About ninety minutes, including a question-and-answer session.",
+      "explanation": "'How long' hỏi thời lượng phiên tọa đàm chính → chọn (C) 'About ninety minutes, including a question-and-answer session'. (A) nêu số người tham dự, (B) nêu địa điểm.",
+      "skill_tags": ["part2_how_long"]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Why was the client portfolio review with Apex Advisory rescheduled?\n(A) Because two senior partners had a scheduling conflict in Zurich.\n(B) The review was very thorough.\n(C) Next Tuesday at ten-thirty.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do dời lịch buổi rà soát danh mục khách hàng → chọn (A) nêu nguyên nhân hai đối tác cấp cao bị trùng lịch tại Zurich. (B) bẫy lặp từ 'review', (C) chỉ thời gian.",
+      "skill_tags": ["part2_wh_why", "trap_word_repeat"]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Would you prefer to receive your payroll statements digitally or by mail?\n(A) Yes, the pay rate increased in April.\n(B) She mailed the contract to Dublin.\n(C) Digitally—it's much easier to store for my tax records.",
+      "explanation": "Câu hỏi lựa chọn 'digitally or by mail' → chọn (C) chốt phương án nhận bản điện tử kèm lý do tiện lưu hồ sơ thuế. (A) bẫy Yes/No và từ gần giống 'payroll/pay', (B) lặp từ 'mail/mailed'.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: What is the monthly maintenance fee included in the Vancouver office lease?\n(A) They maintain a branch in Chicago.\n(B) Four hundred and fifty dollars per month.\n(C) Every Monday morning at seven.",
+      "explanation": "Câu hỏi 'What is the monthly maintenance fee' hỏi mức phí bảo trì hằng tháng → chọn (B) 'Four hundred and fifty dollars per month'. (A) bẫy từ cùng gốc 'maintenance/maintain', (C) nêu tần suất.",
+      "skill_tags": ["part2_wh_what", "trap_similar_sound"]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: How many candidates did Linh Tran shortlist for the senior auditor role?\n(A) Six applicants, all with banking experience.\n(B) It's only a short walk from the station.\n(C) Her interview went really well.",
+      "explanation": "'How many' hỏi số lượng ứng viên lọt vào danh sách rút gọn → chọn (A) 'Six applicants, all with banking experience'. (B) bẫy từ gần âm 'shortlist/short', (C) lạc đề.",
+      "skill_tags": ["part2_how_many", "trap_similar_sound"]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Gareth Davies already verified the quarterly wire transfers, hasn't he?\n(A) Just plug that wire into the projector.\n(B) Actually, he's still waiting on two receipts from the Dublin branch.\n(C) Transfer to the green line at Central Station.",
+      "explanation": "Câu hỏi đuôi 'hasn't he?' xác nhận việc đối chiếu giao dịch chuyển khoản → chọn (B) đính chính rằng anh ấy vẫn đang chờ hai chứng từ từ chi nhánh Dublin. (A) và (C) bẫy từ đa nghĩa 'wire' (dây cáp) và 'transfer' (chuyển tuyến tàu).",
+      "skill_tags": ["part2_tag_question", "trap_homonym"]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Which breakout session are you attending after the networking lunch?\n(A) The lunch buffet features grilled salmon.\n(B) My internet network has been slow today.\n(C) The workshop on cross-border tax compliance.",
+      "explanation": "Câu hỏi 'Which breakout session' hỏi phiên thảo luận chuyên đề nào sẽ tham dự → chọn (C) nêu tên hội thảo về tuân thủ thuế xuyên biên giới. (A) lặp từ 'lunch', (B) bẫy từ đa nghĩa 'networking/network'.",
+      "skill_tags": ["part2_wh_which", "trap_word_repeat"]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Didn't Samuel Boateng distribute the employee handbooks to the new recruits?\n(A) The print shop still hasn't delivered the revised copies.\n(B) Yes, please hand me that blue folder.\n(C) Our recruitment budget grew by ten percent.",
+      "explanation": "Câu hỏi phủ định kèm phản hồi gián tiếp → chọn (A) cho biết tiệm in vẫn chưa giao các bản sổ tay chỉnh sửa (ngụ ý anh ấy chưa thể phát). (B) bẫy từ gần âm 'handbooks/hand', (C) lặp gốc từ 'recruits/recruitment'.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: What time is the building inspector arriving to check the twelfth-floor suite?\n(A) Right at two-thirty, so we should meet him in the lobby.\n(B) Please write the check payable to Summit Towers Leasing.\n(C) The suite has a panoramic view of downtown Chicago.",
+      "explanation": "'What time' hỏi giờ thanh tra tòa nhà đến kiểm tra văn phòng → chọn (A) 'Right at two-thirty'. (B) bẫy từ đa nghĩa 'check' (kiểm tra vs. tờ séc), (C) lặp từ 'suite'.",
+      "skill_tags": ["part2_wh_when", "trap_homonym"]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Is Ingrid Solberg flying in for the banking leadership mixer on Thursday?\n(A) The flight attendant offered us bottled water.\n(B) She's presenting quarterly results to the Zurich board that evening.\n(C) At the Meridian Trust Bank auditorium.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi Yes/No → chọn (B) nêu tối hôm đó cô ấy phải báo cáo kết quả quý cho hội đồng quản trị ở Zurich, ngụ ý cô ấy không thể bay đến dự buổi giao lưu. (A) bẫy từ cùng họ 'flying/flight', (C) chỉ địa điểm.",
+      "skill_tags": ["part2_yes_no", "part2_indirect_response", "trap_similar_sound"]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Who can explain the changes to our retirement contribution match?\n(A) The two signatures don't match.\n(B) Next quarter's payroll starts on the first.\n(C) PeopleFirst HR posted a benefits coordinator's contact number on the intranet.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi 'Who' → chọn (C) chỉ dẫn nơi tìm thông tin liên hệ của điều phối viên phúc lợi trên mạng nội bộ. (A) bẫy từ đa nghĩa 'match' (khoản đóng góp đối ứng vs. khớp nhau).",
+      "skill_tags": ["part2_wh_who", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Should we lease the corner unit on the eighth floor or the larger space on the tenth?\n(A) The tenth floor gives us room to add twenty more workstations.\n(B) Yes, the elevator stops on every floor.\n(C) We already put our luggage in the overhead space.",
+      "explanation": "Câu hỏi lựa chọn mặt bằng thuê văn phòng → chọn (A) nghiêng về tầng mười kèm lý do đủ chỗ bố trí thêm 20 vị trí làm việc. (B) bẫy Yes/No và lặp từ 'floor', (C) bẫy từ đa nghĩa 'space'.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Where did you store the signed compliance binders from last year's audit?\n(A) We need to sign the lease by noon.\n(B) Kevin Brooks just moved all the archived files to the vault room.\n(C) It took three weeks to finish the audit.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi 'Where' → chọn (B) cho biết Kevin Brooks vừa chuyển toàn bộ hồ sơ lưu trữ vào phòng kho bảo mật. (A) lặp từ 'signed/sign', (C) lặp từ 'audit'.",
+      "skill_tags": ["part2_wh_where", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Could you print thirty extra name badges for the Apex Advisory reception?\n(A) We received a warm reception at the hotel.\n(B) My name is spelled with two t's.\n(C) Sure, I'll send the list to the color printer right away.",
+      "explanation": "Lời yêu cầu lịch sự 'Could you...' nhờ in thêm thẻ tên → chọn (C) đồng ý thực hiện ngay lập tức. (A) bẫy từ đa nghĩa 'reception' (tiệc chiêu đãi vs. sự đón tiếp), (B) lặp từ 'name'.",
+      "skill_tags": ["part2_request", "trap_homonym"]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why don't we pair each new analyst with a mentor during their first month?\n(A) Because the software update took two hours.\n(B) I bought a new pair of leather shoes.\n(C) That's a great idea—it'll help them settle in much faster.",
+      "explanation": "'Why don't we...' là lời đề xuất ghép cặp nhân viên mới với người hướng dẫn → chọn (C) tán thành ý tưởng vì giúp họ hòa nhập nhanh hơn. (A) bẫy trả lời 'Because...', (B) bẫy từ đa nghĩa 'pair'.",
+      "skill_tags": ["part2_suggestion", "trap_homonym"]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Why hasn't Ananya Rao submitted her direct-deposit authorization form yet?\n(A) Didn't she just open a new account at Meridian Trust Bank yesterday?\n(B) The form is available at the front desk.\n(C) Take the direct train to Frankfurt.",
+      "explanation": "Câu trả lời gián tiếp bằng câu hỏi ngược cho câu hỏi 'Why' → chọn (A) nhắc rằng cô ấy mới mở tài khoản ngân hàng hôm qua nên chưa kịp nộp biểu mẫu chuyển lương trực tiếp. (B) lặp từ 'form', (C) bẫy đa nghĩa 'direct'.",
+      "skill_tags": ["part2_wh_why", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The air conditioning in our newly leased Chicago office isn't cooling properly.\n(A) He was wearing a very cool jacket.\n(B) I'll submit a maintenance ticket to Summit Towers Leasing immediately.\n(C) Yes, the lease runs until December.",
+      "explanation": "Câu trần thuật nêu sự cố điều hòa ở văn phòng mới thuê → chọn (B) đưa ra hành động xử lý phù hợp là gửi yêu cầu bảo trì ngay cho Summit Towers Leasing. (A) bẫy đa nghĩa 'cooling/cool', (C) lặp từ 'leased/lease'.",
+      "skill_tags": ["part2_statement", "trap_homonym"]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: I was hoping to review the cash-flow spreadsheet with Tobias Weber before lunch.\n(A) The sheet music is on the piano.\n(B) We can order sandwiches from the deli downstairs.\n(C) He's on a conference call with the ClearLedger Audit team until one.",
+      "explanation": "Câu trần thuật nêu dự định gặp Tobias Weber trước bữa trưa → chọn (C) phản hồi gián tiếp rằng anh ấy đang họp trực tuyến với nhóm ClearLedger Audit đến tận 1 giờ (ngụ ý không kịp gặp trước trưa). (A) bẫy 'spreadsheet/sheet', (B) bẫy liên tưởng 'lunch/sandwiches'.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_similar_sound"]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Shouldn't we double-check the overtime calculations before running payroll?\n(A) Monica Alvarez already reconciled every timesheet this morning.\n(B) I usually go running in the park after work.\n(C) A double room with two beds, please.",
+      "explanation": "Câu hỏi phủ định đề xuất 'Shouldn't we...' → chọn (A) đáp gián tiếp rằng Monica Alvarez đã đối chiếu toàn bộ bảng chấm công sáng nay rồi nên không cần kiểm tra lại. (B) và (C) bẫy từ đa nghĩa 'running' và 'double'.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Would you like to host the investor roundtable in Dublin or Vancouver this autumn?\n(A) The dining table seats eight guests.\n(B) Dublin makes more sense—most of our European clients are already nearby.\n(C) Yes, the conference was very productive.",
+      "explanation": "Câu hỏi lựa chọn địa điểm tổ chức hội nghị bàn tròn nhà đầu tư → chọn (B) chọn Dublin kèm lý do phần lớn khách hàng châu Âu ở gần đó. (A) bẫy từ gần giống 'roundtable/table', (C) bẫy trả lời Yes/No.",
+      "skill_tags": ["part2_choice_question", "trap_similar_sound"]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: We're running short on seating for this afternoon's corporate banking seminar.\n(A) The shorts are on sale at the department store.\n(B) The training room next door isn't booked until five o'clock.\n(C) I deposited the check at the bank this morning.",
+      "explanation": "Câu trần thuật lo ngại thiếu chỗ ngồi cho hội thảo chiều nay → chọn (B) phản hồi gián tiếp cho biết phòng đào tạo bên cạnh chưa có ai đặt trước 5 giờ (ngụ ý có thể sang đó lấy thêm ghế hoặc chuyển phòng). (A) bẫy đồng âm 'short/shorts', (C) lặp từ 'banking/bank'.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_homonym"]
+    }
+  ]
+}

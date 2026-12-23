@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hi David, I just checked the supply cabinet before Friday's client workshop here in Boston, and we're almost out of printer paper and blue folders.\nM (CA): Don't worry, Hannah. I placed a big order with BrightDesk Supplies on Monday morning. Their confirmation email says the boxes are scheduled to arrive tomorrow morning before ten.\nW (US): That's a relief! Did you happen to include whiteboard markers on that order? The ones in our main meeting room are completely dry.\nM (CA): Oh, I forgot to add markers. Since their cutoff time for order changes is noon today, I'll call BrightDesk Supplies right now and add three packs.\nW (US): Thanks so much. Let me know once they confirm the update.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Reserving a larger room for a workshop",
+          "B": "Ordering supplies for an upcoming workshop",
+          "C": "Comparing prices from two office vendors",
+          "D": "Setting up a new printer in the office"
+        },
+        "correct_option": "B",
+        "explanation": "Hannah lo thiếu giấy in, bìa hồ sơ và bút viết bảng cho buổi hội thảo khách hàng thứ Sáu, còn David nói đã đặt hàng từ BrightDesk Supplies và sẽ bổ sung thêm bút → chọn B.",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 33,
+        "content": "When is the BrightDesk Supplies order expected to arrive?",
+        "options": {
+          "A": "This afternoon",
+          "B": "Late tonight",
+          "C": "Friday afternoon",
+          "D": "Tomorrow morning"
+        },
+        "correct_option": "D",
+        "explanation": "David nói: 'Their confirmation email says the boxes are scheduled to arrive tomorrow morning before ten.' (giao vào sáng mai trước 10 giờ) → chọn D.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the man do next?",
+        "options": {
+          "A": "Call a supplier to add items to an order",
+          "B": "Drive to a nearby stationery shop",
+          "C": "Send a reminder to workshop guests",
+          "D": "Organize the office supply cabinet"
+        },
+        "correct_option": "A",
+        "explanation": "David nói: 'I'll call BrightDesk Supplies right now and add three packs.' (gọi nhà cung cấp để thêm 3 hộp bút) → chọn A.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Good afternoon, welcome to Elmwood Hotel in Toronto. How can I help you today?\nM (UK): Hi, I'm checking in under Tom Baker for two nights. I know I booked a standard room, but is it possible to switch to a quieter room away from the street? I have an early online meeting tomorrow.\nW (AU): Let me check our system, Mr. Baker. Yes, I can move you to a quiet courtyard room on the sixth floor at no extra charge. Housekeeping just needs about twenty minutes to finish preparing it.\nM (UK): That sounds great. I could use a cup of coffee anyway.\nW (AU): Wonderful! Here is a voucher for a complimentary drink at our lobby café. I'll call your mobile phone the moment your key card is ready.\nM (UK): Thank you very much. I really appreciate it.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "Why does the man ask for a different room?",
+        "options": {
+          "A": "He wants a quieter space for a morning meeting",
+          "B": "He needs an extra bed for a colleague",
+          "C": "He prefers a room on a lower floor",
+          "D": "He would like a view of the main street"
+        },
+        "correct_option": "A",
+        "explanation": "Tom hỏi: 'is it possible to switch to a quieter room away from the street? I have an early online meeting tomorrow.' (muốn phòng yên tĩnh cho cuộc họp sáng mai) → chọn A.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"I could use a cup of coffee anyway\"?",
+        "options": {
+          "A": "He thinks the hotel café opens too late",
+          "B": "He forgot to pack his travel mug",
+          "C": "He is willing to wait while the room is prepared",
+          "D": "He would like coffee delivered to his room"
+        },
+        "correct_option": "C",
+        "explanation": "Khi lễ tân báo cần 20 phút dọn phòng, Tom đáp 'That sounds great. I could use a cup of coffee anyway.' ngụ ý anh không ngại chờ trong lúc uống cà phê → chọn C.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the woman give the man?",
+        "options": {
+          "A": "A map of downtown Toronto",
+          "B": "A voucher for a complimentary beverage",
+          "C": "A printed receipt for his stay",
+          "D": "A pass to the hotel fitness center"
+        },
+        "correct_option": "B",
+        "explanation": "Lễ tân nói: 'Here is a voucher for a complimentary drink at our lobby café.' (phiếu đồ uống miễn phí) → chọn B.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for stopping by my desk, Lucas and Rachel. Our finance director asked us to move Tuesday's monthly budget review to Wednesday afternoon because she is flying back from Denver on Tuesday.\nM (UK): Let me check my calendar for Wednesday. I have a meeting with a new retail client from one to two-thirty, so three o'clock would work best for me.\nW2 (CA): Three o'clock works on my end too. Let me check whether Conference Room B is free at that time, since it has the wide display screen we need for our spreadsheets.\nW1 (US): Good thinking, Rachel. Once you confirm the room, Lucas, could you please send out the updated calendar invite to the whole team?\nM (UK): Sure thing, Mei Lin. I'll send it as soon as Rachel messages me.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "Why is the budget review being rescheduled?",
+        "options": {
+          "A": "The display screen in the meeting room is broken",
+          "B": "The team has not finished the spreadsheets yet",
+          "C": "A client requested an urgent Tuesday meeting",
+          "D": "The finance director is traveling on Tuesday"
+        },
+        "correct_option": "D",
+        "explanation": "Mei Lin (W1) giải thích lý do dời lịch sang chiều thứ Tư: 'because she is flying back from Denver on Tuesday' (giám đốc tài chính bay về từ Denver vào thứ Ba) → chọn D.",
+        "skill_tags": ["part3_three_speakers", "part3_reason"]
+      },
+      {
+        "question_number": 39,
+        "content": "Why can Lucas not meet at 1:30 P.M. on Wednesday?",
+        "options": {
+          "A": "He is attending a staff training workshop",
+          "B": "He has an appointment with a client",
+          "C": "He will be picking up a visitor at the airport",
+          "D": "He is scheduled to take a late lunch break"
+        },
+        "correct_option": "B",
+        "explanation": "Lucas (M) nói: 'I have a meeting with a new retail client from one to two-thirty' (có cuộc hẹn với khách hàng mới) → chọn B.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What does Rachel say she will do?",
+        "options": {
+          "A": "Check the availability of a meeting room",
+          "B": "Email the updated invitation to the team",
+          "C": "Book a return flight from Denver",
+          "D": "Print copies of the monthly budget"
+        },
+        "correct_option": "A",
+        "explanation": "Rachel (W2) nói: 'Let me check whether Conference Room B is free at that time' (kiểm tra xem phòng họp B còn trống không) → chọn A.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Excuse me, I'm Ben Morris. I have a monthly Maple Rail commuter pass, but I accidentally left it on my kitchen counter this morning. Do I have to buy a full-price ticket into downtown Toronto?\nW (US): Not necessarily, Mr. Morris. Did you register your pass on the Maple Rail website when you bought it?\nM (AU): Yes, I registered it last month under my email address.\nW (US): Great! If you show me a photo ID, I can look up your account and print a complimentary one-day paper pass for you.\nM (AU): Here's my driver's license. By the way, which platform does the eight-fifteen express train leave from?\nW (US): All set—here's your paper pass. The eight-fifteen express departs from Track Four, right beside the newsstand.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "What problem does the man mention?",
+        "options": {
+          "A": "His commuter train was canceled",
+          "B": "The ticket machine rejected his card",
+          "C": "He forgot to bring his commuter pass",
+          "D": "He missed the eight-fifteen express train"
+        },
+        "correct_option": "C",
+        "explanation": "Ben nói anh vô tình để quên thẻ đi tàu tháng ở nhà: 'I accidentally left it on my kitchen counter this morning.' → chọn C.",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 42,
+        "content": "What does the woman ask to see in order to help the man?",
+        "options": {
+          "A": "A copy of his monthly bank statement",
+          "B": "His office employee badge",
+          "C": "A printed confirmation receipt",
+          "D": "His photo identification"
+        },
+        "correct_option": "D",
+        "explanation": "Nhân viên Maple Rail yêu cầu: 'If you show me a photo ID, I can look up your account...' (giấy tờ tùy thân có ảnh) → chọn D.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 43,
+        "content": "Where will the man most likely go next?",
+        "options": {
+          "A": "To the lost-and-found office",
+          "B": "To Track 4 to board the express train",
+          "C": "To the newsstand to buy a paper pass",
+          "D": "To the station parking garage"
+        },
+        "correct_option": "B",
+        "explanation": "Nhân viên đưa vé giấy và chỉ đường: 'The eight-fifteen express departs from Track Four, right beside the newsstand.' → chọn B.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Good morning, welcome to Oak Street Bakery! What can I get started for you today?\nW (CA): Hi, my name is Hannah Miller. I'd like to order a breakfast catering box for twelve coworkers at our Boston office tomorrow morning at eight-thirty.\nM (UK): Certainly! We have four morning boxes listed on the board behind me. Do your colleagues prefer sweet pastries or savory items?\nW (CA): Definitely savory. Two people on our team have nut allergies, so we can't get the almond croissants, and my manager specifically asked for no sweet muffins or cinnamon rolls.\nM (UK): Then I recommend the box with cheese scones and spinach puffs—it serves twelve and comes with free napkins and plates.\nW (CA): Perfect! I'll take one of those, and I'd like to pay with my company card now so pickup is quick tomorrow morning.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Oak Street Bakery — Morning Catering Boxes",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Box Name</th><th>Contents</th><th>Serves</th><th>Price</th></tr></thead><tbody><tr><td>Classic Pastry Box</td><td>Butter croissants &amp; chocolate rolls</td><td>10</td><td>$34</td></tr><tr><td>Sweet Bakery Box</td><td>Blueberry muffins &amp; cinnamon rolls</td><td>12</td><td>$38</td></tr><tr><td>Almond Croissant Box</td><td>Almond croissants &amp; fruit danishes</td><td>12</td><td>$42</td></tr><tr><td>Savory Morning Box</td><td>Cheese scones &amp; spinach puffs</td><td>12</td><td>$45</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Why is the woman visiting Oak Street Bakery?",
+        "options": {
+          "A": "To order breakfast food for her coworkers",
+          "B": "To pick up a birthday cake she reserved",
+          "C": "To apply for a part-time baking job",
+          "D": "To ask about allergen labels on bread"
+        },
+        "correct_option": "A",
+        "explanation": "Hannah nói rõ mục đích: 'I'd like to order a breakfast catering box for twelve coworkers at our Boston office tomorrow morning' → chọn A.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. How much will the woman pay for the catering box?",
+        "options": {
+          "A": "$34",
+          "B": "$38",
+          "C": "$42",
+          "D": "$45"
+        },
+        "correct_option": "D",
+        "explanation": "Hannah chọn hộp đồ mặn gồm 'cheese scones and spinach puffs' cho 12 người. Tra bảng đó là Savory Morning Box với giá $45 → chọn D.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "Why does the woman want to pay today?",
+        "options": {
+          "A": "To receive an early-order discount",
+          "B": "Because the bakery does not accept cards before nine",
+          "C": "To save time when she picks up the order",
+          "D": "Because her company card expires tomorrow"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối Hannah nói: 'I'd like to pay with my company card now so pickup is quick tomorrow morning.' (để sáng mai lấy hàng nhanh hơn) → chọn C.",
+        "skill_tags": ["part3_reason"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (US): Hi Sofia, this is David Kim calling from Training Room Three. I'm trying to connect my laptop to the ceiling projector for our ten o'clock orientation, and the screen won't display my slides.\nW (AU): Did you try switching to the spare HDMI cable we keep in the top desk drawer?\nM (US): Yes, I tried both cables, and it still flashes a 'No Signal' message. The new hires will be arriving in twenty minutes!\nW (AU): Don't worry—I have a compact portable projector right here at the IT desk that connects straight to your laptop.\nM (US): That would be a lifesaver. I'll clear some space on the front table while you head over.\nW (AU): Sounds good. I'll bring it down in five minutes and help you test your slides.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What problem is the man experiencing?",
+        "options": {
+          "A": "A room projector will not connect to his laptop",
+          "B": "His orientation slides were deleted accidentally",
+          "C": "The training room door is locked",
+          "D": "The office Wi-Fi signal is too weak"
+        },
+        "correct_option": "A",
+        "explanation": "David gọi IT báo máy chiếu trần trong Training Room 3 không hiển thị slide và báo 'No Signal' khi nối với laptop → chọn A.",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the man imply when he says, \"That would be a lifesaver\"?",
+        "options": {
+          "A": "He wants the woman to cancel the orientation",
+          "B": "He gladly accepts the offer of a backup projector",
+          "C": "He thinks the ceiling projector is easy to repair",
+          "D": "He plans to buy a portable projector for his team"
+        },
+        "correct_option": "B",
+        "explanation": "Khi Sofia đề nghị mang máy chiếu di động dự phòng xuống, David nói 'That would be a lifesaver' và dọn sẵn bàn trước, ngụ ý anh rất cảm kích và đồng ý mượn máy chiếu dự phòng → chọn B.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "What will the woman do in five minutes?",
+        "options": {
+          "A": "Order a replacement HDMI cable",
+          "B": "Email the slides to the new hires",
+          "C": "Move the session to another floor",
+          "D": "Deliver a portable projector and test the presentation"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối Sofia nói: 'I'll bring it down in five minutes and help you test your slides.' → chọn D.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Good morning, Mei Lin and Tom. Quick update here at Elmwood Hotel Brisbane—Sunview Travel just called to say their tour group of thirty guests is arriving by shuttle bus at eleven o'clock, three hours before regular check-in.\nW (CA): Thanks for the heads-up, Ben. Housekeeping already finished ten rooms on the second floor, so my front desk team can prepare those key cards now and check in the older guests first.\nM2 (AU): That's a great plan. For everyone else, I can move their suitcases into the secure luggage room behind the lobby and tag each bag with the guest's last name.\nM1 (US): Perfect, Tom. While people wait for the remaining rooms, I'll ask the kitchen to set out iced tea and fresh cookies in the lobby lounge.\nW (CA): Guests will really appreciate that after a long flight.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What are the speakers preparing for?",
+        "options": {
+          "A": "A hotel kitchen renovation",
+          "B": "A staff training seminar",
+          "C": "The early arrival of a tour group",
+          "D": "A change in shuttle bus routes"
+        },
+        "correct_option": "C",
+        "explanation": "Ben (M1) thông báo đoàn 30 khách của Sunview Travel sẽ đến khách sạn lúc 11 giờ, sớm hơn giờ check-in thường lệ 3 tiếng → chọn C.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 51,
+        "content": "What does Tom offer to do?",
+        "options": {
+          "A": "Label and store guests' luggage",
+          "B": "Clean the remaining second-floor rooms",
+          "C": "Greet the shuttle driver at the airport",
+          "D": "Print key cards at the front desk"
+        },
+        "correct_option": "A",
+        "explanation": "Tom (M2) đề nghị: 'I can move their suitcases into the secure luggage room behind the lobby and tag each bag with the guest's last name.' → chọn A.",
+        "skill_tags": ["part3_offer"]
+      },
+      {
+        "question_number": 52,
+        "content": "What will Ben ask the kitchen staff to provide?",
+        "options": {
+          "A": "Boxed lunches for the tour bus",
+          "B": "Refreshments in the hotel lounge",
+          "C": "Extra coffee makers for guest rooms",
+          "D": "Dinner menus for Sunview Travel"
+        },
+        "correct_option": "B",
+        "explanation": "Ben nói: 'I'll ask the kitchen to set out iced tea and fresh cookies in the lobby lounge.' (đồ uống và bánh nhẹ ở sảnh chờ) → chọn B.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (US): Hi, welcome to BrightDesk Supplies in Leeds. I'm Lucas—how can I assist you today?\nW (UK): Hi Lucas, I'm Rachel Patel. I bought this LED desk lamp here last Saturday, and the dimmer switch keeps flickering whenever I lower the brightness.\nM (US): I'm really sorry about that, Ms. Patel. Do you happen to have your paper receipt or the emailed order number with you?\nW (UK): Yes, I have the emailed receipt right here on my phone. I actually really like the style of this lamp, so I'd prefer to exchange it for a working one rather than get a refund.\nM (US): No problem at all. Let me check my tablet—yes, we have two identical lamps in the storeroom. I'll grab a brand-new box and plug it in right here at the counter to test it before you go.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "Why is the woman returning the desk lamp?",
+        "options": {
+          "A": "The shade arrived with a scratch",
+          "B": "The power cord is too short for her desk",
+          "C": "She ordered the wrong color by mistake",
+          "D": "Its dimmer switch is not working properly"
+        },
+        "correct_option": "D",
+        "explanation": "Rachel nói: 'the dimmer switch keeps flickering whenever I lower the brightness' (công tắc điều chỉnh độ sáng bị nhấp nháy) → chọn D.",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 54,
+        "content": "What does the woman prefer to receive?",
+        "options": {
+          "A": "A store credit voucher",
+          "B": "A full cash refund",
+          "C": "A replacement of the same lamp",
+          "D": "A discount on a larger model"
+        },
+        "correct_option": "C",
+        "explanation": "Rachel nói: 'I'd prefer to exchange it for a working one rather than get a refund.' (muốn đổi chiếc đèn giống vậy hoạt động tốt) → chọn C.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 55,
+        "content": "What will the man do before the woman leaves?",
+        "options": {
+          "A": "Test a new lamp at the counter",
+          "B": "Email her a new warranty form",
+          "C": "Order more lamps from the warehouse",
+          "D": "Repair the switch on the old lamp"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối Lucas nói: 'I'll grab a brand-new box and plug it in right here at the counter to test it before you go.' → chọn A.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Hey Hannah, are you ready to head over to Maple Rail Central Station for our two-thirty meeting with the retail buyer in Oakville?\nW (US): Almost, David! It's one-ten now, and I still need ten minutes to print the updated price sheets, so we definitely won't make the one-fifteen train.\nM (CA): That's fine—I printed the afternoon Maple Rail schedule here. Let's make sure we take the express train that makes no local stops, because the local train takes too long and arrives after our two-thirty meeting begins.\nW (US): Good idea, and we definitely don't want the train that leaves after two o'clock either. Let's meet by the main lobby entrance at one-twenty so we can share a cab to the station.\nM (CA): Sounds good! I'll call a taxi from my phone while you finish printing.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Maple Rail — Afternoon Departures to Oakville",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Train No.</th><th>Departure</th><th>Arrival</th><th>Service Type</th></tr></thead><tbody><tr><td>MR-204</td><td>1:15 P.M.</td><td>1:50 P.M.</td><td>Express (Nonstop)</td></tr><tr><td>MR-208</td><td>1:30 P.M.</td><td>2:35 P.M.</td><td>Local (6 Stops)</td></tr><tr><td>MR-212</td><td>1:45 P.M.</td><td>2:20 P.M.</td><td>Express (Nonstop)</td></tr><tr><td>MR-216</td><td>2:15 P.M.</td><td>2:50 P.M.</td><td>Express (Nonstop)</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Why can the woman not leave immediately?",
+        "options": {
+          "A": "She is waiting for a phone call from a buyer",
+          "B": "She needs to print some price sheets",
+          "C": "She has not packed her laptop yet",
+          "D": "She needs to check the train timetable"
+        },
+        "correct_option": "B",
+        "explanation": "Hannah nói: 'I still need ten minutes to print the updated price sheets' (cần 10 phút in bảng giá cập nhật) → chọn B.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. Which train will the speakers take?",
+        "options": {
+          "A": "MR-204",
+          "B": "MR-208",
+          "C": "MR-212",
+          "D": "MR-216"
+        },
+        "correct_option": "C",
+        "explanation": "Họ không kịp chuyến 1:15 (loại MR-204), tránh tàu thường vì đến sau 2:30 (loại MR-208) và không đi chuyến sau 2 giờ (loại MR-216). Chuyến Express 1:45 đến lúc 2:20 kịp giờ họp là MR-212 → chọn C.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "How do the speakers plan to get to the train station?",
+        "options": {
+          "A": "By walking together from the office",
+          "B": "By riding a city shuttle bus",
+          "C": "By driving the man's car",
+          "D": "By sharing a taxi"
+        },
+        "correct_option": "D",
+        "explanation": "Hannah đề nghị 'so we can share a cab to the station' và David đáp 'I'll call a taxi from my phone' → chọn D.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Hi Tom, this is Sofia Reyes calling Sunview Travel about my business trip to Denver next week. Have you confirmed my flight and hotel package yet?\nM (UK): Yes, Ms. Reyes, your flight is all set. For the hotel, Elmwood Hotel downtown has rooms open, though it's a twenty-minute bus ride from the convention center.\nW (AU): I'm bringing two heavy sample boxes for our booth, so I'd really prefer a place within walking distance of the convention center.\nM (UK): Let me check—Parkview Inn is right across the street and fits your budget. Just a heads-up, though: they don't have an on-site restaurant.\nW (AU): That's fine. I'll be eating with clients most evenings anyway.\nM (UK): Great! I'll book Parkview Inn right now and email your finalized travel itinerary within the hour.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "Why does the woman prefer a hotel near the convention center?",
+        "options": {
+          "A": "She wants to avoid paying for airport transfers",
+          "B": "Her coworkers are already staying there",
+          "C": "She dislikes riding downtown buses at night",
+          "D": "She will be carrying heavy product samples"
+        },
+        "correct_option": "D",
+        "explanation": "Sofia giải thích: 'I'm bringing two heavy sample boxes for our booth, so I'd really prefer a place within walking distance' → chọn D.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the woman imply when she says, \"I'll be eating with clients most evenings anyway\"?",
+        "options": {
+          "A": "She does not mind that the inn lacks a restaurant",
+          "B": "She wants the agent to reserve dinner tables for her",
+          "C": "She plans to skip breakfast during the conference",
+          "D": "She prefers staying at Elmwood Hotel downtown"
+        },
+        "correct_option": "A",
+        "explanation": "Khi Tom lưu ý Parkview Inn không có nhà hàng bên trong, Sofia nói 'That's fine. I'll be eating with clients most evenings anyway.' ngụ ý việc không có nhà hàng không phải vấn đề với cô → chọn A.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What will the man send the woman within an hour?",
+        "options": {
+          "A": "A brochure for the trade conference",
+          "B": "A list of restaurants near the hall",
+          "C": "Her finalized travel itinerary",
+          "D": "A receipt for her sample shipment"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối Tom nói: 'I'll book Parkview Inn right now and email your finalized travel itinerary within the hour.' → chọn C.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Thanks for meeting early, Mei Lin and Lucas. Since Maple Rail opened that new commuter exit down the block, Saturday mornings at Oak Street Bakery in Leeds have been packed, and the coffee line stretched out the door last weekend.\nW2 (AU): I noticed that too, Rachel. Having just one person on the espresso machine from seven to eleven isn't enough anymore. What if we schedule a second barista during those hours?\nM (CA): That would help a lot. I can also pre-bag our most popular breakfast rolls and put a basket beside the cash register so customers check out faster.\nW1 (UK): Both ideas are great! I'll update the Saturday shift roster and post the new schedule in the break room before we close tonight.\nW2 (AU): Sounds good—I'll tell the part-time baristas to check the board.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "According to Rachel, why has the café been busier on Saturday mornings?",
+        "options": {
+          "A": "A rival coffee shop closed last month",
+          "B": "A nearby train station exit recently opened",
+          "C": "The bakery launched a weekend discount",
+          "D": "A local farmers market moved onto the street"
+        },
+        "correct_option": "B",
+        "explanation": "Rachel (W1) nói: 'Since Maple Rail opened that new commuter exit down the block, Saturday mornings at Oak Street Bakery in Leeds have been packed' (từ khi lối ra mới của ga tàu Maple Rail mở ngay cuối phố) → chọn B.",
+        "skill_tags": ["part3_three_speakers", "part3_reason"]
+      },
+      {
+        "question_number": 63,
+        "content": "What does Lucas suggest doing to speed up service?",
+        "options": {
+          "A": "Opening the bakery thirty minutes earlier",
+          "B": "Adding a second cash register by the door",
+          "C": "Limiting the specialty coffee menu on weekends",
+          "D": "Packaging popular breakfast rolls near the cash register"
+        },
+        "correct_option": "D",
+        "explanation": "Lucas (M) đề xuất: 'I can also pre-bag our most popular breakfast rolls and put a basket beside the cash register' → chọn D.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 64,
+        "content": "What will Rachel do before the café closes?",
+        "options": {
+          "A": "Post a revised Saturday work schedule",
+          "B": "Order extra coffee beans from the supplier",
+          "C": "Train a newly hired part-time barista",
+          "D": "Design new signs for the storefront window"
+        },
+        "correct_option": "A",
+        "explanation": "Rachel (W1) nói: 'I'll update the Saturday shift roster and post the new schedule in the break room before we close tonight.' → chọn A.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (US): Hi Hannah, quick heads-up for our Boston office. Building maintenance just told me they're repainting the second-floor hallway this Thursday from nine to noon, so the main reception entrance will have a strong paint smell.\nW (UK): Thanks for telling me, Ben. Where should we direct visitors and courier deliveries while the painters are here?\nM (US): Everyone can use the side lobby entrance on Pine Street instead. I already printed bright directional arrows to tape on the glass doors tomorrow evening.\nW (UK): Smart idea. We have three job candidates coming in for interviews on Thursday morning, so I'll email all of them today to let them know about the temporary Pine Street entrance.\nM (US): I really appreciate that—it'll save them a lot of confusion.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What will happen on the second floor on Thursday morning?",
+        "options": {
+          "A": "New hallway carpeting will be installed",
+          "B": "The glass lobby doors will be replaced",
+          "C": "The hallway will be painted",
+          "D": "A fire alarm inspection will take place"
+        },
+        "correct_option": "C",
+        "explanation": "Ben thông báo: 'Building maintenance just told me they're repainting the second-floor hallway this Thursday from nine to noon' → chọn C.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 66,
+        "content": "Where should visitors enter the building during the work?",
+        "options": {
+          "A": "Through the underground parking elevator",
+          "B": "Through the Pine Street side entrance",
+          "C": "Through the rear loading dock",
+          "D": "Through the third-floor skybridge"
+        },
+        "correct_option": "B",
+        "explanation": "Ben nói rõ: 'Everyone can use the side lobby entrance on Pine Street instead.' → chọn B.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 67,
+        "content": "What does the woman offer to do?",
+        "options": {
+          "A": "Tape directional arrows on the front doors",
+          "B": "Reschedule Thursday's interviews to Friday",
+          "C": "Meet delivery drivers outside on Pine Street",
+          "D": "Notify job applicants about the temporary entrance"
+        },
+        "correct_option": "D",
+        "explanation": "Hannah nói: 'I'll email all of them today to let them know about the temporary Pine Street entrance.' (gửi email báo các ứng viên xin việc) → chọn D.",
+        "skill_tags": ["part3_offer"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): BrightDesk Supplies Denver branch, David Kim speaking. How can I help you today?\nW (AU): Hi David, this is Mei Lin calling from Oakwood Consulting. We're setting up desks for five new interns starting next Monday, and I'd like to order five matching desk organizers from your current catalog.\nM (CA): I'd be happy to help with that, Mei Lin. Which model are you interested in?\nW (AU): Well, my budget is strictly under thirty dollars per unit, and I specifically want the model with a built-in phone stand rather than the basic letter tray or the bamboo box.\nM (CA): Let me check our warehouse screen—yes, we have plenty of that matte steel model in stock! Even better, because you're ordering five units, your order qualifies for free next-day delivery.\nW (AU): Wonderful! Go ahead and place the order for five sets—our account number is four-two-zero-nine.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "BrightDesk Supplies — Desk Organizer Catalog",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Model Code</th><th>Material &amp; Features</th><th>Unit Price</th><th>Stock Status</th></tr></thead><tbody><tr><td>BD-101</td><td>Plastic mesh, basic letter tray</td><td>$16</td><td>In Stock</td></tr><tr><td>BD-104</td><td>Matte steel, built-in phone stand</td><td>$24</td><td>In Stock</td></tr><tr><td>BD-108</td><td>Natural bamboo, sliding drawer</td><td>$28</td><td>In Stock</td></tr><tr><td>BD-112</td><td>Brushed aluminum, phone stand &amp; USB hub</td><td>$42</td><td>In Stock</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why is the woman ordering desk organizers?",
+        "options": {
+          "A": "Her office is preparing workspaces for new interns",
+          "B": "Several employees requested standing desks",
+          "C": "Her company is opening a branch in Boston",
+          "D": "Old plastic trays were damaged during a move"
+        },
+        "correct_option": "A",
+        "explanation": "Mei Lin nói: 'We're setting up desks for five new interns starting next Monday' (chuẩn bị bàn làm việc cho 5 thực tập sinh mới) → chọn A.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which model code does the woman order?",
+        "options": {
+          "A": "BD-101",
+          "B": "BD-104",
+          "C": "BD-108",
+          "D": "BD-112"
+        },
+        "correct_option": "B",
+        "explanation": "Ngân sách dưới $30/bộ (loại BD-112 giá $42) và cần mẫu có 'built-in phone stand' bằng 'matte steel' (loại BD-101 và BD-108). Tra bảng mã khớp duy nhất là BD-104 ($24) → chọn B.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What benefit does the man mention for orders of five or more units?",
+        "options": {
+          "A": "A ten-percent bulk discount",
+          "B": "Complimentary engraved nameplates",
+          "C": "Free next-day delivery",
+          "D": "An extended two-year warranty"
+        },
+        "correct_option": "C",
+        "explanation": "David nói: 'because you're ordering five units, your order qualifies for free next-day delivery.' (miễn phí giao hàng ngày hôm sau) → chọn C.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  }
+]

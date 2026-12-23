@@ -1,0 +1,503 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-03-q01.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "B",
+      "transcript": "(A) A woman is packing a suitcase behind a counter.\n(B) A woman is talking on the phone at a desk.\n(C) A receptionist is handing keys to a hotel guest.\n(D) A computer monitor is being repaired by a technician.",
+      "explanation": "Trong ảnh, một người phụ nữ mặc vest đang đứng sau quầy/bàn, áp ống nghe điện thoại lên tai để trò chuyện và đặt tay còn lại lên bàn phím máy tính → chọn (B) 'talking on the phone at a desk'. (A) và (C) nhắc đến vali, chìa khóa và khách không có trong ảnh; (D) là bẫy bị động 'is being repaired'.",
+      "skill_tags": [
+        "part1_person_action"
+      ]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-03-q02.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "D",
+      "transcript": "(A) A man is opening a glass office door.\n(B) A worker is sweeping the hallway floor.\n(C) Several employees are seated inside a meeting room.\n(D) A man is carrying a box of papers down a hallway.",
+      "explanation": "Trong ảnh, một người đàn ông mặc áo sơ mi xanh đang bước đi dọc hành lang văn phòng và hai tay bê một thùng carton đựng đầy hồ sơ, giấy tờ → chọn (D) 'carrying a box of papers down a hallway'. Các phương án (A), (B), (C) mô tả sai hành động hoặc số người.",
+      "skill_tags": [
+        "part1_person_action"
+      ]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-03-q03.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "A",
+      "transcript": "(A) Someone is writing in a notebook beside a laptop.\n(B) A person is typing on a laptop keyboard.\n(C) A potted plant is being watered on a desk.\n(D) A phone is plugged into a wall outlet.",
+      "explanation": "Trong ảnh cận cảnh, có người đang cầm bút chì viết vào cuốn sổ mở trên bàn trắng, ngay cạnh một chiếc máy tính xách tay đang mở → chọn (A). (B) sai vì tay không gõ bàn phím; (C) bẫy bị động 'is being watered'; (D) sai vì điện thoại đặt trên bàn không cắm dây sạc.",
+      "skill_tags": [
+        "part1_person_action"
+      ]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-03-q04.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "C",
+      "transcript": "(A) Passengers are waiting for a train on the platform.\n(B) Workers are repairing a metal fence beside the tracks.\n(C) Benches are lined up beneath a covered platform shelter.\n(D) A train is pulling into the station.",
+      "explanation": "Trong ảnh không có người và không có tàu; chỉ thấy các ghế băng đặt thẳng hàng dưới mái che trên sân ga ('lined up beneath a covered platform shelter').",
+      "skill_tags": [
+        "part1_outdoor_scene"
+      ]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-03-q05.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "B",
+      "transcript": "(A) All of the patio umbrellas have been folded closed.\n(B) Tables and chairs are arranged under large umbrellas.\n(C) Chairs are being stacked in a corner of the patio.\n(D) Tablecloths have been draped over the round tables.",
+      "explanation": "Tranh chỉ có vật thể ngoài trời: nhiều bộ bàn tròn và ghế kim loại được sắp đặt dưới các chiếc ô che nắng cỡ lớn đang mở rộng → chọn (B). (A) sai trạng thái (ô đang mở chứ không gấp lại), (C) bẫy bị động 'are being stacked' và ghế không xếp chồng, (D) sai vì bàn không trải khăn.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-03-q06.jpg",
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option": "D",
+      "transcript": "(A) Potted plants are hanging from the ceiling.\n(B) Open notebooks are scattered across the wooden table.\n(C) A potted plant is being placed into a delivery box.\n(D) Small potted plants are sitting on a wooden table.",
+      "explanation": "Trong ảnh, các chậu cây cảnh nhỏ màu đen đang được đặt trên mặt bàn gỗ → chọn (D) 'Small potted plants are sitting on a wooden table'. (A) sai vị trí (không treo trần), (B) sai vì trên bàn không có sổ tay, (C) là bẫy bị động 'is being placed' khi không có hành động diễn ra.",
+      "skill_tags": [
+        "part1_objects_state"
+      ]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Where did you put the new folders from BrightDesk Supplies?\n(A) Yes, they arrived this morning.\n(B) On the bottom shelf in the supply closet.\n(C) About thirty blue folders.",
+      "explanation": "Câu hỏi 'Where' hỏi vị trí cất kẹp tài liệu → chọn (B) 'On the bottom shelf in the supply closet'. (A) bẫy Yes/No cho câu hỏi Wh; (C) lặp từ 'folders' và trả lời sai bằng số lượng.",
+      "skill_tags": [
+        "part2_wh_where",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: When does the express train to Toronto leave?\n(A) At eight fifteen from Platform Three.\n(B) A round-trip ticket, please.\n(C) No, I took the morning bus instead.",
+      "explanation": "Câu hỏi 'When' hỏi giờ tàu tốc hành đi Toronto khởi hành → chọn (A) 'At eight fifteen from Platform Three'. (B) và (C) không trả lời thời gian.",
+      "skill_tags": [
+        "part2_wh_when"
+      ]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Who is working at the front desk tonight?\n(A) Room 408 on the fourth floor.\n(B) We ordered a new wooden desk.\n(C) Sofia Reyes is covering the evening shift.",
+      "explanation": "Câu hỏi 'Who' hỏi ai trực quầy lễ tân tối nay → chọn (C) nêu tên người phụ trách ca tối là Sofia Reyes. (B) bẫy lặp từ 'desk'.",
+      "skill_tags": [
+        "part2_wh_who",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Did you book Conference Room B for tomorrow's team meeting?\n(A) Yes, I reserved it from ten to eleven.\n(B) I read a great book last weekend.\n(C) In the lobby downstairs.",
+      "explanation": "Câu hỏi Yes/No hỏi đã đặt phòng họp B chưa → chọn (A) xác nhận đã đặt từ 10 đến 11 giờ. (B) là bẫy từ đồng âm đa nghĩa 'book' (đặt phòng vs quyển sách).",
+      "skill_tags": [
+        "part2_yes_no",
+        "trap_homonym"
+      ]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Would you like your coffee for here or to go?\n(A) Yes, with a little milk.\n(B) Five dollars and twenty cents.\n(C) To go, please. I have a train to catch.",
+      "explanation": "Câu hỏi lựa chọn 'for here or to go' (uống tại chỗ hay mang đi) → chọn (C) chốt phương án mang đi. (A) bẫy trả lời Yes cho câu hỏi lựa chọn.",
+      "skill_tags": [
+        "part2_choice_question"
+      ]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: How many boxes of printer paper should we order?\n(A) The printer is near the corner.\n(B) Let's get five boxes to last the month.\n(C) By credit card.",
+      "explanation": "Câu hỏi 'How many' hỏi số lượng thùng giấy in cần đặt → chọn (B) 'five boxes'. (A) bẫy lặp từ 'printer', (C) trả lời sai bằng phương thức thanh toán.",
+      "skill_tags": [
+        "part2_how_many",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Could you send a fresh set of towels to Room 312?\n(A) That's a nice hotel room.\n(B) Of course, I'll have housekeeping bring them right up.\n(C) Next Tuesday afternoon.",
+      "explanation": "Lời yêu cầu lịch sự 'Could you...' ở khách sạn → chọn (B) đồng ý và báo sẽ cho bộ phận buồng phòng mang lên ngay. (A) bẫy lặp từ 'room'.",
+      "skill_tags": [
+        "part2_request",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Why is Oak Street Bakery closing early today?\n(A) They're installing a new display case this afternoon.\n(B) Right across from the subway station.\n(C) Yes, the muffins are very fresh.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do tiệm bánh đóng cửa sớm → chọn (A) giải thích rằng họ lắp tủ trưng bày mới vào buổi chiều.",
+      "skill_tags": [
+        "part2_wh_why"
+      ]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Has David Kim finished reviewing the weekly schedule?\n(A) Every Monday morning at nine.\n(B) It's a short train ride to Leeds.\n(C) He's still checking a few shift changes.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi Yes/No: thay vì nói 'No', đáp án (C) cho biết anh ấy vẫn đang kiểm tra vài thay đổi ca làm việc (tức là chưa xong).",
+      "skill_tags": [
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: What time does the Maple Rail ticket counter open?\n(A) Please open the window.\n(B) At the main entrance.\n(C) It opens at six in the morning.",
+      "explanation": "Câu hỏi 'What time' hỏi giờ mở cửa của quầy vé → chọn (C) 'at six in the morning'. (A) bẫy lặp từ 'open', (B) trả lời sai bằng địa điểm.",
+      "skill_tags": [
+        "part2_wh_what",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: I think I left my umbrella near the checkout counter.\n(A) Let me check the lost-and-found box for you.\n(B) It usually rains in April.\n(C) You can pay with cash or card.",
+      "explanation": "Câu trần thuật báo để quên ô gần quầy thanh toán → chọn (A) đề nghị kiểm tra hộp đồ thất lạc giúp khách. (B) và (C) chỉ liên tưởng từ ngữ ('umbrella/rains', 'checkout/pay').",
+      "skill_tags": [
+        "part2_statement"
+      ]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Isn't Hannah Miller joining our call with the Denver office?\n(A) The office is on the fifth floor.\n(B) Actually, she's meeting a client at that time.\n(C) About forty-five minutes.",
+      "explanation": "Câu hỏi phủ định 'Isn't...' → chọn (B) phản hồi gián tiếp/đính chính rằng thực ra cô ấy bận gặp khách hàng vào giờ đó. (A) bẫy lặp từ 'office'.",
+      "skill_tags": [
+        "part2_negative_question",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: How are you getting from Elmwood Hotel to the conference center?\n(A) I'm taking the commuter train two stops.\n(B) I stayed there for two nights.\n(C) The center opens next month.",
+      "explanation": "Câu hỏi 'How are you getting...' hỏi phương tiện di chuyển → chọn (A) đi tàu ngoại ô hai trạm. (C) bẫy lặp từ 'center'.",
+      "skill_tags": [
+        "part2_wh_how",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Should we hold the staff briefing in the morning or after lunch?\n(A) Yes, I'll bring my notebook.\n(B) He held the door open for me.\n(C) Most people are free right after lunch.",
+      "explanation": "Câu hỏi lựa chọn hai khung giờ → chọn (C) gợi ý gián tiếp chọn phương án sau bữa trưa vì hầu hết mọi người đều rảnh lúc đó. (A) bẫy Yes/No, (B) bẫy đa nghĩa 'hold/held'.",
+      "skill_tags": [
+        "part2_choice_question",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Which travel agency booked your flight to Brisbane?\n(A) For a five-day business trip.\n(B) Sunview Travel handled all the arrangements.\n(C) The flight leaves at noon.",
+      "explanation": "Câu hỏi 'Which travel agency' hỏi tên công ty du lịch đã đặt vé → chọn (B) Sunview Travel. (C) bẫy lặp từ 'flight'.",
+      "skill_tags": [
+        "part2_wh_which",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Would you like me to print extra copies of the agenda?\n(A) That would be great. About ten more, please.\n(B) The meeting room is down the hall.\n(C) Yes, the coffee is still hot.",
+      "explanation": "Lời đề nghị giúp đỡ 'Would you like me to...' → chọn (A) đồng ý và nêu thêm số lượng cần in. (C) bẫy từ gần âm 'copies/coffee'.",
+      "skill_tags": [
+        "part2_offer",
+        "trap_similar_sound"
+      ]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: The guests from Boston checked in already, didn't they?\n(A) Yes, they arrived around two o'clock.\n(B) Please check the bill again.\n(C) A single room with breakfast.",
+      "explanation": "Câu hỏi đuôi 'didn't they?' xác nhận khách từ Boston đã nhận phòng chưa → chọn (A) xác nhận họ đã tới khoảng 2 giờ. (B) bẫy lặp từ 'check'.",
+      "skill_tags": [
+        "part2_tag_question",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Where can I find the invoice for last week's supply order?\n(A) We ordered pens and sticky notes.\n(B) Last Wednesday morning.\n(C) Tom Baker keeps all the receipts on his desk.",
+      "explanation": "Câu hỏi 'Where' hỏi tìm hóa đơn ở đâu → chọn (C) trả lời gián tiếp bằng người và nơi lưu giữ (Tom Baker để toàn bộ biên lai trên bàn làm việc của anh ấy). (A) bẫy lặp từ 'order/ordered'.",
+      "skill_tags": [
+        "part2_wh_where",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: My room key card doesn't seem to unlock the door.\n(A) The door is painted blue.\n(B) Sorry about that. Let me make you a new one right away.\n(C) Checkout is at eleven A.M.",
+      "explanation": "Câu trần thuật báo sự cố thẻ từ không mở được cửa phòng → chọn (B) lời xin lỗi và đề nghị cấp ngay thẻ mới. (A) bẫy lặp từ 'door'.",
+      "skill_tags": [
+        "part2_statement",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: When will the new desk chairs be delivered?\n(A) In the storage room downstairs.\n(B) They are very comfortable chairs.\n(C) Mei Lin just called the supplier to check.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi 'When': chưa có giờ cụ thể nên báo Mei Lin vừa gọi nhà cung cấp để kiểm tra → chọn (C). (A) trả lời sai địa điểm, (B) lặp từ 'chairs'.",
+      "skill_tags": [
+        "part2_wh_when",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Do you offer a discount for large catering orders?\n(A) The bakery is open until six.\n(B) Yes, orders over one hundred dollars get ten percent off.\n(C) Please count the boxes again.",
+      "explanation": "Câu hỏi Yes/No hỏi có giảm giá cho đơn đặt tiệc lớn không → chọn (B) xác nhận và nêu điều kiện giảm 10%. (C) bẫy âm gần giống 'discount/count'.",
+      "skill_tags": [
+        "part2_yes_no",
+        "trap_similar_sound"
+      ]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "A",
+      "transcript": "Q: Why did Lucas Green take the bus instead of the train today?\n(A) Because track repairs caused delays on his line.\n(B) The bus stop is next to the bank.\n(C) Every fifteen minutes.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do đi xe buýt thay vì tàu hỏa → chọn (A) nêu nguyên nhân sửa đường ray gây chậm chuyến. (B) bẫy lặp từ 'bus'.",
+      "skill_tags": [
+        "part2_wh_why",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Why don't we order lunch from Oak Street Bakery for the client meeting?\n(A) Because the bakery is on Oak Street.\n(B) Good idea. Everyone loved their sandwiches last time.\n(C) No, I haven't met the client yet.",
+      "explanation": "'Why don't we...' là lời gợi ý (không phải câu hỏi lý do) → chọn (B) đồng tình với ý tưởng đặt bữa trưa ở đó. (A) bẫy hiểu nhầm thành câu hỏi 'Why' và lặp từ 'Oak Street'.",
+      "skill_tags": [
+        "part2_suggestion",
+        "trap_word_repeat"
+      ]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "C",
+      "transcript": "Q: Would you rather take the eight o'clock train or the nine o'clock one?\n(A) Platform Nine is to your left.\n(B) Yes, I take the train every day.\n(C) Either one works for me, since my meeting isn't until noon.",
+      "explanation": "Câu hỏi lựa chọn hai chuyến tàu → chọn (C) trả lời linh hoạt 'Either one works for me' (chuyến nào cũng được vì đến trưa mới họp). (A) bẫy lặp số 'nine', (B) bẫy Yes/No.",
+      "skill_tags": [
+        "part2_choice_question",
+        "part2_indirect_response"
+      ]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": ""
+      },
+      "correct_option": "B",
+      "transcript": "Q: Who should I contact to change Ben Morris's hotel reservation in Leeds?\n(A) For three nights starting Monday.\n(B) Rachel Patel has the travel agency's direct number.\n(C) Yes, the hotel is near the station.",
+      "explanation": "Câu hỏi 'Who' hỏi nên liên hệ ai để đổi phòng khách sạn → chọn (B) phản hồi gián tiếp hướng dẫn hỏi Rachel Patel vì cô ấy có số trực tiếp của công ty du lịch. (C) bẫy Yes/No.",
+      "skill_tags": [
+        "part2_wh_who",
+        "part2_indirect_response"
+      ]
+    }
+  ]
+}

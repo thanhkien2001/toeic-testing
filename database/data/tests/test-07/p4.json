@@ -1,0 +1,503 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Hi, Noah Jenkins. This is Emily Scott calling from Hearthstone Bakery here in Portland. I'm calling about the catering order you placed for Saturday morning's neighborhood brunch—specifically the four loaves of sourdough bread and two apple tarts. One of our main ovens had a minor heating issue earlier this morning, so our baking schedule is running a bit behind. Because of that, your order won't be ready at eight o'clock as we originally planned. Instead, everything will be fresh and packed by nine-thirty. Please give me a call back at 555-0148 to let me know if nine-thirty works for pickup, or if you'd prefer free delivery to your apartment building on Oak Street.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Why is Emily Scott calling?",
+        "options": {
+          "A": "To confirm the address of a neighborhood brunch",
+          "B": "To inform a customer about a delay with a bakery order",
+          "C": "To ask if Noah Jenkins wants to add extra items to his order",
+          "D": "To explain that apple tarts are sold out for the weekend"
+        },
+        "correct_option": "B",
+        "explanation": "Người gọi thông báo đơn hàng bánh mì và bánh tart táo đặt cho sáng thứ Bảy bị trễ tiến độ và không thể sẵn sàng lúc 8 giờ như dự kiến ban đầu ('your order won't be ready at eight o'clock as we originally planned').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 72,
+        "content": "Why will the order be ready later than originally planned?",
+        "options": {
+          "A": "A delivery driver arrived late to the bakery.",
+          "B": "A large catering request came in earlier in the week.",
+          "C": "The bakery ran short on fresh apples for the tarts.",
+          "D": "One of the bakery's ovens had a heating problem."
+        },
+        "correct_option": "D",
+        "explanation": "Emily cho biết một trong các lò nướng chính gặp trục trặc nhỏ về nhiệt vào sáng sớm nên lịch nướng bị chậm lại ('One of our main ovens had a minor heating issue earlier this morning, so our baking schedule is running a bit behind').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 73,
+        "content": "What does the speaker ask Noah Jenkins to do?",
+        "options": {
+          "A": "Let her know if he prefers a later pickup or free delivery",
+          "B": "Pick up the sourdough loaves before eight o'clock",
+          "C": "Pay for the delivery fee over the telephone",
+          "D": "Meet a driver outside Hearthstone Bakery at nine-thirty"
+        },
+        "correct_option": "A",
+        "explanation": "Cuối lời nhắn, cô đề nghị anh gọi lại để cho biết thời gian 9:30 lấy hàng có tiện không hoặc anh có muốn được giao miễn phí tới tòa chung cư trên đường Oak hay không ('let me know if nine-thirty works for pickup, or if you'd prefer free delivery to your apartment building').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Attention, shoppers at GreenVale Market in Edinburgh. Light rain is expected in our area around two o'clock this afternoon. To keep everyone dry and comfortable, vendors selling fresh vegetables and handmade clothing in the open courtyard are moving their tables under the covered north pavilion. However, the flower stalls and the artisan bread booth near the main entrance will stay right where they are, since they already have large awnings overhead. If you need a sturdy bag for your groceries, please stop by the information booth beside the fountain to pick up a free reusable tote. As usual, the market will remain open until six o'clock tonight.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Why are some vendors relocating their tables?",
+        "options": {
+          "A": "The north pavilion is hosting a special cooking demonstration.",
+          "B": "Construction crews are repairing the pavement in the courtyard.",
+          "C": "Rain is expected in the neighborhood later in the afternoon.",
+          "D": "Extra space is needed near the main entrance for flower stalls."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo nêu rõ dự báo có mưa nhẹ khoảng 2 giờ chiều nên các gian hàng ở sân ngoài trời chuyển vào dưới mái che khu vực phía bắc ('Light rain is expected in our area around two o'clock this afternoon... moving their tables under the covered north pavilion').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 75,
+        "content": "Where should shoppers go to get a free reusable bag?",
+        "options": {
+          "A": "To the information booth beside the fountain",
+          "B": "To the artisan bread booth near the entrance",
+          "C": "To the clothing tables in the north pavilion",
+          "D": "To the customer desk inside the flower market"
+        },
+        "correct_option": "A",
+        "explanation": "Khách cần túi đựng đồ có thể ghé quầy thông tin cạnh đài phun nước để nhận túi vải tái sử dụng miễn phí ('stop by the information booth beside the fountain to pick up a free reusable tote').",
+        "skill_tags": ["part4_location"]
+      },
+      {
+        "question_number": 76,
+        "content": "What is mentioned about the flower stalls?",
+        "options": {
+          "A": "They will close earlier than six o'clock tonight.",
+          "B": "They are offering free reusable totes with each purchase.",
+          "C": "They are moving into the covered north pavilion.",
+          "D": "They will remain in their current location."
+        },
+        "correct_option": "D",
+        "explanation": "Các quầy hoa và quầy bánh mì thủ công gần cổng chính sẽ giữ nguyên vị trí hiện tại vì đã có mái hiên lớn phía trên ('the flower stalls and the artisan bread booth near the main entrance will stay right where they are').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (CA): Good morning, team. Before we open Cedar Cycle Shop here in Madison, let's review tomorrow's repair schedule on the chart. We have four commuter bicycles booked for service on Saturday. Unfortunately, Oliver Grant has to attend an out-of-town cycling workshop tomorrow, so we need to reassign one of his afternoon jobs. Please leave his later appointment on hold for another senior mechanic, since wheel alignments take extra time and special tools. Instead, ask Ji-Hoon Seo to take over Oliver's earlier afternoon service. Before we unlock the front doors at nine o'clock, please make sure every tire pump on the display rack has a clear price tag.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Cedar Cycle Shop — Saturday Repair Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Customer</th><th>Service</th><th>Assigned Mechanic</th></tr></thead><tbody><tr><td>9:30 A.M.</td><td>Maya Gupta</td><td>Brake Adjustment</td><td>Tessa Morales</td></tr><tr><td>11:00 A.M.</td><td>Nina Kowalski</td><td>Chain Replacement</td><td>Jack Foster</td></tr><tr><td>1:30 P.M.</td><td>Emily Scott</td><td>Gear Tune-Up</td><td>Oliver Grant</td></tr><tr><td>3:00 P.M.</td><td>Noah Jenkins</td><td>Wheel Alignment</td><td>Oliver Grant</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A manager at a bicycle repair shop",
+          "B": "A customer waiting for a Saturday appointment",
+          "C": "An organizer of an out-of-town cycling workshop",
+          "D": "A sales representative selling tire pumps"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói chủ trì buổi họp sáng với nhân viên tại Cedar Cycle Shop, rà soát lịch sửa xe, phân công lại công việc cho thợ và nhắc nhân viên gắn nhãn giá trước khi mở cửa ('let's review tomorrow's repair schedule... reassign one of his afternoon jobs... Before we unlock the front doors').",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Look at the graphic. Which service will Ji-Hoon Seo take over?",
+        "options": {
+          "A": "Brake Adjustment",
+          "B": "Chain Replacement",
+          "C": "Gear Tune-Up",
+          "D": "Wheel Alignment"
+        },
+        "correct_option": "C",
+        "explanation": "Oliver Grant có hai lịch buổi chiều thứ Bảy là 1:30 P.M. (Gear Tune-Up) và 3:00 P.M. (Wheel Alignment). Người nói giữ lại ca muộn hơn (Wheel Alignment) và yêu cầu Ji-Hoon Seo đảm nhận ca chiều sớm hơn của Oliver ('take over Oliver's earlier afternoon service') → đó là Gear Tune-Up lúc 1:30 P.M.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 79,
+        "content": "What are employees asked to do before the shop opens?",
+        "options": {
+          "A": "Call Noah Jenkins to reschedule his appointment",
+          "B": "Check that all display tire pumps have clear price tags",
+          "C": "Pack extra tools for Oliver Grant's workshop",
+          "D": "Move commuter bicycles to the front repair area"
+        },
+        "correct_option": "B",
+        "explanation": "Cuối bài nói, người nói dặn trước khi mở cửa lúc 9 giờ hãy kiểm tra để chắc chắn mọi bơm lốp trên kệ trưng bày đều có thẻ giá rõ ràng ('make sure every tire pump on the display rack has a clear price tag').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (AU): Welcome back to Auckland Morning Commute, your daily radio update for city travelers. If you're planning to ride your bike along the waterfront path today, please keep in mind that city workers are repainting the bicycle lane between the ferry terminal and GreenVale Market until noon. Traffic near the harbor is moving slowly, and cyclists can expect twenty-minute delays there. Why not take the scenic park trail instead? Today's traffic report is sponsored by Cedar Cycle Shop, which is offering free safety checks on bike lights and bells all week. Right after a short music break, city planner Tessa Morales will join us to discuss safer commuter routes.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What is the main purpose of this radio segment?",
+        "options": {
+          "A": "To review new bicycle models sold in Auckland",
+          "B": "To advertise fresh produce at GreenVale Market",
+          "C": "To explain how to apply for a city maintenance job",
+          "D": "To report a local travel delay and introduce a guest"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn phát thanh thông báo tình trạng chậm trễ trên tuyến đường ven biển do sơn lại làn xe đạp đến trưa và giới thiệu khách mời sắp trò chuyện là nhà quy hoạch đô thị Tessa Morales ('city workers are repainting the bicycle lane... Tessa Morales will join us to discuss safer commuter routes').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 81,
+        "content": "What does the speaker mean when he says, \"Why not take the scenic park trail instead?\"",
+        "options": {
+          "A": "The park trail has recently been widened for cars.",
+          "B": "Listeners should use an alternate route to avoid delays.",
+          "C": "City workers will close the park trail later this afternoon.",
+          "D": "Tessa Morales prefers riding near the ferry terminal."
+        },
+        "correct_option": "B",
+        "explanation": "Ngay sau khi cảnh báo đường ven cảng đang tắc và người đi xe đạp có thể chậm 20 phút, phát thanh viên gợi ý 'Why not take the scenic park trail instead?' (Sao không đi đường mòn qua công viên đẹp mắt thay thế?) để khuyên người nghe chọn lộ trình khác tránh ùn tắc.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 82,
+        "content": "What is Cedar Cycle Shop offering this week?",
+        "options": {
+          "A": "Discounted tickets for the ferry terminal",
+          "B": "Guided group bike rides through the park",
+          "C": "Free safety inspections of bike lights and bells",
+          "D": "Complimentary maps of new harbor bike lanes"
+        },
+        "correct_option": "C",
+        "explanation": "Nhà tài trợ Cedar Cycle Shop đang tặng dịch vụ kiểm tra an toàn miễn phí cho đèn và chuông xe đạp suốt tuần này ('offering free safety checks on bike lights and bells all week').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Welcome to Riverview Library here in Edinburgh! I'm delighted to lead today's orientation tour for new community members. Before we walk inside the main reading hall, please store any large backpacks in the free lockers beside the welcome desk so the walkways stay clear for everyone. Here on the ground floor, you'll find new novels, daily newspapers, and six quiet study rooms. You can book those study rooms online up to seven days ahead using your library card. Next, we'll take the stairs to the second floor, where librarian Maya Gupta will show you how to use our media lab and borrow digital books.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why should visitors put large backpacks in the lockers?",
+        "options": {
+          "A": "To keep the aisles clear for other people",
+          "B": "To protect personal items from rain",
+          "C": "To follow a new security rule in the media lab",
+          "D": "To save space inside the quiet study rooms"
+        },
+        "correct_option": "A",
+        "explanation": "Hướng dẫn viên đề nghị cất ba lô lớn vào tủ khóa miễn phí cạnh quầy đón tiếp để giữ lối đi thông thoáng cho mọi người ('store any large backpacks in the free lockers beside the welcome desk so the walkways stay clear for everyone').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "How can library members reserve a quiet study room?",
+        "options": {
+          "A": "By calling Maya Gupta at the welcome desk",
+          "B": "By signing a paper list on the second floor",
+          "C": "By arriving early when the library opens",
+          "D": "By booking online with their library card"
+        },
+        "correct_option": "D",
+        "explanation": "Thành viên có thể đặt trước phòng học yên tĩnh trực tuyến tối đa 7 ngày bằng thẻ thư viện ('book those study rooms online up to seven days ahead using your library card').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 85,
+        "content": "What will Maya Gupta do on the second floor?",
+        "options": {
+          "A": "Hand out new library cards to tour guests",
+          "B": "Explain how to use the media lab and borrow e-books",
+          "C": "Show visitors where daily newspapers are kept",
+          "D": "Unlock the quiet study rooms for the afternoon"
+        },
+        "correct_option": "B",
+        "explanation": "Lên tầng hai, thủ thư Maya Gupta sẽ hướng dẫn khách cách sử dụng phòng đa phương tiện và mượn sách điện tử ('show you how to use our media lab and borrow digital books').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (US): Looking for a welcoming place to stay active this season? Come visit Pulse Fitness Studio in downtown Portland! Whether you enjoy relaxing morning yoga or energetic indoor cycling, our friendly trainers are ready to help you reach your fitness goals. Our studio features clean locker rooms, a fresh fruit smoothie bar, and free bicycle parking right outside the front entrance. Best of all, if you join before Friday, you'll receive a free one-on-one fitness evaluation when you select the lowest-priced membership plan that includes weekend group classes. Stop by our front desk or visit our Web site today to get started!",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "pricing_table",
+        "title": "Pulse Fitness Studio — Monthly Membership Plans",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Plan Name</th><th>Monthly Fee</th><th>Gym Access</th><th>Group Classes</th></tr></thead><tbody><tr><td>Basic Pass</td><td>$35</td><td>Weekdays only</td><td>Not included</td></tr><tr><td>Active Standard</td><td>$50</td><td>All week</td><td>Weekdays only</td></tr><tr><td>Weekend Plus</td><td>$65</td><td>All week</td><td>Weekdays &amp; Weekends</td></tr><tr><td>All-Access VIP</td><td>$85</td><td>24/7 Access</td><td>All days + Coaching</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "Who is this advertisement primarily intended for?",
+        "options": {
+          "A": "Certified trainers looking for a teaching job",
+          "B": "Restaurant owners supplying fresh smoothies",
+          "C": "Local residents interested in joining a gym",
+          "D": "Professional cyclists entering a city race"
+        },
+        "correct_option": "C",
+        "explanation": "Quảng cáo mở đầu bằng câu hỏi dành cho những người tìm một nơi thân thiện để rèn luyện sức khỏe mùa này và mời đăng ký gói thành viên tại Pulse Fitness Studio ('Looking for a welcoming place to stay active this season? Come visit Pulse Fitness Studio... select the lowest-priced membership plan').",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 87,
+        "content": "Look at the graphic. What is the monthly fee for the plan that qualifies for a free fitness evaluation?",
+        "options": {
+          "A": "$35",
+          "B": "$65",
+          "C": "$50",
+          "D": "$85"
+        },
+        "correct_option": "B",
+        "explanation": "Ưu đãi đánh giá thể lực cá nhân miễn phí áp dụng cho gói thành viên có mức giá thấp nhất nhưng bao gồm các lớp tập nhóm cuối tuần ('lowest-priced membership plan that includes weekend group classes'). Tra bảng: gói Basic Pass ($35) không có lớp nhóm, Active Standard ($50) chỉ có ngày thường; hai gói có cuối tuần là Weekend Plus ($65) và All-Access VIP ($85) → gói giá thấp hơn là $65.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 88,
+        "content": "What amenity is available outside the studio's entrance?",
+        "options": {
+          "A": "An outdoor cycling track",
+          "B": "A mobile smoothie stand",
+          "C": "Valet car parking",
+          "D": "Free bicycle parking"
+        },
+        "correct_option": "D",
+        "explanation": "Quảng cáo nhắc tới khu vực gửi xe đạp miễn phí ngay bên ngoài cửa chính của phòng tập ('free bicycle parking right outside the front entrance').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Good evening, everyone, and thank you for attending the Auckland Neighborhood Business Awards. Tonight, it is my honor to present the Community Spirit Award to Nina Kowalski, owner of the Oak Street Boutique here in Auckland. Twelve years ago, Nina opened a small clothing shop selling locally knit wool sweaters and scarves. Since then, she has supported ten independent local designers and organized seasonal clothing swaps to help reduce textile waste across the city. Her friendly store has become a true gathering place for our neighborhood. Before Nina shares a few words about supporting local makers, please join me in giving her a warm round of applause.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What is the main purpose of the speaker's remarks?",
+        "options": {
+          "A": "To announce a grand opening sale at Oak Street Boutique",
+          "B": "To recruit independent clothing designers for a trade fair",
+          "C": "To explain new rules for textile recycling in Auckland",
+          "D": "To present an award to a shop owner and introduce her speech"
+        },
+        "correct_option": "D",
+        "explanation": "Người nói trao giải Community Spirit Award cho bà Nina Kowalski, chủ cửa hàng Oak Street Boutique, và mời bà lên phát biểu trước khán giả ('present the Community Spirit Award to Nina Kowalski... Before Nina shares a few words... giving her a warm round of applause').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 90,
+        "content": "How has Nina Kowalski helped reduce clothing waste?",
+        "options": {
+          "A": "By hosting seasonal clothing swap events",
+          "B": "By donating unsold wool sweaters to schools",
+          "C": "By repairing old coats free of charge",
+          "D": "By switching to online-only clothing sales"
+        },
+        "correct_option": "A",
+        "explanation": "Bà đã tổ chức các buổi trao đổi quần áo theo mùa để góp phần giảm thiểu rác thải dệt may trong thành phố ('organized seasonal clothing swaps to help reduce textile waste across the city').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 91,
+        "content": "What will most likely happen next?",
+        "options": {
+          "A": "Audience members will browse wool sweaters in the lobby.",
+          "B": "Ten local designers will receive cash prizes.",
+          "C": "Ms. Kowalski will give a brief talk about local craftspeople.",
+          "D": "Organizers will serve dinner to award guests."
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối giới thiệu phần phát biểu tiếp theo của Nina Kowalski về việc ủng hộ các nghệ nhân địa phương ('Before Nina shares a few words about supporting local makers, please join me in giving her a warm round of applause').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Thank you for calling the Maplewood Apartments resident support line in Madison. Our phone lines are unusually busy right now because of the annual heating inspection. To save time, please log in to our resident Web site to submit routine repair requests or read current apartment notices about hallway painting. If you are locked out of your unit or have a serious water leak, press one now to reach Jack Foster, our on-call building supervisor. If you have questions about renewing your lease, please press two to connect with the leasing desk. Otherwise, stay on the line to leave a voice message.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "What can residents find on the apartment Web site?",
+        "options": {
+          "A": "Contact numbers for local heating contractors",
+          "B": "Updates about hallway painting and repair request forms",
+          "C": "Printable forms for renewing a building parking pass",
+          "D": "Schedules for Jack Foster's weekly office hours"
+        },
+        "correct_option": "B",
+        "explanation": "Lời nhắn hướng dẫn cư dân đăng nhập trang web dành cho cư dân để gửi yêu cầu sửa chữa thông thường hoặc đọc thông báo hiện tại về việc sơn hành lang ('submit routine repair requests or read current apartment notices about hallway painting').",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 93,
+        "content": "What does the speaker mean when he says, \"Our phone lines are unusually busy right now because of the annual heating inspection\"?",
+        "options": {
+          "A": "The leasing desk has closed early for building maintenance.",
+          "B": "Heating inspectors are calling residents to schedule visits.",
+          "C": "Calls about water leaks will not be answered today.",
+          "D": "Callers should use the online portal for faster routine service."
+        },
+        "correct_option": "D",
+        "explanation": "Ngay sau câu 'Our phone lines are unusually busy right now because of the annual heating inspection', hệ thống gợi ý 'To save time, please log in to our resident Web site...' → hàm ý khuyên người gọi dùng cổng thông tin trực tuyến để tiết kiệm thời gian cho các yêu cầu thông thường.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 94,
+        "content": "Who is instructed to press one?",
+        "options": {
+          "A": "Residents facing a lockout or a major water leak",
+          "B": "Tenants who want to extend their apartment lease",
+          "C": "Callers checking the date of the hallway painting",
+          "D": "Visitors waiting outside the leasing office"
+        },
+        "correct_option": "A",
+        "explanation": "Cư dân bị khóa cửa ngoài căn hộ hoặc gặp sự cố rò rỉ nước nghiêm trọng được hướng dẫn bấm phím 1 để gặp giám sát tòa nhà trực chiến là Jack Foster ('locked out of your unit or have a serious water leak, press one now').",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Good morning, everyone, and welcome to Hearthstone Bakery's Saturday baking workshops here in Portland. Before we put on our aprons, please note one adjustment on your printed schedule. The instructor for our earliest morning class is delayed due to a street closure on Main Street, so that workshop has been moved to eleven-thirty A.M. in Kitchen C. All other sessions will begin at their listed times and in their assigned rooms. After your workshop finishes, don't forget to pick up a complimentary printed recipe booklet at the front counter before heading home.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Hearthstone Bakery — Saturday Workshop Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Workshop Topic</th><th>Instructor</th><th>Room</th></tr></thead><tbody><tr><td>9:30 A.M.</td><td>Sourdough Basics</td><td>Noah Jenkins</td><td>Kitchen A</td></tr><tr><td>10:00 A.M.</td><td>Fruit Tart Pastry</td><td>Emily Scott</td><td>Kitchen B</td></tr><tr><td>1:00 P.M.</td><td>Cinnamon Rolls</td><td>Tessa Morales</td><td>Kitchen A</td></tr><tr><td>2:30 P.M.</td><td>Gluten-Free Muffins</td><td>Maya Gupta</td><td>Kitchen C</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why has a workshop been rescheduled?",
+        "options": {
+          "A": "Kitchen A is still being cleaned from an earlier event.",
+          "B": "Too many guests registered for the ten o'clock session.",
+          "C": "An instructor was delayed by a nearby road closure.",
+          "D": "Extra baking supplies have not arrived yet."
+        },
+        "correct_option": "C",
+        "explanation": "Lý do dời lịch là giảng viên của lớp sáng sớm nhất bị chậm trễ do đoạn đường trên phố Main bị phong tỏa ('The instructor for our earliest morning class is delayed due to a street closure on Main Street').",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "Look at the graphic. Which workshop will now start at 11:30 A.M.?",
+        "options": {
+          "A": "Sourdough Basics",
+          "B": "Fruit Tart Pastry",
+          "C": "Cinnamon Rolls",
+          "D": "Gluten-Free Muffins"
+        },
+        "correct_option": "A",
+        "explanation": "Người nói thông báo lớp sáng sớm nhất ('our earliest morning class') được chuyển sang 11:30 sáng tại Kitchen C. Tra bảng lịch trình: lớp sớm nhất lúc 9:30 A.M. là Sourdough Basics.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 97,
+        "content": "What should participants do after their class ends?",
+        "options": {
+          "A": "Sign up for next weekend's pastry workshop",
+          "B": "Collect a free recipe booklet at the front counter",
+          "C": "Return their borrowed aprons to Kitchen C",
+          "D": "Fill out a survey about the instructors"
+        },
+        "correct_option": "B",
+        "explanation": "Cuối thông báo dặn học viên sau khi buổi học kết thúc nhớ lấy cuốn công thức in sẵn miễn phí tại quầy trước khi ra về ('pick up a complimentary printed recipe booklet at the front counter before heading home').",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (UK): Good morning, neighbors, and welcome to the fifth annual Galway Community Wellness and Local Market Day here in Central Park! Look at all the families gathered on the lawn today. We even had to set up extra picnic tables along the path just to fit everyone. Today's festival brings together neighborhood favorites including GreenVale Market, Pulse Fitness Studio, and Hearthstone Bakery for free stretching classes, fresh food samples, and bicycle repair clinics from Cedar Cycle Shop. Next, Maya Gupta from Riverview Library will announce the winners of our community garden photo contest on the main stage. Before she begins, feel free to pick up a festival map at the welcome tent near the park gate.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What does the speaker mean when he says, \"We even had to set up extra picnic tables along the path just to fit everyone\"?",
+        "options": {
+          "A": "Picnic tables on the main lawn are currently being painted.",
+          "B": "More people attended the festival than organizers expected.",
+          "C": "Vendors needed additional tables to display food samples.",
+          "D": "Visitors are not allowed to sit on the grass in Central Park."
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói 'We even had to set up extra picnic tables along the path just to fit everyone' (chúng tôi thậm chí phải kê thêm bàn dã ngoại dọc lối đi chỉ để đủ chỗ cho tất cả mọi người) theo sau nhận xét về rất đông gia đình tụ tập trên bãi cỏ, hàm ý lượng người tham dự lễ hội đông vượt dự kiến.",
+        "skill_tags": ["part4_speaker_intent"]
+      },
+      {
+        "question_number": 99,
+        "content": "What will Maya Gupta do next?",
+        "options": {
+          "A": "Lead a free stretching class for families",
+          "B": "Hand out fresh samples from Hearthstone Bakery",
+          "C": "Announce the winners of a photography contest",
+          "D": "Register visitors for Riverview Library cards"
+        },
+        "correct_option": "C",
+        "explanation": "Người nói giới thiệu ngay tiếp theo Maya Gupta từ Thư viện Riverview sẽ công bố những người chiến thắng cuộc thi ảnh vườn cộng đồng trên sân khấu chính ('Maya Gupta from Riverview Library will announce the winners of our community garden photo contest on the main stage').",
+        "skill_tags": ["part4_next_action"]
+      },
+      {
+        "question_number": 100,
+        "content": "Where can visitors obtain a map of the event?",
+        "options": {
+          "A": "At the Cedar Cycle Shop repair clinic",
+          "B": "Beside the main stage on the lawn",
+          "C": "At the GreenVale Market sample booth",
+          "D": "At the welcome tent near the park gate"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối hướng dẫn khách có thể lấy bản đồ lễ hội tại lều đón tiếp gần cổng công viên ('pick up a festival map at the welcome tent near the park gate').",
+        "skill_tags": ["part4_location"]
+      }
+    ]
+  }
+]

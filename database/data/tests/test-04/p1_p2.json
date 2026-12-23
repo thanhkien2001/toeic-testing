@@ -1,0 +1,291 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-04-q01.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) A chef is stirring a pot on the stove.\n(B) A chef is slicing vegetables on a wooden cutting board.\n(C) Some pans are being washed in a sink.\n(D) A chef is reaching for a shelf above the counter.",
+      "explanation": "Trong ảnh, một đầu bếp đang đứng tại bàn bếp và thái rau củ (bí ngòi, ớt chuông) trên thớt gỗ ('slicing vegetables on a wooden cutting board') → chọn (B). Các phương án khác mô tả sai hành động hoặc dùng bẫy bị động tiếp diễn 'are being washed' ở (C).",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-04-q02.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) A flight attendant is boarding passengers at a gate.\n(B) The terminal floor is being mopped by a worker.\n(C) All of the waiting-area seats are unoccupied.\n(D) Some people are walking through an airport terminal.",
+      "explanation": "Ảnh chụp bên trong nhà ga sân bay với nhiều hành khách đang đi bộ qua khu vực sảnh ('walking through an airport terminal') → chọn (D). (B) bẫy mặt sàn bóng kết hợp bị động 'is being mopped'; (C) sai vì nhiều người đang ngồi ở hàng ghế chờ bên phải.",
+      "skill_tags": ["part1_group_action"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-04-q03.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) A barista is preparing coffee at an espresso machine.\n(B) A server is pouring steamed milk into a ceramic cup.\n(C) Some coffee cups are stacked on top of the machine.\n(D) A customer is wiping down a wooden counter.",
+      "explanation": "Trong ảnh, nhân viên pha chế đang nén bột cà phê chuẩn bị pha ngay cạnh máy pha espresso ('preparing coffee at an espresso machine') → chọn (A). Không có ly sứ hay sữa được rót (B), nóc máy pha hoàn toàn trống không có cốc xếp chồng (C).",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-04-q04.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) Scaffolding has been erected along the front of the building.\n(B) The exterior windows are being washed with hoses.\n(C) A modern building features a curved glass exterior.\n(D) Several vehicles are parked in front of the entrance.",
+      "explanation": "Ảnh chụp ngoại thất một tòa nhà hiện đại có mặt tiền bằng kính uốn lượn ('features a curved glass exterior') → chọn (C). Không có giàn giáo (A), không có hoạt động rửa kính 'are being washed' (B) và không có xe đậu trước lối vào (D).",
+      "skill_tags": ["part1_exterior_scene"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-04-q05.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) Customers are seated at the tables by the windows.\n(B) Chairs have been stacked on top of the tables.\n(C) Tablecloths are being spread over the tables.\n(D) Tables and chairs are arranged next to tall windows.",
+      "explanation": "Trong ảnh, nhiều bàn ghế trong quán được sắp xếp gọn gàng cạnh dãy cửa kính cao ('arranged next to tall windows') → chọn (D). Các bàn cạnh cửa sổ đều trống không có khách ngồi (A), ghế đặt dưới sàn không xếp lên bàn (B), và không có khăn trải bàn (C).",
+      "skill_tags": ["part1_interior_scene"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-04-q06.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Empty seats are arranged in neat rows.\n(B) Cushions are being installed on the seats.\n(C) Printed programs have been placed on the seats.\n(D) Folding chairs are stacked against a wall.",
+      "explanation": "Ảnh chụp từ trên cao cho thấy các dãy ghế trống trong khán phòng được xếp thẳng hàng ngay ngắn ('Empty seats are arranged in neat rows') → chọn (A). (B) bẫy bị động tiếp diễn 'are being installed', (C) sai vì trên ghế không có tài liệu, (D) sai vì không phải ghế gấp xếp dựa tường.",
+      "skill_tags": ["part1_objects_state"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Who is designing the seasonal dessert menu for Aurelia Bistro?\n(A) In the pastry kitchen downstairs.\n(B) Elena Rossi, our new head pastry chef.\n(C) Yes, the chocolate tart is very popular.",
+      "explanation": "Câu hỏi 'Who' hỏi người phụ trách thiết kế thực đơn tráng miệng → chọn (B) nêu tên và chức vụ 'Elena Rossi, our new head pastry chef'. (A) chỉ địa điểm, (C) là câu trả lời Yes/No.",
+      "skill_tags": ["part2_wh_who"]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Where can I drop off my oversized luggage for the Lisbon flight?\n(A) At the special baggage counter next to Gate Four.\n(B) Boarding begins in forty-five minutes.\n(C) It's a nonstop SkyBridge Airlines flight.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi ký gửi hành lý quá khổ → chọn (A) chỉ vị trí 'At the special baggage counter next to Gate Four'. (C) bẫy lặp từ 'flight'.",
+      "skill_tags": ["part2_wh_where", "trap_word_repeat"]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: When does the glass sculpture exhibition at Veranda Museum open?\n(A) In the east wing gallery.\n(B) The door is already open.\n(C) Next Thursday evening at six.",
+      "explanation": "Câu hỏi 'When' hỏi thời điểm khai mạc triển lãm → chọn (C) 'Next Thursday evening at six'. (B) bẫy lặp từ 'open'.",
+      "skill_tags": ["part2_wh_when", "trap_word_repeat"]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Did Harbor Roasters deliver the fresh espresso beans this morning?\n(A) A dark roast from Colombia.\n(B) Yes, I stored all six bags in the pantry.\n(C) By courier van.",
+      "explanation": "Câu hỏi Yes/No 'Did...' xác nhận việc giao hàng sáng nay → chọn (B) xác nhận 'Yes' và nói rõ đã cất cả 6 túi trong kho.",
+      "skill_tags": ["part2_yes_no"]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: How long is the layover in Melbourne before our connecting flight?\n(A) Almost three thousand kilometers.\n(B) Just under two hours.\n(C) Terminal B, Concourse Two.",
+      "explanation": "'How long' hỏi khoảng thời gian quá cảnh → chọn (B) 'Just under two hours'. (A) là bẫy khoảng cách địa lý.",
+      "skill_tags": ["part2_how_long"]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Why was tonight's chamber concert moved to Grandview Banquet Hall?\n(A) Because ticket sales exceeded the main theater's capacity.\n(B) The hall is down the corridor on your left.\n(C) No, the musicians arrived on schedule.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do dời địa điểm buổi hòa nhạc → chọn (A) nêu nguyên nhân lượng vé bán ra vượt sức chứa nhà hát chính. (B) bẫy lặp từ 'hall'.",
+      "skill_tags": ["part2_wh_why", "trap_word_repeat"]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Would you like sparkling water or still water for the table?\n(A) We're still looking at the menu.\n(B) Yes, a table for four, please.\n(C) Sparkling with a slice of lemon, please.",
+      "explanation": "Câu hỏi lựa chọn 'sparkling water or still water' → chọn (C) chọn nước có ga kèm lát chanh. (A) bẫy từ đa nghĩa 'still' (nước lọc không ga vs. vẫn đang), (B) bẫy lặp từ 'table'.",
+      "skill_tags": ["part2_choice_question", "trap_homonym"]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: What temperature should we use to brew this single-origin pour-over?\n(A) Ninety-three degrees Celsius works best.\n(B) Yes, the weather feels much warmer today.\n(C) I already poured two cups.",
+      "explanation": "Câu hỏi 'What temperature' hỏi nhiệt độ pha cà phê → chọn (A) 'Ninety-three degrees Celsius works best'. (C) bẫy từ gần âm 'pour-over/poured'.",
+      "skill_tags": ["part2_wh_what", "trap_similar_sound"]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: How many vegetarian meals did the client order for Saturday's gala?\n(A) In alphabetical order.\n(B) Thirty-five, plus five vegan entrees.\n(C) About twenty-eight dollars per guest.",
+      "explanation": "'How many' hỏi số lượng suất ăn chay → chọn (B) 'Thirty-five, plus five vegan entrees'. (A) bẫy từ đa nghĩa 'order' (đặt món vs. thứ tự).",
+      "skill_tags": ["part2_how_many", "trap_homonym"]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Haruto Sato booked a business-class seat to Vienna, didn't he?\n(A) He read that book on the plane.\n(B) Every Tuesday and Friday.\n(C) Actually, he switched to economy to stay within budget.",
+      "explanation": "Câu hỏi đuôi 'didn't he?' xác nhận thông tin đặt vé → chọn (C) đính chính rằng anh ấy đã đổi sang hạng phổ thông cho phù hợp ngân sách. (A) bẫy từ đa nghĩa 'booked/book'.",
+      "skill_tags": ["part2_tag_question", "trap_homonym"]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Which gallery is hosting the contemporary photography showcase?\n(A) The photographer lives in Kyoto.\n(B) Over forty framed prints.\n(C) The atrium space on the second floor.",
+      "explanation": "Câu hỏi 'Which gallery' hỏi phòng trưng bày nào tổ chức triển lãm ảnh → chọn (C) nêu không gian sảnh tầng hai.",
+      "skill_tags": ["part2_wh_which"]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Didn't Chloe Bennett confirm the sound check time with the stage manager?\n(A) She's been in rehearsals all afternoon.\n(B) Yes, the bank cashed my check.\n(C) The stage is twelve meters wide.",
+      "explanation": "Câu hỏi phủ định kèm phản hồi gián tiếp → chọn (A) ngụ ý cô ấy bận tập dượt suốt chiều nên có lẽ chưa xác nhận. (B) bẫy đa nghĩa 'check', (C) lặp từ 'stage'.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: What time does the catering van leave for the waterfront reception?\n(A) Next to the loading bay.\n(B) Sharp at four-thirty, right after we load the trays.\n(C) They left a nice review online.",
+      "explanation": "'What time' hỏi giờ xe tiệc khởi hành → chọn (B) 'Sharp at four-thirty'. (C) bẫy từ gần âm/biến thể 'leave/left'.",
+      "skill_tags": ["part2_wh_when", "trap_similar_sound"]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Is Marco Silva joining us for the coffee tasting session at two?\n(A) His flight from Montreal was delayed by three hours.\n(B) It tastes slightly fruity and smooth.\n(C) At the Harbor Roasters flagship cafe.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi Yes/No → chọn (A) cho biết chuyến bay từ Montreal bị trễ 3 tiếng, ngụ ý anh ấy không thể tham dự đúng giờ. (B) lặp từ 'tasting/tastes'.",
+      "skill_tags": ["part2_yes_no", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Could you print a new boarding pass for my connecting flight to Kyoto?\n(A) The board meeting ended early.\n(B) Kyoto is famous for its historic temples.\n(C) Of course—may I see your passport first?",
+      "explanation": "Lời yêu cầu lịch sự 'Could you...' → chọn (C) đồng ý hỗ trợ và xin xem hộ chiếu. (A) bẫy từ gần âm 'boarding/board', (B) lặp từ 'Kyoto'.",
+      "skill_tags": ["part2_request", "trap_similar_sound"]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Who approved the lighting layout for the portrait room?\n(A) The portraits were painted in oil.\n(B) The curator's signature is on the work order.\n(C) It's a little too bright in here.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi 'Who' → chọn (B) nêu có chữ ký của giám tuyển trên phiếu công việc, ngụ ý người phê duyệt là giám tuyển. (A) lặp từ 'portrait'.",
+      "skill_tags": ["part2_wh_who", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Should we arrange the banquet tables in rounds of eight or long rectangular rows?\n(A) Round tables make it easier for guests to converse.\n(B) Yes, the banquet starts at seven.\n(C) We took a rowboat across the lake.",
+      "explanation": "Câu hỏi lựa chọn kiểu xếp bàn → chọn (A) chốt phương án bàn tròn kèm lý do giúp khách dễ trò chuyện. (B) bẫy Yes/No, (C) bẫy âm gần giống 'rows/rowboat'.",
+      "skill_tags": ["part2_choice_question", "trap_similar_sound"]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Where did you put the spare linen napkins for the private dining room?\n(A) They need to be ironed thoroughly.\n(B) A room with a garden view.\n(C) Amara Diallo just wheeled the linen cart into the hallway.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi 'Where' → chọn (C) cho biết Amara Diallo vừa đẩy xe khăn ra hành lang. (B) lặp từ 'room'.",
+      "skill_tags": ["part2_wh_where", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Why don't we offer free samples of our autumn blend near the entrance?\n(A) Because the roast took twenty minutes.\n(B) That's a great way to draw in foot traffic.\n(C) Near the main entrance.",
+      "explanation": "'Why don't we...' là lời đề xuất ý tưởng (không phải hỏi nguyên nhân) → chọn (B) tán thành vì cách này giúp thu hút khách qua lại. (A) bẫy trả lời 'Because...', (C) lặp từ 'entrance'.",
+      "skill_tags": ["part2_suggestion", "trap_word_repeat"]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The box office just sold out of orchestra seats for Friday's premiere.\n(A) Place the cardboard boxes in the storage room.\n(B) Let's open up the balcony section right away.\n(C) The orchestra rehearsed twice this week.",
+      "explanation": "Câu trần thuật thông báo hết vé khu vực tầng trệt → chọn (B) đưa ra phương án xử lý hợp lý là mở bán thêm khu vực ban công. (A) và (C) bẫy lặp từ 'box', 'orchestra'.",
+      "skill_tags": ["part2_statement", "trap_word_repeat"]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why hasn't Liam O'Connor submitted his travel expense claim yet?\n(A) With a corporate credit card.\n(B) He claimed his suitcase at Carousel Three.\n(C) Isn't he still on his trip in Lisbon until Friday?",
+      "explanation": "Câu trả lời gián tiếp bằng một câu hỏi ngược cho câu hỏi 'Why' → chọn (C) nhắc rằng anh ấy vẫn đang công tác ở Lisbon đến thứ Sáu nên chưa thể nộp. (B) bẫy đa nghĩa 'claim/claimed'.",
+      "skill_tags": ["part2_wh_why", "part2_indirect_response", "trap_homonym"]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: I was hoping to interview Yuna Park before the gallery doors open.\n(A) Her train from Montreal doesn't get in until noon.\n(B) The doors are locked every night at nine.\n(C) Yes, the interview room is upstairs.",
+      "explanation": "Câu trần thuật nêu dự định → chọn (A) phản hồi gián tiếp rằng tàu của cô ấy đến tận trưa mới tới (ngụ ý không kịp gặp trước giờ mở cửa). (B) và (C) bẫy lặp từ 'doors', 'interview'.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Shouldn't we recalibrate the coffee grinder before the morning rush?\n(A) Two bags of ground decaf, please.\n(B) No, there's no rush to mail the brochure.\n(C) Victor Chen already adjusted it when he opened the shop.",
+      "explanation": "Câu hỏi phủ định đề xuất 'Shouldn't we...' → chọn (C) đáp gián tiếp rằng Victor Chen đã chỉnh máy rồi khi mở cửa quán. (A) bẫy từ gần âm 'grinder/ground', (B) lặp từ 'rush'.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Should we set up the dessert buffet in the courtyard or inside the main lounge?\n(A) Indoors might be safer—the forecast calls for rain.\n(B) The buffet opens at eight o'clock.\n(C) Yes, Aurelia Bistro catered the dinner.",
+      "explanation": "Câu hỏi lựa chọn địa điểm đặt tiệc tráng miệng → chọn (A) nghiêng về phương án trong nhà vì dự báo có mưa. (B) lặp từ 'buffet', (C) bẫy trả lời Yes/No.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The florist hasn't delivered the centerpieces for the Grandview Banquet Hall reception.\n(A) In the center of the main ballroom.\n(B) Check the service entrance—a delivery van just pulled up.\n(C) The reception desk closes at six.",
+      "explanation": "Câu trần thuật lo lắng hoa trang trí bàn tiệc chưa tới → chọn (B) phản hồi gián tiếp bảo ra cổng dịch vụ kiểm tra vì xe giao hàng vừa đến. (A) bẫy 'centerpieces/center', (C) bẫy đa nghĩa 'reception' (tiệc chiêu đãi vs. quầy lễ tân).",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_homonym"]
+    }
+  ]
+}

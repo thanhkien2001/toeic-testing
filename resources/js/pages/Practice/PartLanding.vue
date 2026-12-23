@@ -37,14 +37,14 @@ function startPartPractice(slug: string) {
                         :key="p"
                         :href="`/luyen-tap/part-${p}`"
                         prefetch
-                        class="px-3.5 py-1.5 font-mono text-xs font-bold rounded-[3px] border transition-colors"
+                        class="px-3.5 py-1.5 text-xs font-extrabold rounded-[3px] border transition-colors"
                         :class="
                             p === part
                                 ? 'bg-[#C84B28] text-[#FFFDF9] border-[#14231F] shadow-[2px_2px_0_#14231F]'
                                 : 'bg-[#FFFDF9] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
                         "
                     >
-                        PART {{ p }}
+                        Part {{ p }}
                     </Link>
                 </div>
 
@@ -61,13 +61,13 @@ function startPartPractice(slug: string) {
                     </div>
 
                     <div class="lg:col-span-5 p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[4px_4px_0_#14231F] space-y-3">
-                        <div class="flex items-center gap-2 font-mono text-xs font-bold uppercase text-[#C84B28]">
+                        <div class="flex items-center gap-2 text-xs font-bold text-[#C84B28]">
                             <Lightbulb class="w-4 h-4" />
                             Chiến thuật làm nhanh Part {{ part }}
                         </div>
                         <ul class="space-y-2 text-sm text-[#14231F] leading-relaxed">
                             <li v-for="(tip, idx) in partInfo.tips" :key="idx" class="flex gap-2.5">
-                                <span class="font-mono text-xs font-bold text-[#156153] mt-0.5">0{{ idx + 1 }}.</span>
+                                <span class="text-xs font-extrabold tabular-nums text-[#156153] mt-0.5">0{{ idx + 1 }}.</span>
                                 <span>{{ tip }}</span>
                             </li>
                         </ul>
@@ -91,17 +91,17 @@ function startPartPractice(slug: string) {
                         <Link :href="`/de-thi-toeic/${test.slug}`" class="font-serif text-lg font-bold hover:text-[#C84B28]">
                             {{ test.title }}
                         </Link>
-                        <p class="text-xs font-mono text-[#34443E]">
+                        <p class="text-xs font-semibold text-[#34443E] tabular-nums">
                             Độ khó: {{ test.difficulty }} · {{ test.attempt_count }} lượt làm
                         </p>
                     </div>
                     <button
                         type="button"
-                        class="btn-stamp btn-stamp-teal px-4 py-2 text-xs font-mono uppercase shrink-0"
+                        class="btn-stamp btn-stamp-teal px-4 py-2 text-xs shrink-0"
                         @click="startPartPractice(test.slug)"
                     >
                         <Play class="w-3.5 h-3.5 fill-current" />
-                        Luyện P{{ part }}
+                        Luyện Part {{ part }}
                     </button>
                 </div>
             </div>

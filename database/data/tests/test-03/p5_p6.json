@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Guests at Elmwood Hotel are greeted _______ by the front desk staff upon arrival.",
+      "options": {
+        "A": "warm",
+        "B": "warmly",
+        "C": "warmth",
+        "D": "warmer"
+      },
+      "correct_option": "B",
+      "explanation": "Từ loại (trạng từ): cần trạng từ chỉ cách thức bổ nghĩa cho động từ bị động 'are greeted' → chọn (B) 'warmly' (một cách nồng nhiệt).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "Please _______ your hotel reservation at least 24 hours before check-in if your travel plans change.",
+      "options": {
+        "A": "repair",
+        "B": "collect",
+        "C": "invite",
+        "D": "cancel"
+      },
+      "correct_option": "D",
+      "explanation": "Từ vựng ngữ cảnh: cụm từ quen thuộc 'cancel a reservation' (hủy đặt phòng) phù hợp với tình huống kế hoạch đi lại thay đổi → chọn (D) 'cancel'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 103,
+      "content": "The morning express train to Boston departs _______ Platform 4 at 7:45 A.M.",
+      "options": {
+        "A": "from",
+        "B": "into",
+        "C": "among",
+        "D": "during"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ chỉ điểm xuất phát: 'depart from + địa điểm/sân ga' (khởi hành từ sân ga số 4) → chọn (A) 'from'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 104,
+      "content": "Hannah Miller rescheduled the Friday meeting _______ two managers will be traveling to Toronto.",
+      "options": {
+        "A": "because of",
+        "B": "during",
+        "C": "because",
+        "D": "despite"
+      },
+      "correct_option": "C",
+      "explanation": "Liên từ chỉ nguyên nhân: sau chỗ trống là một mệnh đề hoàn chỉnh ('two managers will be traveling...') nên không dùng giới từ (A, B, D) → chọn (C) 'because'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 105,
+      "content": "David Kim sent a quick email to confirm the _______ of the new conference room chairs.",
+      "options": {
+        "A": "delivery",
+        "B": "deliver",
+        "C": "delivered",
+        "D": "delivers"
+      },
+      "correct_option": "A",
+      "explanation": "Từ loại (danh từ): giữa mạo từ 'the' và giới từ 'of' cần danh từ → chọn (A) 'delivery' (việc giao hàng).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 106,
+      "content": "BrightDesk Supplies offers a ten percent _______ to offices that place bulk paper orders.",
+      "options": {
+        "A": "schedule",
+        "B": "receipt",
+        "C": "discount",
+        "D": "ticket"
+      },
+      "correct_option": "C",
+      "explanation": "Từ vựng ngữ cảnh: 'a ten percent discount' (mức giảm giá 10%) dành cho đơn đặt giấy số lượng lớn → chọn (C) 'discount'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 107,
+      "content": "Oak Street Bakery _______ its new patio seating area to customers next Saturday morning.",
+      "options": {
+        "A": "opened",
+        "B": "has opened",
+        "C": "opening",
+        "D": "will open"
+      },
+      "correct_option": "D",
+      "explanation": "Thì động từ: trạng ngữ chỉ thời gian tương lai 'next Saturday morning' yêu cầu thì tương lai đơn → chọn (D) 'will open'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 108,
+      "content": "Sofia Reyes organized the entire client welcome breakfast by _______ before the guests arrived.",
+      "options": {
+        "A": "she",
+        "B": "herself",
+        "C": "her",
+        "D": "hers"
+      },
+      "correct_option": "B",
+      "explanation": "Đại từ phản thân: cụm 'by + đại từ phản thân' mang nghĩa 'tự mình làm' và hòa hợp với chủ ngữ 'Sofia Reyes' → chọn (B) 'herself'.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 109,
+      "content": "Commuters on Maple Rail appreciate the _______ seating and quiet cars on early morning trains.",
+      "options": {
+        "A": "comfort",
+        "B": "comfortably",
+        "C": "comfortable",
+        "D": "comforts"
+      },
+      "correct_option": "C",
+      "explanation": "Từ loại (tính từ): trước danh từ 'seating' cần tính từ bổ nghĩa → chọn (C) 'comfortable' (thoải mái).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 110,
+      "content": "The Sunview Travel office in Denver is _______ to the central train station, making it easy for travelers to stop by.",
+      "options": {
+        "A": "close",
+        "B": "early",
+        "C": "busy",
+        "D": "heavy"
+      },
+      "correct_option": "A",
+      "explanation": "Từ vựng kết hợp: 'be close to + địa điểm' nghĩa là nằm gần ga tàu trung tâm nên khách dễ ghé qua → chọn (A) 'close'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 111,
+      "content": "Please return all borrowed meeting room keys to the reception desk _______ 6:00 P.M. today.",
+      "options": {
+        "A": "since",
+        "B": "before",
+        "C": "across",
+        "D": "between"
+      },
+      "correct_option": "B",
+      "explanation": "Giới từ chỉ thời gian: cần giới từ chỉ hạn trả chìa khóa trước mốc 6:00 P.M. hôm nay → chọn (B) 'before'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 112,
+      "content": "_______ the bakery was crowded on Sunday morning, the cashiers served every customer within five minutes.",
+      "options": {
+        "A": "Because of",
+        "B": "Instead of",
+        "C": "During",
+        "D": "Although"
+      },
+      "correct_option": "D",
+      "explanation": "Liên từ nhượng bộ: nối hai mệnh đề có ý đối lập (đông khách nhưng vẫn phục vụ nhanh trong 5 phút), theo sau là mệnh đề đầy đủ → chọn (D) 'Although'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 113,
+      "content": "Tom Baker asked the IT team to _______ the office printer before the afternoon presentation.",
+      "options": {
+        "A": "inspect",
+        "B": "inspection",
+        "C": "inspector",
+        "D": "inspected"
+      },
+      "correct_option": "A",
+      "explanation": "Từ loại (động từ): cấu trúc 'ask someone to + V-inf' yêu cầu động từ nguyên mẫu → chọn (A) 'inspect' (kiểm tra).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 114,
+      "content": "Travel agents at Sunview Travel help corporate clients _______ flights and hotel rooms at competitive rates.",
+      "options": {
+        "A": "announce",
+        "B": "deliver",
+        "C": "book",
+        "D": "attend"
+      },
+      "correct_option": "C",
+      "explanation": "Từ vựng ngữ cảnh: động từ 'book' kết hợp tự nhiên với 'flights and hotel rooms' (đặt vé máy bay và phòng khách sạn) → chọn (C) 'book'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 115,
+      "content": "A box of printer ink cartridges _______ to our Leeds branch office yesterday afternoon.",
+      "options": {
+        "A": "delivered",
+        "B": "was delivered",
+        "C": "delivers",
+        "D": "delivering"
+      },
+      "correct_option": "B",
+      "explanation": "Thể bị động thì quá khứ đơn: chủ ngữ chỉ vật 'A box of printer ink cartridges' (số ít) chịu tác động giao hàng và có mốc 'yesterday afternoon' → chọn (B) 'was delivered'.",
+      "skill_tags": ["part5_verb_voice"]
+    },
+    {
+      "question_number": 116,
+      "content": "The receptionist _______ answered your call this morning will email your updated room confirmation shortly.",
+      "options": {
+        "A": "which",
+        "B": "where",
+        "C": "whose",
+        "D": "who"
+      },
+      "correct_option": "D",
+      "explanation": "Mệnh đề quan hệ: cần đại từ quan hệ thay cho danh từ chỉ người 'The receptionist' và làm chủ ngữ cho động từ 'answered' → chọn (D) 'who'.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 117,
+      "content": "Mei Lin received high praise for her careful _______ of the annual office supply budget.",
+      "options": {
+        "A": "manage",
+        "B": "managed",
+        "C": "management",
+        "D": "manageable"
+      },
+      "correct_option": "C",
+      "explanation": "Từ loại (danh từ): sau tính từ sở hữu và tính từ 'her careful' cần danh từ → chọn (C) 'management' (sự quản lý).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 118,
+      "content": "Passengers holding a monthly Maple Rail pass can request a free seat _______ on intercity trains.",
+      "options": {
+        "A": "invoice",
+        "B": "upgrade",
+        "C": "agenda",
+        "D": "brochure"
+      },
+      "correct_option": "B",
+      "explanation": "Từ vựng ngữ cảnh: cụm từ quen thuộc trong ngành vận tải/du lịch 'a free seat upgrade' (nâng hạng ghế miễn phí) → chọn (B) 'upgrade'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 119,
+      "content": "Elmwood Hotel provides a complimentary shuttle bus _______ the airport and the downtown lobby every thirty minutes.",
+      "options": {
+        "A": "among",
+        "B": "inside",
+        "C": "under",
+        "D": "between"
+      },
+      "correct_option": "D",
+      "explanation": "Giới từ chỉ vị trí: cấu trúc 'between A and B' diễn tả tuyến xe trung chuyển nối giữa sân bay và sảnh trung tâm → chọn (D) 'between'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 120,
+      "content": "_______ you need extra folders or sticky notes for the workshop, please let Lucas Green know before noon.",
+      "options": {
+        "A": "If",
+        "B": "Unless",
+        "C": "Despite",
+        "D": "Without"
+      },
+      "correct_option": "A",
+      "explanation": "Liên từ điều kiện: mệnh đề điều kiện khẳng định 'nếu bạn cần thêm bìa hồ sơ hoặc giấy ghi chú' đi với mệnh đề cầu khiến → chọn (A) 'If'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 121,
+      "content": "BrightDesk Supplies has built a reputation for providing _______ next-day delivery to downtown offices.",
+      "options": {
+        "A": "rely",
+        "B": "reliable",
+        "C": "reliably",
+        "D": "reliability"
+      },
+      "correct_option": "B",
+      "explanation": "Từ loại (tính từ): trước cụm danh từ 'next-day delivery' cần tính từ bổ nghĩa → chọn (B) 'reliable' (đáng tin cậy).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 122,
+      "content": "All standard rooms at Elmwood Hotel are fully booked for the holiday weekend, so only deluxe suites remain _______.",
+      "options": {
+        "A": "overdue",
+        "B": "crowded",
+        "C": "urgent",
+        "D": "available"
+      },
+      "correct_option": "D",
+      "explanation": "Từ vựng ngữ cảnh: phòng tiêu chuẩn đã kín nên chỉ còn phòng suite cao cấp còn trống ('remain available') → chọn (D) 'available'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 123,
+      "content": "Ben Morris agreed _______ the weekly office supply order while his supervisor is on vacation.",
+      "options": {
+        "A": "to place",
+        "B": "placing",
+        "C": "placed",
+        "D": "places"
+      },
+      "correct_option": "A",
+      "explanation": "Dạng động từ: động từ 'agree' theo sau bởi động từ nguyên mẫu có 'to' ('agree to + V-inf') → chọn (A) 'to place'.",
+      "skill_tags": ["part5_verb_form"]
+    },
+    {
+      "question_number": 124,
+      "content": "Oak Street Bakery _______ fresh pastries to local businesses in Toronto since 2018.",
+      "options": {
+        "A": "supplies",
+        "B": "will supply",
+        "C": "has supplied",
+        "D": "is supplying"
+      },
+      "correct_option": "C",
+      "explanation": "Thì hiện tại hoàn thành: cụm 'since 2018' diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại, chủ ngữ số ít → chọn (C) 'has supplied'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 125,
+      "content": "The café staff clean the espresso machines _______ to maintain consistent coffee quality.",
+      "options": {
+        "A": "regular",
+        "B": "regularity",
+        "C": "regulate",
+        "D": "regularly"
+      },
+      "correct_option": "D",
+      "explanation": "Từ loại (trạng từ): cần trạng từ tần suất bổ nghĩa cho động từ 'clean' → chọn (D) 'regularly' (thường xuyên).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 126,
+      "content": "Passengers on Maple Rail are asked to _______ their tickets ready for inspection after boarding.",
+      "options": {
+        "A": "wait",
+        "B": "keep",
+        "C": "stay",
+        "D": "lend"
+      },
+      "correct_option": "B",
+      "explanation": "Từ vựng kết hợp: cấu trúc 'keep + tân ngữ + tính từ' ('keep their tickets ready' = chuẩn bị sẵn vé để kiểm tra) → chọn (B) 'keep'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 127,
+      "content": "Complimentary coffee and muffins are served in the hotel lobby _______ the weekday morning rush.",
+      "options": {
+        "A": "while",
+        "B": "when",
+        "C": "during",
+        "D": "unless"
+      },
+      "correct_option": "C",
+      "explanation": "Giới từ chỉ thời gian: theo sau là cụm danh từ 'the weekday morning rush' (không có động từ chia thì) nên dùng giới từ → chọn (C) 'during' (trong suốt).",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 128,
+      "content": "The toner cartridge for the hallway copier ran out; _______, staff members should use the printer in Room 204.",
+      "options": {
+        "A": "therefore",
+        "B": "although",
+        "C": "because",
+        "D": "unless"
+      },
+      "correct_option": "A",
+      "explanation": "Trạng từ liên kết chỉ kết quả: đứng giữa dấu chấm phẩy và dấu phẩy để nối hai mệnh đề độc lập mang nghĩa 'vì vậy' → chọn (A) 'therefore'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 129,
+      "content": "Upon checking out of Elmwood Hotel, guests receive a printed _______ of all room and dining charges.",
+      "options": {
+        "A": "summarize",
+        "B": "summary",
+        "C": "summarized",
+        "D": "summarily"
+      },
+      "correct_option": "B",
+      "explanation": "Từ loại (danh từ): sau mạo từ và tính từ 'a printed' cần một danh từ đếm được số ít → chọn (B) 'summary' (bảng tóm tắt).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "Before ordering new desk lamps from BrightDesk Supplies, please check the current _______ in the storage closet.",
+      "options": {
+        "A": "journey",
+        "B": "departure",
+        "C": "luggage",
+        "D": "inventory"
+      },
+      "correct_option": "D",
+      "explanation": "Từ vựng ngữ cảnh: 'check the current inventory' (kiểm tra lượng hàng tồn kho hiện tại) trong tủ lưu trữ trước khi đặt mua thêm → chọn (D) 'inventory'.",
+      "skill_tags": ["part5_vocabulary"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Elmwood Hotel Reservation Confirmation",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Hannah Miller &lt;frontdesk@elmwoodhotel.com&gt;<br><strong>To:</strong> David Kim &lt;d.kim@brightdesk.com&gt;<br><strong>Date:</strong> October 6<br><strong>Subject:</strong> Room Booking Confirmation #EH-4821</div><p>Dear Mr. Kim,</p><p>Thank you for choosing Elmwood Hotel [[131]] your upcoming business trip to Brisbane. We [[132]] a quiet corner room on the fifth floor from October 14 to October 17, just as you requested.</p><p>Standard check-in begins at 2:00 P.M., although we have noted your request for an early noon arrival. [[133]] Complimentary breakfast is served daily in the Garden Lounge from 6:30 A.M. to 10:00 A.M.</p><p>Please reply to this message at your earliest [[134]] if you would like to reserve a seat on our free airport shuttle.</p><p>Warm regards,<br>Hannah Miller<br>Front Desk Supervisor, Elmwood Hotel</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "for",
+            "B": "at",
+            "C": "from",
+            "D": "between"
+          },
+          "correct_option": "A",
+          "explanation": "Giới từ chỉ mục đích/dịp: 'choose Elmwood Hotel for your upcoming business trip' (chọn khách sạn cho chuyến công tác sắp tới) → chọn (A) 'for'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "reserving",
+            "B": "to reserve",
+            "C": "have reserved",
+            "D": "reservation"
+          },
+          "correct_option": "C",
+          "explanation": "Thì hiện tại hoàn thành: câu cần động từ chính chia theo chủ ngữ 'We' diễn tả việc đặt phòng đã được xác nhận và còn hiệu lực → chọn (C) 'have reserved'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "All meeting rooms include a projector and a large whiteboard.",
+            "B": "If your room is not ready when you arrive, we will gladly store your luggage at the front desk.",
+            "C": "Please return your parking pass before checking out of the hotel.",
+            "D": "The swimming pool on the second floor closes every Tuesday evening."
+          },
+          "correct_option": "B",
+          "explanation": "Điền câu mạch văn: câu trước nhắc đến yêu cầu nhận phòng sớm lúc trưa ('early noon arrival'), nên câu (B) giải thích phương án gửi hành lý tại lễ tân nếu phòng chưa kịp sẵn sàng là liên kết logic nhất → chọn (B).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "convenient",
+            "B": "conveniently",
+            "C": "inconvenient",
+            "D": "convenience"
+          },
+          "correct_option": "D",
+          "explanation": "Từ loại (danh từ) & cụm từ cố định: 'at your earliest convenience' (ngay khi thuận tiện nhất cho bạn), sau tính từ 'earliest' cần danh từ → chọn (D) 'convenience'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memo — Updated Office Supply Ordering Process",
+          "content": "<div class=\"doc-header\"><strong>TO:</strong> All Denver Office Staff<br><strong>FROM:</strong> Rachel Patel, Office Coordinator<br><strong>DATE:</strong> March 10<br><strong>SUBJECT:</strong> Updated Office Supply Ordering Process</div><p>Starting this Friday, our office will switch to a single weekly supply order with BrightDesk Supplies to reduce shipping costs. Employees who need notebooks, folders, or printer paper should add their items to the shared online form [[135]] Thursday at 3:00 P.M. [[136]]</p><p>In addition, please remember to update the team calendar whenever you book Conference Room B for a client call. Keeping the calendar [[137]] prevents scheduling conflicts among departments. Thank you for following these simple [[138]] to help our office run smoothly.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "until",
+            "B": "by",
+            "C": "since",
+            "D": "from"
+          },
+          "correct_option": "B",
+          "explanation": "Giới từ chỉ hạn chót: 'by + mốc thời gian' dùng cho hành động hoàn thành trước hoặc muộn nhất lúc 3:00 P.M. thứ Năm ('until' dùng cho trạng thái kéo dài liên tục) → chọn (B) 'by'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Orders submitted after that time will be included in the following week's delivery.",
+            "B": "The cafeteria will introduce a new sandwich menu next month.",
+            "C": "Several commuter trains into Denver were delayed by snow.",
+            "D": "Our annual company dinner will take place at Elmwood Hotel."
+          },
+          "correct_option": "A",
+          "explanation": "Điền câu mạch văn: cụm 'after that time' trong (A) nối trực tiếp với mốc hạn 'Thursday at 3:00 P.M.' ở câu trước và giải thích đơn gửi muộn sẽ chuyển sang chuyến giao tuần sau → chọn (A).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "accuracy",
+            "B": "accurately",
+            "C": "accurate",
+            "D": "accuracies"
+          },
+          "correct_option": "C",
+          "explanation": "Từ loại (tính từ): cấu trúc 'keep + tân ngữ + tính từ' ('Keeping the calendar accurate' = giữ lịch luôn chính xác) → chọn (C) 'accurate'.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "receipts",
+            "B": "budgets",
+            "C": "brochures",
+            "D": "guidelines"
+          },
+          "correct_option": "D",
+          "explanation": "Từ vựng ngữ cảnh: 'follow these simple guidelines' (tuân theo các hướng dẫn đơn giản này) phù hợp với nội dung thông báo quy trình nội bộ → chọn (D) 'guidelines'.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Service Notice — Maple Rail Morning Schedule",
+          "content": "<div class=\"notice-box\"><p><strong>MAPLE RAIL — PASSENGER SERVICE NOTICE</strong></p><p>Effective Monday, June 2, Maple Rail will add two extra morning trains on the Toronto Commuter Line to ease crowding during peak travel hours. The new trains will depart Central Station at 7:20 A.M. and 7:50 A.M., stopping at all [[139]] stations along the route.</p><p>Commuters can view the updated timetable on our mobile app or pick up a printed copy at any ticket counter. [[140]] passengers with monthly passes do not need to buy a new card, single-ride riders should purchase tickets before boarding. [[141]] For questions about route changes, please speak with a station attendant or call our customer care line for further [[142]].</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "annual",
+            "B": "brief",
+            "C": "major",
+            "D": "polite"
+          },
+          "correct_option": "C",
+          "explanation": "Từ vựng ngữ cảnh: 'major stations along the route' (các nhà ga chính dọc tuyến tàu) là cách diễn đạt tự nhiên nhất trong thông báo đường sắt → chọn (C) 'major'.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "While",
+            "B": "Until",
+            "C": "During",
+            "D": "Without"
+          },
+          "correct_option": "A",
+          "explanation": "Liên từ đối chiếu: cần liên từ nối hai mệnh đề đối sánh hai nhóm hành khách (người dùng vé tháng không cần mua thẻ mới, trong khi khách đi lẻ cần mua vé trước) → chọn (A) 'While'.",
+          "skill_tags": ["part6_conjunction"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "The station gift shop will expand its hours next autumn.",
+            "B": "Our Leeds office is hiring two part-time receptionists.",
+            "C": "Monthly parking permits for the west garage are currently sold out.",
+            "D": "Ticket machines are located near both the north and south station entrances."
+          },
+          "correct_option": "D",
+          "explanation": "Điền câu mạch văn: câu ngay trước nhắc khách đi lẻ mua vé trước khi lên tàu ('purchase tickets before boarding'), nên câu (D) chỉ vị trí máy bán vé tại hai cổng ga là mạch lạc nhất → chọn (D).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "inform",
+            "B": "information",
+            "C": "informative",
+            "D": "informed"
+          },
+          "correct_option": "B",
+          "explanation": "Từ loại (danh từ): sau tính từ 'further' cần danh từ tạo thành cụm cố định 'for further information' (để biết thêm thông tin) → chọn (B) 'information'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Local Business Article — Oak Street Bakery Expansion",
+          "content": "<h3>Oak Street Bakery Expands Morning Café Service in Leeds</h3><p>Since opening five years ago, Oak Street Bakery has become a favorite weekday stop for Leeds office workers and commuters. Last month, store manager Tom Baker [[143]] a dedicated coffee counter and an express pickup shelf to speed up morning service.</p><p>Customers can now order fresh pastries, sandwiches, and hot drinks online before leaving home. [[144]], all online orders are packed in sturdy insulated bags so that coffee stays warm during the walk to work. [[145]] Looking ahead, the bakery plans to partner with nearby companies, including Sunview Travel, to deliver weekly breakfast boxes for team [[146]].</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "introduces",
+            "B": "introduced",
+            "C": "will introduce",
+            "D": "is introducing"
+          },
+          "correct_option": "B",
+          "explanation": "Thì quá khứ đơn: trạng ngữ thời gian đã kết thúc 'Last month' yêu cầu động từ chia quá khứ đơn → chọn (B) 'introduced'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "However",
+            "B": "Otherwise",
+            "C": "In addition",
+            "D": "Instead"
+          },
+          "correct_option": "C",
+          "explanation": "Từ nối bổ sung: câu sau bổ sung thêm một tiện ích khác của dịch vụ đặt hàng trực tuyến (đóng gói trong túi giữ nhiệt) → chọn (C) 'In addition' (Ngoài ra).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Many regular customers say the new pickup shelf saves them ten minutes every morning.",
+            "B": "The bakery was closed for three weeks last winter for roof repairs.",
+            "C": "Several clothing boutiques on Oak Street recently changed their weekend hours.",
+            "D": "Local bus fares are expected to rise slightly later this year."
+          },
+          "correct_option": "A",
+          "explanation": "Điền câu mạch văn: câu (A) nêu phản hồi tích cực của khách quen về kệ lấy hàng nhanh mới giúp tiết kiệm 10 phút mỗi sáng, nối khớp với đoạn giới thiệu dịch vụ đặt hàng buổi sáng → chọn (A).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "receipts",
+            "B": "refunds",
+            "C": "shipments",
+            "D": "meetings"
+          },
+          "correct_option": "D",
+          "explanation": "Từ vựng ngữ cảnh: giao các hộp bữa sáng hàng tuần phục vụ những buổi họp nhóm ('team meetings') cho các công ty lân cận → chọn (D) 'meetings'.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    }
+  ]
+}

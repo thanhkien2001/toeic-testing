@@ -1,0 +1,291 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-06-q01.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) A lab technician is adjusting the lens on a microscope.\n(B) An antique microscope is supported by a three-legged wooden stand.\n(C) Several glass vials are arranged around a brass stand.\n(D) The optical instrument is being packed into a wooden box.",
+      "explanation": "Trong ảnh là một chiếc kính hiển vi cổ bằng gỗ và đồng đặt đứng trên đế gỗ tròn có ba chân tiện ('supported by a three-legged wooden stand') trên nền tối → chọn (B). (A) sai vì không có người nào trong ảnh, (C) sai vì không có lọ thủy tinh xung quanh đế, (D) dùng bẫy bị động tiếp diễn 'is being packed' và không có hộp gỗ nào.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-06-q02.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) He is typing prescription details into a computer.\n(B) He is wearing rubber gloves and a protective face mask.\n(C) Several cardboard boxes are being unloaded onto a cart.\n(D) A man in a white coat is reaching for a bottle on an upper shelf.",
+      "explanation": "Trong ảnh, một nam dược sĩ mặc áo blouse trắng đang đứng cạnh kệ thuốc và giơ tay phải với lấy một lọ thuốc màu trắng trên kệ cao ('reaching for a bottle on an upper shelf') → chọn (D). (A) sai vì máy tính nằm ở quầy phía sau lưng anh ấy, (B) sai vì anh ấy không đeo găng tay hay khẩu trang, (C) dùng bẫy bị động tiếp diễn 'are being unloaded' và không có xe đẩy hàng.",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-06-q03.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Two clinicians are examining a clipboard together in a corridor.\n(B) They are seated across from each other at a small table.\n(C) A nurse is wiping down a glass window along the hallway.\n(D) Several patients are waiting on benches outside a clinic room.",
+      "explanation": "Trong ảnh, hai bác sĩ mặc áo blouse trắng và đeo ống nghe đang đi dọc hành lang bệnh viện và cùng nhìn vào bảng kẹp tài liệu trên tay ('examining a clipboard together in a corridor') → chọn (A). (B) sai vì họ đang đứng/đi chứ không ngồi quanh bàn, (C) sai vì không có ai lau cửa kính, (D) sai vì dọc hành lang không có ghế băng hay bệnh nhân ngồi chờ.",
+      "skill_tags": ["part1_group_action"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-06-q04.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) The operating room is empty before a scheduled procedure.\n(B) Surgical instruments are being washed in a stainless steel sink.\n(C) Medical staff in surgical attire are working beneath large overhead lights.\n(D) A physician is writing notes while seated beside a monitor.",
+      "explanation": "Trong ảnh, bốn nhân viên y tế mặc áo choàng phẫu thuật, đội mũ và đeo khẩu trang đang đứng làm việc quanh bàn mổ dưới hai đèn phẫu thuật lớn gắn trần ('working beneath large overhead lights') → chọn (C). (A) sai hoàn toàn vì phòng mổ có nhiều người đang làm việc, (B) dùng bẫy bị động tiếp diễn 'are being washed' và không có bồn rửa, (D) sai vì mọi người đều đang đứng.",
+      "skill_tags": ["part1_group_action"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-06-q05.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) An assortment of laboratory glassware is laid out on a light surface.\n(B) A researcher is pouring liquid into a round-bottom flask.\n(C) Glass tubes are being sterilized inside a metal cabinet.\n(D) Bottles of amber liquid are stacked on top of a wooden shelf.",
+      "explanation": "Ảnh chụp nhiều dụng cụ thủy tinh phòng thí nghiệm (ống sinh hàn, bình cầu, ống chia vạch, khớp nối) được xếp nằm ngang trên một mặt phẳng sáng màu ('laid out on a light surface') → chọn (A). (B) sai vì không có người trong ảnh, (C) dùng bẫy bị động tiếp diễn 'are being sterilized' và không có tủ kim loại, (D) sai vì dụng cụ nằm trải phẳng chứ không xếp chồng lên kệ gỗ và không chứa chất lỏng.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-06-q06.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) All of the chairs have been stacked neatly against the wall.\n(B) Customers are standing in a single line at a service counter.\n(C) A custodian is sweeping the tiled floor near the shops.\n(D) Several people are seated in rows of chairs in a public waiting area.",
+      "explanation": "Trong ảnh, nhiều người đang ngồi trên các hàng ghế tựa gỗ có tay vịn kim loại trong một khu vực chờ công cộng rộng lát gạch, phía sau có các cửa hàng ('seated in rows of chairs in a public waiting area') → chọn (D). (A) sai vì ghế được kê thành hàng chứ không xếp chồng sát tường, (B) sai vì không có hàng người đứng xếp hàng tại quầy, (C) sai vì không có nhân viên vệ sinh quét sàn.",
+      "skill_tags": ["part1_group_action"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who is overseeing the clinical equipment procurement for WellSpring Clinic?\n(A) Grace Osei in the operations division.\n(B) By the end of the third quarter.\n(C) Yes, the clinic expanded its radiology wing.",
+      "explanation": "Câu hỏi 'Who' hỏi người phụ trách việc mua sắm thiết bị lâm sàng cho WellSpring Clinic → chọn (A) nêu rõ tên và bộ phận 'Grace Osei in the operations division'. (B) trả lời thời hạn, (C) là bẫy trả lời Yes/No kết hợp lặp từ 'clinic'.",
+      "skill_tags": ["part2_wh_who", "trap_word_repeat"]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Where should the temperature-sensitive reagents from BioNova Labs be stored?\n(A) They arrived ahead of schedule this morning.\n(B) About four degrees Celsius.\n(C) In the refrigerated locker in Wing B.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi bảo quản các thuốc thử nhạy nhiệt từ BioNova Labs → chọn (C) chỉ địa điểm cụ thể 'In the refrigerated locker in Wing B'. (A) nêu thời gian hàng đến, (B) chỉ nhiệt độ để đánh lạc hướng theo cụm 'temperature-sensitive'.",
+      "skill_tags": ["part2_wh_where"]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: When will Dr. Miriam Al-Mansoor return from the medical symposium in Basel?\n(A) On the third floor of the research building.\n(B) Her flight doesn't land until Thursday evening.\n(C) No, she already submitted her keynote slides.",
+      "explanation": "Câu hỏi 'When' hỏi thời điểm bác sĩ Miriam Al-Mansoor trở về từ hội nghị y khoa ở Basel → chọn (B) trả lời gián tiếp bằng giờ hạ cánh chuyến bay vào tối thứ Năm. (A) chỉ địa điểm, (C) là bẫy Yes/No.",
+      "skill_tags": ["part2_wh_when", "part2_indirect_response"]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Has CarePoint Pharmacy received the updated refrigeration compliance guidelines yet?\n(A) Let me ask Fiona McAllister—she handles all regulatory notices.\n(B) In the downtown Minneapolis branch.\n(C) Yes, it was a fairly reasonable price.",
+      "explanation": "Câu hỏi Yes/No hỏi CarePoint Pharmacy đã nhận hướng dẫn tuân thủ bảo quản lạnh mới chưa → chọn (A) trả lời gián tiếp bằng cách chuyển sang hỏi Fiona McAllister, người phụ trách các thông báo quy định. (B) chỉ địa điểm, (C) nói về giá cả không liên quan.",
+      "skill_tags": ["part2_yes_no", "part2_indirect_response"]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why was the morning immunization clinic relocated to the auditorium?\n(A) Between eight-thirty and noon.\n(B) Dr. Ito recommended a lower dosage.\n(C) Because the pediatric wing is undergoing ventilation repairs.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do buổi tiêm chủng buổi sáng bị chuyển sang hội trường → chọn (C) nêu nguyên nhân khu nhi khoa đang sửa chữa hệ thống thông gió. (A) chỉ khung giờ, (B) nói về liều lượng thuốc để bẫy ngữ cảnh y tế.",
+      "skill_tags": ["part2_wh_why"]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Would you prefer to schedule the centrifuge calibration for Tuesday morning or Wednesday afternoon?\n(A) Yes, the technician calibrated it accurately.\n(B) Either works, as long as the lab isn't running blood assays.\n(C) At the St. Jude Medical Supply warehouse.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi chọn sáng thứ Ba hay chiều thứ Tư để hiệu chuẩn máy ly tâm → chọn (B) trả lời gián tiếp linh hoạt 'Either works' kèm điều kiện phòng lab không đang chạy xét nghiệm máu. (A) bẫy Yes/No và lặp từ 'calibrated', (C) chỉ địa điểm.",
+      "skill_tags": ["part2_choice_question", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: How can employees enroll in the corporate wellness screening program?\n(A) Over eighty percent participated last year.\n(B) By completing the registration form on the staff intranet.\n(C) Mainly cholesterol and blood-pressure checks.",
+      "explanation": "Câu hỏi 'How' hỏi cách nhân viên đăng ký chương trình tầm soát sức khỏe doanh nghiệp → chọn (B) nêu phương thức điền biểu mẫu trên mạng nội bộ. (A) nêu tỷ lệ tham gia, (C) liệt kê hạng mục kiểm tra.",
+      "skill_tags": ["part2_wh_how"]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Didn't Henrik Nyman finalize the vendor contract with St. Jude Medical Supply yesterday?\n(A) Legal requested a few revisions to the warranty clause.\n(B) In Stockholm or Bristol, I believe.\n(C) Every Tuesday and Thursday morning.",
+      "explanation": "Câu hỏi phủ định xác nhận xem Henrik Nyman đã chốt hợp đồng nhà cung cấp hôm qua chưa → chọn (A) giải thích gián tiếp rằng hợp đồng chưa xong vì bộ phận pháp lý yêu cầu chỉnh sửa điều khoản bảo hành. (B) chỉ địa điểm, (C) chỉ tần suất.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response"]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: What caused the delay in dispatching the diagnostic kits from Osaka?\n(A) Roughly two hundred units per crate.\n(B) Yes, the kits are individually sealed.\n(C) Additional customs inspections at the port.",
+      "explanation": "Câu hỏi 'What caused...' hỏi nguyên nhân chậm gửi bộ xét nghiệm chẩn đoán từ Osaka → chọn (C) nêu lý do kiểm tra hải quan bổ sung tại cảng. (A) nêu số lượng mỗi thùng, (B) là bẫy Yes/No kết hợp lặp từ 'kits'.",
+      "skill_tags": ["part2_wh_what", "trap_word_repeat"]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: The autoclave in microbiology lab three isn't reaching the required sterilization temperature.\n(A) I'll put in an urgent ticket with biomedical engineering right away.\n(B) Because the laboratory opens at seven.\n(C) Please sign the visitor log at reception.",
+      "explanation": "Câu trần thuật báo sự cố nồi hấp tiệt trùng không đạt nhiệt độ yêu cầu → chọn (A) đưa ra phản hồi phù hợp là sẽ gửi yêu cầu khẩn tới bộ phận kỹ thuật y sinh ngay lập tức. (B) lặp từ 'lab/laboratory' với câu trả lời 'Because', (C) không liên quan.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Which pharmacy supplier quoted us a lower unit cost on sterile syringes?\n(A) We order them on a monthly basis.\n(B) Around five hundred boxes in stock.\n(C) St. Jude Medical Supply came in ten percent under the other bid.",
+      "explanation": "Câu hỏi 'Which' hỏi nhà cung cấp nào báo giá đơn vị thấp hơn cho bơm tiêm vô trùng → chọn (C) nêu tên St. Jude Medical Supply thấp hơn 10% so với báo giá còn lại. (A) chỉ tần suất đặt hàng, (B) nêu số lượng tồn kho.",
+      "skill_tags": ["part2_wh_which"]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Could you verify the batch numbers on the newly delivered vaccine vials before noon?\n(A) Yes, the delivery truck parked near Loading Bay 2.\n(B) Sure, I'll check the manifest as soon as I finish this chart.\n(C) Next Wednesday at the Bristol conference.",
+      "explanation": "Câu đề nghị nhờ kiểm tra số lô của các lọ vắc-xin mới giao trước buổi trưa → chọn (B) đồng ý thực hiện ngay sau khi hoàn thành hồ sơ đang làm. (A) bẫy lặp từ 'delivered/delivery', (C) nêu thời gian và địa điểm không phù hợp.",
+      "skill_tags": ["part2_request", "trap_word_repeat"]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: How often does Helvetia Diagnostics service our automated blood analyzers?\n(A) Look at the maintenance sticker on the side panel—it lists the schedule.\n(B) Yes, the blood samples were analyzed promptly.\n(C) By courier from our Basel facility.",
+      "explanation": "Câu hỏi 'How often' hỏi tần suất Helvetia Diagnostics bảo trì máy phân tích máu tự động → chọn (A) trả lời gián tiếp chỉ dẫn xem nhãn bảo trì ở mặt bên thiết bị để biết lịch trình. (B) bẫy lặp từ 'blood/analyzers-analyzed' và Yes/No, (C) nêu phương thức vận chuyển.",
+      "skill_tags": ["part2_wh_how", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: You've already briefed the nursing supervisors on the updated triage protocol, haven't you?\n(A) Only for the evening shift pharmacist.\n(B) In the main hospital cafeteria.\n(C) Yes, we reviewed every step during yesterday's huddle.",
+      "explanation": "Câu hỏi đuôi xác nhận đã phổ biến quy trình phân loại bệnh nhân mới cho các điều dưỡng trưởng chưa → chọn (C) xác nhận đã rà soát từng bước trong cuộc họp ngắn hôm qua. (A) sai đối tượng, (B) chỉ địa điểm không khớp.",
+      "skill_tags": ["part2_tag_question"]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Where did Carlos Mendez leave the signed biohazard disposal permits?\n(A) Before the county inspector arrives at three.\n(B) Why don't you check the inbox tray on Audrey's desk?\n(C) No, the permits don't expire until December.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi Carlos Mendez để giấy phép xử lý chất thải nguy hại sinh học đã ký → chọn (B) gợi ý gián tiếp kiểm tra khay hồ sơ trên bàn của Audrey. (A) chỉ thời gian, (C) bẫy lặp từ 'permits' và Yes/No.",
+      "skill_tags": ["part2_wh_where", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Will the Minneapolis clinic host the ergonomics workshop in person or as a live webinar?\n(A) It's going to be streamed online so remote staff can join.\n(B) Yes, ergonomics training is mandatory this year.\n(C) At least forty-five minutes per session.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi hội thảo công thái học tại phòng khám Minneapolis tổ chức trực tiếp hay trực tuyến → chọn (A) xác nhận sẽ phát trực tuyến để nhân viên từ xa tham gia được. (B) bẫy lặp từ 'ergonomics' và Yes/No, (C) nêu thời lượng.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Is the new electronic prescribing system compatible with CarePoint Pharmacy's inventory software?\n(A) From nine in the morning until six.\n(B) Simon Kwak works in the IT department.\n(C) Actually, our technicians are still testing the data sync.",
+      "explanation": "Câu hỏi Yes/No hỏi hệ thống kê đơn điện tử mới có tương thích với phần mềm tồn kho của CarePoint Pharmacy không → chọn (C) trả lời gián tiếp rằng đội ngũ kỹ thuật vẫn đang kiểm tra việc đồng bộ dữ liệu (chưa thể khẳng định). (A) chỉ giờ làm việc, (B) nêu thông tin nhân sự IT không trả lời trực tiếp.",
+      "skill_tags": ["part2_yes_no", "part2_indirect_response"]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Would you like me to draft the press release for BioNova Labs' oncology trial results?\n(A) On the front page of the medical journal.\n(B) Thanks, that would take a huge weight off my shoulders.\n(C) Because the trial lasted eighteen months.",
+      "explanation": "Lời đề nghị giúp soạn thông cáo báo chí về kết quả thử nghiệm ung thư của BioNova Labs → chọn (B) cảm ơn và chấp nhận sự hỗ trợ ('take a huge weight off my shoulders'). (A) chỉ vị trí đăng bài, (C) bẫy lặp từ 'trial' với câu trả lời 'Because'.",
+      "skill_tags": ["part2_offer", "trap_word_repeat"]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who has the security keycard for the controlled-substances vault?\n(A) Try calling Audrey Laurent—she's the lead pharmacist on duty today.\n(B) Behind the main dispensary counter.\n(C) Yes, the vault locks automatically at night.",
+      "explanation": "Câu hỏi 'Who' hỏi ai giữ thẻ từ an ninh của kho thuốc kiểm soát đặc biệt → chọn (A) gợi ý gián tiếp gọi cho Audrey Laurent, dược sĩ trưởng trực hôm nay. (B) chỉ địa điểm, (C) bẫy lặp từ 'vault' và Yes/No.",
+      "skill_tags": ["part2_wh_who", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Attendance at this morning's wellness seminar on sleep hygiene was much higher than anticipated.\n(A) Usually around seven hours a night.\n(B) No, I haven't attended a conference in Stockholm.\n(C) That's great—maybe we should reserve a larger hall next month.",
+      "explanation": "Câu trần thuật nhận xét lượng người tham dự hội thảo sức khỏe buổi sáng đông hơn dự kiến → chọn (C) phản hồi phù hợp khen tích cực và đề xuất đặt hội trường lớn hơn vào tháng tới. (A) bẫy liên tưởng cụm 'sleep hygiene', (B) bẫy lặp từ 'attendance/attended' với Yes/No.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: What kind of filtration system is installed in the sterile compounding room?\n(A) It took two weeks to install.\n(B) A medical-grade HEPA unit that meets ISO standards.\n(C) Takumi Ito approved the budget.",
+      "explanation": "Câu hỏi 'What kind of' hỏi loại hệ thống lọc lắp đặt trong phòng pha chế vô trùng → chọn (B) nêu rõ bộ lọc HEPA đạt chuẩn y tế và tiêu chuẩn ISO. (A) bẫy lặp từ 'installed/install' với thời lượng, (C) nêu người duyệt ngân sách.",
+      "skill_tags": ["part2_wh_what", "trap_word_repeat"]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Aren't the Bristol research fellows presenting their biomarker findings this afternoon?\n(A) Yes, their panel starts at two in Hall C.\n(B) By submitting an abstract before May.\n(C) A few minor adjustments to the microscope.",
+      "explanation": "Câu hỏi phủ định xác nhận xem các nghiên cứu sinh Bristol có trình bày kết quả dấu ấn sinh học chiều nay không → chọn (A) xác nhận có và nêu rõ giờ và hội trường. (B) trả lời cách thức, (C) cụm danh từ không liên quan.",
+      "skill_tags": ["part2_negative_question"]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Could we move tomorrow's hospital budget committee meeting up by one hour?\n(A) About twelve percent of the annual budget.\n(B) In the executive boardroom.\n(C) Dr. Al-Mansoor is in surgery until ten, so that might be tough.",
+      "explanation": "Câu đề nghị đẩy sớm cuộc họp ủy ban ngân sách bệnh viện ngày mai lên một tiếng → chọn (C) từ chối gián tiếp vì bác sĩ Al-Mansoor bận phẫu thuật đến 10 giờ nên khó thực hiện. (A) bẫy lặp từ 'budget', (B) chỉ địa điểm.",
+      "skill_tags": ["part2_request", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Should I send the clinical trial consent forms to Simon Kwak or directly to the ethics board?\n(A) Yes, every participant signed the form.\n(B) Send them to Simon first so he can log the reference numbers.\n(C) For approximately three hundred volunteers.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi nên gửi phiếu đồng ý tham gia thử nghiệm lâm sàng cho Simon Kwak hay gửi thẳng tới hội đồng đạo đức → chọn (B) hướng dẫn gửi cho Simon trước để ghi nhận mã tham chiếu. (A) bẫy lặp từ 'forms/form' và Yes/No, (C) nêu số lượng tình nguyện viên.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Why haven't the quarterly wellness reimbursement claims been processed yet?\n(A) Didn't you hear? The payroll platform was down all yesterday.\n(B) Up to two hundred dollars per employee.\n(C) At the WellSpring Clinic reception desk.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do các yêu cầu hoàn tiền chăm sóc sức khỏe theo quý chưa được xử lý → chọn (A) giải thích gián tiếp rằng hệ thống tính lương bị sập suốt ngày hôm qua. (B) nêu mức hoàn tiền tối đa, (C) chỉ địa điểm.",
+      "skill_tags": ["part2_wh_why", "part2_indirect_response"]
+    }
+  ]
+}

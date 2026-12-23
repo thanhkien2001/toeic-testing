@@ -26,7 +26,7 @@ function triggerAiGeneration() {
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 <div class="lg:col-span-7 space-y-2">
                     <span class="seal-tag text-[#156153] bg-[#E3F1ED]">
-                        <Bot class="w-3.5 h-3.5" /> AI TEST GENERATION STUDIO
+                        <Bot class="w-3.5 h-3.5" /> AI Test Studio
                     </span>
                     <h1 class="font-serif text-3xl sm:text-4xl font-bold">Quản trị Đề thi &amp; Pipeline AI</h1>
                     <p class="text-sm text-[#34443E]">
@@ -40,11 +40,11 @@ function triggerAiGeneration() {
                     class="lg:col-span-5 p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[5px_5px_0_#14231F] space-y-4"
                     @submit.prevent="triggerAiGeneration"
                 >
-                    <div class="font-mono text-xs font-bold uppercase text-[#C84B28] flex items-center gap-1.5">
+                    <div class="text-xs font-bold text-[#C84B28] flex items-center gap-1.5">
                         <Sparkles class="w-4 h-4" /> Sinh bộ đề mới bằng AI Workflow
                     </div>
                     <div>
-                        <label class="block font-mono text-xs font-semibold font-bold uppercase mb-1">Chủ đề bối cảnh</label>
+                        <label class="block text-xs font-bold mb-1">Chủ đề bối cảnh</label>
                         <input
                             v-model="generateForm.theme"
                             type="text"
@@ -54,7 +54,7 @@ function triggerAiGeneration() {
                     </div>
                     <div class="grid grid-cols-2 gap-3">
                         <div>
-                            <label class="block font-mono text-xs font-semibold font-bold uppercase mb-1">Độ khó</label>
+                            <label class="block text-xs font-bold mb-1">Độ khó</label>
                             <select
                                 v-model="generateForm.difficulty"
                                 class="w-full px-3 py-2 text-sm bg-[#F7F4EE] border border-[#14231F] rounded-[4px]"
@@ -65,7 +65,7 @@ function triggerAiGeneration() {
                             </select>
                         </div>
                         <div>
-                            <label class="block font-mono text-xs font-semibold font-bold uppercase mb-1">Nhóm đề</label>
+                            <label class="block text-xs font-bold mb-1">Nhóm đề</label>
                             <input
                                 v-model="generateForm.category"
                                 type="text"
@@ -76,7 +76,7 @@ function triggerAiGeneration() {
                     <button
                         type="submit"
                         :disabled="generateForm.processing"
-                        class="btn-stamp btn-stamp-primary w-full py-2.5 text-xs font-mono uppercase"
+                        class="btn-stamp btn-stamp-primary w-full py-2.5 text-xs"
                     >
                         {{ generateForm.processing ? 'Đang khởi chạy Workflow...' : 'Chạy AI Workflow sinh đề' }}
                     </button>
@@ -87,7 +87,7 @@ function triggerAiGeneration() {
         <section class="mx-auto max-w-7xl px-4 sm:px-6 pt-10 space-y-8">
             <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] overflow-x-auto">
                 <table class="w-full text-sm">
-                    <thead class="bg-[#14231F] text-[#FFFDF9] font-mono text-xs uppercase">
+                    <thead class="bg-[#14231F] text-[#FFFDF9] text-xs font-bold">
                         <tr>
                             <th class="py-3 px-4 text-left">Bộ đề</th>
                             <th class="py-3 px-4 text-left">Trạng thái</th>
@@ -100,7 +100,7 @@ function triggerAiGeneration() {
                         <tr v-for="t in tests" :key="t.id" class="hover:bg-[#F7F4EE]">
                             <td class="py-3 px-4">
                                 <div class="font-semibold">{{ t.title }}</div>
-                                <div class="font-mono text-xs font-semibold text-[#34443E]">/{{ t.slug }}</div>
+                                <div class="text-xs font-semibold text-[#34443E]">/{{ t.slug }}</div>
                             </td>
                             <td class="py-3 px-4">
                                 <span
@@ -115,12 +115,12 @@ function triggerAiGeneration() {
                                     {{ t.status }}
                                 </span>
                             </td>
-                            <td class="py-3 px-4 text-right font-mono">{{ t.total_questions }}</td>
-                            <td class="py-3 px-4 text-right font-mono">{{ t.attempt_count }}</td>
+                            <td class="py-3 px-4 text-right font-bold tabular-nums">{{ t.total_questions }}</td>
+                            <td class="py-3 px-4 text-right font-bold tabular-nums">{{ t.attempt_count }}</td>
                             <td class="py-3 px-4 text-right">
                                 <Link
                                     :href="`/admin/tests/${t.slug}/review`"
-                                    class="inline-flex items-center gap-1 font-mono text-xs font-bold text-[#14231F] hover:text-[#C84B28]"
+                                    class="inline-flex items-center gap-1 text-xs font-extrabold text-[#14231F] hover:text-[#C84B28]"
                                 >
                                     <Eye class="w-3.5 h-3.5" /> Review
                                 </Link>
@@ -136,11 +136,11 @@ function triggerAiGeneration() {
                     <div
                         v-for="run in aiRuns"
                         :key="run.id"
-                        class="p-4 bg-[#FFFDF9] border border-[#DBD3C5] rounded-[4px] font-mono text-xs space-y-1.5"
+                        class="p-4 bg-[#FFFDF9] border border-[#DBD3C5] rounded-[4px] text-xs font-semibold tabular-nums space-y-1.5"
                     >
                         <div class="flex justify-between">
-                            <span class="font-bold">RUN #{{ run.id }} · TEST #{{ run.test_id }}</span>
-                            <span class="uppercase text-[#156153] font-bold">{{ run.status }}</span>
+                            <span class="font-extrabold">Run #{{ run.id }} · Đề #{{ run.test_id }}</span>
+                            <span class="text-[#156153] font-extrabold">{{ run.status }}</span>
                         </div>
                         <div class="text-[#34443E]">Chi phí ước tính: ${{ run.total_cost_usd }}</div>
                     </div>

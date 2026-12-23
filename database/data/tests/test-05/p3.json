@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Hello, Gareth, this is Monica Alvarez from ClearLedger Audit. We're wrapping up the third-quarter compliance review for Meridian Trust Bank's Frankfurt branch, and three vendor wire transfers are still missing supporting contracts.\nM (UK): Hi, Monica. Our Frankfurt treasury team actually archived those original contracts inside our restricted vault portal instead of the shared audit folder.\nW (US): Could you grant my team read-only portal access today? We need to sign off before Friday afternoon.\nM (UK): Certainly. I'll send your access link and upload the summary ledger before noon. Did Ingrid Solberg finish the Zurich branch's currency conversion notes yet?\nW (US): Not quite—she's finalizing the exchange-rate appendix this afternoon and will email it directly to both of us.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why is the woman calling?",
+        "options": {
+          "A": "To schedule a branch inspection in Zurich",
+          "B": "To request missing audit documentation",
+          "C": "To dispute an international wire transfer fee",
+          "D": "To open a corporate treasury account"
+        },
+        "correct_option": "B",
+        "explanation": "Monica Alvarez ở ClearLedger Audit gọi để báo ba giao dịch chuyển khoản cho nhà cung cấp còn thiếu hợp đồng đối chiếu ('three vendor wire transfers are still missing supporting contracts') và xin quyền truy cập cổng tài liệu.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 33,
+        "content": "According to the man, where are the vendor contracts currently stored?",
+        "options": {
+          "A": "In a shared audit folder",
+          "B": "At a local office in Zurich",
+          "C": "In an off-site physical archive",
+          "D": "In a restricted vault portal"
+        },
+        "correct_option": "D",
+        "explanation": "Gareth nói rõ đội ngũ ngân quỹ Frankfurt đã lưu các hợp đồng gốc vào cổng lưu trữ bảo mật giới hạn quyền truy cập thay vì thư mục kiểm toán dùng chung ('archived those original contracts inside our restricted vault portal').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 34,
+        "content": "Who is preparing the currency conversion notes?",
+        "options": {
+          "A": "Ingrid Solberg",
+          "B": "Gareth Davies",
+          "C": "Monica Alvarez",
+          "D": "A Frankfurt treasury clerk"
+        },
+        "correct_option": "A",
+        "explanation": "Gareth hỏi Ingrid Solberg đã hoàn thành ghi chú quy đổi tiền tệ của chi nhánh Zurich chưa, và Monica xác nhận cô ấy đang hoàn tất phụ lục tỷ giá trong chiều nay ('she's finalizing the exchange-rate appendix this afternoon').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Linh, have the twelve new analysts for Apex Advisory been assigned their equipment for Monday's orientation here in Vancouver?\nW (CA): Almost all of them, Samuel. IT just told me they're still holding two laptops because HR hasn't uploaded signed background-check clearances for those hires yet.\nM (AU): Wait—they both transferred internally from our Dublin office.\nW (CA): Oh, right! That means their security clearances are already active in the system. I'll email their employee ID numbers to IT right now so those laptops get imaged today.\nM (AU): Great. Meanwhile, I'll confirm Room 4B for Monday's welcome breakfast and finalize the mentor pairings.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What problem does the woman mention?",
+        "options": {
+          "A": "Monday's welcome breakfast room is double-booked",
+          "B": "Two mentor pairings have not been finalized",
+          "C": "Two new-hire laptops are still being held by IT",
+          "D": "Twelve orientation packets were sent to Dublin"
+        },
+        "correct_option": "C",
+        "explanation": "Linh cho biết bộ phận IT vẫn đang giữ lại hai máy tính xách tay vì phòng Nhân sự chưa tải lên giấy xác nhận kiểm tra lý lịch ('IT just told me they're still holding two laptops').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"Wait—they both transferred internally from our Dublin office.\"?",
+        "options": {
+          "A": "The two employees already have active security clearances",
+          "B": "The Dublin office will ship their previous laptops",
+          "C": "Monday's orientation should be moved online",
+          "D": "The two analysts will arrive later next week"
+        },
+        "correct_option": "A",
+        "explanation": "Khi Linh nói IT giữ máy vì chưa có xác nhận kiểm tra lý lịch, Samuel nhắc rằng cả hai người đều chuyển nội bộ từ văn phòng Dublin — ngụ ý họ đã có hồ sơ thẩm tra an ninh hợp lệ (Linh đáp ngay: 'That means their security clearances are already active in the system').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Reserve Room 4B for a morning breakfast",
+          "B": "Schedule a video call with the Dublin HR team",
+          "C": "Distribute mentor assignments to the analysts",
+          "D": "Send employee ID numbers to the IT department"
+        },
+        "correct_option": "D",
+        "explanation": "Linh nói ngay ở lượt thứ tư: 'I'll email their employee ID numbers to IT right now so those laptops get imaged today.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for meeting, everyone. Apex Advisory wants to lease the entire fourteenth floor of Summit Tower East here in Chicago starting October first, provided we can fit eighty workstations and two soundproof client rooms.\nM (UK): The open floor plan easily accommodates eighty desks, though installing two acoustic partitions means we'll need to upgrade the air-return ductwork first so airflow meets city code.\nW2 (AU): Good to know. Apex Advisory's managing partner, Tobias Weber, is flying in from Zurich on Thursday morning to walk through the space.\nW1 (US): Let's be ready for him. Could you draft the HVAC modification timeline by Wednesday morning, and could you put together a lease incentive comparison sheet before Thursday's tour?\nW2 (AU): Sure, I'll have the incentive sheet printed and ready in the conference room.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Relocating Summit Tower's main lobby security desk",
+          "B": "Preparing a commercial office floor for a prospective tenant",
+          "C": "Renovating an employee cafeteria in Zurich",
+          "D": "Terminating a lease agreement in downtown Chicago"
+        },
+        "correct_option": "B",
+        "explanation": "W1 mở đầu cuộc họp về việc Apex Advisory muốn thuê toàn bộ tầng 14 tòa Summit Tower East với điều kiện bố trí 80 chỗ làm việc và hai phòng cách âm, sau đó cả nhóm bàn về cải tạo hệ thống thông gió và chuẩn bị đón khách tham quan.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 39,
+        "content": "What does the man say must be done before installing acoustic partitions?",
+        "options": {
+          "A": "City building inspectors must tour the fourteenth floor",
+          "B": "Eighty existing desks must be removed from the suite",
+          "C": "The air-return ductwork must be upgraded",
+          "D": "The client must sign a long-term lease deposit"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam giải thích trước khi lắp hai vách ngăn cách âm cần nâng cấp đường ống hồi gió ('upgrade the air-return ductwork first so airflow meets city code').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What is the second woman asked to prepare before Thursday?",
+        "options": {
+          "A": "A lease incentive comparison sheet",
+          "B": "An architectural blueprint of the client rooms",
+          "C": "An HVAC modification timeline",
+          "D": "Travel arrangements from Zurich to Chicago"
+        },
+        "correct_option": "A",
+        "explanation": "W1 yêu cầu người nữ thứ hai chuẩn bị bảng so sánh ưu đãi thuê trước chuyến tham quan thứ Năm, và W2 xác nhận: 'I'll have the incentive sheet printed and ready in the conference room.'",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Hi, Ananya, this is Kevin Brooks in corporate lending. I checked my first biweekly pay stub since switching to the Gold Family medical plan, and it looks like the dental premium was deducted twice.\nW (UK): Let me pull up your payroll profile, Kevin. I see what happened—when we migrated benefits records on the first of the month, both your old single-coverage code and your new family code remained active.\nM (CA): That explains the extra seventy-five dollars. Will it be refunded on my next regular paycheck?\nW (UK): Even sooner—I'll deactivate the old code today and issue an off-cycle direct deposit refund by Friday.\nM (CA): Thanks! Do I also need to re-enroll in my transit commuter pass?\nW (UK): No, commuter benefits carry over automatically each quarter, so your transit card won't be interrupted.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why is the man calling?",
+        "options": {
+          "A": "To switch from a family plan to single coverage",
+          "B": "To update his direct deposit bank account",
+          "C": "To cancel his commuter transit pass",
+          "D": "To report a duplicate payroll deduction"
+        },
+        "correct_option": "D",
+        "explanation": "Kevin Brooks gọi để báo bảng lương hai tuần đầu tiên sau khi đổi gói bảo hiểm bị khấu trừ phí nha khoa hai lần ('the dental premium was deducted twice').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 42,
+        "content": "What caused the billing error?",
+        "options": {
+          "A": "A dental clinic submitted an invoice twice",
+          "B": "Two benefit plan codes stayed active during a migration",
+          "C": "The man submitted his enrollment form after the deadline",
+          "D": "Payroll taxes were miscalculated for corporate lending"
+        },
+        "correct_option": "B",
+        "explanation": "Ananya giải thích khi chuyển dữ liệu phúc lợi vào đầu tháng, cả mã gói cá nhân cũ lẫn mã gói gia đình mới đều còn hiệu lực ('both your old single-coverage code and your new family code remained active').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the woman say about the transit commuter pass?",
+        "options": {
+          "A": "It requires a new enrollment form each month",
+          "B": "It must be linked to the Gold Family medical plan",
+          "C": "It renews automatically every quarter",
+          "D": "It is reimbursed through an off-cycle payment"
+        },
+        "correct_option": "C",
+        "explanation": "Ananya khẳng định quyền lợi đi lại tự động gia hạn mỗi quý ('commuter benefits carry over automatically each quarter'), nên thẻ đi lại của Kevin không bị gián đoạn.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (US): Ingrid, registrations just hit eighty-five for Tobias Weber's afternoon keynote at next week's Chicago FinTech Forum. Which conference room is currently assigned to his talk?\nW (AU): Let me check the booking grid. Right now it's scheduled in the room equipped with an LED wall, which only holds sixty-five attendees.\nM (US): That'll be packed. Can we move him into the room with the livestream rig instead, since our Frankfurt and Dublin directors want to tune in remotely?\nW (AU): Unfortunately, that room is reserved for a banking regulation panel all afternoon. Let's switch the keynote to the room with dual projectors instead—it seats plenty of people.\nM (US): Good call. I'll ask the venue coordinator to place extra check-in tables outside the entrance.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Chicago FinTech Forum — Conference Rooms",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Room</th><th>Floor</th><th>Seating Capacity</th><th>AV Equipment</th></tr></thead><tbody><tr><td>Lakeview Hall</td><td>2nd</td><td>120</td><td>Dual Projectors</td></tr><tr><td>Dearborn Suite</td><td>3rd</td><td>65</td><td>LED Wall</td></tr><tr><td>Monroe Room</td><td>3rd</td><td>40</td><td>Conference Mic</td></tr><tr><td>Wabash Theater</td><td>4th</td><td>180</td><td>Livestream Rig</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "What problem do the speakers discuss regarding the keynote session?",
+        "options": {
+          "A": "Registered attendance exceeds the assigned room's capacity",
+          "B": "The keynote speaker's flight from Frankfurt was delayed",
+          "C": "The livestream equipment requires urgent repairs",
+          "D": "A banking regulation panel was canceled unexpectedly"
+        },
+        "correct_option": "A",
+        "explanation": "Lượt đăng ký bài phát biểu chính đã đạt 85 người nhưng phòng được phân hiện tại chỉ chứa tối đa 65 người ('registrations just hit eighty-five... only holds sixty-five attendees').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. Which room will host the keynote session?",
+        "options": {
+          "A": "Dearborn Suite",
+          "B": "Monroe Room",
+          "C": "Lakeview Hall",
+          "D": "Wabash Theater"
+        },
+        "correct_option": "C",
+        "explanation": "Ingrid đề xuất chuyển bài phát biểu sang phòng có máy chiếu đôi ('switch the keynote to the room with dual projectors instead'). Tra bảng: thiết bị AV 'Dual Projectors' tương ứng với phòng Lakeview Hall (tầng 2, sức chứa 120 chỗ, đủ cho 85 người).",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "What does the man offer to arrange with the venue coordinator?",
+        "options": {
+          "A": "Testing the dual projectors before lunch",
+          "B": "Printing directional signs for the fourth floor",
+          "C": "Setting up a remote video feed to Dublin",
+          "D": "Placing additional check-in tables outside the entrance"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nam nói: 'I'll ask the venue coordinator to place extra check-in tables outside the entrance.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Thanks for seeing me, Gareth. As our logistics firm expands into Vancouver, we need a multi-currency business checking account at Meridian Trust Bank before Friday so we can pay Canadian customs brokers.\nM (UK): Welcome to our Dublin branch, Ingrid. I'd be glad to help set that up, though standard international entity verification usually takes seven business days.\nW (CA): We've maintained a commercial credit line with your Zurich branch for six years.\nM (UK): Oh, in that case, our compliance team can pull your verified corporate profile directly from the Zurich registry and clear the Vancouver account within twenty-four hours.\nW (CA): That's a huge relief. What paperwork do you need from me today?\nM (UK): Just one signature—I'll email the single-page signatory authorization form right after we wrap up.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "Why is the woman visiting the bank?",
+        "options": {
+          "A": "To apply for a six-year commercial loan",
+          "B": "To open a multi-currency business account",
+          "C": "To dispute a Canadian customs charge",
+          "D": "To close an inactive branch account in Zurich"
+        },
+        "correct_option": "B",
+        "explanation": "Ingrid nói ngay câu đầu: công ty cần mở tài khoản thanh toán doanh nghiệp đa tiền tệ tại Meridian Trust Bank trước thứ Sáu để trả phí môi giới hải quan Canada.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the woman imply when she says, \"We've maintained a commercial credit line with your Zurich branch for six years.\"?",
+        "options": {
+          "A": "Her company's verification could be completed more quickly",
+          "B": "She expects a lower monthly maintenance fee",
+          "C": "The Zurich branch has better foreign exchange rates",
+          "D": "Her firm needs to increase its current borrowing limit"
+        },
+        "correct_option": "A",
+        "explanation": "Khi Gareth nói quy trình xác minh doanh nghiệp quốc tế thường mất 7 ngày làm việc, Ingrid nhắc rằng công ty đã duy trì hạn mức tín dụng thương mại 6 năm tại chi nhánh Zurich — ngụ ý hồ sơ công ty đã được ngân hàng xác minh từ trước nên có thể rút ngắn thời gian duyệt (Gareth lập tức đáp có thể duyệt trong 24 giờ).",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "What will the man send to the woman after the meeting?",
+        "options": {
+          "A": "A currency fee schedule for Vancouver",
+          "B": "A list of approved Canadian customs brokers",
+          "C": "A signatory authorization form",
+          "D": "A copy of her Zurich credit agreement"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối Gareth nói: 'I'll email the single-page signatory authorization form right after we wrap up.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Morning, everyone. Our draft second-quarter compliance audit report for Meridian Trust Bank is due to their board in Frankfurt this Wednesday, and two sections are still open.\nW (CA): I finished reconciling the corporate bond holdings yesterday. The only issue I spotted was three travel expense reimbursements missing itemized hotel receipts—nothing material, just needs a procedural note.\nM2 (AU): Sorry for the delay on my end—I haven't locked in the software depreciation schedule yet because Apex Advisory hasn't confirmed the purchase dates for two server licenses.\nM1 (US): Please call Apex Advisory's procurement desk this morning so you can close that schedule before lunch.\nW (CA): And as soon as he updates the spreadsheet, I'll draft the final executive summary.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What are the speakers preparing for Wednesday?",
+        "options": {
+          "A": "A staff training workshop on tax compliance",
+          "B": "A software procurement budget for Frankfurt",
+          "C": "A corporate bond offering for Apex Advisory",
+          "D": "A quarterly audit report for a bank's board"
+        },
+        "correct_option": "D",
+        "explanation": "M1 nêu rõ ngay đầu cuộc họp: dự thảo báo cáo kiểm toán tuân thủ quý hai cho hội đồng quản trị Meridian Trust Bank tại Frankfurt phải nộp vào thứ Tư này.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 51,
+        "content": "What minor issue did the woman find in the expense records?",
+        "options": {
+          "A": "Two bond transactions had incorrect dates",
+          "B": "Three hotel reimbursements lacked itemized receipts",
+          "C": "A software license was billed to the wrong branch",
+          "D": "Several Frankfurt travel claims exceeded policy limits"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ báo cáo đã phát hiện ba khoản hoàn trả chi phí công tác thiếu hóa đơn khách sạn chi tiết ('three travel expense reimbursements missing itemized hotel receipts').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 52,
+        "content": "What is the second man instructed to do this morning?",
+        "options": {
+          "A": "Call a vendor's procurement department",
+          "B": "Draft the final executive summary",
+          "C": "Reconcile the bank's bond portfolio",
+          "D": "Collect missing hotel receipts from staff"
+        },
+        "correct_option": "A",
+        "explanation": "M1 yêu cầu M2 gọi cho bộ phận mua sắm của Apex Advisory sáng nay ('call Apex Advisory's procurement desk this morning') để chốt lịch khấu hao phần mềm trước bữa trưa.",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Kevin, what did you think of our top candidates for the senior payroll analyst opening at Apex Advisory in Zurich?\nM (US): Monica Alvarez stood out immediately. She has eight years of multi-country payroll experience and caught the statutory tax miscalculation in our case study within five minutes.\nW (AU): She's clearly our strongest technical match. My only hesitation is that her current employer requires six weeks' notice, whereas our fourth-quarter payroll migration begins in three weeks.\nM (US): True, though our Dublin payroll lead mentioned she could cover the first three weeks of the migration until Monica starts.\nW (AU): That solves the gap cleanly. Let me confirm availability with the Dublin office manager before I send Monica the formal offer tomorrow.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What position are the speakers hiring for?",
+        "options": {
+          "A": "Dublin office manager",
+          "B": "Corporate tax auditor",
+          "C": "Senior payroll analyst",
+          "D": "Software migration lead"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ mở đầu bằng câu hỏi đánh giá ứng viên cho vị trí chuyên viên phân tích tiền lương cấp cao ('the senior payroll analyst opening at Apex Advisory in Zurich').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 54,
+        "content": "What concern does the woman raise about Monica Alvarez?",
+        "options": {
+          "A": "She lacks experience with multi-country payroll systems",
+          "B": "She missed a tax error during the interview case study",
+          "C": "She prefers working remotely from Dublin",
+          "D": "Her required notice period overlaps with a project start"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ băn khoăn vì công ty hiện tại của Monica yêu cầu báo trước 6 tuần trong khi đợt chuyển đổi hệ thống lương quý 4 bắt đầu sau 3 tuần nữa ('six weeks' notice, whereas our fourth-quarter payroll migration begins in three weeks').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 55,
+        "content": "What does the woman say she will do before sending an offer?",
+        "options": {
+          "A": "Negotiate a shorter notice period with Monica",
+          "B": "Check staffing availability with the Dublin office manager",
+          "C": "Postpone the fourth-quarter payroll migration",
+          "D": "Ask Kevin to prepare a second case study"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối người nữ nói: 'Let me confirm availability with the Dublin office manager before I send Monica the formal offer tomorrow.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (CA): Hello, is this Ananya Rao at Summit Towers Leasing? This is Samuel Boateng from PeopleFirst HR in Vancouver. We're outgrowing our current suite and looking for a larger office.\nW (US): Hi, Samuel. Tell me what size and budget you're aiming for.\nM (CA): We need at least three thousand square feet for twenty-five recruiters and private interview rooms, while keeping monthly rent under ten thousand dollars.\nW (US): Let's see—we have an eighth-floor suite that meets both your size target and your budget, and it already has two glass-walled interview booths built in.\nM (CA): That sounds ideal. Are underground parking spaces included at that monthly rate?\nW (US): Two reserved stalls come with the lease, and you can add extra passes at a tenant discount. Would you like to tour it tomorrow at ten?",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Summit Towers Leasing — Available Office Suites",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Suite</th><th>Floor</th><th>Area (sq ft)</th><th>Monthly Rent</th></tr></thead><tbody><tr><td>Suite 610</td><td>6th</td><td>2,400</td><td>$6,800</td></tr><tr><td>Suite 820</td><td>8th</td><td>3,500</td><td>$9,500</td></tr><tr><td>Suite 1105</td><td>11th</td><td>4,200</td><td>$11,400</td></tr><tr><td>Suite 1400</td><td>14th</td><td>5,800</td><td>$15,200</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Why is the man calling?",
+        "options": {
+          "A": "To inquire about leasing a larger office space",
+          "B": "To renew an existing parking pass contract",
+          "C": "To schedule repairs on two glass interview booths",
+          "D": "To request a rent reduction on his current suite"
+        },
+        "correct_option": "A",
+        "explanation": "Samuel Boateng ở PeopleFirst HR gọi cho Ananya Rao tại Summit Towers Leasing vì văn phòng hiện tại quá chật và công ty đang tìm thuê một văn phòng lớn hơn ('looking for a larger office').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. Which suite best meets the man's requirements?",
+        "options": {
+          "A": "Suite 610",
+          "B": "Suite 820",
+          "C": "Suite 1105",
+          "D": "Suite 1400"
+        },
+        "correct_option": "B",
+        "explanation": "Samuel cần diện tích tối thiểu 3.000 feet vuông và tiền thuê hàng tháng dưới 10.000 USD; Ananya giới thiệu văn phòng ở tầng 8 đáp ứng cả hai điều kiện ('an eighth-floor suite that meets both your size target and your budget'). Tra bảng: tầng 8 là Suite 820 (3.500 sq ft, $9,500/tháng).",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "What does the woman say about parking?",
+        "options": {
+          "A": "Underground stalls are billed separately for all tenants",
+          "B": "Recruiters must use a nearby public parking garage",
+          "C": "Parking spaces are only available on the eleventh floor",
+          "D": "Two reserved spaces are included in the lease"
+        },
+        "correct_option": "D",
+        "explanation": "Ananya trả lời hợp đồng thuê đã bao gồm hai chỗ đỗ xe đặt trước ('Two reserved stalls come with the lease') và có thể mua thêm vé tháng theo giá ưu đãi cho khách thuê.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (UK): Ingrid, the print vendor just delivered all three hundred lanyards for tomorrow's Apex Advisory Networking Summit here in Dublin, and we have a small problem.\nW (AU): Don't tell me they misspelled the company name again, Gareth.\nM (UK): Not the spelling—the QR codes on the twenty-five VIP speaker badges link to last year's conference schedule instead of this year's mobile app.\nW (AU): Oh no! Check-in opens at eight tomorrow morning. Can the printer possibly fix and reprint twenty-five badges in time?\nM (UK): Our graphic designer is already waiting by the press with the corrected file.\nW (AU): What a relief! While we wait for the courier, I'll check the VIP gift bags to make sure the complimentary transit cards are inside.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "What problem does the man report?",
+        "options": {
+          "A": "The print vendor delivered too few lanyards",
+          "B": "The company name was misspelled on the badges",
+          "C": "The QR codes on speaker badges link to an outdated schedule",
+          "D": "The conference mobile app is currently offline"
+        },
+        "correct_option": "C",
+        "explanation": "Gareth báo mã QR trên 25 thẻ diễn giả VIP dẫn tới lịch hội nghị năm ngoái thay vì ứng dụng năm nay ('the QR codes on the twenty-five VIP speaker badges link to last year's conference schedule').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the man imply when he says, \"Our graphic designer is already waiting by the press with the corrected file.\"?",
+        "options": {
+          "A": "The graphic designer caused the original printing error",
+          "B": "Check-in will need to be delayed until nine o'clock",
+          "C": "The VIP speakers will receive digital badges instead",
+          "D": "The updated badges will be reprinted in time for the event"
+        },
+        "correct_option": "D",
+        "explanation": "Khi Ingrid lo lắng hỏi liệu nhà in có kịp sửa và in lại 25 thẻ trước giờ đón khách 8h sáng mai không, Gareth trả lời nhà thiết kế đồ họa đang đứng chờ sẵn bên máy in với tệp đã sửa — ngụ ý việc in lại sẽ hoàn thành kịp thời (Ingrid đáp ngay: 'What a relief! While we wait for the courier...').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What will the woman check while waiting for the courier?",
+        "options": {
+          "A": "Whether complimentary transit cards are in the VIP gift bags",
+          "B": "Whether all three hundred lanyards have matching clips",
+          "C": "Whether the registration tablets connect to the Wi-Fi",
+          "D": "Whether the keynote speaker has arrived in Dublin"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối Ingrid nói sẽ kiểm tra các túi quà VIP để chắc chắn thẻ đi lại miễn phí đã được bỏ vào bên trong ('I'll check the VIP gift bags to make sure the complimentary transit cards are inside').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (UK): Let's finalize Tuesday's onboarding workshop in Chicago for the fifteen newly hired financial analysts. Ananya, is the health benefits presentation ready?\nW2 (US): Yes! I updated the slides to explain the new vision-care reimbursement and dental network options, and I'll collect their signed enrollment forms during the afternoon break.\nM (CA): Great. Right after lunch, I'll hand out encrypted security tokens and walk everyone through setting up multi-factor authentication for the payroll portal.\nW1 (UK): One quick room update—after lunch we're moving from the training lab to the tenth-floor boardroom because maintenance scheduled carpet cleaning in the lab.\nW2 (US): Thanks for the heads-up. Should we mention that at morning check-in?\nW1 (UK): Yes, and I'll tape directional signs beside the elevators as well.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "Who are the speakers preparing a workshop for?",
+        "options": {
+          "A": "Executive conference moderators",
+          "B": "Newly hired financial analysts",
+          "C": "Regional IT support technicians",
+          "D": "External financial auditors"
+        },
+        "correct_option": "B",
+        "explanation": "W1 nêu rõ ngay câu đầu: chuẩn bị buổi hội thảo định hướng ngày thứ Ba tại Chicago cho 15 chuyên viên phân tích tài chính mới tuyển ('the fifteen newly hired financial analysts').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 63,
+        "content": "What will the man do right after lunch?",
+        "options": {
+          "A": "Help attendees set up multi-factor login security",
+          "B": "Collect signed dental enrollment forms",
+          "C": "Present updates on vision-care reimbursement",
+          "D": "Tape directional signs beside the tenth-floor elevators"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nói ngay sau bữa trưa anh ấy sẽ phát thiết bị bảo mật mã hóa và hướng dẫn mọi người cài đặt xác thực đa yếu tố cho cổng lương ('hand out encrypted security tokens and walk everyone through setting up multi-factor authentication for the payroll portal').",
+        "skill_tags": ["part3_three_speakers", "part3_next_action"]
+      },
+      {
+        "question_number": 64,
+        "content": "Why is the afternoon session moving to a different room?",
+        "options": {
+          "A": "The tenth-floor boardroom has larger presentation screens",
+          "B": "Another department reserved the training lab by mistake",
+          "C": "Carpet cleaning is scheduled in the training lab",
+          "D": "The morning group exceeded the lab's seating capacity"
+        },
+        "correct_option": "C",
+        "explanation": "W1 giải thích buổi chiều phải chuyển từ phòng thực hành lên phòng họp tầng 10 vì bộ phận bảo trì đã lên lịch giặt thảm tại phòng thực hành ('maintenance scheduled carpet cleaning in the lab').",
+        "skill_tags": ["part3_three_speakers", "part3_reason"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Hi, Monica, this is Tobias Weber calling from ClearLedger Audit. Thanks for sending over the third-quarter engagement details for your Vancouver headquarters.\nW (UK): Of course, Tobias. As I noted in my email, our board just acquired a small logistics subsidiary in Chicago last month, and I'm worried auditing their books will push us above our original flat-rate fee.\nM (AU): Normally a subsidiary adds about ten hours of fieldwork. However, I saw in your systems memo that the Chicago unit already runs on the exact same cloud accounting platform as your headquarters, so data extraction will be automated.\nW (UK): That should save your team quite a bit of manual entry.\nM (AU): Exactly—so we can absorb the subsidiary review under your current retainer, provided your controller uploads the combined trial balance by October fifth.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "Why is the woman concerned about the upcoming audit?",
+        "options": {
+          "A": "Her headquarters in Vancouver is switching accounting software",
+          "B": "The third-quarter trial balance may contain calculation errors",
+          "C": "Her controller will be away on leave in early October",
+          "D": "A recent acquisition might increase the audit fee"
+        },
+        "correct_option": "D",
+        "explanation": "Monica lo ngại việc công ty vừa mua lại một công ty con ở Chicago tháng trước sẽ làm chi phí kiểm toán vượt quá mức phí trọn gói ban đầu ('worried auditing their books will push us above our original flat-rate fee').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the woman imply when she says, \"That should save your team quite a bit of manual entry.\"?",
+        "options": {
+          "A": "Her Chicago staff will audit their own records",
+          "B": "The audit report can be delivered ten days early",
+          "C": "The added scope may not require an extra charge",
+          "D": "ClearLedger Audit should upgrade its cloud software"
+        },
+        "correct_option": "C",
+        "explanation": "Khi Tobias giải thích đơn vị ở Chicago dùng chung nền tảng kế toán đám mây nên việc trích xuất dữ liệu sẽ tự động hóa, Monica nói điều đó giúp nhóm kiểm toán đỡ phải nhập liệu thủ công nhiều — ngụ ý phần việc tăng thêm có thể không cần tính thêm phí (Tobias xác nhận ngay: 'we can absorb the subsidiary review under your current retainer').",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 67,
+        "content": "What condition does the man set for keeping the current retainer rate?",
+        "options": {
+          "A": "The Chicago subsidiary must sign a separate contract",
+          "B": "A combined trial balance must be uploaded by October 5",
+          "C": "Ten hours of fieldwork must be completed remotely",
+          "D": "The Vancouver board must approve the systems memo"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối Tobias nêu điều kiện để giữ nguyên mức phí trọn gói hiện tại: kế toán trưởng của công ty phải tải lên bảng cân đối thử hợp nhất trước ngày 5 tháng 10 ('provided your controller uploads the combined trial balance by October fifth').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (CA): Kevin, Gareth Davies just texted from his train out of Zurich—signal maintenance has delayed him by forty-five minutes.\nM (US): Oh no, isn't Gareth moderating the eleven-thirty session on bank liquidity and audit readiness here at the Frankfurt conference?\nW (CA): He is, though his train still arrives at eleven, so we don't need to reschedule the panel. He did ask if the technician in his assigned room could test his slides fifteen minutes early.\nM (US): Sure, I'll walk over to that room right now and brief the AV technician so everything is queued up before Gareth gets here.\nW (CA): Thanks! Meanwhile, I'll update the speaker check-in sheet so the lobby volunteers know to expect him closer to eleven-fifteen.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Frankfurt Executive Leadership Conference — Morning Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Session</th><th>Moderator</th><th>Room</th></tr></thead><tbody><tr><td>9:00 A.M.</td><td>Commercial Real Estate Trends</td><td>Tobias Weber</td><td>Rhine Hall</td></tr><tr><td>10:15 A.M.</td><td>Cross-Border Payroll Compliance</td><td>Linh Tran</td><td>Mainz Room</td></tr><tr><td>11:30 A.M.</td><td>Bank Liquidity &amp; Audit Readiness</td><td>Gareth Davies</td><td>Taunus Suite</td></tr><tr><td>12:45 P.M.</td><td>Networking Luncheon</td><td>Ananya Rao</td><td>Atrium Terrace</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why will Gareth Davies arrive later than expected?",
+        "options": {
+          "A": "His train from Zurich was delayed",
+          "B": "He is reviewing slides at another conference",
+          "C": "His flight into Frankfurt was canceled",
+          "D": "He had to attend an audit meeting first"
+        },
+        "correct_option": "A",
+        "explanation": "Người nữ báo Gareth Davies vừa nhắn tin từ chuyến tàu xuất phát ở Zurich cho biết công tác bảo trì tín hiệu đã làm tàu chậm 45 phút ('signal maintenance has delayed him by forty-five minutes').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which room will the man go to next?",
+        "options": {
+          "A": "Rhine Hall",
+          "B": "Mainz Room",
+          "C": "Atrium Terrace",
+          "D": "Taunus Suite"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam xác nhận Gareth điều phối phiên lúc 11h30 về thanh khoản ngân hàng và kiểm toán, rồi nói sẽ đi thẳng sang phòng đó ngay để dặn kỹ thuật viên AV kiểm tra slide trước ('I'll walk over to that room right now'). Tra bảng: phiên 11:30 A.M. 'Bank Liquidity & Audit Readiness' do Gareth Davies điều phối diễn ra tại Taunus Suite.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Meet Gareth Davies at the train station",
+          "B": "Move the networking luncheon to twelve-thirty",
+          "C": "Update the speaker check-in sheet for volunteers",
+          "D": "Email a revised schedule to conference attendees"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối người nữ nói: 'I'll update the speaker check-in sheet so the lobby volunteers know to expect him closer to eleven-fifteen.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

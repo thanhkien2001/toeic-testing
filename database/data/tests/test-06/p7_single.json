@@ -1,0 +1,509 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — WellSpring Clinic North Pavilion HVAC Upgrade",
+        "content": "<div class=\"notice-box\"><p><strong>WELLSPRING CLINIC MINNEAPOLIS — PATIENT &amp; PHARMACY OPERATIONS NOTICE</strong><br><em>Temporary Outpatient Relocation &amp; Sterile Dispensing Protocol</em></p><p>From <strong>Monday, June 8, through Friday, June 12</strong>, WellSpring Clinic will upgrade its laminar-flow air filtration and automated tablet-dispensing robotics in the North Pavilion. Throughout this five-day shutdown, routine outpatient prescription pickups, preventive wellness screenings, and standard blood draws will relocate to the <strong>South Annex (Ground Level, Suite 104)</strong>, where manual verification is expected to add 25 to 35 minutes to average check-in times.</p><p><strong>Cold-Chain &amp; Sterile Exemption:</strong> Patients scheduled to collect compounded sterile infusions or temperature-sensitive oncology biologics—fulfilled in partnership with CarePoint Pharmacy—will continue checking in at North Pavilion Desk B, provided their prescribing physician transmits an electronic priority-dispensing flag <strong>at least four hours prior to arrival</strong>. Walk-in arrivals lacking digital clearance will be redirected to Suite 104 and face a 40-minute delay for cold-chain courier transfer.</p><p>WellSpring Clinic will waive parking validation fees strictly for patients whose pre-booked morning appointments at the North Pavilion were shifted past 1:00 P.M. due to the ventilation upgrade. Direct scheduling questions to Patient Operations Coordinator Grace Osei at extension 4410.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Which patients are permitted to keep checking in at North Pavilion Desk B from June 8 to June 12?",
+        "options": {
+          "A": "Patients arriving after 1:00 P.M. for routine wellness screenings",
+          "B": "Walk-in outpatients picking up standard blood-draw lab requisitions",
+          "C": "Patients collecting temperature-sensitive cancer biologics or sterile infusions with advance digital clearance",
+          "D": "All CarePoint Pharmacy members holding pre-booked morning parking validations"
+        },
+        "correct_option": "C",
+        "explanation": "Mục Cold-Chain & Sterile Exemption nêu rõ bệnh nhân nhận thuốc truyền vô trùng hoặc sinh phẩm ung thư nhạy cảm nhiệt độ vẫn làm thủ tục tại North Pavilion Desk B với điều kiện bác sĩ kê đơn gửi cờ ưu tiên điện tử trước giờ đến tối thiểu 4 tiếng ('compounded sterile infusions or temperature-sensitive oncology biologics ... provided their prescribing physician transmits an electronic priority-dispensing flag at least four hours prior to arrival'). Phương án D là bẫy vì thẻ đỗ xe chỉ liên quan đến việc miễn phí gửi xe cho lịch hẹn bị lùi sang chiều.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 148,
+        "content": "Under what condition will WellSpring Clinic waive parking charges?",
+        "options": {
+          "A": "When a patient's previously scheduled morning visit is delayed into the afternoon by the upgrade",
+          "B": "When check-in wait times at the South Annex exceed thirty-five minutes",
+          "C": "When a CarePoint Pharmacy courier arrives late with a refrigerated infusion",
+          "D": "When a prescribing physician forgets to submit an electronic priority-dispensing flag"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn cuối ghi rõ: 'WellSpring Clinic will waive parking validation fees strictly for patients whose pre-booked morning appointments at the North Pavilion were shifted past 1:00 P.M. due to the ventilation upgrade.' — chỉ miễn phí đỗ xe cho bệnh nhân có lịch hẹn buổi sáng đặt trước bị dời sang sau 1:00 chiều do đợt nâng cấp hệ thống thông gió.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "advertisement",
+        "title": "Advertisement — St. Jude Medical Supply CryoVault Pro Bundle",
+        "content": "<p><strong>SAFEGUARD BIOLOGICS WITH ZERO THERMAL DRIFT — ST. JUDE MEDICAL SUPPLY</strong></p><p>Expanding cold-chain storage across outpatient clinics or clinical research pharmacies? Headquartered in <strong>Minneapolis</strong> with newly commissioned calibration hubs in <strong>Bristol</strong> and <strong>Stockholm</strong>, St. Jude Medical Supply introduces the <strong>CryoVault Pro</strong> monitoring suite—combining NIST-traceable wireless probes, automated excursion alerts, and quarterly preventive sensor recalibration built for hospital pharmacies and biomedical labs.</p><ul><li><strong>Audit-Ready Traceability:</strong> Continuous cloud logs satisfy European Medicines Agency and FDA stability audits.</li><li><strong>Year-End Procurement Incentive:</strong> Healthcare facilities executing a minimum <strong>36-month managed-calibration agreement</strong> by <strong>November 30</strong> using code <strong>SJ-CRYO36</strong> receive up to <strong>$12,500 in complimentary probe installation</strong> plus <strong>two backup cryogenic data loggers</strong> per clinic site.</li><li><strong>Site Readiness Assessment:</strong> Schedule a complimentary refrigeration audit at stjudemedical.com/cryovault-pro (institutional email verification required).</li></ul><p><em>Offer Terms: Installation credits apply exclusively to initial hardware mounting and validation completed within 60 days of contract execution; credits cannot be redeemed against monthly telemetry subscription fees or emergency weekend courier replacements. Offer valid for accredited clinics and hospital networks in North America and Europe; excludes third-party wholesale distributors.</em></p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is stated about the promotional installation credits advertised by St. Jude Medical Supply?",
+        "options": {
+          "A": "They automatically reduce recurring monthly telemetry subscription invoices.",
+          "B": "They cover emergency weekend replacements shipped via medical courier.",
+          "C": "They may be claimed by third-party wholesale distributors across Europe.",
+          "D": "They are restricted to initial setup and validation completed within two months of signing."
+        },
+        "correct_option": "D",
+        "explanation": "Phần Offer Terms nêu rõ: 'Installation credits apply exclusively to initial hardware mounting and validation completed within 60 days of contract execution; credits cannot be redeemed against monthly telemetry subscription fees or emergency weekend courier replacements.' Ngoài ra ưu đãi loại trừ nhà phân phối bán buôn bên thứ ba ('excludes third-party wholesale distributors'). Vì vậy A, B, C đều sai và D diễn giải đúng mốc 60 ngày (two months).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 150,
+        "content": "How can a clinic qualify for the two complimentary backup cryogenic data loggers?",
+        "options": {
+          "A": "Book a preventive calibration visit at the Bristol or Stockholm depot",
+          "B": "Commit to a three-year managed-calibration contract before the end of November",
+          "C": "Complete an FDA stability audit prior to requesting a site assessment",
+          "D": "Order wireless probes for both inpatient wards and retail pharmacy counters"
+        },
+        "correct_option": "B",
+        "explanation": "Mục Year-End Procurement Incentive nêu rõ điều kiện nhận 2 bộ ghi dữ liệu dự phòng miễn phí là: 'executing a minimum 36-month managed-calibration agreement by November 30' (ký hợp đồng hiệu chuẩn tối thiểu 36 tháng — tức 3 năm — trước ngày 30/11).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — Basel EuroAirport Biologics Customs Hold",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Carlos Mendez (7:42 A.M.):</span> Audrey, our overnight air consignment from Osaka—twelve thermal shippers containing BioNova's reagent assay kits—was just pulled into quarantine inspection at Basel EuroAirport. Our broker declared tariff code 3822.19, but the customs officer suspects the pre-filled microfluidic cartridges fall under a stricter medical-device duty bracket.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Audrey Laurent (7:46 A.M.):</span> If those kits sit in tarmac storage past noon, WellSpring Clinic's multi-center trial in Minneapolis will miss Friday's baseline dosing window. Didn't Takumi Ito send us the Swissmedic classification ruling from February's shipment?</div><div class=\"chat-msg\"><span class=\"sender\">Carlos Mendez (7:49 A.M.):</span> Checking our compliance folder now. I pulled the February ruling, though it cites the Gen-1 reagent tray. The Gen-2 cartridges in today's shipment only modified the outer polymer blister pack—the internal assay chemistry and microfluidic channels are unchanged. I'll call Takumi in Osaka right away to email a notarized engineering declaration verifying functional equivalence.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Audrey Laurent (7:52 A.M.):</span> Good call. Copy me as soon as you transmit the amended dossier to customs—I'll ask Dr. Miriam Al-Mansoor's lab team to keep Cryo-Bay 3 pre-chilled so we can inspect the temperature loggers the instant the courier clears the gate.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why has the overnight shipment from Osaka been held at Basel EuroAirport?",
+        "options": {
+          "A": "An inspection officer questioned the tariff classification declared for the cartridges.",
+          "B": "The customs broker omitted the Swissmedic clearance certificate from the parcel.",
+          "C": "Several thermal shippers experienced temperature spikes during the flight.",
+          "D": "WellSpring Clinic postponed its Minneapolis trial dosing until next week."
+        },
+        "correct_option": "A",
+        "explanation": "Lúc 7:42 A.M., Carlos báo: 'Our broker declared tariff code 3822.19, but the customs officer suspects the pre-filled microfluidic cartridges fall under a stricter medical-device duty bracket.' — cán bộ hải quan nghi ngờ mã phân loại thuế quan đã khai báo cho hộp mực vi lưu.",
+        "skill_tags": ["part7_chat_purpose", "part7_paraphrase"]
+      },
+      {
+        "question_number": 152,
+        "content": "What does Mr. Mendez plan to request from Takumi Ito?",
+        "options": {
+          "A": "A discounted invoice reflecting February pricing for Gen-1 reagent trays",
+          "B": "Authorization to reroute the twelve thermal shippers directly to Minneapolis",
+          "C": "Formal engineering documentation verifying that the updated packaging contains unchanged internal components",
+          "D": "Confirmation that Dr. Al-Mansoor's lab has already pre-chilled Cryo-Bay 3"
+        },
+        "correct_option": "C",
+        "explanation": "Lúc 7:49 A.M., Carlos giải thích mẫu Gen-2 chỉ thay đổi lớp vỉ polymer bên ngoài, còn hóa chất và kênh vi lưu bên trong không đổi ('only modified the outer polymer blister pack—the internal assay chemistry and microfluidic channels are unchanged') và nói sẽ gọi Takumi gửi 'a notarized engineering declaration verifying functional equivalence' (văn bản kỹ thuật có công chứng xác nhận tính tương đương chức năng).",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — CarePoint Pharmacy RxCore v6 Dispensing Cutover",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Fiona McAllister &lt;f.mcallister@carepointrx.co.uk&gt;<br><strong>To:</strong> Regional Pharmacy Directors &amp; Chief Medical Officers (Bristol, Stockholm, Minneapolis)<br><strong>Cc:</strong> Henrik Nyman &lt;h.nyman@helvetiadiagnostics.ch&gt;<br><strong>Date:</strong> September 3<br><strong>Subject:</strong> Mandatory Dispensing Freeze &amp; Cutover Protocol — RxCore v6 Migration</div><p>Colleagues,</p><p>Following four months of parallel compliance testing alongside Helvetia Diagnostics, CarePoint Pharmacy will decommission its legacy dispensing ledger (PharmTrack v2) and execute the final production cutover to <strong>RxCore v6</strong> over the weekend of <strong>September 19–20</strong>.</p><p>A strict prescription-queue freeze takes effect <strong>Friday, September 18 at 19:00 GMT</strong>. Any controlled-substance renewals, compounded dosage modifications, or insurer prior-authorization overrides not finalized prior to that cutoff must be logged on serialized paper downtime vouchers and batch-entered once RxCore v6 enters live operation at 07:00 GMT on Monday, September 21.</p><p>Please note an essential data-retention distinction: only active patient medication profiles and dispensing records from the past <strong>24 months</strong> will migrate into the live RxCore v6 workspace. Historical prescription ledgers from earlier years will not transfer into the active dispensing interface; instead, they will remain accessible in read-only mode inside Helvetia Diagnostics' encrypted compliance vault to satisfy national health-authority audits.</p><p>Because our Bristol and Stockholm dispensaries process the highest daily volume of automated robotic blister-packaging orders, Henrik Nyman's systems engineering team will staff a dedicated live triage bridge for those two hubs throughout Monday morning. Pharmacists in Minneapolis should submit routine role-permission or label-printer queries via the internal IT HelpDesk portal. Finally, all lead pharmacists must certify by <strong>Wednesday, September 16 at 17:00 GMT</strong> that active staff have enrolled their biometric smartcards; accounts lacking verified smartcards will be provisionally locked during cutover to preserve regulatory compliance.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "How should pharmacists handle urgent compounded dosage changes requested on Saturday, September 19?",
+        "options": {
+          "A": "Process them directly inside PharmTrack v2 prior to Monday at 07:00 GMT",
+          "B": "Document them on paper backup vouchers for bulk entry once RxCore v6 launches",
+          "C": "Report them immediately to the live triage bridge staffed by Henrik Nyman's team",
+          "D": "Store them inside Helvetia Diagnostics' encrypted compliance vault"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2 quy định lệnh đóng băng hàng đợi đơn thuốc bắt đầu từ 19:00 GMT thứ Sáu 18/9; mọi điều chỉnh liều pha chế chưa chốt trước mốc đó 'must be logged on serialized paper downtime vouchers and batch-entered once RxCore v6 enters live operation at 07:00 GMT on Monday, September 21'.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 154,
+        "content": "What is indicated about prescription records from three years ago?",
+        "options": {
+          "A": "They will be permanently purged once PharmTrack v2 is retired.",
+          "B": "Only lead pharmacists in Bristol and Stockholm will be able to edit them.",
+          "C": "Regional directors must print them onto downtime vouchers before September 16.",
+          "D": "They will be preserved outside the live RxCore v6 interface for read-only audit inspection."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 3 nêu chỉ hồ sơ trong 24 tháng (2 năm) gần nhất được chuyển vào hệ thống RxCore v6 đang hoạt động; hồ sơ từ các năm trước đó (như cách đây 3 năm) 'will not transfer into the active dispensing interface; instead, they will remain accessible in read-only mode inside Helvetia Diagnostics' encrypted compliance vault to satisfy national health-authority audits'.",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 155,
+        "content": "What will happen if a pharmacy staff member fails to enroll a biometric smartcard by September 16?",
+        "options": {
+          "A": "The staff member's system account will be temporarily suspended during the migration.",
+          "B": "The employee's dispensary will delay its cutover until the following weekend.",
+          "C": "The employee will be required to route blister-packaging orders through Minneapolis.",
+          "D": "The staff member will lose read-only access to the compliance vault permanently."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối email viết: 'accounts lacking verified smartcards will be provisionally locked during cutover to preserve regulatory compliance' — tài khoản chưa xác thực thẻ thông minh sinh trắc học trước 16/9 sẽ bị tạm khóa trong giai đoạn chuyển đổi.",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — St. Jude Medical Supply Q4 Clinical Equipment Dispatch Roster",
+        "content": "<p><strong>ST. JUDE MEDICAL SUPPLY — Q4 CLINICAL EQUIPMENT CALIBRATION &amp; DISPATCH ROSTER</strong></p><table class=\"toeic-table\"><thead><tr><th>Service Code &amp; Instrument</th><th>Hub Corridor</th><th>Pre-Clearance &amp; Manifest Cutoff</th><th>Scheduled Dispatch</th><th>Transit &amp; Compliance Notes</th></tr></thead><tbody><tr><td>SJ-BIO-104 (Flow Cytometer Optics)</td><td>Basel → Stockholm</td><td>Oct 12 · 15:00 CET</td><td>Oct 14 · 07:30 CET</td><td>2 days · Active 2–8°C cold-chain; Bio-Seal required</td></tr><tr><td>SJ-CRY-210 (Ultra-Low Cryo-Freezer)</td><td>Minneapolis → Bristol</td><td>Oct 14 · 17:00 CDT</td><td>Oct 16 · 09:00 CDT</td><td>5 days · Air-freight; Class 9 Dry Ice (&gt;200 kg) authorized</td></tr><tr><td>SJ-PHM-308 (Automated Pill Counter)</td><td>Bristol → Dublin</td><td>Oct 15 · 12:00 GMT</td><td>Oct 16 · 14:00 GMT</td><td>1 day · Regional van; ambient temp; 800 kg max/pallet</td></tr><tr><td>SJ-LAB-415 (Mass Spectrometer Array)</td><td>Osaka → Basel</td><td>Oct 17 · 16:00 JST</td><td>Oct 19 · 08:30 JST</td><td>4 days · Express air; transfers via Frankfurt Hub (18-hr hold)</td></tr></tbody></table><p><strong>Booking &amp; Regulatory Terms:</strong></p><ul><li>Clinics shipping active cold-chain units (<strong>2–8°C</strong>) must reserve thermal battery packs at least <strong>48 hours prior to the Pre-Clearance &amp; Manifest Cutoff</strong>; late requests incur a $340/unit rush-conditioning surcharge and are unavailable on regional van routes.</li><li>Instruments missing a signed Decontamination Certificate by the cutoff timestamp are automatically deferred to the following week's dispatch cycle at the sender's expense.</li><li>Direct non-stop corridors are exempt from the Q4 transit-hub inspection fee. Multi-leg shipments transferring via Frankfurt Hub require <strong>dual-jurisdiction import declarations</strong> prior to initial pickup in Osaka.</li><li>Hazardous cooling consignments containing <strong>Class 9 Dry Ice exceeding 200 kg</strong> are strictly limited to intercontinental flights explicitly authorized in the roster above and require advance sign-off from St. Jude's Biosafety Transport Desk.</li></ul>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Which shipment requires laboratories to prepare customs filings for two jurisdictions before initial pickup?",
+        "options": {
+          "A": "SJ-BIO-104 (Flow Cytometer Optics)",
+          "B": "SJ-CRY-210 (Ultra-Low Cryo-Freezer)",
+          "C": "SJ-LAB-415 (Mass Spectrometer Array)",
+          "D": "SJ-PHM-308 (Automated Pill Counter)"
+        },
+        "correct_option": "C",
+        "explanation": "Điều khoản thứ 3 quy định: 'Multi-leg shipments transferring via Frankfurt Hub require dual-jurisdiction import declarations prior to initial pickup in Osaka.' Đối chiếu hàng 4 của bảng: mã SJ-LAB-415 (Mass Spectrometer Array) đi tuyến Osaka → Basel và trung chuyển qua Frankfurt Hub.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      },
+      {
+        "question_number": 157,
+        "content": "By what deadline must a clinic reserve thermal battery packs to avoid a rush-conditioning surcharge on SJ-BIO-104?",
+        "options": {
+          "A": "October 12 at 07:30 CET",
+          "B": "October 10 at 15:00 CET",
+          "C": "October 11 at 15:00 CET",
+          "D": "October 12 at 15:00 CET"
+        },
+        "correct_option": "B",
+        "explanation": "Điều khoản 1 yêu cầu đặt bộ pin giữ nhiệt ít nhất 48 giờ (2 ngày) trước mốc Pre-Clearance & Manifest Cutoff ('at least 48 hours prior to the Pre-Clearance & Manifest Cutoff'). Tra hàng 1 của SJ-BIO-104: Pre-Clearance & Manifest Cutoff là Oct 12 · 15:00 CET → trừ đi 48 giờ ra October 10 at 15:00 CET. (Phương án A là bẫy lấy mốc giờ khởi hành Oct 14 · 07:30 trừ đi 48 giờ).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "What is implied about shipping more than 200 kg of Class 9 Dry Ice via SJ-PHM-308?",
+        "options": {
+          "A": "It is allowed if St. Jude's Biosafety Transport Desk signs off forty-eight hours early.",
+          "B": "It qualifies for an exemption from the Q4 transit-hub inspection fee.",
+          "C": "It requires transferring the pallet through Frankfurt Hub prior to arrival in Dublin.",
+          "D": "It is prohibited on that route."
+        },
+        "correct_option": "D",
+        "explanation": "Điều khoản 4 nêu rõ hàng làm lạnh nguy hiểm dùng đá khô Class 9 vượt quá 200 kg bị giới hạn nghiêm ngặt cho các chuyến bay liên lục địa được cấp phép rõ ràng trong bảng ('strictly limited to intercontinental flights explicitly authorized in the roster above'). Trong bảng, SJ-PHM-308 chạy bằng xe tải khu vực ('Regional van') và không được cấp phép đá khô >200 kg (chỉ có SJ-CRY-210 được ghi 'Class 9 Dry Ice (>200 kg) authorized') → suy ra bị cấm trên tuyến SJ-PHM-308.",
+        "skill_tags": ["part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memo — BioNova Labs Freezer Density & Cleanroom HVAC Policy",
+        "content": "<div class=\"doc-header\"><strong>INTERNAL MEMORANDUM</strong><br><strong>To:</strong> Principal Investigators &amp; Lab Operations Coordinators, BioNova Labs (Basel &amp; Stockholm)<br><strong>From:</strong> Dr. Miriam Al-Mansoor, Vice President of Laboratory Infrastructure<br><strong>Date:</strong> July 18<br><strong>Subject:</strong> Cleanroom HVAC Retrofit and Ultra-Low Freezer Power-Density Limits</div><p>Over the past twenty-four months, expanded monoclonal-antibody screening and genomic sequencing across our Basel campus have pushed ultra-low-temperature (-80°C) freezer installations in Wing C from 18 units to 44 units. [1] Existing ceiling exhaust ducts can no longer vent compressor waste heat at that concentration without destabilizing positive-pressure cleanroom gradients. [2] Consequently, beginning August 10, BioNova Labs will retrofit Suites C-1 through C-4 with chilled-water heat-recovery manifolds developed jointly with Helvetia Diagnostics' facilities engineering division.</p><p>Under the revised laboratory equipment standard, any research group deploying new ultra-low freezers drawing more than <strong>14 amperes per circuit</strong> must tie directly into water-cooled manifolds rather than air-exhausted cabinets. Legacy air-cooled freezers operating below that amperage may remain in Wing B until their current grant cycle expires, provided corridor airflow louvers stay unobstructed during nightly floor sanitization. [3] Exceptions for temporary clinical-trial sample surges require written pre-authorization from the Biosafety Office at least four business days in advance and may not exceed ninety-six consecutive hours.</p><p>To safeguard cell-line viability and maintain ISO Class 7 particulate compliance throughout the five-week pipefitting schedule, all coolant loops will undergo hydrostatic pressure validation offline prior to live tie-in, and backup emergency generators will stay active across adjacent cold rooms. [4] Lab coordinators should distribute the updated power-allocation chart to grant managers before August 1 so fourth-quarter equipment orders with St. Jude Medical Supply can be adjusted accordingly.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "What prompted BioNova Labs to initiate the HVAC retrofit in Suites C-1 through C-4?",
+        "options": {
+          "A": "Rising waste heat from additional ultra-low freezers overwhelmed existing exhaust ducts.",
+          "B": "A recent failure of backup emergency generators during nightly sanitization",
+          "C": "New municipal water-recycling rules enacted across Basel and Stockholm",
+          "D": "Noise complaints from principal investigators stationed in Wing B"
+        },
+        "correct_option": "A",
+        "explanation": "Đoạn 1 nêu rõ nguyên nhân: số lượng tủ đông siêu lạnh tăng từ 18 lên 44 chiếc khiến 'Existing ceiling exhaust ducts can no longer vent compressor waste heat at that concentration without destabilizing positive-pressure cleanroom gradients' (ống thông gió trần hiện tại không còn thoát nổi lượng nhiệt thải từ máy nén ở mật độ đó).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 160,
+        "content": "Which requirement applies to a research team requesting a temporary exemption for clinical-trial sample surges?",
+        "options": {
+          "A": "The team must relocate all legacy freezers into Suite C-1 before August 1.",
+          "B": "The team must obtain written Biosafety approval at least four workdays ahead and limit the surge to four days.",
+          "C": "The team must conduct offline hydrostatic pressure tests on its air-exhausted cabinets.",
+          "D": "The team must postpone sample collection until its current grant cycle concludes."
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối đoạn 2 quy định điều kiện ngoại lệ: 'require written pre-authorization from the Biosafety Office at least four business days in advance and may not exceed ninety-six consecutive hours.' ('four business days' = four workdays; 'ninety-six consecutive hours' = four days).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 161,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Research teams found connecting unapproved air-exhausted freezers above that threshold will have auxiliary circuit breakers tripped automatically to prevent cleanroom pressure loss.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "C",
+        "explanation": "Cụm 'air-exhausted freezers above that threshold' nối trực tiếp với quy định giới hạn 14 ampe mỗi mạch và tủ làm mát bằng khí ở đoạn 2; đặt tại vị trí [3] tạo trình tự mạch lạc hoàn hảo: quy định tiêu chuẩn thiết bị → chế tài tự động ngắt cầu dao nếu vi phạm → ngoại lệ tạm thời ('Exceptions for temporary clinical-trial sample surges...').",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — WellSpring Blood Analyzer Telemetry Drift",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Takumi Ito (10:03 A.M.):</span> Morning, team—the overnight calibration patch on Blood Analyzer #4 at WellSpring Clinic in Minneapolis is triggering intermittent optical-sensor drift warnings whenever reagent bay humidity rises above 55%. The instrument hasn't halted, but absorbance readings drifted by 0.04 units across three consecutive control runs.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Grace Osei (10:07 A.M.):</span> A 0.04 shift is still inside statutory clinical tolerances, yet it's double Helvetia Diagnostics' internal quality benchmark for automated oncology panels. Did the telemetry trace confirm whether the drift started right after we raised the centrifuge spin speed to 4,200 RPM?</div><div class=\"chat-msg\"><span class=\"sender\">Takumi Ito (10:11 A.M.):</span> Spot on—micro-vibration noise spiked the instant the 4,200 RPM profile engaged at 02:45. Stepping the spin loop back down to 3,600 RPM in our Basel test bench eliminates the optical jitter completely without extending overall assay turnaround time.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Simon Kwak (10:15 A.M.):</span> Hold off on pushing anything to the live unit—WellSpring's chief pathologist is escorting two hospital accreditation inspectors through the central lab at 11:30. Let's not give them a moving target.</div><div class=\"chat-msg\"><span class=\"sender\">Grace Osei (10:18 A.M.):</span> Agreed. We'll park Analyzer #4 on standby throughout the accreditation tour, push the validated 3,600 RPM rollback at 12:30 once the inspectors leave the floor, and run fifteen blank-saline verification cycles before resuming patient specimens.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Simon Kwak (10:20 A.M.):</span> Sounds good—I'll call Carlos Mendez's specimen desk right now to divert incoming morning blood draws to Analyzers #2 and #3 until 1:15 P.M.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "What technical issue did Mr. Ito report regarding Blood Analyzer #4?",
+        "options": {
+          "A": "Its centrifuge motor locked up completely during an overnight oncology run.",
+          "B": "The Basel test bench crashed while validating the 3,600 RPM software rollback.",
+          "C": "Overall assay turnaround time increased by fifty-five percent after 02:45 A.M.",
+          "D": "Elevated humidity combined with a higher spin speed caused minor reading inaccuracies."
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp lời Takumi (10:03 & 10:11 A.M.) và Grace (10:07 A.M.): khi độ ẩm khoang thuốc thử vượt 55% và tốc độ quay ly tâm tăng lên 4,200 RPM, nhiễu vi rung tăng vọt khiến chỉ số độ hấp thụ lệch 0.04 đơn vị ('absorbance readings drifted by 0.04 units'). Phương án A sai vì máy 'hasn't halted'; C bẫy con số 55% độ ẩm.",
+        "skill_tags": ["part7_detail", "part7_inference"]
+      },
+      {
+        "question_number": 163,
+        "content": "At 10:15 A.M., what does Mr. Kwak most likely mean when he writes, \"Let's not give them a moving target\"?",
+        "options": {
+          "A": "WellSpring Clinic should permanently decommission Blood Analyzer #4.",
+          "B": "Accreditation inspectors should evaluate the Basel test bench instead of the live clinic.",
+          "C": "Technicians should avoid altering the active analyzer's configuration while inspectors are on site.",
+          "D": "The team should upload the 4,200 RPM profile onto Analyzers #2 and #3 to compare logs."
+        },
+        "correct_option": "C",
+        "explanation": "Ngay trước câu này lúc 10:15 A.M., Simon dặn 'Hold off on pushing anything to the live unit—WellSpring's chief pathologist is escorting two hospital accreditation inspectors through the central lab at 11:30', và Grace đáp lại sẽ đưa máy #4 về chế độ chờ trong suốt chuyến thị sát rồi mới đẩy bản vá lúc 12:30 → ý Simon là không nên thay đổi cấu hình thiết bị đang hoạt động khi thanh tra kiểm định đang có mặt.",
+        "skill_tags": ["part7_implied_meaning"]
+      },
+      {
+        "question_number": 164,
+        "content": "What is scheduled to happen with Blood Analyzer #4 between 12:30 P.M. and 1:15 P.M.?",
+        "options": {
+          "A": "It will receive the 3,600 RPM software rollback and undergo blank validation cycles.",
+          "B": "Incoming morning blood draws from Analyzers #2 and #3 will be routed back to it immediately.",
+          "C": "Accreditation inspectors will observe technicians replacing its optical sensor.",
+          "D": "Carlos Mendez will calibrate the reagent bay humidity controls to 55%."
+        },
+        "correct_option": "A",
+        "explanation": "Lúc 10:18 A.M., Grace chốt kế hoạch: 'push the validated 3,600 RPM rollback at 12:30 once the inspectors leave the floor, and run fifteen blank-saline verification cycles before resuming patient specimens' (trong khi Simon chuyển mẫu máu sáng sang máy #2 và #3 đến 1:15 P.M.).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice — St. Jude Medical Supply Clinical Procurement Settlement",
+        "content": "<div class=\"doc-header\"><strong>ST. JUDE MEDICAL SUPPLY INC. — CLINICAL ACCOUNTS &amp; SETTLEMENT</strong><br><strong>Invoice #:</strong> SJ-2026-4918 · <strong>Order #:</strong> WS-88204<br><strong>Issue Date:</strong> October 4 · <strong>Payment Due:</strong> November 3 (Net 30)<br><strong>Bill To:</strong> WellSpring Clinic — Central Pharmacy &amp; Infusion Wing (Attn: Grace Osei)</div><table class=\"toeic-table\"><thead><tr><th>Item Code</th><th>Service / Disbursement Description</th><th>Basis</th><th>Unit Rate</th><th>Amount (USD)</th></tr></thead><tbody><tr><td>EQP-510</td><td>CryoVault Cold-Chain Air Freight (Basel → Minneapolis)</td><td>600 kg</td><td>$4.50</td><td>$2,700.00</td></tr><tr><td>REG-205</td><td>FDA &amp; Customs Medical-Device Brokerage Clearance</td><td>1 filing</td><td>$420.00</td><td>$420.00</td></tr><tr><td>TAX-912</td><td>Pass-Through Federal Medical Excise &amp; Import Tariff</td><td>1 lot</td><td>$1,650.00</td><td>$1,650.00</td></tr><tr><td>STR-304</td><td>Airport Cold-Storage Detention (Thermostat Hold)</td><td>2 days</td><td>$275.00</td><td>$550.00</td></tr><tr><td>DLV-118</td><td>Temperature-Controlled White-Glove Courier to Clinic</td><td>1 trip</td><td>$880.00</td><td>$880.00</td></tr></tbody></table><p><strong>Total Balance Due: $6,200.00</strong></p><p><strong>Settlement &amp; Dispute Terms:</strong> Electronic wire remittances received in full by <strong>October 14</strong> qualify for a <strong>5% early-settlement discount</strong>, applied strictly to St. Jude Medical Supply service fees (codes <strong>EQP-510</strong>, <strong>REG-205</strong>, and <strong>DLV-118</strong>). Pass-through government tariffs (TAX-912) and airport cold-storage detention (STR-304) are non-discountable. Charge STR-304 stems from a two-day customs hold pending revised manufacturer sterility certificates. Any invoice discrepancy must be submitted in writing to St. Jude's clinical billing desk within <strong>10 business days</strong> of the issue date. Should airport authorities grant a retroactive storage-fee waiver, St. Jude Medical Supply will apply an account credit toward WellSpring Clinic's next quarterly order rather than issuing a direct cash refund.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "How much would WellSpring Clinic owe if it remitted full wire payment on October 12?",
+        "options": {
+          "A": "$4,000.00",
+          "B": "$6,000.00",
+          "C": "$5,890.00",
+          "D": "$6,200.00"
+        },
+        "correct_option": "B",
+        "explanation": "Thanh toán vào ngày 12/10 (trước hạn 14/10) được chiết khấu 5%, nhưng điều khoản quy định mức chiết khấu chỉ áp dụng trên các phí dịch vụ của St. Jude gồm EQP-510 ($2,700) + REG-205 ($420) + DLV-118 ($880) = $4,000.00 (không tính thuế TAX-912 và phí lưu kho STR-304). Chiết khấu 5% của $4,000 là $200 → Tổng số tiền phải trả: $6,200.00 − $200.00 = $6,000.00. (Phương án C $5,890 là bẫy tính 5% trên toàn bộ $6,200).",
+        "skill_tags": ["part7_inference", "part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "Why was the $550.00 cold-storage detention charge included on the invoice?",
+        "options": {
+          "A": "The clinic courier missed its scheduled receiving appointment at the infusion wing.",
+          "B": "The air-freight shipment exceeded the 600-kilogram temperature-controlled weight limit.",
+          "C": "WellSpring Clinic failed to dispute its federal medical excise tax within ten business days.",
+          "D": "Customs authorities detained the equipment for two days while awaiting updated sterility paperwork."
+        },
+        "correct_option": "D",
+        "explanation": "Phần điều khoản giải thích trực tiếp mã phí STR-304: 'Charge STR-304 stems from a two-day customs hold pending revised manufacturer sterility certificates.' (Hải quan giữ hàng 2 ngày để chờ chứng nhận vô trùng sửa đổi từ nhà sản xuất).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 167,
+        "content": "What will St. Jude Medical Supply do if airport authorities later waive the cold-storage detention fee?",
+        "options": {
+          "A": "Transfer $550.00 directly back to WellSpring Clinic's bank account",
+          "B": "Extend the 5% early-settlement deadline through November 3",
+          "C": "Deduct an equivalent credit from WellSpring Clinic's upcoming quarterly invoice",
+          "D": "Recalculate the federal medical excise tariff on Order #WS-88204"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối hóa đơn nêu rõ: 'Should airport authorities grant a retroactive storage-fee waiver, St. Jude Medical Supply will apply an account credit toward WellSpring Clinic's next quarterly order rather than issuing a direct cash refund.' (Khấu trừ thành số dư có vào đơn hàng quý tiếp theo thay vì hoàn tiền mặt trực tiếp).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Helvetia Diagnostics & CarePoint Pharmacy Point-of-Care Alliance",
+        "content": "<div class=\"doc-header\"><strong>PRESS RELEASE — HELVETIA DIAGNOSTICS &amp; CAREPOINT PHARMACY</strong><br><em>March 22 · Basel &amp; Bristol</em></div><p>Helvetia Diagnostics and CarePoint Pharmacy announced a $54 million partnership yesterday to equip 140 community pharmacies across Bristol, Stockholm, and Basel with rapid point-of-care molecular testing kiosks and automated prescription-routing software. Scheduled for phased rollout over the next eighteen months, the network is engineered to trim diagnostic-to-dispensing wait times by 35 percent without expanding existing retail pharmacy floor space.</p><p>Anchoring the initiative is Helvetia's PulseScreen-4 compact analyzer, which processes nasal swabs and capillary blood samples in twelve minutes using sealed microfluidic cartridges. Rather than storing sensitive assay files on isolated store computers that lag during seasonal outbreaks, all anonymized test metrics and prescription authorizations will run on a unified cloud pharmacy ledger. According to CarePoint Pharmacy CEO Fiona McAllister, centralizing diagnostic routing allows neighborhood outlets to field sudden prescription surges during winter influenza waves or regional pollen spikes.</p><p>Healthcare economists note two aspects setting the alliance apart from earlier retail-clinic ventures. First, CarePoint pledged not to reduce existing pharmacist staffing; instead, the company earmarked $3.8 million to train 180 licensed pharmacists in clinical triage and automated analyzer maintenance. Second, partner clinics such as WellSpring Clinic can transmit verified electronic lab orders up to twenty-four hours prior to a patient's pharmacy pickup, flagging drug-interaction conflicts before capsules are counted. Both firms confirmed, however, that CarePoint's Osaka franchise network—originally slated for Wave One—will remain outside the system until municipal health-data encryption standards are finalized early next year.</p><p>\"Patient bottlenecks rarely stem from a single slow laboratory test; they compound whenever diagnostic labs, prescribing physicians, and neighborhood dispensaries operate in disconnected silos,\" said Dr. Miriam Al-Mansoor, Chief Medical Officer at Helvetia Diagnostics. \"Linking rapid point-of-care diagnostics with shared cloud routing gives patients dependable treatment access year-round.\" Pilot kiosks featuring twelve PulseScreen-4 analyzers are slated to open in Bristol this July, with full tri-city network handover targeted for autumn 2027.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the press release mainly about?",
+        "options": {
+          "A": "A collaborative healthcare rollout combining rapid pharmacy testing with cloud prescription routing",
+          "B": "A labor dispute caused by automated dispensing trials at CarePoint Pharmacy branches",
+          "C": "A municipal construction project to enlarge retail pharmacy clinics in Bristol",
+          "D": "A corporate merger designed to lower molecular reagent shipping fees from Osaka"
+        },
+        "correct_option": "A",
+        "explanation": "Toàn bài thông cáo công bố hợp tác trị giá 54 triệu USD giữa Helvetia Diagnostics và CarePoint Pharmacy nhằm trang bị ki-ốt xét nghiệm phân tử nhanh (PulseScreen-4) kết hợp phần mềm điều phối đơn thuốc tự động trên nền tảng đám mây tại 140 nhà thuốc ở Bristol, Stockholm và Basel.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "The word \"field\" in paragraph 2, sentence 3, is closest in meaning to",
+        "options": {
+          "A": "harvest",
+          "B": "inspect",
+          "C": "postpone",
+          "D": "handle"
+        },
+        "correct_option": "D",
+        "explanation": "Trong ngữ cảnh câu 3 đoạn 2 ('allows neighborhood outlets to field sudden prescription surges during winter influenza waves or regional pollen spikes'), động từ 'field' mang nghĩa tiếp nhận và xử lý khối lượng đơn thuốc tăng đột biến → đồng nghĩa gần nhất với 'handle'. Các phương án A (thu hoạch), B (thanh tra), C (trì hoãn) đều là nghĩa bẫy không khớp ngữ cảnh.",
+        "skill_tags": ["part7_vocabulary_in_context"]
+      },
+      {
+        "question_number": 170,
+        "content": "Which of the following is NOT mentioned as a feature of the partnership?",
+        "options": {
+          "A": "Training licensed pharmacists in clinical triage and equipment upkeep",
+          "B": "Expanding retail store footprints to build private examination rooms",
+          "C": "Allowing partner clinics to send verified electronic lab orders ahead of pickup",
+          "D": "Running anonymized diagnostic metrics and authorizations on a shared cloud ledger"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1 khẳng định ngược lại hoàn toàn với phương án B: 'without expanding existing retail pharmacy floor space' (không mở rộng diện tích mặt bằng nhà thuốc hiện có). Trong khi đó, A (đoạn 3: train 180 licensed pharmacists in clinical triage and automated analyzer maintenance), C (đoạn 3: transmit verified electronic lab orders up to twenty-four hours prior to a patient's pharmacy pickup) và D (đoạn 2: run on a unified cloud pharmacy ledger) đều được nêu rõ.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 171,
+        "content": "Why has CarePoint Pharmacy's Osaka franchise network been excluded from Wave One?",
+        "options": {
+          "A": "Licensed pharmacists in Osaka have not completed PulseScreen-4 certification.",
+          "B": "Partner clinics in Japan rejected the twenty-four-hour electronic order rule.",
+          "C": "Local municipal health-data encryption regulations will not be finalized until early next year.",
+          "D": "Initial pilot trials of the twelve analyzers in Bristol were postponed until autumn 2027."
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối đoạn 3 giải thích rõ lý do: 'CarePoint's Osaka franchise network—originally slated for Wave One—will remain outside the system until municipal health-data encryption standards are finalized early next year.' (Cho đến khi các tiêu chuẩn mã hóa dữ liệu y tế cấp thành phố được hoàn tất vào đầu năm sau).",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "newsletter",
+        "title": "Industry Newsletter — Predictive Diagnostics & Just-in-Time Pharmacy Networks",
+        "content": "<div class=\"doc-header\"><strong>CLINICAL OPERATIONS &amp; BIOMEDICAL QUARTERLY · ISSUE 19</strong><br><em>Special Report: Clinical Twins and Synchronized Formularies Reshape Healthcare Supply Chains</em></div><p>For decades, hospital procurement officers and corporate wellness directors relied on static annual formularies and retrospective claims reports to forecast clinical demand across regional networks. [1] Today, however, converging pressures—ranging from volatile biologic raw-material supplies and stricter cold-chain traceability mandates to surging enrollment in employer-sponsored preventive screening—have exposed the limits of backward-looking spreadsheets. In response, major healthcare networks are deploying cloud-hosted \"clinical twins\": dynamic virtual replicas of hospital pharmacies and regional wellness clinics that continuously ingest diagnostic kit usage, courier telemetry, and seasonal morbidity feeds.</p><p>At BioNova Labs' Stockholm analytics center, operations director Henrik Nyman leads simulation teams helping hospital administrators stress-test emergency drug allocations before committing capital to regional warehouses. \"A conventional inventory dashboard merely alerts you that a Minneapolis infusion center has already exhausted its stock of monoclonal vials,\" Mr. Nyman explains. \"A clinical twin projects that depletion seventy-two hours earlier—calculating whether shifting buffer stock from Basel or routing express refills via CarePoint Pharmacy minimizes patient treatment delays.\" [2] Crucially, these forecasts aggregate anonymized dispensing velocities contributed by participating hospitals rather than confidential vendor rebates, easing rival clinic groups' reluctance to join shared purchasing consortia.</p><p>Yet predictive software alone cannot prevent supply bottlenecks if underlying clinical catalogs remain out of sync. Audrey Laurent, Head of Regulatory Procurement at Helvetia Diagnostics, notes that nearly forty percent of automated pharmacy order rejections across Europe stem not from missing physician signatures, but from outdated hospital formulary catalogs that lag behind manufacturer specification updates. [3] Whenever a supplier alters a vial barcode or transitions to a needle-free prefilled syringe without alerting hospital IT administrators, automated procurement portals quarantine purchase orders and trigger costly manual reconciliation.</p><p>To close that gap between biomedical R&amp;D labs and hospital receiving bays, WellSpring Clinic and St. Jude Medical Supply recently piloted a synchronized formulary ledger linking manufacturer specification updates directly to clinic pharmacy ordering systems. Early results across eight regional wellness centers cut procurement holds by 58 percent and trimmed refrigerated buffer inventory by eleven days. [4] Policy analysts caution, however, that smaller independent pharmacies frequently lack the technical staffing required to maintain standardized interoperability feeds—suggesting that seamless healthcare supply integration will unfold gradually over several budget cycles.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "According to Mr. Nyman, how does a clinical twin differ from a conventional inventory dashboard?",
+        "options": {
+          "A": "It eliminates the need to track diagnostic kit usage and courier telemetry.",
+          "B": "It publishes competing hospitals' confidential supplier rebates to reduce drug prices.",
+          "C": "It anticipates shortages days ahead and evaluates fulfillment options rather than merely reporting stockouts.",
+          "D": "It automatically dispatches monoclonal vials from Basel without administrator review."
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2 trích lời Henrik Nyman đối chiếu hai hệ thống: bảng theo dõi kho truyền thống chỉ cảnh báo khi trung tâm truyền dịch đã hết thuốc ('merely alerts you that a Minneapolis infusion center has already exhausted its stock'), trong khi 'clinical twin' dự báo sự cạn kiệt trước 72 giờ và tính toán phương án điều chuyển tối ưu ('projects that depletion seventy-two hours earlier—calculating whether shifting buffer stock ... or routing express refills ... minimizes patient treatment delays').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 173,
+        "content": "Why have competing clinic groups grown more willing to join BioNova Labs' shared purchasing consortia?",
+        "options": {
+          "A": "The forecasting model pools anonymized dispensing rates without exposing sensitive vendor rebates.",
+          "B": "BioNova Labs subsidized technical staffing costs for smaller independent pharmacies.",
+          "C": "Consortium members receive guaranteed cold-chain courier priority from Stockholm.",
+          "D": "European traceability mandates required hospitals to merge their annual formularies."
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối đoạn 2 giải thích rõ nguyên nhân khiến các nhóm phòng khám đối thủ bớt ngần ngại tham gia liên minh mua sắm chung: 'these forecasts aggregate anonymized dispensing velocities contributed by participating hospitals rather than confidential vendor rebates, easing rival clinic groups' reluctance to join shared purchasing consortia.'",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 174,
+        "content": "According to Ms. Laurent, what accounts for nearly forty percent of automated pharmacy order rejections in Europe?",
+        "options": {
+          "A": "Prescribing physicians failing to sign electronic lab requisitions",
+          "B": "Outdated hospital catalog entries that fail to reflect revised product specifications",
+          "C": "Excessive refrigerated buffer stock held at regional wellness clinics",
+          "D": "Volatile biologic raw-material prices disrupting annual budget cycles"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 3 trích lời Audrey Laurent: gần 40% đơn thuốc tự động bị từ chối ở châu Âu bắt nguồn 'not from missing physician signatures, but from outdated hospital formulary catalogs that lag behind manufacturer specification updates' — tức danh mục thuốc lỗi thời không kịp cập nhật thay đổi quy cách của nhà sản xuất. (Phương án A bị bác bỏ trực tiếp bởi 'not from missing physician signatures').",
+        "skill_tags": ["part7_detail", "part7_paraphrase"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Those efficiency gains have encouraged four regional hospital networks to schedule onboarding onto the synchronized ledger early next year.\"",
+        "options": {
+          "A": "[1]",
+          "B": "[2]",
+          "C": "[3]",
+          "D": "[4]"
+        },
+        "correct_option": "D",
+        "explanation": "Cụm 'Those efficiency gains' và 'the synchronized ledger' tham chiếu trực tiếp đến kết quả thử nghiệm tích cực của sổ cái đồng bộ giữa WellSpring Clinic và St. Jude Medical Supply ngay trước vị trí [4] ('cut procurement holds by 58 percent and trimmed refrigerated buffer inventory by eleven days'), đồng thời tạo thế tương phản tự nhiên với câu 'Policy analysts caution, however...' ngay sau [4].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]

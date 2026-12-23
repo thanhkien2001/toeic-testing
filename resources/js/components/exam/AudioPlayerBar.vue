@@ -170,14 +170,14 @@ defineExpose({ startFromSavedPosition, playSegment });
             <template v-if="mode === 'practice'">
                 <button
                     type="button"
-                    class="px-2 py-1 rounded-[3px] bg-white/10 hover:bg-white/20 font-mono text-xs font-semibold flex items-center gap-1 cursor-pointer"
+                    class="px-2 py-1 rounded-[3px] bg-white/10 hover:bg-white/20 text-xs font-bold tabular-nums flex items-center gap-1 cursor-pointer"
                     @click="seekBy(-5)"
                 >
                     <RotateCcw class="w-3 h-3" /> 5s
                 </button>
                 <button
                     type="button"
-                    class="px-2 py-1 rounded-[3px] bg-white/10 hover:bg-white/20 font-mono text-xs font-semibold flex items-center gap-1 cursor-pointer"
+                    class="px-2 py-1 rounded-[3px] bg-white/10 hover:bg-white/20 text-xs font-bold tabular-nums flex items-center gap-1 cursor-pointer"
                     @click="seekBy(5)"
                 >
                     5s <RotateCw class="w-3 h-3" />
@@ -186,16 +186,16 @@ defineExpose({ startFromSavedPosition, playSegment });
 
             <span
                 v-else
-                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-[2px] bg-[#C84B28]/20 border border-[#C84B28]/60 text-[#FBF2DE] font-mono text-xs font-semibold font-bold uppercase tracking-wider"
+                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[3px] bg-[#C84B28]/25 border border-[#C84B28]/70 text-[#FBF2DE] text-xs font-bold"
             >
                 <Lock class="w-3 h-3" />
-                Full Lock
+                Khóa tua (Full Test)
             </span>
         </div>
 
         <!-- Center Progress Track -->
         <div class="flex-1 min-w-[180px] flex items-center gap-3">
-            <span class="font-mono text-xs tabular-nums text-[#FBF2DE] w-11">
+            <span class="text-xs font-bold tabular-nums text-[#FBF2DE] w-11">
                 {{ formatTime(currentTimeSec) }}
             </span>
 
@@ -218,17 +218,17 @@ defineExpose({ startFromSavedPosition, playSegment });
                 />
             </div>
 
-            <span class="font-mono text-xs tabular-nums text-[#A6B3AD] w-11 text-right">
+            <span class="text-xs font-bold tabular-nums text-[#A6B3AD] w-11 text-right">
                 {{ formatTime(durationSec) }}
             </span>
         </div>
 
         <!-- Right Status, Speed & Volume -->
         <div class="flex items-center gap-2.5">
-            <span v-if="!activeUrl" class="font-mono text-xs font-semibold text-[#C98A1A]">
-                Chưa gắn MP3 (Demo Text Mode)
+            <span v-if="!activeUrl" class="text-xs font-bold text-[#FBF0D6]">
+                Chưa có file nghe
             </span>
-            <span v-else-if="activeCueLabel" class="hidden xl:inline font-mono text-xs font-semibold text-[#C9C1B2]">
+            <span v-else-if="activeCueLabel" class="hidden xl:inline text-xs font-semibold text-[#C9C1B2]">
                 {{ activeCueLabel }}
             </span>
 
@@ -237,7 +237,7 @@ defineExpose({ startFromSavedPosition, playSegment });
                     v-for="r in [0.75, 1, 1.25, 1.5]"
                     :key="r"
                     type="button"
-                    class="px-1.5 py-0.5 font-mono text-xs font-semibold font-bold cursor-pointer"
+                    class="px-2 py-0.5 text-xs font-bold tabular-nums cursor-pointer"
                     :class="playbackRate === r ? 'bg-[#C84B28] text-white font-bold' : 'text-[#C9C1B2] hover:bg-white/10'"
                     @click="setRate(r)"
                 >

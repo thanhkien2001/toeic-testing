@@ -13,10 +13,13 @@
 /.zed
 /bootstrap/ssr
 /node_modules
+/public/audio/
 /public/build
 /public/hot
 /storage/app/audio_build/
 /storage/framework/sessions/
 /target
+__pycache__/
+*.pyc
 *:Zone.Identifier
 Thumbs.db

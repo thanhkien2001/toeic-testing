@@ -1,0 +1,647 @@
+[
+  {
+    "order_index": 1,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Owen, I just reviewed the overnight stress-test logs for our enterprise resource planning rollout at the Seattle warehouse. The handheld barcode scanners kept failing validation against the new inventory interface.\nM (UK): That's a setback. Does that mean HarborLink Logistics needs to postpone Saturday's live cutover?\nW (US): Yes, Engineering recommends pushing the switch to Tuesday night so they can patch the scanner middleware first.\nM (UK): Fortunately, Henrik Lindholm already alerted our regional distributors that order confirmations might pause briefly over the weekend, so shifting the window shouldn't disrupt deliveries.\nW (US): Good to know. I'll circulate an updated cutover schedule right away and assign a systems specialist to shadow the floor supervisors during Monday's dry run.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why is the software rollout being postponed?",
+        "options": {
+          "A": "Warehouse supervisors requested additional training time",
+          "B": "Handheld scanning devices failed compatibility testing",
+          "C": "Regional distributors have not approved the new order portal",
+          "D": "Server maintenance was already scheduled for Saturday night"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ báo các máy quét mã vạch cầm tay không vượt qua bài kiểm tra xác thực với giao diện kho mới ('handheld barcode scanners kept failing validation against the new inventory interface') nên phải hoãn chuyển đổi hệ thống.",
+        "skill_tags": ["part3_problem", "part3_reason"]
+      },
+      {
+        "question_number": 33,
+        "content": "What has Henrik Lindholm already done?",
+        "options": {
+          "A": "Patched the warehouse scanner middleware",
+          "B": "Approved overtime pay for Tuesday's night shift",
+          "C": "Ordered replacement barcode scanners for Seattle",
+          "D": "Notified distributors about a potential pause in order confirmations"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói Henrik Lindholm đã thông báo cho các nhà phân phối khu vực về khả năng tạm ngưng xác nhận đơn hàng cuối tuần ('already alerted our regional distributors that order confirmations might pause briefly').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Distribute a revised implementation schedule",
+          "B": "Contact regional distributors to apologize for delays",
+          "C": "Re-run the overnight stress test herself",
+          "D": "Relocate inventory to another Seattle facility"
+        },
+        "correct_option": "A",
+        "explanation": "Ở lượt cuối, người nữ nói sẽ gửi lịch chuyển đổi cập nhật ngay lập tức ('I'll circulate an updated cutover schedule right away').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Claire, did you see the steering committee's memo about our Busan billing database migration for NorthGrid Cloud?\nW (CA): I did. Leadership wants us to move the entire enterprise cluster to the new multi-region architecture in one overnight window instead of phased batches.\nM (AU): We've been through that drill in Singapore. Pushing every account at once triggered four hours of replication lag and locked enterprise clients out of their invoices.\nW (CA): Exactly my concern. My team ran fresh benchmark simulations showing that phased migration adds only two days to the timeline while slashing rollback risk dramatically.\nM (AU): That's compelling data. If you can put together a concise risk brief before the three o'clock steering meeting, I'll back your phased proposal.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Hiring additional database administrators in Busan",
+          "B": "Negotiating lower multi-region cloud hosting fees",
+          "C": "Evaluating the rollout strategy for a database migration",
+          "D": "Investigating a billing overcharge reported by a client"
+        },
+        "correct_option": "C",
+        "explanation": "Hai người thảo luận nên di chuyển cơ sở dữ liệu thanh toán Busan trong một đêm duy nhất hay chia theo từng giai đoạn ('in one overnight window instead of phased batches').",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 36,
+        "content": "What does the man imply when he says, \"We've been through that drill in Singapore.\"?",
+        "options": {
+          "A": "A similar single-window migration previously caused serious disruptions",
+          "B": "The Singapore engineering team should oversee the Busan project",
+          "C": "Staff in Busan are already well trained for overnight emergencies",
+          "D": "The migration software was originally developed in Singapore"
+        },
+        "correct_option": "A",
+        "explanation": "Khi nói 'We've been through that drill in Singapore', người nam ngụ ý công ty từng gặp sự cố lớn với cách làm tương tự trước đây, rồi giải thích ngay sau đó về 4 giờ trễ đồng bộ và khóa hóa đơn khách hàng.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the man ask the woman to prepare before 3:00 P.M.?",
+        "options": {
+          "A": "A revised client invoicing template",
+          "B": "A list of accounts requiring immediate rollback",
+          "C": "An overtime roster for the migration weekend",
+          "D": "A short document summarizing migration risks"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nam đề nghị người nữ soạn bản tóm tắt rủi ro ngắn gọn trước cuộc họp lúc 3 giờ ('put together a concise risk brief before the three o'clock steering meeting').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for meeting on the floor, Owen and Priya. Kova Robotics' automated palletizer in Bay Six is rejecting seven percent of steel frames as misaligned, well above our one percent tolerance.\nM (UK): I checked the hydraulic clamps and servo motors, Farah. Mechanically, everything meets specification. Oddly, false rejections only spike after noon when sunlight glares off the overhead skylights.\nW2 (AU): That's why the optical cameras lose contrast. Fitting polarized lens shrouds over the sensors and recalibrating the vision firmware during tonight's shutdown should eliminate those false alarms.\nW1 (US): Good catch. Priya, update the calibration routine for tonight's crew. Owen, order spare shrouds for Bays One through Five so we prevent this across the Hamburg plant.\nM (UK): Will do—I'll submit the parts requisition right away.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What problem on the Hamburg assembly floor are the speakers addressing?",
+        "options": {
+          "A": "A hydraulic clamp is failing to lift heavy steel frames",
+          "B": "An automated inspection system is rejecting too many components",
+          "C": "Overhead skylights are leaking onto the conveyor belt",
+          "D": "Firmware updates accidentally wiped production logs"
+        },
+        "correct_option": "B",
+        "explanation": "Farah (W1) báo máy xếp hàng tự động ở Bay 6 đang loại tới 7% khung thép vì cho là lệch, vượt xa ngưỡng sai số 1% ('rejecting seven percent of steel frames as misaligned, well above our one percent tolerance').",
+        "skill_tags": ["part3_three_speakers", "part3_problem"]
+      },
+      {
+        "question_number": 39,
+        "content": "According to Owen, what is triggering the afternoon errors?",
+        "options": {
+          "A": "Overheating in the servo motors",
+          "B": "Vibration from neighboring palletizers",
+          "C": "Glare from overhead sunlight interfering with sensors",
+          "D": "Incorrect dimensions on incoming steel shipments"
+        },
+        "correct_option": "C",
+        "explanation": "Owen (M) cho biết cơ khí vẫn đạt chuẩn nhưng lỗi báo giả tăng vọt sau buổi trưa khi ánh nắng chói từ giếng trời chiếu xuống ('sunlight glares off the overhead skylights').",
+        "skill_tags": ["part3_reason", "part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What does Farah ask Owen to do?",
+        "options": {
+          "A": "Purchase extra sensor shrouds for the other assembly bays",
+          "B": "Rewrite the vision calibration firmware tonight",
+          "C": "Install tinted film across the factory skylights",
+          "D": "Delay shipments from Bay Six until next week"
+        },
+        "correct_option": "A",
+        "explanation": "Farah đề nghị Owen đặt thêm chụp chắn ống kính dự phòng cho các khoang từ 1 đến 5 ('order spare shrouds for Bays One through Five').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Hi, this is Claire Vance calling about Veltro Freight consignment nine-four-zero. Four refrigerated containers of medical polymers cleared discharge in Rotterdam yesterday, yet customs placed an inspection hold on them.\nM (US): Let me open the brokerage dossier. Ah, I see the discrepancy. The exporter in Seattle entered an obsolete European Union harmonized tariff code on the commercial invoice, so it no longer matches the certificate of origin.\nW (CA): That's frustrating—every extra day in the refrigerated yard adds steep power and cold-storage surcharges.\nM (US): I understand completely. I'll call Mateo Delgado at the exporter's compliance office right now so he can transmit an amended electronic invoice before the five o'clock customs clearance cutoff.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "Why were the refrigerated containers placed on hold by customs?",
+        "options": {
+          "A": "The container cooling units malfunctioned during transit",
+          "B": "The certificate of origin was missing an official signature",
+          "C": "Port inspectors suspected undeclared hazardous materials",
+          "D": "An outdated tariff classification code appeared on the invoice"
+        },
+        "correct_option": "D",
+        "explanation": "Nhân viên khai báo hải quan phát hiện nhà xuất khẩu tại Seattle ghi mã biểu thuế hài hòa EU đã lỗi thời trên hóa đơn thương mại ('entered an obsolete European Union harmonized tariff code on the commercial invoice').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 42,
+        "content": "What concern does the woman express?",
+        "options": {
+          "A": "The medical polymers may expire before reaching customers",
+          "B": "Extra time at the port will generate costly cold-storage fees",
+          "C": "Veltro Freight might lose its Rotterdam brokerage license",
+          "D": "The vessel has already departed without unloading two containers"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ lo lắng mỗi ngày lưu bãi lạnh thêm đều phát sinh phụ phí điện và lưu kho lạnh rất cao ('adds steep power and cold-storage surcharges').",
+        "skill_tags": ["part3_detail", "part3_problem"]
+      },
+      {
+        "question_number": 43,
+        "content": "How does the man plan to resolve the hold today?",
+        "options": {
+          "A": "By transferring the cargo to an off-site warehouse",
+          "B": "By appealing the inspection decision in person",
+          "C": "By obtaining a corrected electronic invoice from the exporter",
+          "D": "By paying an expedited customs release fee"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam sẽ gọi Mateo Delgado bên văn phòng tuân thủ của nhà xuất khẩu để gửi hóa đơn điện tử đã chỉnh sửa trước hạn 5 giờ ('transmit an amended electronic invoice before the five o'clock customs clearance cutoff').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Nadia, Crestline Marine's container ship needs an urgent berth reassignment at Terminal Four. Fully laden, it requires at least fourteen meters of draft, and Rotterdam's new emissions mandate requires shore power.\nW (AU): Checking the board, those two constraints rule out half of our berths immediately. Plus, the vessel scheduled for one o'clock this afternoon just confirmed it's on time, so we can't bump it.\nM (UK): What about the earlier berth with shore power? Didn't HarborLink warn us its assigned vessel was delayed by heavy fog outside Hamburg?\nW (AU): Yes! They pushed arrival back twenty-four hours, leaving that entire slot open. I'll radio the pilot boat to guide Crestline's ship straight in.\nM (UK): Great. Once it's moored, send the revised berth confirmation to customs so inspectors head to the right pier.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Rotterdam Terminal 4 — Berth Allocation Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Berth</th><th>Max Draft (m)</th><th>Shore Power</th><th>Assigned Vessel</th><th>Window</th></tr></thead><tbody><tr><td>Berth 4A</td><td>12.5</td><td>Available</td><td>MV Nordic Pine</td><td>06:00–14:00</td></tr><tr><td>Berth 4B</td><td>14.8</td><td>Available</td><td>MV Pacific Crest</td><td>08:00–18:00</td></tr><tr><td>Berth 4C</td><td>15.5</td><td>Unavailable</td><td>MV Coral Horizon</td><td>10:00–20:00</td></tr><tr><td>Berth 4D</td><td>14.2</td><td>Available</td><td>MV Baltic Heron</td><td>13:00–22:00</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Why are some berths unsuitable for Crestline Marine's container ship?",
+        "options": {
+          "A": "They lack sufficient water depth or shore-power infrastructure",
+          "B": "Their gantry cranes are undergoing routine inspection",
+          "C": "They are reserved exclusively for liquefied-gas tankers",
+          "D": "HarborLink has not finished dredging the outer channel"
+        },
+        "correct_option": "A",
+        "explanation": "Người nam nêu 2 điều kiện bắt buộc: mớn nước tối thiểu 14 mét ('at least fourteen meters of draft') và phải có điện bờ ('requires shore power') theo quy định khí thải mới của Rotterdam.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. Which berth will Crestline Marine's vessel be assigned to?",
+        "options": {
+          "A": "Berth 4A",
+          "B": "Berth 4B",
+          "C": "Berth 4C",
+          "D": "Berth 4D"
+        },
+        "correct_option": "B",
+        "explanation": "Đối chiếu bảng: cần độ sâu từ 14m trở lên (loại 4A chỉ có 12.5m) và phải có Shore Power Available (loại 4C Unavailable). Còn 4B (08:00–18:00) và 4D (13:00–22:00). Người nữ nói tàu bắt đầu lúc 1 giờ chiều (13:00, tức 4D) đến đúng giờ nên không thể dời, còn cầu cảng sớm hơn có điện bờ bị hoãn 24 giờ vì sương mù ngoài khơi Hamburg, do đó chọn Berth 4B.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "What does the man instruct Nadia to do after the ship is moored?",
+        "options": {
+          "A": "Arrange tugboat assistance for MV Pacific Crest",
+          "B": "Verify the ship's fuel-emissions certificate",
+          "C": "Update the HarborLink billing invoice",
+          "D": "Send the updated berth confirmation to customs inspectors"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nam dặn Nadia gửi xác nhận cầu cảng mới cho hải quan để thanh tra đến đúng bến ('send the revised berth confirmation to customs so inspectors head to the right pier').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Bad news, Nadia. A broken rail switch just outside Seattle is stalling our intermodal convoy of Veltro Freight exports by nearly three hours.\nW (US): Three hours? That means we'll completely miss our six o'clock terminal gate appointment at HarborLink.\nM (CA): Right. Do you think the port dispatcher would hold our dedicated gantry crane slot until nine without charging a penalty?\nW (US): Their crane operators aren't paid to sit idle. Missing a scheduled gate window automatically triggers standby detention fees of six hundred dollars an hour.\nM (CA): Understood. I'll transfer the priority medical crates onto two local drayage trucks already staged near the south highway ramp so they beat the cutoff, and let the lower-priority containers ride the delayed railcar.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What caused the delay to the export shipment?",
+        "options": {
+          "A": "A labor strike among port gantry operators",
+          "B": "Severe coastal fog blocking the south highway ramp",
+          "C": "A malfunctioning railway track switch near Seattle",
+          "D": "Missing customs paperwork from Veltro Freight"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam mở đầu bằng nguyên nhân: bộ chuyển hướng đường ray bị hỏng ngay ngoài Seattle ('A broken rail switch just outside Seattle is stalling our intermodal convoy').",
+        "skill_tags": ["part3_reason", "part3_problem"]
+      },
+      {
+        "question_number": 48,
+        "content": "What does the woman imply when she says, \"Their crane operators aren't paid to sit idle.\"?",
+        "options": {
+          "A": "The port is currently experiencing a shortage of crane drivers",
+          "B": "HarborLink prefers to load cargo manually after 6:00 P.M.",
+          "C": "The rail crew should work overtime to repair the switch",
+          "D": "The terminal will not hold the unloading slot without imposing extra charges"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam hỏi cảng có giữ khung giờ cẩu miễn phí không, người nữ đáp 'Their crane operators aren't paid to sit idle' và nêu phí chờ 600 USD/giờ, ngụ ý cảng chắc chắn sẽ tính phụ phí nếu lỡ khung giờ.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 49,
+        "content": "How will the man prevent the priority crates from missing the cutoff?",
+        "options": {
+          "A": "By dispatching them on nearby local trucks",
+          "B": "By booking an expedited air-cargo charter",
+          "C": "By requesting a fee waiver from HarborLink's director",
+          "D": "By rerouting the entire train to an inland depot"
+        },
+        "correct_option": "A",
+        "explanation": "Ở câu cuối, người nam cho biết sẽ chuyển các kiện hàng y tế ưu tiên sang 2 xe tải vận chuyển địa phương đang đậu sẵn gần lối lên cao tốc phía nam ('transfer the priority medical crates onto two local drayage trucks').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Let's review the pilot phase of NorthGrid Cloud's enterprise procurement platform before we green-light the global launch. Claire, how did the Hamburg finance team respond?\nW (CA): Really well, Henrik. Over ninety percent adopted the automated invoice-matching workflow within the first week, cutting average purchase-order approval times in half.\nM2 (UK): That's encouraging on the internal side, though we hit a snag with external freight contractors in Singapore. Our single sign-on gateway keeps rejecting security tokens issued by third-party identity providers.\nM1 (US): We definitely can't expand company-wide while overseas suppliers are locked out. Mateo, how quickly can Security patch that federation certificate?\nW (CA): Once Mateo pushes the patch tonight, I can coordinate a sandbox test with two of our Singapore logistics vendors first thing tomorrow morning to confirm login access.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What success from the pilot program does Claire report?",
+        "options": {
+          "A": "Vendor licensing costs dropped by ninety percent",
+          "B": "Purchase-order approvals in Hamburg became twice as fast",
+          "C": "Singapore freight contractors finished onboarding ahead of schedule",
+          "D": "All legacy accounting servers were decommissioned in one week"
+        },
+        "correct_option": "B",
+        "explanation": "Claire (W) báo hơn 90% nhóm tài chính Hamburg đã áp dụng quy trình khớp hóa đơn tự động, giúp giảm một nửa thời gian duyệt đơn mua hàng ('cutting average purchase-order approval times in half').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 51,
+        "content": "What issue does Mateo raise?",
+        "options": {
+          "A": "Outside contractors in Singapore are unable to authenticate into the system",
+          "B": "Finance staff in Hamburg lost access to historical invoice records",
+          "C": "The procurement software crashes when processing large attachments",
+          "D": "Third-party suppliers refused to sign the updated data-privacy policy"
+        },
+        "correct_option": "A",
+        "explanation": "Mateo (M2) nêu trục trặc với nhà thầu vận tải bên ngoài ở Singapore: cổng đăng nhập một lần từ chối mã bảo mật từ nhà cung cấp danh tính bên thứ ba ('single sign-on gateway keeps rejecting security tokens').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 52,
+        "content": "What will Claire do tomorrow morning?",
+        "options": {
+          "A": "Deploy the security patch across the Hamburg network",
+          "B": "Draft a global launch announcement for Henrik's review",
+          "C": "Verify vendor login access in a test environment",
+          "D": "Meet with third-party identity providers in person"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối Claire đề xuất sáng sớm mai sẽ phối hợp chạy thử trong môi trường sandbox với 2 nhà cung cấp logistics tại Singapore để xác nhận quyền đăng nhập ('coordinate a sandbox test with two of our Singapore logistics vendors').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Priya, I noticed predictive-maintenance alerts flashing on Press Line Three at our Busan plant. Is it anything urgent?\nW (UK): Worth acting on, yes. The acoustic telemetry sensors detected a subtle vibration spike in the primary drive bearing, even though its scheduled overhaul isn't due for another six weeks.\nM (AU): Replacing the bearing during Sunday's planned shutdown costs roughly four thousand dollars in parts. If it seizes mid-week, we'd halt actuator exports to Rotterdam and face twenty-five thousand dollars in late-delivery penalties.\nW (UK): Completely agree—no sense gambling on it. I already reserved a replacement bearing from our bonded spare-parts crib, so I'll issue the weekend work order to the maintenance crew right now.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "How was the mechanical anomaly on Press Line Three discovered?",
+        "options": {
+          "A": "During a routine six-week manual overhaul",
+          "B": "After a drive bearing seized during an overnight shift",
+          "C": "Through a quality complaint from a client in Rotterdam",
+          "D": "By acoustic sensors tracking unusual vibration patterns"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ cho biết các cảm biến đo âm thanh phát hiện xung rung bất thường ở vòng bi truyền động chính ('acoustic telemetry sensors detected a subtle vibration spike in the primary drive bearing').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 54,
+        "content": "Why does the man recommend replacing the bearing this Sunday?",
+        "options": {
+          "A": "Spare parts prices are set to increase next month",
+          "B": "The warranty on Press Line Three expires next Friday",
+          "C": "An unplanned mid-week breakdown would trigger costly delivery penalties",
+          "D": "Maintenance technicians will be unavailable for the next six weeks"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam so sánh: thay chủ động tốn 4.000 USD, còn nếu kẹt máy giữa tuần sẽ làm đình trệ xuất hàng đi Rotterdam và chịu phạt giao trễ 25.000 USD ('face twenty-five thousand dollars in late-delivery penalties').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 55,
+        "content": "What has the woman already done?",
+        "options": {
+          "A": "Notified the Rotterdam buyer of a minor production delay",
+          "B": "Set aside a replacement bearing from spare-parts storage",
+          "C": "Calibrated the acoustic sensors on Press Line Three",
+          "D": "Approved overtime hours for the Sunday maintenance shift"
+        },
+        "correct_option": "B",
+        "explanation": "Ở lượt cuối, người nữ khẳng định đã giữ sẵn vòng bi thay thế từ kho phụ tùng ngoại quan ('I already reserved a replacement bearing from our bonded spare-parts crib').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (US): Kenzo, we need to finalize our server-cage lease with NorthGrid Cloud before next month's Seattle migration. Finance capped our colocation budget at ten thousand dollars per month.\nM (AU): Understood. Our high-density analytics cluster draws eighteen kilowatts at peak load, so anything below twenty kilowatts would risk thermal throttling.\nW (US): Right, and Legal also mandated at least ninety-nine point nine nine percent guaranteed uptime so we stay clear of client service-level penalties.\nM (AU): Then only one package fits both our engineering requirements and the budget ceiling. Did NorthGrid clarify whether fiber cross-connects are included in that monthly rate?\nW (US): Fiber cross-connects are billed separately, though they agreed to waive the installation fee if we commit to a three-year contract. I'll send the addendum to Henrik Lindholm for legal sign-off.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "NorthGrid Cloud — Colocation Rack Packages",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Package</th><th>Power Density</th><th>Uptime SLA</th><th>Monthly Rate</th></tr></thead><tbody><tr><td>Core-10</td><td>8 kW</td><td>99.90%</td><td>$4,200</td></tr><tr><td>Scale-20</td><td>15 kW</td><td>99.95%</td><td>$6,800</td></tr><tr><td>Apex-30</td><td>25 kW</td><td>99.99%</td><td>$9,500</td></tr><tr><td>Titan-40</td><td>40 kW</td><td>99.999%</td><td>$13,400</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "What technical requirement does Kenzo mention for the analytics cluster?",
+        "options": {
+          "A": "It requires at least twenty kilowatts of power capacity to avoid overheating",
+          "B": "It must be housed in two separate geographic regions simultaneously",
+          "C": "It needs complimentary fiber cross-connect cabling from NorthGrid",
+          "D": "It cannot be migrated until next quarter's budget is approved"
+        },
+        "correct_option": "A",
+        "explanation": "Kenzo (M) nêu cụm máy chủ tiêu thụ 18 kW ở tải đỉnh nên bất kỳ gói nào dưới 20 kW đều dễ gây quá nhiệt giảm hiệu năng ('anything below twenty kilowatts would risk thermal throttling').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 57,
+        "content": "Look at the graphic. How much will the company pay per month for the selected colocation package?",
+        "options": {
+          "A": "$4,200",
+          "B": "$6,800",
+          "C": "$9,500",
+          "D": "$13,400"
+        },
+        "correct_option": "C",
+        "explanation": "Kết hợp dữ liệu bảng: công suất phải từ 20 kW trở lên và Uptime SLA tối thiểu 99.99% (loại Core-10 8 kW và Scale-20 15 kW), đồng thời ngân sách trần là 10.000 USD/tháng (loại Titan-40 giá $13,400). Gói duy nhất đáp ứng là Apex-30 với mức phí hàng tháng $9,500.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 58,
+        "content": "Under what condition will NorthGrid Cloud waive the installation fee?",
+        "options": {
+          "A": "If the company pays the first six months in advance",
+          "B": "If fiber cross-connects are purchased directly through NorthGrid",
+          "C": "If the migration takes place before the end of this week",
+          "D": "If the company signs a three-year lease commitment"
+        },
+        "correct_option": "D",
+        "explanation": "Người nữ nói NorthGrid đồng ý miễn phí lắp đặt nếu công ty ký hợp đồng cam kết 3 năm ('waive the installation fee if we commit to a three-year contract').",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (UK): Owen, Rotterdam port authorities just scheduled an unannounced customs-manifest and emissions audit for Crestline Marine next Thursday. Could you run a compliance refresher workshop for our documentation clerks on Wednesday morning?\nM (CA): My calendar isn't looking very forgiving this week. I'm flying to Hamburg tomorrow to renegotiate our quarterly bunker-fuel surcharge with Veltro Freight, and my return flight doesn't land until late Wednesday night.\nW (UK): Ah, I forgot about the Veltro negotiations. In that case, I'll ask Farah Mansour to lead the briefing instead—she co-authored our revised hazardous-cargo checklist anyway.\nM (CA): Farah's a great choice. I already annotated the latest customs-penalty case studies in my slide deck, so I'll share the file with both of you before I head to the airport.\nW (UK): That'll save her hours of prep time. Thanks, and safe travels to Hamburg.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "Why does the woman approach Owen?",
+        "options": {
+          "A": "To inform him of a revised hazardous-cargo tariff",
+          "B": "To ask him to lead a compliance refresher session for staff",
+          "C": "To accompany him to contract talks in Hamburg",
+          "D": "To request an extension on Thursday's port audit"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ hỏi Owen có thể đứng lớp buổi tập huấn ôn lại quy định tuân thủ cho nhân viên chứng từ vào sáng thứ Tư hay không ('Could you run a compliance refresher workshop for our documentation clerks').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 60,
+        "content": "What does the man imply when he says, \"My calendar isn't looking very forgiving this week.\"?",
+        "options": {
+          "A": "His travel schedule prevents him from conducting the workshop",
+          "B": "He expects the Veltro Freight negotiations to end ahead of schedule",
+          "C": "The port authorities gave too little notice for the inspection",
+          "D": "Documentation clerks should postpone the audit until next month"
+        },
+        "correct_option": "A",
+        "explanation": "Khi đáp 'My calendar isn't looking very forgiving this week' và nói sẽ bay đi Hamburg tới khuya thứ Tư mới về, người nam khéo léo từ chối vì lịch công tác dày đặc không cho phép anh đứng lớp.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 61,
+        "content": "What does the man promise to do before leaving for the airport?",
+        "options": {
+          "A": "Update the hazardous-cargo checklist for Rotterdam",
+          "B": "Confirm the meeting room booking with Farah Mansour",
+          "C": "Submit Crestline Marine's fuel-surcharge proposal",
+          "D": "Share his annotated presentation slides with his colleagues"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói sẽ chia sẻ tệp slide có chú thích các tình huống xử phạt hải quan mới nhất trước khi ra sân bay ('share the file with both of you before I head to the airport').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for hopping on this call quickly, Owen and Priya. When Crestline Marine's vessel docked in Singapore this morning, two refrigerated containers showed a three-degree temperature spike on the manual customs log.\nM (CA): I just audited the satellite telemetry for both units, Nadia. The compressors never actually failed—the gateway transmitter dropped its signal for forty minutes inside a steel-shielded hold, which wrote a fallback warning to the log.\nW2 (AU): That's a relief for the cargo, though our pharmaceutical buyer is strict. Even if the vaccines stayed within range, they won't accept delivery at the bonded warehouse without verified calibration certificates.\nW1 (US): Understood. Owen, please export the raw encrypted sensor logs right away so we can prove continuous cold-chain integrity.\nW2 (AU): And once I attach the calibration records, I'll co-sign the quality assurance dossier so HarborLink can clear the batch before noon.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What does Owen discover after inspecting the satellite telemetry?",
+        "options": {
+          "A": "Two refrigeration compressors shut down near Singapore",
+          "B": "Manual customs logs were mixed up with another shipment",
+          "C": "A brief transmission dropout caused a misleading temperature alert",
+          "D": "The vessel's steel hold overheated during harbor unloading"
+        },
+        "correct_option": "C",
+        "explanation": "Owen (M) xác minh máy nén không hề hỏng; bộ phát bị mất tín hiệu 40 phút trong khoang thép nên hệ thống tự ghi cảnh báo mặc định ('dropped its signal for forty minutes... which wrote a fallback warning').",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 63,
+        "content": "According to Priya, what does the pharmaceutical client require before accepting delivery?",
+        "options": {
+          "A": "A partial discount for the forty-minute sensor outage",
+          "B": "Verified certificates confirming sensor calibration",
+          "C": "A laboratory inspection inside the Singapore port terminal",
+          "D": "Direct transfer onto a backup Crestline Marine vessel"
+        },
+        "correct_option": "B",
+        "explanation": "Priya (W2) nói khách hàng dược phẩm sẽ không nhận hàng tại kho ngoại quan nếu thiếu chứng nhận hiệu chuẩn đã xác minh ('without verified calibration certificates').",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 64,
+        "content": "What is Owen instructed to do immediately?",
+        "options": {
+          "A": "Export the raw encrypted sensor records",
+          "B": "Co-sign the quality assurance dossier",
+          "C": "Replace the gateway transmitters on both containers",
+          "D": "Notify HarborLink to hold the batch until tomorrow"
+        },
+        "correct_option": "A",
+        "explanation": "Nadia (W1) yêu cầu Owen xuất ngay nhật ký cảm biến gốc đã mã hóa để chứng minh chuỗi lạnh không bị gián đoạn ('please export the raw encrypted sensor logs right away').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Farah, facilities wants to take primary liquid-chiller unit two offline tomorrow afternoon at NorthGrid Cloud's Seattle campus to swap out a drifting pressure transducer. Should we warn enterprise tenants to fail over live workloads to another region?\nW (AU): We didn't invest in redundant cooling units just for decoration. Our N-plus-one backup loop was engineered to absorb full server-hall heat loads during single-chiller maintenance with zero thermal throttling.\nM (CA): Good point—I just wanted to double-check before sending an alarming client advisory. I'll post a routine notice on our internal operations portal instead.\nW (AU): Smart call. Just ask Kenzo Sato to monitor rack-intake temperatures closely throughout the ninety-minute maintenance window.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "Why will primary liquid-chiller unit two be taken offline tomorrow?",
+        "options": {
+          "A": "To install an additional N-plus-one backup loop",
+          "B": "To flush mineral buildup from the cooling pipes",
+          "C": "To expand thermal capacity for new Seattle tenants",
+          "D": "To replace an inaccurate pressure sensor"
+        },
+        "correct_option": "D",
+        "explanation": "Người nam nói bộ phận kỹ thuật cần ngắt máy làm lạnh chính số 2 để thay cảm biến áp suất bị lệch chỉ số ('swap out a drifting pressure transducer').",
+        "skill_tags": ["part3_purpose", "part3_reason"]
+      },
+      {
+        "question_number": 66,
+        "content": "What does the woman imply when she says, \"We didn't invest in redundant cooling units just for decoration.\"?",
+        "options": {
+          "A": "The facility exceeded its annual equipment budget",
+          "B": "Backup cooling equipment can safely support operations without tenant disruption",
+          "C": "Technicians forgot to activate the secondary chillers last week",
+          "D": "Enterprise clients should pay extra for redundant cooling guarantees"
+        },
+        "correct_option": "B",
+        "explanation": "Câu nói mỉa mai nhẹ 'We didn't invest in redundant cooling units just for decoration' cùng giải thích ngay sau đó ngụ ý hệ thống làm mát dự phòng đủ sức gánh toàn bộ tải nhiệt mà không làm gián đoạn khách hàng.",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 67,
+        "content": "What will Kenzo Sato be asked to do during the maintenance window?",
+        "options": {
+          "A": "Migrate enterprise workloads to a backup region",
+          "B": "Draft an external maintenance advisory for clients",
+          "C": "Track server-rack intake temperatures",
+          "D": "Replace the pressure transducer on chiller unit two"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối người nữ đề nghị nhờ Kenzo Sato theo dõi sát nhiệt độ khí nạp vào tủ máy chủ trong suốt 90 phút bảo trì ('monitor rack-intake temperatures closely throughout the ninety-minute maintenance window').",
+        "skill_tags": ["part3_next_action", "part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Claire, Kova Robotics needs six crates of lithium-ion actuator modules shipped from Busan to Hamburg, and their assembly plant can't wait longer than three weeks.\nW (CA): Keeping transit under twenty-one days eliminates two of Veltro Freight's standard sea corridors immediately. Did Kova's compliance officer finish uploading the updated European Union battery declaration?\nM (UK): Yes, she filed the revised harmonized tariff documents this morning. However, their procurement lead explicitly rejected any corridor clearing customs in Rotterdam because of the ongoing inspection backlog there.\nW (CA): Got it, so we'll route customs clearance through Singapore instead. And since Kova capped freight charges for this batch at ten thousand dollars, we'll have to book the slower of the two Singapore options.\nM (UK): Agreed. I'll lock in the hazardous-cargo container space and send Kova a draft bill of lading before the carrier's six o'clock cutoff.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Veltro Freight — Hazardous Cargo Routing Options (Busan to Hamburg)",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Route Code</th><th>Transit Time</th><th>Customs Hub</th><th>Base Tariff</th></tr></thead><tbody><tr><td>VF-104</td><td>18 days</td><td>Singapore</td><td>$8,600</td></tr><tr><td>VF-209</td><td>22 days</td><td>Rotterdam</td><td>$7,400</td></tr><tr><td>VF-315</td><td>14 days</td><td>Singapore</td><td>$11,200</td></tr><tr><td>VF-422</td><td>26 days</td><td>Rotterdam</td><td>$6,100</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why did Kova Robotics rule out shipping corridors that clear customs in Rotterdam?",
+        "options": {
+          "A": "Rotterdam no longer accepts lithium-ion battery declarations",
+          "B": "Base freight tariffs through Rotterdam recently doubled",
+          "C": "Customs inspections in Rotterdam are currently backed up",
+          "D": "Veltro Freight discontinued its direct Busan-to-Rotterdam sailings"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam cho biết trưởng bộ phận mua sắm của Kova từ chối mọi tuyến thông quan qua Rotterdam vì tình trạng ùn ứ kiểm tra hải quan đang diễn ra tại đó ('because of the ongoing inspection backlog there').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 69,
+        "content": "Look at the graphic. Which route code will the speakers book for Kova Robotics?",
+        "options": {
+          "A": "VF-104",
+          "B": "VF-209",
+          "C": "VF-315",
+          "D": "VF-422"
+        },
+        "correct_option": "A",
+        "explanation": "Tra bảng kết hợp 3 điều kiện: thời gian vận chuyển tối đa 3 tuần / 21 ngày và không thông quan ở Rotterdam (loại VF-209 22 ngày và VF-422 26 ngày, cả hai đều qua Rotterdam). Còn hai tuyến qua Singapore là VF-315 ($11,200) và VF-104 ($8,600); do ngân sách trần là 10.000 USD ('the slower of the two Singapore options'), đáp án duy nhất là VF-104.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 70,
+        "content": "What will the man do before 6:00 P.M.?",
+        "options": {
+          "A": "Submit revised harmonized tariff codes for the client",
+          "B": "Request a freight-budget increase from Kova Robotics",
+          "C": "Inspect the six lithium-ion crates in Busan",
+          "D": "Reserve container space and email a draft bill of lading"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nam nói sẽ chốt chỗ container hàng nguy hiểm và gửi bản nháp vận đơn cho Kova trước hạn 6 giờ ('lock in the hazardous-cargo container space and send Kova a draft bill of lading before the carrier's six o'clock cutoff').",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  }
+]

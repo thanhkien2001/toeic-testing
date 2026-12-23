@@ -1,0 +1,494 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule & Service Policy — Helvetia Diagnostics (Minneapolis Hub)",
+        "content": "<p><strong>HELVETIA DIAGNOSTICS — NORTH AMERICAN FIELD CALIBRATION SCHEDULE</strong><br><strong>Client Facility:</strong> WellSpring Clinic (Minneapolis) · <strong>Period:</strong> October 12–16, 2026</p><table class=\"toeic-table\"><thead><tr><th>Analyzer Model</th><th>Clinic Wing</th><th>Scheduled Window (CST)</th><th>Certification Tier</th><th>On-Site Backup Unit</th></tr></thead><tbody><tr><td>HD-900 Hematology Suite</td><td>Pathology Lab B (Floor 2)</td><td>Mon, Oct 12 · 07:00–11:00</td><td>Tier 1 (Routine Optical)</td><td>Yes (Lab A)</td></tr><tr><td>CryoSeq-400 PCR Analyzer</td><td>Molecular Wing C (Floor 4)</td><td>Tue, Oct 13 · 08:30–14:30</td><td>Tier 3 (ISO-15189 Recertification)</td><td>No</td></tr><tr><td>SpectraScan MRI Console</td><td>Radiology Suite 1 (Floor 1)</td><td>Wed, Oct 14 · 13:00–17:30</td><td>Tier 2 (Magnet Cryogen Check)</td><td>Yes (Suite 2)</td></tr><tr><td>BioFlux Mass Spectrometer</td><td>Toxicology Lab D (Floor 3)</td><td>Thu, Oct 15 · 09:00–13:00</td><td>Tier 3 (ISO-15189 Recertification)</td><td>No</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Mandatory Pre-Calibration &amp; Continuity Directives:</strong></p><ul><li><strong>Sterility &amp; Purge Cutoff:</strong> Equipment slated for <em>Tier 3 (ISO-15189 Recertification)</em> must undergo a certified 4-hour chemical purge with signed sterility logs uploaded to the Helvetia portal <strong>at least 18 hours prior to the scheduled calibration start time</strong>. Late uploads prevent on-site engineering sign-off; the clinic is assessed a <strong>$450 Missed-Readiness Fee</strong>, and the appointment automatically shifts to the <strong>Friday Overflow Slot (Oct 16 · 13:00–19:00)</strong>.</li><li><strong>Loaner Analyzer Provision:</strong> Because Tier 3 systems lack an on-site backup, clinics covered under Helvetia's <em>Apex Care SLA</em> receive a complimentary portable loaner analyzer for the 6-hour service window. Facilities on a <em>Standard Warranty</em> may rent a loaner unit for <strong>$320 per 6-hour block</strong> (or fraction thereof).</li><li><strong>Engineer Assignment Notice:</strong> Lead Biomedical Engineer <strong>Henrik Nyman</strong> is conducting a morning hospital compliance audit off site until <strong>10:00 A.M. CST on Tuesday, October 13</strong>. Preliminary diagnostics for Tuesday's Tier 3 slot will be initiated by junior technician <strong>Carlos Mendez</strong> until Mr. Nyman arrives.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Tier 3 Calibration Readiness & Loaner Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Dr. Miriam Al-Mansoor &lt;m.almansoor@wellspringclinic.org&gt;<br><strong>To:</strong> Henrik Nyman &lt;h.nyman@helvetiadiagnostics.ch&gt;<br><strong>Date:</strong> Monday, October 12, 2026 · 16:45 CST<br><strong>Subject:</strong> Urgent — Molecular Wing C (Floor 4) Calibration &amp; Loaner Reservation</div><p>Dear Mr. Nyman,</p><p>I am writing regarding the preventative calibration scheduled tomorrow morning for WellSpring Clinic's diagnostic analyzer in <strong>Molecular Wing C (Floor 4)</strong>. An unexpected backlog of pediatric oncology PCR panels forced our technologists to keep the unit operational until midday today, which pushed back our mandatory 4-hour chemical purge. Consequently, our certified sterility logs were not uploaded to the Helvetia Diagnostics portal until <strong>16:15 CST today (October 12)</strong>.</p><p>Could your dispatch desk clarify whether your morning hospital audit affects our Tuesday timeline, or whether the missed-readiness directive will automatically defer our slot? Because our molecular diagnostics team processes urgent pre-surgical screenings daily, we must still reserve <strong>one 6-hour portable loaner unit</strong> whenever the Tier 3 recertification takes place.</p><p>Please note that while WellSpring Clinic has signed a contract to transition onto Helvetia's <em>Apex Care SLA</em> effective <strong>November 1</strong>, our facility remains under the <strong>Standard Warranty</strong> tier throughout October. Thank you for confirming our revised schedule and itemized service charges.</p><p>Sincerely,<br><strong>Dr. Miriam Al-Mansoor</strong><br>Director of Clinical Diagnostics, WellSpring Clinic (Minneapolis)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the notice, what is true about Tuesday morning, October 13?",
+        "options": {
+          "A": "All Tier 1 and Tier 2 calibrations in Minneapolis are canceled.",
+          "B": "Portable loaner units will not be dispatched before 10:00 A.M.",
+          "C": "A junior technician will begin preliminary checks prior to Mr. Nyman's arrival.",
+          "D": "Mr. Nyman will oversee an ISO-15189 audit inside Toxicology Lab D."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo ở văn bản 1 nêu rõ kỹ sư trưởng Henrik Nyman bận kiểm toán bệnh viện bên ngoài đến 10:00 A.M. thứ Ba 13/10, vì vậy kỹ thuật viên Carlos Mendez sẽ bắt đầu bước chẩn đoán sơ bộ cho ca Tier 3 sáng thứ Ba cho đến khi ông Nyman có mặt → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 177,
+        "content": "Which analyzer is Dr. Al-Mansoor writing about in her email?",
+        "options": {
+          "A": "CryoSeq-400 PCR Analyzer",
+          "B": "HD-900 Hematology Suite",
+          "C": "SpectraScan MRI Console",
+          "D": "BioFlux Mass Spectrometer"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), TS. Miriam Al-Mansoor đề cập đến thiết bị ở khu Molecular Wing C (Floor 4) có lịch hiệu chuẩn sáng thứ Ba. Tra bảng lịch ở văn bản 1, thiết bị đặt tại Molecular Wing C (Floor 4) và xếp lịch sáng thứ Ba 13/10 là CryoSeq-400 PCR Analyzer → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 178,
+        "content": "Why was the chemical purge of the Floor 4 unit delayed?",
+        "options": {
+          "A": "A portal outage prevented technologists from uploading logs.",
+          "B": "The clinic's on-site backup analyzer malfunctioned.",
+          "C": "An ISO-15189 inspector arrived unexpectedly at noon.",
+          "D": "Staff had to finish processing an accumulation of pediatric oncology tests."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 email giải thích: 'An unexpected backlog of pediatric oncology PCR panels forced our technologists to keep the unit operational until midday today, which pushed back our mandatory 4-hour chemical purge.' (lượng mẫu xét nghiệm PCR ung thư nhi tồn đọng buộc máy phải chạy tới trưa) → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 179,
+        "content": "Under Helvetia Diagnostics' policy, what will most likely happen to WellSpring Clinic's Tuesday calibration appointment?",
+        "options": {
+          "A": "It will proceed as scheduled once Mr. Nyman returns at 10:00 A.M.",
+          "B": "It will be moved to Friday afternoon, October 16.",
+          "C": "It will be downgraded to a Tier 2 magnet inspection.",
+          "D": "It will be postponed until the Apex Care SLA begins on November 1."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: CryoSeq-400 thuộc Tier 3 và có lịch bắt đầu lúc 08:30 thứ Ba 13/10 → hạn chót tải hồ sơ tiệt trùng (trước ít nhất 18 giờ) là 14:30 thứ Hai 12/10. Email cho biết hồ sơ mãi 16:15 ngày 12/10 mới được tải lên (trễ 1 giờ 45 phút). Theo quy định văn bản 1, lịch hẹn sẽ tự động chuyển sang ca dự phòng chiều thứ Sáu (Friday Overflow Slot: Oct 16 · 13:00–19:00) → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 180,
+        "content": "In addition to standard calibration charges, how much will WellSpring Clinic be billed for the missed deadline and the loaner analyzer?",
+        "options": {
+          "A": "$320",
+          "B": "$450",
+          "C": "$770",
+          "D": "$1,090"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 2 văn bản: (1) Do tải hồ sơ tiệt trùng trễ hạn 18 giờ, phòng khám chịu phí Missed-Readiness Fee là $450. (2) Phòng khám đặt thuê 1 máy dự phòng cầm tay trong 6 giờ; vì gói Apex Care SLA (được miễn phí máy dự phòng) tới 1/11 mới có hiệu lực nên trong tháng 10 WellSpring Clinic vẫn thuộc gói Standard Warranty và phải trả $320 cho 1 ca 6 giờ. Tổng cộng: $450 + $320 = $770 → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Service Bulletin — CarePoint Pharmacy (Bristol Central Hub)",
+        "content": "<div class=\"notice-box\"><p><strong>CAREPOINT PHARMACY (BRISTOL) — CLINICAL COMPOUNDING &amp; COLD-CHAIN LOGISTICS</strong><br><strong>Effective Date:</strong> November 1, 2026</p><p>CarePoint Pharmacy's Bristol Central Hub provides sterile specialty compounding and temperature-validated courier distribution for regional clinics and biotechnology laboratories.</p></div><table class=\"toeic-table\"><thead><tr><th>Account Tier</th><th>Monthly Base Fee</th><th>Courier Specification</th><th>Compounding Turnaround</th></tr></thead><tbody><tr><td>Standard Formulary</td><td>£180</td><td>Next-business-day ambient van</td><td>Standard sterile: 48 hours (£60 / kit)</td></tr><tr><td>Cold-Chain Express</td><td>£420</td><td>Same-day monitored (2°C–8°C) van</td><td>Priority sterile: 12 hours (£80 / kit)</td></tr><tr><td>Ultra-Low Biologics</td><td>£890</td><td>Dedicated cryo-courier (−80°C dry ice)</td><td>STAT sterile: 4 hours (£115 / kit)</td></tr></tbody></table><p><strong>Dispatch &amp; Pricing Terms:</strong></p><ul><li><strong>Portal Cutoff:</strong> <em>Cold-Chain Express</em> orders submitted via the CarePoint e-Prescribe portal by <strong>11:00 A.M. GMT</strong> qualify for same-day delivery; submissions after 11:00 A.M. are dispatched at 08:30 A.M. the following morning.</li><li><strong>Weekend Courier Surcharge:</strong> Saturday or Sunday dispatches incur a flat <strong>£95 surcharge per delivery</strong> on <em>Standard Formulary</em> and <em>Cold-Chain Express</em> plans, but are <strong>waived</strong> for <em>Ultra-Low Biologics</em> subscribers.</li><li><strong>Monthly Volume Rebate:</strong> Accounts ordering <strong>25 or more compounded kits</strong> within a single calendar month receive an automatic <strong>15% discount on per-kit compounding fees</strong> (monthly base fees and weekend courier surcharges are not discounted).</li><li><strong>Q4 Upgrade Incentive:</strong> Clients upgrading to <em>Ultra-Low Biologics</em> before <strong>November 30</strong> receive one complimentary regulatory validation audit (valued at <strong>£350</strong>).</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Portal Chat — BioNova Labs Bristol & CarePoint Pharmacy (November 12, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Grace Osei [BioNova Labs] (10:15 A.M. GMT):</span> Good morning, Fiona! BioNova Labs' Bristol immunology unit needs <strong>30 pre-filled biologic kits</strong> (2°C–8°C) for our Friday morning clinical dosing session, plus a Saturday morning restock of <strong>10 additional kits</strong>—40 kits total this month. Our account is currently on the <em>Cold-Chain Express</em> plan.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Fiona McAllister [CarePoint Pharmacy] (10:20 A.M. GMT):</span> Hello Grace! Because you reached out before our 11:00 A.M. cutoff, we could dispatch ready-stock items today, or run all 40 kits through our <strong>priority 12-hour compounding cycle</strong> so the first 30 arrive at 08:30 A.M. tomorrow (Friday, Nov 13) and the remaining 10 arrive Saturday morning (Nov 14).</div><div class=\"chat-msg\"><span class=\"sender\">Takumi Ito [BioNova Labs] (10:24 A.M. GMT):</span> Let's put all 40 kits on the priority 12-hour cycle to maximize batch potency—30 delivered Friday morning and 10 on Saturday morning. Fiona, should we upgrade to <em>Ultra-Low Biologics</em> today just to avoid the Saturday courier surcharge?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Fiona McAllister [CarePoint Pharmacy] (10:29 A.M. GMT):</span> I wouldn't recommend upgrading solely for that delivery—moving to <em>Ultra-Low Biologics</em> raises your monthly base fee by £470, which far exceeds a single weekend surcharge, and your current reagents only require 2°C–8°C refrigeration rather than −80°C dry ice.</div><div class=\"chat-msg\"><span class=\"sender\">Grace Osei [BioNova Labs] (10:33 A.M. GMT):</span> Makes complete sense. Please keep us on <em>Cold-Chain Express</em> for this order and lock in the Friday and Saturday dispatches. That said, since we launch our mRNA assay trials next month, we still plan to upgrade to <em>Ultra-Low Biologics</em> on <strong>November 25</strong> so we don't miss the complimentary validation audit.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the CarePoint Pharmacy bulletin?",
+        "options": {
+          "A": "To announce the relocation of the Bristol Central Hub",
+          "B": "To recruit clinical pharmacists for weekend courier shifts",
+          "C": "To report a shortage of −80°C dry ice containers",
+          "D": "To outline service tiers, dispatch cutoffs, and compounding rates"
+        },
+        "correct_option": "D",
+        "explanation": "Thông báo ở văn bản 1 giới thiệu bảng các gói dịch vụ pha chế và giao nhận chuỗi lạnh (Account Tier, phí hàng tháng, tiêu chuẩn xe giao, thời gian pha chế), kèm các điều khoản về giờ chốt đơn, phụ phí cuối tuần, chiết khấu số lượng và ưu đãi nâng cấp → chọn (D).",
+        "skill_tags": [
+          "part7_main_purpose"
+        ]
+      },
+      {
+        "question_number": 182,
+        "content": "Why does Ms. McAllister advise BioNova Labs NOT to upgrade to Ultra-Low Biologics today?",
+        "options": {
+          "A": "The Ultra-Low Biologics tier requires a 48-hour compounding turnaround.",
+          "B": "The higher monthly base fee exceeds the weekend fee, and the kits do not need −80°C transit.",
+          "C": "The pharmacy has already passed its 11:00 A.M. GMT same-day portal cutoff.",
+          "D": "Orders exceeding 25 kits are ineligible for the Ultra-Low Biologics plan."
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Trong đoạn chat, cô McAllister phân tích rằng nâng cấp lên Ultra-Low Biologics làm tăng phí cơ bản hàng tháng thêm £470 (£890 − £420 ở bảng văn bản 1), đắt hơn rất nhiều so với phụ phí giao hàng cuối tuần (£95), và lô thuốc hiện tại chỉ cần bảo quản 2°C–8°C chứ không cần đá khô −80°C → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 183,
+        "content": "Why does Mr. Ito select the priority 12-hour compounding cycle for all 40 kits?",
+        "options": {
+          "A": "To ensure the highest possible stability and potency of the batches",
+          "B": "To avoid paying any per-kit compounding fee on the Saturday delivery",
+          "C": "To qualify for same-day delivery on Thursday afternoon",
+          "D": "To secure free −80°C dry-ice packaging"
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (10:24 A.M.), Takumi Ito nói rõ: 'Let's put all 40 kits on the priority 12-hour cycle to maximize batch potency' (nhằm tối ưu hóa hiệu lực/độ ổn định của mẻ thuốc) → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 184,
+        "content": "Why does Ms. Osei plan to upgrade BioNova Labs' account on November 25?",
+        "options": {
+          "A": "To receive a retroactive 15% rebate on November's base fee",
+          "B": "To eliminate the £95 surcharge on the November 14 delivery",
+          "C": "To prepare for Friday's 08:30 A.M. clinical dosing session",
+          "D": "To support upcoming mRNA trials and receive a free £350 validation audit"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Cuối đoạn chat, Grace Osei cho biết tháng sau công ty bắt đầu thử nghiệm mRNA nên dự định nâng cấp lên Ultra-Low Biologics vào ngày 25/11 để kịp nhận đợt đánh giá thẩm định miễn phí ('complimentary validation audit'). Văn bản 1 xác nhận ưu đãi này áp dụng cho tài khoản nâng cấp trước ngày 30/11 và có giá trị £350 → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 185,
+        "content": "Excluding the monthly base fee, how much will BioNova Labs pay for the 40 priority-compounded kits and the Saturday delivery surcharge?",
+        "options": {
+          "A": "£2,135",
+          "B": "£2,720",
+          "C": "£2,815",
+          "D": "£3,295"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 2 văn bản: (1) BioNova đặt 40 bộ kit pha chế ưu tiên 12 giờ (£80/kit). Vì đặt từ 25 bộ trở lên trong cùng tháng dương lịch nên được giảm 15% phí pha chế: £80 × 0,85 = £68/kit → 40 × £68 = £2,720. (2) Lô 30 bộ giao thứ Sáu không chịu phụ phí cuối tuần; lô 10 bộ giao thứ Bảy chịu phụ phí cuối tuần cố định của gói Cold-Chain Express là £95 (không được chiết khấu). Tổng cộng (chưa tính phí thuê bao tháng): £2,720 + £95 = £2,815 → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Web Page — St. Jude Medical Supply Global Procurement Catalog",
+        "content": "<div class=\"doc-header\"><strong>ST. JUDE MEDICAL SUPPLY (STOCKHOLM) — CLINICAL EQUIPMENT &amp; LAB CONSUMABLES</strong><br><em>Q4 2026 Export Catalog &amp; Trade Policy (Prices in USD)</em></div><table class=\"toeic-table\"><thead><tr><th>Product Name</th><th>SKU</th><th>Unit Price</th><th>Compliance Standard</th></tr></thead><tbody><tr><td>SJ-V400 Laminar Flow Hood</td><td>LF-400</td><td>$2,400 / unit</td><td>Class II Biosafety</td></tr><tr><td>CryoRack Smart Freezer Monitor</td><td>CR-120</td><td>$650 / unit</td><td>21 CFR Part 11 Compliant</td></tr><tr><td>SterilVac Autoclave Cartridge (Case of 10)</td><td>SV-010</td><td>$180 / case</td><td>Steam Indicator Certified</td></tr><tr><td>PipettePro Multi-Channel Kit</td><td>PP-88</td><td>$420 / kit</td><td>ISO-8655 Calibrated</td></tr></tbody></table><p><strong>Institutional Purchasing &amp; Freight Policy:</strong></p><ul><li><strong>Institutional Bulk Discount:</strong> Orders with a pre-discount merchandise total of <strong>$5,000 or more</strong> receive a <strong>10% discount</strong> on all catalog items <em>except SterilVac Autoclave Cartridges (SKU: SV-010)</em>, which are net-priced.</li><li><strong>International Air Freight (Stockholm to Asia-Pacific):</strong> Standard air freight is <strong>$380 per shipment</strong>, but is <strong>waived completely</strong> when the post-discount merchandise subtotal equals or exceeds <strong>$6,000</strong>.</li><li><strong>Warranty Activation:</strong> All <em>LF-400</em> and <em>CR-120</em> hardware carries a two-year manufacturer warranty, provided serial numbers are registered in the St. Jude portal within <strong>14 calendar days of delivery</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Commercial Invoice — St. Jude Medical Supply (#SJ-2026-4418)",
+        "content": "<div class=\"doc-header\"><strong>ST. JUDE MEDICAL SUPPLY AB — STOCKHOLM DISTRIBUTION CENTER</strong><br><strong>Invoice #:</strong> SJ-2026-4418 · <strong>Order Date:</strong> November 3, 2026 · <strong>Delivered:</strong> November 11, 2026<br><strong>Bill To:</strong> BioNova Labs (Osaka Research Campus) · Attn: Takumi Ito, Procurement Director</div><table class=\"toeic-table\"><thead><tr><th>Item Description (SKU)</th><th>Qty</th><th>Unit Price</th><th>Line Total</th></tr></thead><tbody><tr><td>SJ-V400 Laminar Flow Hood (LF-400)</td><td>2</td><td>$2,400</td><td>$4,800</td></tr><tr><td>CryoRack Smart Freezer Monitor (CR-120)</td><td>3</td><td>$650</td><td>$1,950</td></tr><tr><td>SterilVac Autoclave Cartridge (SV-010)</td><td>5</td><td>$180</td><td>$900</td></tr></tbody></table><p><strong>Summary of Charges:</strong><br>Pre-Discount Merchandise Total: $7,650<br>Institutional Bulk Discount (10% on LF-400 &amp; CR-120): −$675<br>Post-Discount Merchandise Subtotal: $6,975<br>International Air Freight (Stockholm to Osaka): $380<br><strong>Total Billed: $7,355</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Account Support Chat — St. Jude Medical Supply & BioNova Labs (November 16, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Takumi Ito [BioNova Labs Osaka] (09:10 CET):</span> Hello Audrey! Our November 11 shipment for Invoice #SJ-2026-4418 arrived, and we noticed two issues. First, one of the three <em>CryoRack Smart Freezer Monitors</em> (Serial #CR-9941) arrived with a cracked LCD sensor housing—we'd like to return that single defective unit for a credit rather than waiting for a replacement.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Audrey Laurent [St. Jude Medical Supply] (09:15 CET):</span> I'm very sorry about the damaged unit, Mr. Ito. I'll generate an RMA label for Serial #CR-9941 right away and credit your account for its discounted price. What was the second issue?</div><div class=\"chat-msg\"><span class=\"sender\">Takumi Ito (09:20 CET):</span> Our invoice includes a $380 international air freight charge, even though our post-discount merchandise subtotal exceeded $6,000. Also, if we return one <em>CryoRack</em> monitor, will that drop our order below the free-shipping threshold?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Audrey Laurent (09:26 CET):</span> Good catch—our billing engine failed to trigger the freight waiver! And don't worry: deducting the discounted price of one <em>CryoRack</em> unit still leaves your post-discount merchandise subtotal above $6,000, so you remain fully eligible for free air freight. I will issue a combined credit memo removing both the returned monitor and the $380 shipping charge today.</div><div class=\"chat-msg\"><span class=\"sender\">Takumi Ito (09:31 CET):</span> Wonderful, thank you! I will register the serial numbers for our two intact <em>CryoRack</em> monitors and both <em>Laminar Flow Hoods</em> this Friday, November 20, well ahead of our warranty cutoff.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog page, which product is excluded from the 10% institutional bulk discount?",
+        "options": {
+          "A": "CryoRack Smart Freezer Monitor",
+          "B": "SterilVac Autoclave Cartridge",
+          "C": "SJ-V400 Laminar Flow Hood",
+          "D": "PipettePro Multi-Channel Kit"
+        },
+        "correct_option": "B",
+        "explanation": "Trang web danh mục (văn bản 1) quy định chiết khấu 10% áp dụng cho mọi mặt hàng 'except SterilVac Autoclave Cartridges (SKU: SV-010), which are net-priced' → chọn (B).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 187,
+        "content": "Why was the $380 international air freight charge on Invoice #SJ-2026-4418 an error?",
+        "options": {
+          "A": "The post-discount merchandise subtotal was at least $6,000.",
+          "B": "Orders placed in November are exempt from Asia-Pacific shipping fees.",
+          "C": "Hardware carrying a two-year warranty always ships free of charge.",
+          "D": "SterilVac Autoclave Cartridges qualify orders for complimentary courier freight."
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối văn bản 1 và 2: Trang web (văn bản 1) quy định phí vận tải hàng không $380 được miễn hoàn toàn khi tổng tiền hàng sau chiết khấu đạt từ $6,000 trở lên. Hóa đơn (văn bản 2) ghi tổng sau chiết khấu là $6,975 (vượt $6,000), nhưng hệ thống vẫn tính $380 → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 188,
+        "content": "What is the latest date by which BioNova Labs must register the serial numbers of its intact LF-400 and CR-120 units to preserve their warranties?",
+        "options": {
+          "A": "November 17, 2026",
+          "B": "November 20, 2026",
+          "C": "November 24, 2026",
+          "D": "November 25, 2026"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Trang web (văn bản 1) yêu cầu đăng ký số sê-ri trong vòng 14 ngày lịch kể từ ngày giao hàng ('within 14 calendar days of delivery'). Hóa đơn (văn bản 2) xác nhận ngày giao là 11/11/2026 (Delivered: November 11, 2026). Cộng 14 ngày: 11 + 14 = ngày 25/11/2026 (ông Ito dự định đăng ký vào 20/11, sớm hơn hạn chót 25/11) → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 189,
+        "content": "After the defective CryoRack monitor is credited and the shipping error is corrected, what will BioNova Labs' final adjusted balance be for Invoice #SJ-2026-4418?",
+        "options": {
+          "A": "$6,325",
+          "B": "$6,770",
+          "C": "$6,390",
+          "D": "$6,975"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: (1) Tổng tiền hàng sau chiết khấu trên hóa đơn là $6,975 (chưa tính $380 phí vận chuyển bị tính nhầm). (2) Một máy CryoRack (CR-120) có giá gốc $650; sau chiết khấu 10% còn $650 × 0,90 = $585. Trả lại 1 máy này khiến tổng tiền hàng sau chiết khấu còn: $6,975 − $585 = $6,390. (3) Vì $6,390 vẫn >= $6,000 nên vẫn được miễn hoàn toàn phí vận chuyển $380 (tổng hoàn tiền là $585 + $380 = $965; $7,355 − $965 = $6,390) → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 190,
+        "content": "What does Ms. Laurent confirm during the chat?",
+        "options": {
+          "A": "Returning one monitor will not disqualify BioNova Labs from free air freight.",
+          "B": "A replacement CryoRack monitor has already been shipped from Stockholm.",
+          "C": "BioNova Labs' 10% discount will be revoked for future orders.",
+          "D": "The $380 shipping fee can only be applied toward next quarter's purchases."
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (09:26 CET), Audrey Laurent xác nhận trừ tiền 1 máy CryoRack vẫn giữ tổng tiền hàng sau chiết khấu trên ngưỡng $6,000, nên BioNova Labs vẫn đủ điều kiện miễn phí vận chuyển hàng không ('still leaves your post-discount merchandise subtotal above $6,000, so you remain fully eligible for free air freight') → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Symposium Program — 6th European Clinical Innovation & Wellness Symposium (Basel)",
+        "content": "<div class=\"doc-header\"><strong>BASEL CONGRESS CENTER — DECEMBER 3–4, 2026</strong><br><em>Featured Continuing Education Tracks</em></div><table class=\"toeic-table\"><thead><tr><th>Track</th><th>Track Chair</th><th>Date &amp; Time (CET)</th><th>Assigned Room</th><th>Capacity</th></tr></thead><tbody><tr><td>Track A: Automated Point-of-Care Diagnostics</td><td>Dr. Miriam Al-Mansoor</td><td>Thu, Dec 3 · 09:30–11:30</td><td>Hall Helvetia (Floor 1)</td><td>120 delegates</td></tr><tr><td>Track B: Biologics Cold-Chain &amp; Pharmacy Compliance</td><td>Fiona McAllister</td><td>Thu, Dec 3 · 13:30–15:30</td><td>Rhine Suite 204 (Floor 2)</td><td>60 delegates</td></tr><tr><td>Track C: Biomedical Lab Sustainability &amp; Procurement</td><td>Audrey Laurent</td><td>Fri, Dec 4 · 09:00–11:00</td><td>Rhine Suite 208 (Floor 2)</td><td>60 delegates</td></tr><tr><td>Track D: Corporate Wellness &amp; Preventive Screening</td><td>Simon Kwak</td><td>Fri, Dec 4 · 14:00–16:00</td><td>Hall Helvetia (Floor 1)</td><td>120 delegates</td></tr></tbody></table><p><strong>Accreditation &amp; Materials Policy:</strong></p><ul><li>Each completed 2-hour track awards <strong>2.0 Continuing Medical Education (CME) credits</strong>.</li><li>Digital slide packets are emailed 24 hours ahead of each session; <strong>printed handouts are supplied only for workshops capped at 60 delegates</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memorandum — Symposium Room & Speaker Adjustments",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Symposium Track Chairs &amp; Registration Desk<br><strong>FROM:</strong> Henrik Nyman, Program Chair (Helvetia Diagnostics, Basel)<br><strong>DATE:</strong> Monday, November 30, 2026<br><strong>SUBJECT:</strong> Room Relocation, Speaker Substitution &amp; CME Bonus Update</div><p>Please update your briefing packets with three operational revisions ahead of Thursday's opening:</p><ul><li><strong>Track B Relocation:</strong> Advance registrations for <em>Biologics Cold-Chain &amp; Pharmacy Compliance</em> reached 95 delegates, exceeding the 60-seat limit on Floor 2. Track B will move to <strong>Grand Auditorium 301 (Floor 3, capacity 150)</strong>. Because Track B's room cap now exceeds 60 delegates, printed handouts will <strong>no longer</strong> be produced for that workshop; attendees should rely on the digital packet.</li><li><strong>Friday Speaker Change:</strong> Due to severe winter weather disrupting flights out of Stockholm, <strong>Audrey Laurent</strong> (St. Jude Medical Supply) cannot reach Basel until Friday at noon. <strong>Carlos Mendez</strong> has agreed to step in and chair <em>Track C</em> on Friday morning in Rhine Suite 208, while Ms. Laurent will join Simon Kwak as a guest panelist during <em>Track D</em> on Friday afternoon.</li><li><strong>Bonus CME Credit:</strong> Delegates whose badges record attendance at <strong>three or more featured tracks</strong> over the two days will automatically receive an additional <strong>1.0 Ethics &amp; Compliance bonus CME credit</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Delegate Itinerary & Material Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Grace Osei &lt;g.osei@bionovalabs.com&gt;<br><strong>To:</strong> Henrik Nyman &lt;h.nyman@helvetiadiagnostics.ch&gt;<br><strong>Date:</strong> Tuesday, December 1, 2026<br><strong>Subject:</strong> Re: Basel Symposium Attendance &amp; Schedule Notes</div><p>Dear Henrik,</p><p>Thank you for circulating yesterday's operational memo. I am flying in from Bristol tomorrow evening to represent BioNova Labs and have registered for three sessions: <strong>Track A</strong> on Thursday morning, <strong>Fiona McAllister's cold-chain workshop</strong> on Thursday afternoon, and <strong>Track C</strong> on Friday morning. Unfortunately, my return flight to Bristol departs Zurich Airport mid-afternoon on Friday, so I must catch the 13:15 express train and will miss the closing afternoon session.</p><p>I was hoping to discuss our Osaka laboratory's Q1 equipment contract in person with <strong>Audrey Laurent</strong>. While I am relieved she will still arrive in time for Friday afternoon's panel, my train departure prevents me from staying to meet her—could you pass my business card along to her? Also, because I prefer reviewing figures on paper during interactive workshops, I plan to pick up printed handouts at both <strong>Track B</strong> and <strong>Track C</strong>.</p><p>See you in Basel,<br><strong>Grace Osei</strong><br>Clinical Trial Coordinator, BioNova Labs</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the memorandum, why will Ms. Laurent miss Track C on Friday morning?",
+        "options": {
+          "A": "She is attending an equipment contract meeting in Osaka.",
+          "B": "She requested to co-chair Track A with Dr. Al-Mansoor.",
+          "C": "She needs extra time to prepare printed handouts for Grand Auditorium 301.",
+          "D": "Winter weather in Stockholm delayed her flight to Basel."
+        },
+        "correct_option": "D",
+        "explanation": "Bản ghi nhớ (văn bản 2) giải thích: 'Due to severe winter weather disrupting flights out of Stockholm, Audrey Laurent (St. Jude Medical Supply) cannot reach Basel until Friday at noon' (thời tiết mùa đông khắc nghiệt ở Stockholm làm gián đoạn chuyến bay khiến cô tới Basel muộn) → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will Ms. Osei attend Ms. McAllister's workshop on Thursday afternoon?",
+        "options": {
+          "A": "Hall Helvetia",
+          "B": "Grand Auditorium 301",
+          "C": "Rhine Suite 204",
+          "D": "Rhine Suite 208"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Grace Osei dự hội thảo về chuỗi lạnh của Fiona McAllister vào chiều thứ Năm. Tra bảng chương trình (văn bản 1), đó là Track B (vốn xếp ở Rhine Suite 204). Bản ghi nhớ (văn bản 2) thông báo Track B được chuyển sang Grand Auditorium 301 (Floor 3) vì lượng đăng ký tăng lên 95 người → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 193,
+        "content": "What is Ms. Osei mistaken about in her email?",
+        "options": {
+          "A": "Receiving printed handouts at Track B",
+          "B": "The departure time of her express train to Zurich Airport",
+          "C": "Which session Ms. Laurent will join as a guest panelist",
+          "D": "The availability of printed handouts at Track C"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: Trong email (văn bản 3), Grace viết cô định lấy tài liệu in ở cả Track B và Track C. Tuy nhiên, văn bản 1 quy định tài liệu in chỉ phát cho hội thảo giới hạn tối đa 60 người, và văn bản 2 nêu rõ do Track B mở rộng sức chứa lên 150 người tại Grand Auditorium 301 nên tài liệu in sẽ KHÔNG còn được phát cho Track B nữa (chỉ Track C vẫn giữ mức 60 người) → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 194,
+        "content": "How many total CME credits will Ms. Osei earn by following her stated itinerary?",
+        "options": {
+          "A": "4.0",
+          "B": "6.0",
+          "C": "7.0",
+          "D": "8.0"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Grace tham dự 3 phiên: Track A, Track B (hội thảo của Fiona McAllister) và Track C (lỡ Track D). Theo bảng chương trình (văn bản 1), mỗi phiên được 2,0 tín chỉ CME → 3 × 2,0 = 6,0 tín chỉ. Theo bản ghi nhớ (văn bản 2), đại biểu dự từ 3 phiên trở lên được thưởng thêm 1,0 tín chỉ CME Đạo đức & Tuân thủ → 6,0 + 1,0 = 7,0 tín chỉ → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 195,
+        "content": "Who will lead the Friday morning session that Ms. Osei plans to attend?",
+        "options": {
+          "A": "Simon Kwak",
+          "B": "Carlos Mendez",
+          "C": "Dr. Miriam Al-Mansoor",
+          "D": "Henrik Nyman"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) nêu Grace sẽ tham dự Track C sáng thứ Sáu. Bảng lịch (văn bản 1) vốn ghi Audrey Laurent chủ trì Track C, nhưng bản ghi nhớ (văn bản 2) thông báo Carlos Mendez sẽ thay thế điều phối Track C sáng thứ Sáu tại Rhine Suite 208 → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Trade Article — European Healthcare Review (September 10, 2026)",
+        "content": "<p><strong>HELVETIA DIAGNOSTICS UNVEILS \"PULSELINK CORPORATE\" PREVENTIVE SCREENING NETWORK</strong></p><p><strong>BASEL (September 10)</strong> — Medical diagnostics provider <strong>Helvetia Diagnostics</strong> has launched <em>PulseLink Corporate</em>, an integrated preventive-care network linking employer wellness clinics with automated blood-biomarker analyzers and local dispensing pharmacies. Designed to detect metabolic and cardiovascular risk markers before acute symptoms develop, the system combines rapid point-of-care assays, encrypted patient-consent portals, and automated prescription routing. During a six-month pilot across twelve European partner sites, <em>PulseLink Corporate</em> shortened average turnaround from blood draw to clinical consultation from <strong>72 hours to 18 hours</strong>.</p><p>Currently operating across <strong>Basel, Bristol, and Stockholm</strong>, the network waives all per-patient portal onboarding fees for partner hubs processing <strong>more than 200 screening panels per month</strong>. In addition, to <strong>underwrite</strong> early partner adoption during its inaugural year, Helvetia Diagnostics has pledged to cover all third-party HL7/FHIR data-bridge licensing fees through <strong>June 30, 2027</strong>.</p><p>\"Employers want preventive diagnostics that are both clinically rigorous and seamless for busy staff,\" said <strong>Dr. Miriam Al-Mansoor</strong>, Chief Medical Advisor on the PulseLink launch team. \"Once Japanese municipal health data-residency approvals are finalized, we intend to expand <em>PulseLink Corporate</em> to <strong>Osaka in Q3 2027</strong>.\"</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Helvetia Diagnostics Partner Account Review",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Dr. Miriam Al-Mansoor &lt;m.almansoor@helvetiadiagnostics.ch&gt;<br><strong>To:</strong> Simon Kwak &lt;s.kwak@helvetiadiagnostics.ch&gt;<br><strong>Date:</strong> Monday, October 19, 2026<br><strong>Subject:</strong> Follow-Up Required — CarePoint Pharmacy (Bristol Wellness Hub)</div><p>Simon,</p><p>CarePoint Pharmacy's Bristol Corporate Wellness Hub joined <em>PulseLink Corporate</em> on September 14 and just completed its first 30-day cycle with <strong>260 employee biomarker panels</strong>. Their clinical director, <strong>Fiona McAllister</strong>, submitted a formal partner evaluation on Friday, and while she praised our turnaround speeds, two implementation issues need immediate resolution.</p><p>First, our automated billing system erroneously assessed <strong>€1,150 in third-party HL7/FHIR data-bridge licensing fees</strong> on CarePoint's October 15 statement. Please issue a full credit adjustment before end of day—as we committed publicly in <em>European Healthcare Review</em>, Helvetia absorbs those licensing fees for all partners through June 30, 2027. (I confirmed that portal onboarding fees were accurately waived given their panel volume.) Second, a specimen batch stalled for six hours on October 6 because CarePoint's Bristol laboratory information system (LIS) had not yet been upgraded from <strong>connector v4.1 to v4.3</strong>. Please check back with Ms. McAllister once their IT contractor deploys the patch next week.</p><p>CarePoint's parent group operates three partner wellness clinics in <strong>Osaka</strong> and plans to migrate <strong>40% of its Japanese corporate accounts</strong> onto <em>PulseLink Corporate</em> once our East Asian launch opens, so keeping this flagship account satisfied is essential.</p><p>Best regards,<br><strong>Miriam</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Partner Implementation Review — PulseLink Corporate (30-Day Evaluation)",
+        "content": "<div class=\"doc-header\"><strong>Partner Organization:</strong> CarePoint Pharmacy — Bristol Corporate Wellness Hub<br><strong>Reviewer:</strong> Fiona McAllister, Clinical Director · <strong>Submitted:</strong> Friday, October 16, 2026<br><strong>Volume Reviewed:</strong> 260 employee biomarker panels (September 14 – October 15, 2026)</div><table class=\"toeic-table\"><thead><tr><th>Evaluation Metric</th><th>Rating</th><th>Clinical &amp; Operational Notes</th></tr></thead><tbody><tr><td>Biomarker Turnaround Speed</td><td>5 / 5</td><td>Averaged <strong>15.5 hours</strong> from blood draw to consultation across all 260 panels, outperforming published pilot targets.</td></tr><tr><td>Onboarding Fee Accuracy</td><td>5 / 5</td><td>Per-patient portal onboarding fees were waived accurately (volume exceeded 200-panel monthly threshold).</td></tr><tr><td>Licensing &amp; Statement Billing</td><td>2 / 5</td><td>Statement <strong>#PL-7714</strong> (Oct 15) unexpectedly included a €1,150 third-party HL7/FHIR data-bridge licensing fee.</td></tr><tr><td>LIS Specimen Routing</td><td>3 / 5</td><td>October 6 morning batch delayed 6 hours due to an API field mismatch; resolved manually by Basel support.</td></tr></tbody></table><p><strong>Additional Comments:</strong> <em>PulseLink Corporate</em> has markedly increased preventive follow-up rates among our Bristol corporate clients. Once Statement #PL-7714 is credited and our IT contractor finishes deploying connector v4.3 next week, we expect to onboard two additional Bristol manufacturing employers—and move our Osaka partner clinics onto the platform as soon as Japanese service launches.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the article, the word \"underwrite\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "sign",
+          "B": "cover the cost of",
+          "C": "postpone",
+          "D": "audit"
+        },
+        "correct_option": "B",
+        "explanation": "Trong ngữ cảnh tài chính - triển khai dịch vụ ('to underwrite early partner adoption during its inaugural year, Helvetia Diagnostics has pledged to cover all third-party HL7/FHIR data-bridge licensing fees'), 'underwrite' mang nghĩa tài trợ / gánh chi phí cho việc gì đó (= cover the cost of) → chọn (B).",
+        "skill_tags": [
+          "part7_vocab_in_context"
+        ]
+      },
+      {
+        "question_number": 197,
+        "content": "According to the article, which of the following is NOT mentioned as part of the PulseLink Corporate system?",
+        "options": {
+          "A": "Rapid point-of-care assays",
+          "B": "Encrypted patient-consent portals",
+          "C": "Automated prescription routing",
+          "D": "Inpatient hospital bed reservations"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 bài báo liệt kê 3 thành phần của PulseLink Corporate: (A) rapid point-of-care assays, (B) encrypted patient-consent portals, và (C) automated prescription routing. Việc đặt giường bệnh nội trú (D) hoàn toàn không được đề cập → chọn (D).",
+        "skill_tags": [
+          "part7_not_true"
+        ]
+      },
+      {
+        "question_number": 198,
+        "content": "Why does Dr. Al-Mansoor instruct Mr. Kwak to issue a credit adjustment for Statement #PL-7714?",
+        "options": {
+          "A": "Helvetia Diagnostics pledged to pay data-bridge licensing fees through June 30, 2027.",
+          "B": "CarePoint Pharmacy experienced a six-hour specimen routing delay on October 6.",
+          "C": "Bristol partners are exempt from all LIS connector upgrade charges.",
+          "D": "The clinic processed fewer than 200 screening panels during its first month."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Biểu mẫu đánh giá (văn bản 3) báo bảng kê #PL-7714 ngày 15/10 bị tính nhầm €1,150 phí cấp phép cầu nối dữ liệu HL7/FHIR. Email (văn bản 2) chỉ đạo Simon Kwak lập khoản điều chỉnh ghi có ngay trong ngày vì theo cam kết công bố trên European Healthcare Review (văn bản 1), Helvetia chịu toàn bộ phí cấp phép cầu nối dữ liệu HL7/FHIR của bên thứ ba tới hết 30/6/2027 → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 199,
+        "content": "What is indicated about CarePoint Pharmacy's first 260 biomarker panels?",
+        "options": {
+          "A": "They incurred per-patient portal onboarding fees on Statement #PL-7714.",
+          "B": "They were shipped to Stockholm before consultation results were issued.",
+          "C": "Every batch was delayed for six hours due to an outdated connector.",
+          "D": "Their average turnaround time beat the 18-hour pilot benchmark reported in the article."
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối văn bản 1 và 3: Bài báo (văn bản 1) cho biết giai đoạn thử nghiệm đạt thời gian xử lý trung bình 18 giờ. Bảng đánh giá (văn bản 3) ghi nhận 260 mẫu xét nghiệm đầu tiên của CarePoint chỉ mất trung bình 15,5 giờ ('Averaged 15.5 hours... outperforming published pilot targets'), nhanh hơn mốc 18 giờ → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 200,
+        "content": "When will CarePoint Pharmacy's parent group most likely begin onboarding its Osaka partner clinics onto PulseLink Corporate?",
+        "options": {
+          "A": "In late October 2026, once connector v4.3 is deployed",
+          "B": "Before June 30, 2027, to qualify for waived licensing fees",
+          "C": "In the third quarter of 2027",
+          "D": "Immediately after Statement #PL-7714 is credited"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp cả 3 văn bản: Văn bản 3 viết CarePoint sẽ đưa các phòng khám đối tác tại Osaka vào nền tảng ngay khi dịch vụ mở tại Nhật Bản ('as soon as Japanese service launches'); văn bản 2 nhắc tập đoàn mẹ dự định chuyển 40% tài khoản doanh nghiệp Nhật Bản ngay khi khu vực Đông Á mở cửa; và bài báo (văn bản 1) nêu rõ Helvetia dự kiến mở rộng PulseLink Corporate tới Osaka vào quý 3 năm 2027 ('Osaka in Q3 2027') → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  }
+]

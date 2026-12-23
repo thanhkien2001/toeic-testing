@@ -1,0 +1,494 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Schedule & Permit Policy — City of Austin Commercial Building Inspections",
+        "content": "<p><strong>CITY OF AUSTIN DEVELOPMENT SERVICES — COMMERCIAL &amp; SUSTAINABILITY INSPECTION SCHEDULE</strong><br><strong>Inspection Period:</strong> May 18–22, 2026 · <strong>Lead Architectural Coordinator:</strong> CivicArch Studio</p><table class=\"toeic-table\"><thead><tr><th>Project Site</th><th>Lead Contractor</th><th>Scheduled Window (CDT)</th><th>Inspection Phase</th><th>Permit Fee Status</th></tr></thead><tbody><tr><td>Barton Creek Timber Pavilion</td><td>TimberCraft Builders</td><td>Mon, May 18 · 08:30–11:30</td><td>Phase 1 (Structural Joinery)</td><td>Paid</td></tr><tr><td>Congress Avenue Transit Canopy</td><td>MetroLine Transit</td><td>Tue, May 19 · 09:00–13:00</td><td>Phase 3 (Canopy &amp; Electrical)</td><td>Paid</td></tr><tr><td>Eastside Civic Solar Annex</td><td>Solis Energy Systems</td><td>Wed, May 20 · 10:00–14:00</td><td>Phase 3 (Rooftop Array Load)</td><td>Pending ($1,450)</td></tr><tr><td>Zilker Terrace Amphitheater</td><td>GreenPath Landscaping</td><td>Thu, May 21 · 13:30–16:30</td><td>Phase 2 (Drainage &amp; Paving)</td><td>Paid</td></tr></tbody></table><div class=\"notice-box\"><p><strong>Mandatory Inspection Readiness &amp; Equipment Policies:</strong></p><ul><li><strong>Pre-Inspection Cutoff:</strong> For all <em>Phase 3</em> inspections, stamped structural engineering drawings and full payment of any pending permit fee must be uploaded to the Austin Permit Portal <strong>at least 24 hours prior to the scheduled start time</strong>. Sites missing either requirement by the cutoff are automatically deferred to the <strong>Friday Overflow Slot (May 22 · 08:00–12:00)</strong> and assessed a <strong>$350 Late-Readiness Fee</strong>.</li><li><strong>Mobile Battery Pack Rental:</strong> Sites without an active utility grid tie-in may rent a city-certified mobile battery pack for <strong>$220 per 4-hour inspection window</strong> to test inverter loads. This rental fee is <strong>waived</strong> for contractors actively enrolled in the <em>Austin Green Fast-Track Program</em>.</li><li><strong>Inspector Coverage Notice:</strong> Senior Structural Inspector <strong>Fiona Cho</strong> is testifying at a municipal zoning hearing off site until <strong>10:30 A.M. CDT on Tuesday, May 19</strong>. Assistant Inspector <strong>Jonas Berg</strong> will initiate preliminary site checks for Tuesday's appointment until Ms. Cho arrives.</li></ul></div>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Phase 3 Rooftop Array Inspection & Portal Submission",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Keiko Mori &lt;k.mori@solisenergy.com&gt;<br><strong>To:</strong> Fiona Cho &lt;f.cho@austinpermits.gov&gt;<br><strong>Date:</strong> Tuesday, May 19, 2026 · 11:45 A.M. CDT<br><strong>Subject:</strong> Tomorrow Morning's Phase 3 Inspection &amp; Battery Pack Request</div><p>Dear Ms. Cho,</p><p>I am writing regarding the <strong>Phase 3 rooftop solar array inspection</strong> scheduled for tomorrow morning, <strong>Wednesday, May 20</strong>. Yesterday afternoon, CivicArch Studio's structural engineer had to revise our roof ballast anchoring specifications following an updated wind-load calculation. Because of that last-minute revision, our stamped drawings and our pending <strong>$1,450 permit fee</strong> were not uploaded to the Austin Permit Portal until <strong>11:15 A.M. CDT today (May 19)</strong>.</p><p>Could your office confirm whether our inspection will proceed tomorrow morning or automatically shift to the Friday overflow window? Since our rooftop electrical room does not yet have an active utility grid tie-in, we will also need to rent <strong>one 4-hour mobile battery pack</strong> for the inverter load test whenever the inspection takes place.</p><p>Please note that although Solis Energy Systems has been approved to join the <em>Austin Green Fast-Track Program</em> effective <strong>June 1</strong>, our active status does not begin until next month. Thank you for confirming our final inspection date and total charges due to the city.</p><p>Sincerely,<br><strong>Keiko Mori</strong><br>Project Director, Solis Energy Systems (Austin)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "According to the inspection schedule notice, what is true about Tuesday morning, May 19?",
+        "options": {
+          "A": "All Phase 1 and Phase 2 inspections in Austin are suspended.",
+          "B": "The Austin Permit Portal will be offline until 10:30 A.M.",
+          "C": "An assistant inspector will start preliminary checks before Ms. Cho arrives.",
+          "D": "Mr. Berg will testify at a municipal zoning hearing."
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo ở văn bản 1 nêu rõ thanh tra viên trưởng Fiona Cho bận điều trần quy hoạch đến 10:30 A.M. thứ Ba 19/5, nên trợ lý thanh tra Jonas Berg sẽ bắt đầu kiểm tra sơ bộ cho lịch hẹn ngày thứ Ba cho tới khi bà Cho đến nơi → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 177,
+        "content": "Which project site is Ms. Mori writing about in her e-mail?",
+        "options": {
+          "A": "Eastside Civic Solar Annex",
+          "B": "Barton Creek Timber Pavilion",
+          "C": "Congress Avenue Transit Canopy",
+          "D": "Zilker Terrace Amphitheater"
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối 2 văn bản: Trong email (văn bản 2), Keiko Mori đại diện cho Solis Energy Systems viết về cuộc kiểm tra Phase 3 hệ thống điện mặt trời áp mái vào sáng thứ Tư 20/5. Tra bảng lịch ở văn bản 1, công trình của Solis Energy Systems vào ngày 20/5 kiểm tra Phase 3 (Rooftop Array Load) là Eastside Civic Solar Annex → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 178,
+        "content": "Why were the stamped engineering drawings uploaded later than expected?",
+        "options": {
+          "A": "A municipal inspector requested an additional drainage test.",
+          "B": "Solis Energy Systems lacked an active utility grid tie-in.",
+          "C": "The Austin Permit Portal rejected the initial payment method.",
+          "D": "CivicArch Studio had to update the ballast anchoring specifications."
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 email giải thích kỹ sư kết cấu của CivicArch Studio phải chỉnh sửa thông số neo dằn mái (revise our roof ballast anchoring specifications) sau khi có tính toán tải trọng gió mới, dẫn đến việc tải bản vẽ và nộp phí trễ → chọn (D).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 179,
+        "content": "Under the city's inspection policy, when will Solis Energy Systems' inspection most likely take place?",
+        "options": {
+          "A": "Wednesday, May 20, from 10:00 A.M. to 2:00 P.M.",
+          "B": "Friday, May 22, from 8:00 A.M. to 12:00 P.M.",
+          "C": "Thursday, May 21, from 1:30 P.M. to 4:30 P.M.",
+          "D": "Monday, June 1, when the Fast-Track Program begins"
+        },
+        "correct_option": "B",
+        "explanation": "Kết nối 2 văn bản: Eastside Civic Solar Annex thuộc Phase 3 và xếp lịch lúc 10:00 ngày thứ Tư 20/5, nên hạn chót nộp bản vẽ và phí (trước ít nhất 24 giờ) là 10:00 sáng thứ Ba 19/5. Email cho biết hồ sơ được tải lên lúc 11:15 sáng 19/5 (trễ 1 giờ 15 phút). Theo quy định văn bản 1, lịch kiểm tra tự động dời sang ca dự phòng thứ Sáu (Friday Overflow Slot: May 22 · 08:00–12:00) → chọn (B).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 180,
+        "content": "What is the total amount Solis Energy Systems must pay the city for the pending permit fee, late-readiness fee, and battery pack rental?",
+        "options": {
+          "A": "$1,450",
+          "B": "$1,670",
+          "C": "$1,800",
+          "D": "$2,020"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 2 văn bản: (1) Phí cấp phép còn thiếu của công trình là $1,450. (2) Do nộp trễ hạn 24 giờ, công ty chịu phí Late-Readiness Fee là $350. (3) Thuê 1 bộ pin di động 4 giờ giá $220 (không được miễn vì gói Austin Green Fast-Track Program đến 1/6 mới có hiệu lực). Tổng cộng: $1,450 + $350 + $220 = $2,020 → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Service & Pricing Guide — TimberCraft Builders (Calgary Custom Millwork Workshop)",
+        "content": "<div class=\"notice-box\"><p><strong>TIMBERCRAFT BUILDERS (CALGARY) — ARCHITECTURAL MILLWORK &amp; FABRICATION RATES</strong><br><strong>Effective Date:</strong> July 1, 2026</p><p>TimberCraft Builders fabricates custom hardwood architectural panels, reception counters, and heritage woodwork for commercial interiors across southern Alberta.</p></div><table class=\"toeic-table\"><thead><tr><th>Millwork Service Tier</th><th>Base Setup Fee</th><th>Production Lead Time</th><th>Custom Fabrication Rate</th></tr></thead><tbody><tr><td>Standard Architectural</td><td>$250</td><td>15 business days</td><td>$90 / sq. ft.</td></tr><tr><td>Expedited Commercial</td><td>$480</td><td>7 business days</td><td>$120 / sq. ft.</td></tr><tr><td>Heritage Restoration</td><td>$650</td><td>20 business days</td><td>$155 / sq. ft.</td></tr></tbody></table><p><strong>Production &amp; Delivery Terms:</strong></p><ul><li><strong>Daily Milling Cutoff:</strong> Shop drawings approved before <strong>2:00 P.M. MDT</strong> enter CNC milling the next business morning; approvals received after 2:00 P.M. begin milling two business days later.</li><li><strong>Commercial Volume Rebate:</strong> Single orders totaling <strong>80 square feet or more</strong> receive an automatic <strong>10% discount on the per-square-foot fabrication rate</strong> (base setup fees and delivery charges are not discounted).</li><li><strong>Job-Site Delivery Options:</strong> Standard curbside flatbed drop-off within Calgary is <strong>$140</strong>. Inside-building white-glove placement with moisture-sealed crating is <strong>$290</strong>, and is <strong>waived</strong> for <em>Heritage Restoration</em> tier orders.</li><li><strong>Summer Eco-Finish Promotion:</strong> Commercial clients approving a custom order before <strong>July 31</strong> receive a complimentary VOC-free matte lacquer treatment (valued at <strong>$400</strong>).</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Client Portal Chat — CivicArch Studio & TimberCraft Builders (July 14, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Brianna Hayes [CivicArch Studio] (11:10 A.M. MDT):</span> Hi Anders! CivicArch Studio is finalizing a boutique hotel lobby renovation in downtown Calgary, and we need <strong>100 square feet of fluted white oak wall paneling</strong> on a tight turnaround. We'd like to place the order under your <em>Expedited Commercial</em> tier (7 business days).</div><div class=\"chat-msg-alt\"><span class=\"sender\">Anders Lind [TimberCraft Builders] (11:16 A.M. MDT):</span> Good morning, Brianna! Since you contacted us ahead of our 2:00 P.M. MDT daily cutoff, if you approve the digital shop drawings today, CNC milling will begin tomorrow morning, <strong>Wednesday, July 15</strong>. Would you prefer standard curbside drop-off or inside-building white-glove placement?</div><div class=\"chat-msg\"><span class=\"sender\">Tariq Haddad [CivicArch Studio] (11:22 A.M. MDT):</span> Definitely <strong>inside-building white-glove placement</strong> with moisture-sealed crating, because the lobby floors are still being refinished. Also, Brianna, should we switch to the <em>Heritage Restoration</em> tier just so the $290 white-glove delivery fee is waived?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Anders Lind [TimberCraft Builders] (11:27 A.M. MDT):</span> I wouldn't advise switching tiers solely for that waiver. <em>Heritage Restoration</em> carries a 20-business-day lead time that would push past your hotel opening, and its higher setup and per-square-foot rates add up to far more than $290.</div><div class=\"chat-msg\"><span class=\"sender\">Brianna Hayes [CivicArch Studio] (11:32 A.M. MDT):</span> That makes complete sense. Please lock us in under <em>Expedited Commercial</em> with inside-building white-glove delivery. I am clicking approve on the shop drawings right now so milling starts tomorrow and we qualify for the complimentary VOC-free matte lacquer treatment ahead of the July 31 cutoff.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "What is the main purpose of the TimberCraft Builders document?",
+        "options": {
+          "A": "To announce a relocation of the Calgary millwork shop",
+          "B": "To outline millwork service tiers, pricing, and delivery policies",
+          "C": "To recruit CNC machine operators for summer projects",
+          "D": "To warn clients about a shortage of white oak lumber"
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 1 trình bày bảng 3 gói gia công gỗ (Standard Architectural, Expedited Commercial, Heritage Restoration) kèm phí thiết lập, thời gian sản xuất, đơn giá theo foot vuông và các điều khoản giao hàng, chiết khấu số lượng → chọn (B).",
+        "skill_tags": [
+          "part7_main_purpose"
+        ]
+      },
+      {
+        "question_number": 182,
+        "content": "Why does Mr. Lind advise CivicArch Studio NOT to select the Heritage Restoration tier?",
+        "options": {
+          "A": "It does not include moisture-sealed crating for white oak panels.",
+          "B": "Orders of 100 square feet exceed the Heritage Restoration capacity.",
+          "C": "Its lead time is too long, and its higher rates cost far more than the $290 delivery waiver.",
+          "D": "It is ineligible for the 10% commercial volume rebate."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối 2 văn bản: Trong đoạn chat (11:27 A.M.), Anders Lind giải thích gói Heritage Restoration có thời gian sản xuất 20 ngày làm việc (trễ ngày khai trương khách sạn) và mức phí thiết lập ($650 so với $480) cùng đơn giá ($155 so với $120/sq. ft. ở bảng văn bản 1) cao hơn rất nhiều so với khoản phí giao hàng $290 được miễn → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 183,
+        "content": "When will CNC milling begin on CivicArch Studio's wall paneling order?",
+        "options": {
+          "A": "Wednesday, July 15",
+          "B": "Thursday, July 16",
+          "C": "Tuesday, July 14",
+          "D": "Friday, July 31"
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (11:16 A.M. ngày 14/7), Anders Lind xác nhận nếu duyệt bản vẽ trước hạn chót 2:00 P.M. MDT hôm nay, quá trình gia công CNC sẽ bắt đầu vào sáng hôm sau, thứ Tư 15/7; và Brianna Hayes nhấn nút duyệt ngay lúc 11:32 A.M. → chọn (A).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 184,
+        "content": "What complimentary benefit will CivicArch Studio receive for approving its order on July 14?",
+        "options": {
+          "A": "Free inside-building white-glove placement",
+          "B": "A waived $480 base setup fee",
+          "C": "A 15% discount on future restoration projects",
+          "D": "A VOC-free matte lacquer treatment valued at $400"
+        },
+        "correct_option": "D",
+        "explanation": "Kết nối 2 văn bản: Cuối đoạn chat, Brianna duyệt đơn vào 14/7 để kịp hưởng ưu đãi phủ sơn mài mờ không VOC miễn phí trước hạn chót 31/7 ('complimentary VOC-free matte lacquer treatment ahead of the July 31 cutoff'). Văn bản 1 xác nhận ưu đãi này có trị giá $400 → chọn (D).",
+        "skill_tags": [
+          "part7_cross_passage",
+          "part7_inference"
+        ]
+      },
+      {
+        "question_number": 185,
+        "content": "What will be the total cost of CivicArch Studio's order, including the base setup fee and white-glove delivery?",
+        "options": {
+          "A": "$11,090",
+          "B": "$11,493",
+          "C": "$11,570",
+          "D": "$12,770"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 2 văn bản: (1) Gói Expedited Commercial có đơn giá $120/sq. ft. và phí thiết lập $480. (2) Đặt 100 sq. ft. (từ 80 sq. ft. trở lên) được giảm 10% đơn giá gia công: $120 × 0,90 = $108/sq. ft. → 100 × $108 = $10,800. (3) Phí thiết lập ($480) và phí giao hàng tận phòng white-glove ($290, không được miễn ở gói Expedited) không được chiết khấu. Tổng cộng: $10,800 + $480 + $290 = $11,570 → chọn (C).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "webpage",
+        "title": "Web Page — GreenPath Landscaping & Civic Supply (Manchester Depot Catalog)",
+        "content": "<div class=\"doc-header\"><strong>GREENPATH LANDSCAPING &amp; CIVIC SUPPLY (MANCHESTER) — MUNICIPAL FIXTURES CATALOG</strong><br><em>Q3 2026 Trade Pricing &amp; Delivery Terms (Prices in GBP)</em></div><table class=\"toeic-table\"><thead><tr><th>Product Name</th><th>SKU</th><th>Unit Price</th><th>Specification</th></tr></thead><tbody><tr><td>GP-SolarPath LED Bollard Light</td><td>SL-210</td><td>£320 / unit</td><td>IP66 Weatherproof</td></tr><tr><td>Recycled Composite Transit Bench</td><td>TB-450</td><td>£700 / unit</td><td>2.4 m Steel-Framed</td></tr><tr><td>Permeable Granite Paver Pallet (40 sq. m.)</td><td>PG-040</td><td>£540 / pallet</td><td>SUDS Certified</td></tr><tr><td>Modular Cedar Planter Box</td><td>CP-115</td><td>£260 / unit</td><td>FSC Hardwood</td></tr></tbody></table><p><strong>Municipal Purchasing &amp; Freight Policy:</strong></p><ul><li><strong>Municipal Volume Discount:</strong> Orders with a pre-discount merchandise total of <strong>£6,000 or more</strong> receive a <strong>12% discount</strong> on all catalog items <em>except Permeable Granite Paver Pallets (SKU: PG-040)</em>, which are net-priced.</li><li><strong>Regional Crane-Truck Delivery:</strong> Standard crane-truck freight from the Manchester Depot is <strong>£340 per shipment</strong>, but is <strong>waived completely</strong> when the post-discount merchandise subtotal equals or exceeds <strong>£7,500</strong>.</li><li><strong>Warranty Activation:</strong> All <em>SL-210</em> bollards and <em>TB-450</em> benches carry a 5-year structural warranty, provided asset serial tags are registered online within <strong>21 calendar days of delivery</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Commercial Invoice — GreenPath Landscaping & Civic Supply (#GP-2026-8834)",
+        "content": "<div class=\"doc-header\"><strong>GREENPATH LANDSCAPING &amp; CIVIC SUPPLY — MANCHESTER DEPOT</strong><br><strong>Invoice #:</strong> GP-2026-8834 · <strong>Order Date:</strong> August 5, 2026 · <strong>Delivered:</strong> August 14, 2026<br><strong>Bill To:</strong> MetroLine Transit (Manchester West Corridor Upgrade) · Attn: Diego Navarro, Capital Projects Lead</div><table class=\"toeic-table\"><thead><tr><th>Item Description (SKU)</th><th>Qty</th><th>Unit Price</th><th>Line Total</th></tr></thead><tbody><tr><td>GP-SolarPath LED Bollard Light (SL-210)</td><td>10</td><td>£320</td><td>£3,200</td></tr><tr><td>Recycled Composite Transit Bench (TB-450)</td><td>6</td><td>£700</td><td>£4,200</td></tr><tr><td>Permeable Granite Paver Pallet (PG-040)</td><td>3</td><td>£540</td><td>£1,620</td></tr></tbody></table><p><strong>Summary of Charges:</strong><br>Pre-Discount Merchandise Total: £9,020<br>Municipal Volume Discount (12% on SL-210 &amp; TB-450): −£888<br>Post-Discount Merchandise Subtotal: £8,132<br>Regional Crane-Truck Delivery: £340<br><strong>Total Billed: £8,472</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Account Support Chat — GreenPath Landscaping & MetroLine Transit (August 19, 2026)",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Diego Navarro [MetroLine Transit] (10:05 BST):</span> Hi Rebecca! Our August 14 delivery for Invoice #GP-2026-8834 arrived at the Manchester West site, and we noticed two issues. First, one of the six <em>Recycled Composite Transit Benches</em> (Asset Tag #TB-772) arrived with a bent steel armrest bracket—we would like to return that single damaged bench for a credit rather than waiting for a replacement.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Rebecca Shaw [GreenPath Landscaping] (10:11 BST):</span> I'm very sorry about the damaged bench, Diego! I'll schedule a crane-truck pickup for Asset Tag #TB-772 tomorrow and credit your account for its discounted unit price. What was the second issue?</div><div class=\"chat-msg\"><span class=\"sender\">Diego Navarro (10:16 BST):</span> Our invoice includes a £340 regional crane-truck delivery charge, even though our post-discount merchandise subtotal exceeded £7,500. Also, if we return one bench, will that drop our order below the free-delivery threshold?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Rebecca Shaw (10:22 BST):</span> Good catch on the billing error—our portal failed to trigger the freight waiver! And don't worry: subtracting the discounted price of one <em>TB-450</em> bench still leaves your post-discount merchandise subtotal above £7,500, so you remain fully eligible for free delivery. I will issue a combined credit memo today removing both the returned bench and the £340 freight charge.</div><div class=\"chat-msg\"><span class=\"sender\">Diego Navarro (10:27 BST):</span> That's great news, thank you! Our site supervisor will register the asset tags for our 10 solar bollards and 5 intact benches on <strong>September 1</strong>, well ahead of the warranty cutoff.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "According to the catalog, which product is excluded from the 12% municipal volume discount?",
+        "options": {
+          "A": "GP-SolarPath LED Bollard Light",
+          "B": "Permeable Granite Paver Pallet",
+          "C": "Recycled Composite Transit Bench",
+          "D": "Modular Cedar Planter Box"
+        },
+        "correct_option": "B",
+        "explanation": "Trang web danh mục (văn bản 1) quy định chiết khấu 12% áp dụng cho toàn bộ mặt hàng 'except Permeable Granite Paver Pallets (SKU: PG-040), which are net-priced' → chọn (B).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 187,
+        "content": "Why was the £340 delivery charge on Invoice #GP-2026-8834 an error?",
+        "options": {
+          "A": "The post-discount merchandise subtotal was at least £7,500.",
+          "B": "Municipal transit authorities never pay crane-truck freight fees.",
+          "C": "Orders containing granite pavers always qualify for free shipping.",
+          "D": "The pre-discount total did not exceed the £6,000 minimum."
+        },
+        "correct_option": "A",
+        "explanation": "Kết nối văn bản 1 và 2: Trang web (văn bản 1) nêu phí giao hàng £340 được miễn hoàn toàn khi tổng tiền hàng sau chiết khấu đạt từ £7,500 trở lên. Hóa đơn (văn bản 2) ghi tổng tiền hàng sau chiết khấu là £8,132 (vượt £7,500), nên khoản phí £340 đã bị tính nhầm → chọn (A).",
+        "skill_tags": [
+          "part7_cross_passage"
+        ]
+      },
+      {
+        "question_number": 188,
+        "content": "What is the latest date by which MetroLine Transit must register the asset tags of its intact bollards and benches to keep their warranties?",
+        "options": {
+          "A": "August 28, 2026",
+          "B": "September 1, 2026",
+          "C": "September 2, 2026",
+          "D": "September 4, 2026"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Trang web (văn bản 1) yêu cầu đăng ký thẻ sê-ri trong vòng 21 ngày lịch kể từ ngày giao hàng ('within 21 calendar days of delivery'). Hóa đơn (văn bản 2) ghi ngày giao hàng là 14/8/2026 (Delivered: August 14, 2026). Tháng 8 có 31 ngày: 14 + 21 = 35 → 35 − 31 = ngày 4/9/2026 (ông Navarro dự kiến đăng ký vào 1/9, sớm hơn hạn chót 4/9) → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 189,
+        "content": "After the damaged bench is credited and the delivery error is corrected, what will MetroLine Transit's final adjusted balance be for Invoice #GP-2026-8834?",
+        "options": {
+          "A": "£7,432",
+          "B": "£7,516",
+          "C": "£7,856",
+          "D": "£8,132"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: (1) Tổng tiền hàng sau chiết khấu trên hóa đơn là £8,132 (chưa tính phí giao hàng £340 bị tính nhầm). (2) Một chiếc ghế Recycled Composite Transit Bench (TB-450) có giá gốc £700; sau chiết khấu 12% còn £700 × 0,88 = £616. Trả lại 1 ghế khiến tổng tiền hàng sau chiết khấu còn: £8,132 − £616 = £7,516. (3) Vì £7,516 vẫn >= £7,500 nên đơn hàng vẫn được miễn hoàn toàn phí giao hàng £340 (tổng tiền trừ là £616 + £340 = £956; £8,472 − £956 = £7,516) → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 190,
+        "content": "What does Ms. Shaw confirm during the chat?",
+        "options": {
+          "A": "Returning one bench will not disqualify MetroLine Transit from free delivery.",
+          "B": "A replacement bench has already been loaded onto a crane truck.",
+          "C": "Asset tags must be registered before the pickup takes place on August 20.",
+          "D": "Granite paver pallets will receive a retroactive 12% discount."
+        },
+        "correct_option": "A",
+        "explanation": "Trong đoạn chat (10:22 BST), Rebecca Shaw khẳng định việc trừ tiền 1 chiếc ghế TB-450 vẫn giữ tổng tiền hàng sau chiết khấu trên ngưỡng £7,500, nên MetroLine Transit vẫn đủ điều kiện giao hàng miễn phí ('still leaves your post-discount merchandise subtotal above £7,500, so you remain fully eligible for free delivery') → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Conference Program — 4th Nordic Sustainable Architecture & Urban Transit Forum (Copenhagen)",
+        "content": "<div class=\"doc-header\"><strong>COPENHAGEN DESIGN PAVILION — SEPTEMBER 17–18, 2026</strong><br><em>Continuing Education Workshops</em></div><table class=\"toeic-table\"><thead><tr><th>Session</th><th>Lead Speaker</th><th>Date &amp; Time (CEST)</th><th>Assigned Room</th><th>Capacity</th></tr></thead><tbody><tr><td>Session A: Mass Timber Framing for Multi-Story Buildings</td><td>Anders Lind</td><td>Thu, Sep 17 · 09:00–11:30</td><td>Atrium Hall North (Floor 1)</td><td>110 attendees</td></tr><tr><td>Session B: Rooftop Solar Integration on Historic Facades</td><td>Keiko Mori</td><td>Thu, Sep 17 · 13:30–16:00</td><td>Harbor Room 202 (Floor 2)</td><td>50 attendees</td></tr><tr><td>Session C: Permeable Parkways &amp; Stormwater Landscaping</td><td>Rebecca Shaw</td><td>Fri, Sep 18 · 09:30–12:00</td><td>Harbor Room 205 (Floor 2)</td><td>50 attendees</td></tr><tr><td>Session D: Electric Bus Corridors &amp; Station Canopies</td><td>Diego Navarro</td><td>Fri, Sep 18 · 14:00–16:30</td><td>Atrium Hall North (Floor 1)</td><td>110 attendees</td></tr></tbody></table><p><strong>Accreditation &amp; Materials Policy:</strong></p><ul><li>Each completed 2.5-hour workshop awards <strong>2.5 Professional Architecture &amp; Planning (PAP) credits</strong>.</li><li>Digital slide packets are available in the conference app; <strong>bound reference workbooks are supplied only for workshops capped at 50 attendees</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "memo",
+        "title": "Internal Memorandum — Forum Room Reassignments & Speaker Updates",
+        "content": "<div class=\"doc-header\"><strong>TO:</strong> Forum Speakers &amp; Registration Desk<br><strong>FROM:</strong> Tariq Haddad, Program Director (CivicArch Studio, Copenhagen)<br><strong>DATE:</strong> Monday, September 14, 2026<br><strong>SUBJECT:</strong> Room Relocation, Speaker Substitution &amp; Bonus Credit Update</div><p>Please update your coordination sheets with three operational changes before Thursday's opening:</p><ul><li><strong>Session B Relocation:</strong> Advance registrations for <em>Rooftop Solar Integration on Historic Facades</em> reached 84 attendees, surpassing the 50-seat capacity on Floor 2. Session B will relocate to <strong>Baltic Lecture Hall 304 (Floor 3, capacity 140)</strong>. Because Session B's room cap now exceeds 50 attendees, bound reference workbooks will <strong>no longer</strong> be distributed for that workshop; participants should use the digital slide packet in the conference app.</li><li><strong>Friday Speaker Change:</strong> Due to overnight rail maintenance delays on the Gothenburg–Copenhagen line, <strong>Rebecca Shaw</strong> (GreenPath Landscaping) cannot reach Copenhagen until Friday at 12:30 P.M. <strong>Jonas Berg</strong> has agreed to step in and lead <em>Session C</em> on Friday morning in Harbor Room 205, while Ms. Shaw will join Diego Navarro as a guest panelist during <em>Session D</em> on Friday afternoon.</li><li><strong>Multi-Session Bonus Credit:</strong> Attendees whose conference badges record attendance at <strong>three or more workshops</strong> over the two days will automatically earn an additional <strong>1.5 Urban Sustainability bonus PAP credits</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Delegate Itinerary & Workbook Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Brianna Hayes &lt;b.hayes@civicarch.com&gt;<br><strong>To:</strong> Tariq Haddad &lt;t.haddad@civicarch.com&gt;<br><strong>Date:</strong> Tuesday, September 15, 2026<br><strong>Subject:</strong> Re: Copenhagen Forum Attendance &amp; Workshop Notes</div><p>Hi Tariq,</p><p>Thank you for sending over Monday's operational memo. I am flying in from Calgary tomorrow evening to attend the forum and have registered for three workshops: <strong>Session A</strong> on Thursday morning, <strong>Keiko Mori's rooftop solar workshop</strong> on Thursday afternoon, and <strong>Session C</strong> on Friday morning. Unfortunately, my return flight to Calgary departs Copenhagen Airport at 15:45 on Friday, so I have to leave for the airport at 13:00 and will miss the closing afternoon session.</p><p>I was hoping to discuss a joint stormwater parkway bid in person with <strong>Rebecca Shaw</strong>. While I am glad she will still make it in time for Friday afternoon's panel, my early departure prevents me from meeting her—could you forward my project brief to her? Also, because I prefer annotating printed structural diagrams during smaller seminars, I plan to pick up bound reference workbooks at both <strong>Session B</strong> and <strong>Session C</strong>.</p><p>See you on Thursday,<br><strong>Brianna Hayes</strong><br>Senior Urban Architect, CivicArch Studio (Calgary)</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "According to the memorandum, why will Ms. Shaw miss Session C on Friday morning?",
+        "options": {
+          "A": "She is preparing printed diagrams for Baltic Lecture Hall 304.",
+          "B": "She requested to co-lead Session A with Anders Lind.",
+          "C": "Rail maintenance delays will prevent her from arriving in Copenhagen before 12:30 P.M.",
+          "D": "She is flying back to Calgary on Friday afternoon."
+        },
+        "correct_option": "C",
+        "explanation": "Bản ghi nhớ (văn bản 2) giải thích: 'Due to overnight rail maintenance delays on the Gothenburg–Copenhagen line, Rebecca Shaw (GreenPath Landscaping) cannot reach Copenhagen until Friday at 12:30 P.M.' (sự cố trì hoãn bảo trì đường sắt khiến cô không thể đến Copenhagen trước 12:30 trưa thứ Sáu) → chọn (C).",
+        "skill_tags": [
+          "part7_detail"
+        ]
+      },
+      {
+        "question_number": 192,
+        "content": "In which room will Ms. Hayes attend Ms. Mori's workshop on Thursday afternoon?",
+        "options": {
+          "A": "Atrium Hall North",
+          "B": "Harbor Room 202",
+          "C": "Harbor Room 205",
+          "D": "Baltic Lecture Hall 304"
+        },
+        "correct_option": "D",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Brianna Hayes dự hội thảo về điện mặt trời áp mái của Keiko Mori chiều thứ Năm. Tra bảng chương trình (văn bản 1), đó là Session B (vốn xếp ở Harbor Room 202). Bản ghi nhớ (văn bản 2) thông báo Session B được chuyển sang Baltic Lecture Hall 304 (Floor 3) vì số đăng ký đạt 84 người → chọn (D).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 193,
+        "content": "What is Ms. Hayes mistaken about in her e-mail?",
+        "options": {
+          "A": "Receiving a bound reference workbook at Session B",
+          "B": "The time she needs to leave for Copenhagen Airport",
+          "C": "Which workshop Ms. Shaw will join on Friday afternoon",
+          "D": "Receiving a bound reference workbook at Session C"
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp 3 văn bản: Trong email (văn bản 3), Brianna viết cô dự định lấy sách bài tập in đóng gáy (bound reference workbooks) ở cả Session B và Session C. Tuy nhiên, văn bản 1 quy định sách in chỉ cấp cho hội thảo tối đa 50 người, và văn bản 2 nêu rõ do Session B chuyển sang phòng 140 chỗ (Baltic Lecture Hall 304) nên sách in sẽ KHÔNG còn được phát ở Session B nữa (chỉ Session C vẫn giữ mức 50 chỗ) → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 194,
+        "content": "How many total PAP credits will Ms. Hayes earn by following her stated itinerary?",
+        "options": {
+          "A": "5.0",
+          "B": "7.5",
+          "C": "9.0",
+          "D": "11.5"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) cho biết Brianna tham dự 3 hội thảo: Session A, Session B (hội thảo của Keiko Mori) và Session C (lỡ Session D). Theo bảng chương trình (văn bản 1), mỗi hội thảo được 2,5 tín chỉ PAP → 3 × 2,5 = 7,5 tín chỉ. Theo bản ghi nhớ (văn bản 2), người dự từ 3 hội thảo trở lên được thưởng thêm 1,5 tín chỉ PAP → 7,5 + 1,5 = 9,0 tín chỉ → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 195,
+        "content": "Who will lead the Friday morning workshop that Ms. Hayes plans to attend?",
+        "options": {
+          "A": "Diego Navarro",
+          "B": "Jonas Berg",
+          "C": "Tariq Haddad",
+          "D": "Anders Lind"
+        },
+        "correct_option": "B",
+        "explanation": "Tổng hợp 3 văn bản: Email (văn bản 3) nêu Brianna sẽ dự Session C vào sáng thứ Sáu. Bảng lịch (văn bản 1) vốn ghi Rebecca Shaw chủ trì Session C, nhưng bản ghi nhớ (văn bản 2) thông báo Jonas Berg sẽ thay thế điều phối Session C sáng thứ Sáu tại Harbor Room 205 → chọn (B).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Trade Article — Nordic Urban Infrastructure Journal (October 8, 2026)",
+        "content": "<p><strong>SOLIS ENERGY SYSTEMS LAUNCHES \"SOLARGRID TRANSIT\" CANOPY PROGRAM</strong></p><p><strong>GOTHENBURG (October 8)</strong> — Clean-energy contractor <strong>Solis Energy Systems</strong> has introduced <em>SolarGrid Transit</em>, a turnkey municipal program that equips bus terminals and park-and-ride shelters with bifacial rooftop solar arrays, integrated battery-storage cabinets, and real-time commuter display telemetry. During a five-month pilot across eight urban transit stops, <em>SolarGrid Transit</em> reduced average station grid-electricity draw by <strong>62%</strong> while feeding surplus solar energy back into municipal lighting grids during peak midday hours.</p><p>Currently available to transit agencies in <strong>Gothenburg, Copenhagen, and Manchester</strong>, the program waives all annual cloud-telemetry subscription fees for authorities installing <strong>15 or more solar canopies</strong> within a single deployment phase. In addition, to <strong>spearhead</strong> early municipal adoption during its inaugural year, Solis Energy Systems has pledged to absorb all municipal structural-engineering permit review fees through <strong>September 30, 2027</strong>.</p><p>\"Cities want clean transit upgrades that lower operating expenses without slowing down construction schedules,\" said <strong>Keiko Mori</strong>, Director of Municipal Partnerships at Solis Energy Systems. \"Once North American utility interconnection standards are certified, we plan to expand <em>SolarGrid Transit</em> to <strong>Austin and Calgary in Q2 2027</strong>.\"</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Internal Email — Solis Energy Systems Partner Account Review",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Keiko Mori &lt;k.mori@solisenergy.com&gt;<br><strong>To:</strong> Fiona Cho &lt;f.cho@solisenergy.com&gt;<br><strong>Date:</strong> Monday, November 16, 2026<br><strong>Subject:</strong> Follow-Up Required — MetroLine Transit (Manchester District)</div><p>Fiona,</p><p>MetroLine Transit's Manchester District joined <em>SolarGrid Transit</em> on October 12 and just wrapped up its first 30-day deployment milestone with <strong>18 solar bus-shelter canopies</strong>. Their Capital Projects Lead, <strong>Diego Navarro</strong>, submitted a formal deployment review on Friday, and while he praised our energy savings, two billing and technical issues need prompt follow-up.</p><p>First, our automated billing engine erroneously added <strong>£2,400 in municipal structural-engineering permit review fees</strong> to MetroLine's November 12 invoice (<strong>#SG-5509</strong>). Please issue a full credit memo before 5:00 P.M. today—as we pledged publicly in <em>Nordic Urban Infrastructure Journal</em>, Solis absorbs all permit review fees for partners through September 30, 2027. (I verified that annual cloud-telemetry fees were accurately waived based on their canopy count.) Second, live telemetry at Station 4 dropped offline for four hours on November 6 because MetroLine's substation gateway was still running <strong>firmware v2.0 instead of v2.2</strong>. Please check back with Mr. Navarro after their transit technicians install the update next Tuesday.</p><p>MetroLine's parent transit group operates bus-feeder corridors in <strong>Austin</strong> and plans to convert <strong>25% of its North American shelters</strong> onto <em>SolarGrid Transit</em> once our North American certification is finalized, so keeping this flagship partner satisfied is critical.</p><p>Best regards,<br><strong>Keiko</strong></p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Partner Deployment Evaluation — SolarGrid Transit (30-Day Review)",
+        "content": "<div class=\"doc-header\"><strong>Partner Agency:</strong> MetroLine Transit — Manchester District<br><strong>Evaluator:</strong> Diego Navarro, Capital Projects Lead · <strong>Submitted:</strong> Friday, November 13, 2026<br><strong>Deployment Scope:</strong> 18 solar bus-shelter canopies (October 12 – November 12, 2026)</div><table class=\"toeic-table\"><thead><tr><th>Evaluation Metric</th><th>Rating</th><th>Engineering &amp; Billing Notes</th></tr></thead><tbody><tr><td>Grid-Electricity Reduction</td><td>5 / 5</td><td>Achieved a <strong>68%</strong> average reduction in station grid-electricity draw across all 18 canopies, surpassing published pilot targets.</td></tr><tr><td>Cloud-Telemetry Billing</td><td>5 / 5</td><td>Annual cloud-telemetry subscription fees were waived accurately (deployment exceeded the 15-canopy threshold).</td></tr><tr><td>Permit &amp; Invoice Accuracy</td><td>2 / 5</td><td>Invoice <strong>#SG-5509</strong> (Nov 12) unexpectedly included £2,400 in municipal structural-engineering permit review fees.</td></tr><tr><td>Gateway Telemetry Uptime</td><td>3 / 5</td><td>Station 4 gateway lost live telemetry for 4 hours on November 6 due to a firmware mismatch; restored manually by Gothenburg support.</td></tr></tbody></table><p><strong>Additional Comments:</strong> <em>SolarGrid Transit</em> has markedly lowered our Manchester corridor electricity costs. Once Invoice #SG-5509 is credited and our transit technicians deploy firmware v2.2 next Tuesday, we expect to contract 10 additional canopies for South Manchester—and bring our Austin transit feeders onto the platform as soon as North American service launches.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "In the article, the word \"spearhead\" in paragraph 2 is closest in meaning to",
+        "options": {
+          "A": "postpone",
+          "B": "lead",
+          "C": "monitor",
+          "D": "restrict"
+        },
+        "correct_option": "B",
+        "explanation": "Trong ngữ cảnh thúc đẩy ứng dụng ban đầu ('to spearhead early municipal adoption during its inaugural year, Solis Energy Systems has pledged to absorb all municipal structural-engineering permit review fees'), 'spearhead' mang nghĩa dẫn đầu, khởi xướng thúc đẩy (= lead) → chọn (B).",
+        "skill_tags": [
+          "part7_vocab_in_context"
+        ]
+      },
+      {
+        "question_number": 197,
+        "content": "According to the article, which of the following is NOT mentioned as part of the SolarGrid Transit program?",
+        "options": {
+          "A": "Bifacial rooftop solar arrays",
+          "B": "Integrated battery-storage cabinets",
+          "C": "Real-time commuter display telemetry",
+          "D": "Underground geothermal heating pipes"
+        },
+        "correct_option": "D",
+        "explanation": "Đoạn 1 bài báo liệt kê 3 hạng mục của SolarGrid Transit: (A) bifacial rooftop solar arrays, (B) integrated battery-storage cabinets, và (C) real-time commuter display telemetry. Đường ống sưởi địa nhiệt ngầm (D) hoàn toàn không được nhắc đến → chọn (D).",
+        "skill_tags": [
+          "part7_not_true"
+        ]
+      },
+      {
+        "question_number": 198,
+        "content": "Why does Ms. Mori instruct Ms. Cho to issue a credit memo for Invoice #SG-5509?",
+        "options": {
+          "A": "Solis Energy Systems pledged to absorb structural-engineering permit review fees through September 30, 2027.",
+          "B": "MetroLine Transit experienced a four-hour telemetry outage at Station 4 on November 6.",
+          "C": "Manchester transit agencies are exempt from all firmware upgrade charges.",
+          "D": "The district installed fewer than 15 solar canopies during its first deployment phase."
+        },
+        "correct_option": "A",
+        "explanation": "Tổng hợp cả 3 văn bản: Bảng đánh giá (văn bản 3) báo hóa đơn #SG-5509 ngày 12/11 bị tính nhầm £2,400 phí thẩm định giấy phép kỹ thuật kết cấu. Email (văn bản 2) chỉ đạo Fiona Cho xuất giấy báo có (credit memo) trước 5:00 P.M. vì theo cam kết công bố trên Nordic Urban Infrastructure Journal (văn bản 1), Solis chịu toàn bộ phí thẩm định giấy phép kỹ thuật kết cấu cho các đối tác đến hết ngày 30/9/2027 → chọn (A).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 199,
+        "content": "What is indicated about MetroLine Transit's first 18 solar bus-shelter canopies?",
+        "options": {
+          "A": "They incurred annual cloud-telemetry subscription charges on Invoice #SG-5509.",
+          "B": "They were all disconnected from the grid for four hours on November 6.",
+          "C": "Their average electricity savings exceeded the 62% pilot benchmark reported in the article.",
+          "D": "They were installed in Austin prior to North American utility certification."
+        },
+        "correct_option": "C",
+        "explanation": "Kết nối văn bản 1 và 3: Bài báo (văn bản 1) cho biết giai đoạn thử nghiệm giúp giảm trung bình 62% lượng điện lưới tiêu thụ. Bảng đánh giá (văn bản 3) ghi nhận 18 mái che đầu tiên của MetroLine đạt mức giảm trung bình 68% ('Achieved a 68% average reduction... surpassing published pilot targets'), vượt mốc thử nghiệm 62% → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross"
+        ]
+      },
+      {
+        "question_number": 200,
+        "content": "When will MetroLine Transit's parent group most likely begin converting its Austin bus shelters onto SolarGrid Transit?",
+        "options": {
+          "A": "Later in November 2026, after firmware v2.2 is installed",
+          "B": "Before September 30, 2027, to qualify for waived telemetry fees",
+          "C": "In the second quarter of 2027",
+          "D": "Immediately after Invoice #SG-5509 is credited"
+        },
+        "correct_option": "C",
+        "explanation": "Tổng hợp cả 3 văn bản: Văn bản 3 viết MetroLine sẽ đưa các tuyến xe buýt gom khách tại Austin lên nền tảng ngay khi dịch vụ tại Bắc Mỹ khai trương ('as soon as North American service launches'); văn bản 2 nhắc tập đoàn mẹ dự định chuyển đổi 25% nhà chờ Bắc Mỹ sau khi chứng nhận hoàn tất; và bài báo (văn bản 1) nêu rõ Solis dự kiến mở rộng SolarGrid Transit tới Austin và Calgary vào quý 2 năm 2027 ('Austin and Calgary in Q2 2027') → chọn (C).",
+        "skill_tags": [
+          "part7_triple_cross",
+          "part7_inference"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,656 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "Because the Busan terminal handles perishable pharmaceuticals, temperature sensors must remain _______ calibrated throughout transit.",
+      "options": {
+        "A": "precise",
+        "B": "precisely",
+        "C": "precision",
+        "D": "preciseness"
+      },
+      "correct_option": "B",
+      "explanation": "Bẫy từ loại kinh điển: sau động từ nối 'remain' đã có tính từ phân từ 'calibrated' (được hiệu chuẩn), nên cần trạng từ 'precisely' bổ nghĩa cho 'calibrated' ('remain precisely calibrated' = luôn được hiệu chuẩn chính xác). Nhiều thí sinh dễ chọn nhầm tính từ 'precise' do chỉ nhìn vào 'remain'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 102,
+      "content": "Veltro Freight has placed the Hamburg-bound electronics shipment on hold _______ verification of the updated certificate of origin.",
+      "options": {
+        "A": "among",
+        "B": "toward",
+        "C": "beneath",
+        "D": "pending"
+      },
+      "correct_option": "D",
+      "explanation": "Giới từ 'pending' mang nghĩa 'trong khi chờ đợi' (thủ tục, sự xác minh hoặc phê duyệt), thường dùng trong ngữ cảnh hải quan và logistics: 'on hold pending verification' (tạm giữ trong khi chờ xác minh). Các giới từ chỉ vị trí/hướng 'among', 'toward', 'beneath' đều sai nghĩa.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 103,
+      "content": "Submitting harmonized tariff codes electronically allows customs brokers to _______ clearance for high-priority marine equipment.",
+      "options": {
+        "A": "expedite",
+        "B": "stipulate",
+        "C": "circulate",
+        "D": "allocate"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm từ cố định (collocation) trong xuất nhập khẩu: 'expedite clearance' = đẩy nhanh thủ tục thông quan. 'stipulate' (quy định điều khoản), 'circulate' (lưu hành thông báo), và 'allocate' (phân bổ nguồn lực) không đi cùng danh từ 'clearance'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 104,
+      "content": "_______ NorthGrid Cloud completes the failover drill in Seattle, the engineering team will migrate live financial databases to the secondary cluster.",
+      "options": {
+        "A": "Upon",
+        "B": "During",
+        "C": "Once",
+        "D": "Following"
+      },
+      "correct_option": "C",
+      "explanation": "Theo sau chỗ trống là một mệnh đề đầy đủ ('NorthGrid Cloud completes the failover drill in Seattle'), nên cần liên từ phụ thuộc 'Once' (ngay khi). Ba đáp án 'Upon', 'During', và 'Following' đều là giới từ chỉ đi kèm cụm danh từ hoặc V-ing.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 105,
+      "content": "Lead architect Henrik Lindholm recommended that the legacy authentication cluster _______ decommissioned prior to the fourth-quarter security audit.",
+      "options": {
+        "A": "is",
+        "B": "be",
+        "C": "was",
+        "D": "being"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc thức giả định (mandative subjunctive): 'recommend that + S + (should) + V-nguyên mẫu'. Ở thể bị động, ta dùng 'be + V3' → 'be decommissioned' bất kể chủ ngữ số ít hay thì quá khứ của động từ chính 'recommended'.",
+      "skill_tags": ["part5_verb_form", "part5_subjunctive"]
+    },
+    {
+      "question_number": 106,
+      "content": "Crestline Marine invested in dual-fuel propulsion units primarily for their operational _______ on long-haul transpacific routes.",
+      "options": {
+        "A": "rely",
+        "B": "reliable",
+        "C": "reliably",
+        "D": "reliability"
+      },
+      "correct_option": "D",
+      "explanation": "Sau tính từ sở hữu 'their' và tính từ 'operational' cần một danh từ làm tân ngữ cho giới từ 'for' → chọn 'reliability' (độ tin cậy trong vận hành).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 107,
+      "content": "By diversifying container carriers between Singapore and Rotterdam, Veltro Freight aims to _______ supply-chain disruptions during peak shipping season.",
+      "options": {
+        "A": "aggravate",
+        "B": "fabricate",
+        "C": "mitigate",
+        "D": "deviate"
+      },
+      "correct_option": "C",
+      "explanation": "Cụm từ chuyên ngành chuỗi cung ứng: 'mitigate disruptions' = giảm thiểu sự gián đoạn. Bẫy ngược nghĩa 'aggravate' (làm trầm trọng thêm); 'fabricate' (bịa đặt/chế tạo) và 'deviate' (đi chệch hướng, nội động từ đi với 'from') không phù hợp.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 108,
+      "content": "Enterprise clients _______ workloads require strict data-residency controls may select NorthGrid Cloud's dedicated Hamburg region.",
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "which",
+        "D": "what"
+      },
+      "correct_option": "A",
+      "explanation": "Cần đại từ quan hệ sở hữu đứng trước danh từ 'workloads' để chỉ khối lượng công việc của các khách hàng doanh nghiệp ('Enterprise clients whose workloads...') → chọn 'whose'. 'whom' và 'which' không bổ nghĩa sở hữu trực tiếp cho danh từ đứng sau.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 109,
+      "content": "Kova Robotics' predictive telemetry software can significantly _______ turbine assembly output without raising energy consumption.",
+      "options": {
+        "A": "optimal",
+        "B": "optimization",
+        "C": "optimize",
+        "D": "optimally"
+      },
+      "correct_option": "C",
+      "explanation": "Sau động từ khuyết thiếu 'can' và trạng từ 'significantly' cần một động từ nguyên mẫu có tân ngữ 'turbine assembly output' → chọn 'optimize' (tối ưu hóa).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 110,
+      "content": "_______ minor delays at the Suez transit corridor, Crestline Marine delivered all twelve turbine housings ahead of the contractual deadline.",
+      "options": {
+        "A": "Although",
+        "B": "Notwithstanding",
+        "C": "Provided",
+        "D": "Whereas"
+      },
+      "correct_option": "B",
+      "explanation": "Sau chỗ trống là cụm danh từ 'minor delays at the Suez transit corridor' mang nghĩa nhượng bộ → chọn giới từ trang trọng 'Notwithstanding' (= despite, mặc cho). 'Although', 'Provided', và 'Whereas' đều là liên từ phải đi với mệnh đề.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 111,
+      "content": "To prevent cargo contamination, all cold-chain containers entering Rotterdam must satisfy _______ phytosanitary inspection standards.",
+      "options": {
+        "A": "lenient",
+        "B": "arbitrary",
+        "C": "tentative",
+        "D": "stringent"
+      },
+      "correct_option": "D",
+      "explanation": "Collocation chuẩn mực trong tuân thủ quy định: 'stringent standards' = các tiêu chuẩn nghiêm ngặt. 'lenient' (lỏng lẻo, trái nghĩa với mục đích ngăn nhiễm bẩn), 'arbitrary' (tùy tiện), và 'tentative' (tạm thời) không hợp ngữ cảnh.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 112,
+      "content": "_______ with redundant liquid-cooling loops, NorthGrid Cloud's new Singapore facility maintains sub-millisecond latency under peak compute loads.",
+      "options": {
+        "A": "Equipped",
+        "B": "Equipping",
+        "C": "Equip",
+        "D": "Equipment"
+      },
+      "correct_option": "A",
+      "explanation": "Rút gọn mệnh đề trạng ngữ/quan hệ ở thể bị động: chủ ngữ mệnh đề chính là 'NorthGrid Cloud's new Singapore facility' (được trang bị hệ thống làm mát), nên dùng quá khứ phân từ 'Equipped' ('Equipped with...'). 'Equipping' là ngoại động từ chủ động bị thiếu tân ngữ.",
+      "skill_tags": ["part5_participle", "part5_verb_form"]
+    },
+    {
+      "question_number": 113,
+      "content": "Custom-engineered hydraulic valves from Kova Robotics cannot clear export inspection _______ the accompanying metallurgy certificates bear an authorized seal.",
+      "options": {
+        "A": "provided",
+        "B": "despite",
+        "C": "whereas",
+        "D": "unless"
+      },
+      "correct_option": "D",
+      "explanation": "Xét quan hệ điều kiện phủ định: lô van thủy lực không thể thông quan xuất khẩu 'trừ khi' chứng chỉ luyện kim có dấu xác thực → chọn liên từ 'unless'. 'provided' (miễn là) làm ngược nghĩa; 'despite' là giới từ; 'whereas' chỉ sự đối lập.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 114,
+      "content": "Following the port authority's revised emissions mandate, older diesel yard tractors were deemed _______ for continuous terminal operations.",
+      "options": {
+        "A": "suitability",
+        "B": "unsuitable",
+        "C": "unsuitably",
+        "D": "unsuitableness"
+      },
+      "correct_option": "B",
+      "explanation": "Cấu trúc bị động của động từ nhận định: 'be deemed + tính từ' (được coi là như thế nào). Do đó cần tính từ 'unsuitable' ('were deemed unsuitable for...' = bị coi là không phù hợp cho...).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 115,
+      "content": "Importers who fail to retrieve cleared containers from the Rotterdam terminal within seventy-two hours will _______ daily demurrage charges.",
+      "options": {
+        "A": "incur",
+        "B": "concur",
+        "C": "recur",
+        "D": "defer"
+      },
+      "correct_option": "A",
+      "explanation": "Cụm từ chuyên ngành vận tải biển & tài chính: 'incur charges/fees' = phải chịu / phát sinh chi phí (ở đây là phí lưu container tại bãi - demurrage charges). Bẫy hình thức gần giống: 'concur' (đồng tình), 'recur' (tái diễn), 'defer' (trì hoãn).",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 116,
+      "content": "Operating expenses at NorthGrid Cloud's geothermal data center in Seattle are considerably lower than _______ at its legacy colocation sites.",
+      "options": {
+        "A": "that",
+        "B": "them",
+        "C": "those",
+        "D": "theirs"
+      },
+      "correct_option": "C",
+      "explanation": "Cấu trúc so sánh song song: cần đại từ chỉ định thay thế cho danh từ số nhiều 'Operating expenses' đứng trước cụm giới từ 'at its legacy colocation sites' → chọn 'those'. 'that' chỉ dùng cho danh từ số ít; 'them' và 'theirs' không nhận cụm giới từ bổ nghĩa theo sau.",
+      "skill_tags": ["part5_pronoun", "part5_comparison"]
+    },
+    {
+      "question_number": 117,
+      "content": "_______ mounting regulatory scrutiny over maritime carbon emissions, Crestline Marine accelerated its transition toward methanol-ready container vessels.",
+      "options": {
+        "A": "Amid",
+        "B": "Until",
+        "C": "Except",
+        "D": "Beneath"
+      },
+      "correct_option": "A",
+      "explanation": "Giới từ 'Amid' (giữa lúc, trong bối cảnh) thường kết hợp với các danh từ trừu tượng chỉ áp lực hoặc biến động như 'amid mounting regulatory scrutiny' (giữa lúc sự giám sát pháp lý ngày càng gia tăng).",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 118,
+      "content": "Claire Vance audited every third-party freight forwarder in Hamburg to verify strict _______ with European Union hazardous-cargo directives.",
+      "options": {
+        "A": "comply",
+        "B": "compliant",
+        "C": "compliantly",
+        "D": "compliance"
+      },
+      "correct_option": "D",
+      "explanation": "Sau tính từ 'strict' cần danh từ làm tân ngữ cho động từ 'verify' và đi cùng giới từ 'with' → 'strict compliance with' (sự tuân thủ nghiêm ngặt đối với).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 119,
+      "content": "By the time the Singapore enterprise SaaS license expires in October, Mateo Delgado's team _______ all regional payroll records to the new platform.",
+      "options": {
+        "A": "migrated",
+        "B": "has migrated",
+        "C": "will have migrated",
+        "D": "was migrating"
+      },
+      "correct_option": "C",
+      "explanation": "Mệnh đề 'By the time + hiện tại đơn (expires in October)' diễn tả một mốc thời gian trong tương lai; hành động hoàn tất trước mốc đó phải chia thì tương lai hoàn thành → 'will have migrated'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 120,
+      "content": "Before decommissioning the legacy ERP servers, Priya Nair finalized a comprehensive _______ plan in case unexpected data-sync errors emerged.",
+      "options": {
+        "A": "complacency",
+        "B": "contingency",
+        "C": "discrepancy",
+        "D": "residency"
+      },
+      "correct_option": "B",
+      "explanation": "Collocation quen thuộc trong quản trị rủi ro và triển khai hệ thống: 'contingency plan' = kế hoạch dự phòng (dùng khi có sự cố ngoài dự kiến - 'in case unexpected data-sync errors emerged'). 'complacency' (sự tự mãn), 'discrepancy' (sự sai lệch), 'residency' (nơi lưu trú) đều không đúng nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 121,
+      "content": "_______ any vessel experience mechanical failure near the Rotterdam channel, Crestline Marine's emergency tugboat dispatch will respond within twenty minutes.",
+      "options": {
+        "A": "Should",
+        "B": "Were",
+        "C": "Had",
+        "D": "Unless"
+      },
+      "correct_option": "A",
+      "explanation": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V-nguyên mẫu, S + will + V' (thay cho 'If any vessel should experience...'). Chú ý dấu hiệu động từ 'experience' ở dạng nguyên mẫu không chia '-s' sau chủ ngữ số ít 'any vessel', nên loại 'Unless'; 'Were' đòi hỏi 'to + V' và 'Had' đòi hỏi V3.",
+      "skill_tags": ["part5_conjunction", "part5_conditional"]
+    },
+    {
+      "question_number": 122,
+      "content": "By automating crane scheduling at the Hamburg container yard, Veltro Freight reduced vessel turnaround times _______.",
+      "options": {
+        "A": "substance",
+        "B": "substantial",
+        "C": "substantially",
+        "D": "substantiate"
+      },
+      "correct_option": "C",
+      "explanation": "Mệnh đề chính đã có đầy đủ chủ ngữ, động từ 'reduced' và tân ngữ 'vessel turnaround times', nên vị trí cuối câu cần trạng từ chỉ mức độ bổ nghĩa cho 'reduced' → 'substantially' (một cách đáng kể).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 123,
+      "content": "Customs officers in Busan halted the shipment after discovering several _______ between the commercial invoice weights and the physical bill of lading.",
+      "options": {
+        "A": "endorsements",
+        "B": "incentives",
+        "C": "trajectories",
+        "D": "discrepancies"
+      },
+      "correct_option": "D",
+      "explanation": "Ngữ cảnh hải quan tạm giữ lô hàng vì trọng lượng trên hóa đơn thương mại và vận đơn thực tế không khớp → 'discrepancies between X and Y' (những điểm sai lệch giữa X và Y). 'endorsements' (sự chứng thực), 'incentives' (ưu đãi), 'trajectories' (quỹ đạo) sai nghĩa.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 124,
+      "content": "Owen Gallagher requested that all robotics firmware patches undergo regression testing _______ deployment across the Seattle assembly plant.",
+      "options": {
+        "A": "beforehand",
+        "B": "previously",
+        "C": "prior to",
+        "D": "ahead"
+      },
+      "correct_option": "C",
+      "explanation": "Bẫy phân biệt giới từ và trạng từ: trước danh từ 'deployment' cần giới từ ghép 'prior to' (trước khi). 'beforehand' và 'previously' là trạng từ không đi trực tiếp với danh từ; 'ahead' thiếu giới từ 'of' ('ahead of').",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 125,
+      "content": "NorthGrid Cloud appointed a certified external _______ to verify that its Singapore server vaults satisfy ISO 27001 physical-security controls.",
+      "options": {
+        "A": "audit",
+        "B": "auditor",
+        "C": "auditing",
+        "D": "audited"
+      },
+      "correct_option": "B",
+      "explanation": "Bẫy danh từ chỉ người vs. danh từ chỉ sự việc: động từ 'appointed' (bổ nhiệm) kết hợp với tính từ 'certified' (có chứng chỉ) đòi hỏi danh từ chỉ người → 'auditor' (kiểm toán viên độc lập), không thể dùng 'audit' (cuộc kiểm toán).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 126,
+      "content": "Farah Mansour's team completed the database schema migration ahead of schedule; _______, the go-live date remained fixed so European clients could finish user-acceptance testing.",
+      "options": {
+        "A": "consequently",
+        "B": "likewise",
+        "C": "furthermore",
+        "D": "nonetheless"
+      },
+      "correct_option": "D",
+      "explanation": "Sau dấu chấm phẩy và trước dấu phẩy cần trạng từ liên kết mang nghĩa tương phản/nhượng bộ: dù hoàn thành sớm hơn dự kiến, ngày vận hành chính thức vẫn giữ nguyên → chọn 'nonetheless' (tuy nhiên / dù vậy). 'consequently' (kết quả), 'likewise' (tương tự), và 'furthermore' (hơn nữa) sai logic.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 127,
+      "content": "Because telemetry logs revealed _______ power fluctuations in Cooling Wing B, Kova Robotics' engineers installed an uninterruptible voltage stabilizer.",
+      "options": {
+        "A": "intermittent",
+        "B": "unanimous",
+        "C": "affluent",
+        "D": "obsolete"
+      },
+      "correct_option": "A",
+      "explanation": "Collocation kỹ thuật công nghiệp: 'intermittent power fluctuations' = hiện tượng dao động điện áp gián đoạn/chập chờn (lý do phải lắp bộ ổn áp). 'unanimous' (nhất trí), 'affluent' (giàu có), và 'obsolete' (lỗi thời) không kết hợp với 'power fluctuations'.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "The entire consignment of precision robotic actuators bound for Hamburg _______ held at Terminal 4 while customs officers audit the commercial invoice.",
+      "options": {
+        "A": "are being",
+        "B": "is being",
+        "C": "have been",
+        "D": "were"
+      },
+      "correct_option": "B",
+      "explanation": "Bẫy hòa hợp chủ ngữ - động từ với cụm bổ ngữ dài: danh từ chính làm chủ ngữ là 'The entire consignment' (lô hàng — số ít), không phải 'actuators'. Kết hợp với mệnh đề hiện tại 'while customs officers audit...', ta dùng hiện tại tiếp diễn bị động số ít → 'is being'.",
+      "skill_tags": ["part5_verb_tense", "part5_verb_form"]
+    },
+    {
+      "question_number": 129,
+      "content": "During the enterprise SaaS cutover, NorthGrid Cloud will run both the legacy billing system and the new ledger _______ for thirty days to verify data parity.",
+      "options": {
+        "A": "reluctantly",
+        "B": "retroactively",
+        "C": "concurrently",
+        "D": "sparsely"
+      },
+      "correct_option": "C",
+      "explanation": "Ngữ cảnh chuyển đổi hệ thống SaaS chạy cả hệ thống cũ lẫn hệ thống mới cùng lúc để đối chiếu dữ liệu → chọn 'concurrently' (song song, đồng thời). Bẫy cao cấp 'retroactively' nghĩa là 'có hiệu lực hồi tố' (áp dụng ngược về quá khứ), không phù hợp với hành động chạy song song trong 30 ngày tới.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 130,
+      "content": "HarborLink Logistics attributes its low cargo-claim rate to the _______ monitoring of container seal integrity from Busan to Seattle.",
+      "options": {
+        "A": "continue",
+        "B": "continually",
+        "C": "continuity",
+        "D": "continuous"
+      },
+      "correct_option": "D",
+      "explanation": "Cấu trúc danh động từ danh từ hóa 'the + tính từ + V-ing + of': do có mạo từ 'the' phía trước và giới từ 'of' phía sau, 'monitoring' đóng vai trò danh từ, nên bắt buộc dùng tính từ 'continuous' ('the continuous monitoring of...' = việc giám sát liên tục), không dùng trạng từ 'continually'.",
+      "skill_tags": ["part5_word_form"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Phase 2 Database Cutover Notice",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> Nadia Okafor &lt;n.okafor@northgridcloud.com&gt;<br><strong>To:</strong> European Enterprise Operations<br><strong>Date:</strong> March 18<br><strong>Subject:</strong> Phase 2 Database Cutover — Hamburg &amp; Rotterdam Nodes</div><p>Dear Operations Partner,</p><p>As part of our ongoing European infrastructure expansion, NorthGrid Cloud will transition all Phase 2 enterprise analytics databases from legacy storage arrays to our newly commissioned solid-state clusters in Hamburg on Sunday, March 29, between 01:00 and 04:30 CET. Over the past six weeks, our reliability engineers [[131]] extensive load-balancing rehearsals to confirm that cross-border replication links meet our 99.995% availability benchmark.</p><p>During the scheduled maintenance window, read-only dashboards will remain accessible, [[132]] batch write operations will be temporarily queued until cluster synchronization concludes. [[133]] Please verify that your automated ETL scripts incorporate retry logic prior to March 27.</p><p>Once live traffic resumes on the upgraded hardware, your regional teams should observe a [[134]] reduction in complex query latency. Should your engineering staff require a dedicated cutover bridge line, please contact your technical account manager by Wednesday afternoon.</p><p>Best regards,<br>Nadia Okafor<br>Director of Cloud Architecture, NorthGrid Cloud</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Choose the best word, phrase, or sentence to complete blank [131].",
+          "options": {
+            "A": "conduct",
+            "B": "will conduct",
+            "C": "have conducted",
+            "D": "had been conducted"
+          },
+          "correct_option": "C",
+          "explanation": "Cụm trạng ngữ thời gian 'Over the past six weeks' (trong suốt sáu tuần qua tính tới thời điểm gửi email) đi với thì hiện tại hoàn thành chủ động ('our reliability engineers' là chủ thể thực hiện hành động, có tân ngữ 'extensive load-balancing rehearsals') → chọn 'have conducted'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 132,
+          "content": "Choose the best word, phrase, or sentence to complete blank [132].",
+          "options": {
+            "A": "whereas",
+            "B": "therefore",
+            "C": "in spite of",
+            "D": "provided"
+          },
+          "correct_option": "A",
+          "explanation": "Nối hai mệnh đề đối lập nhau sau dấu phẩy (bảng điều khiển chỉ đọc vẫn truy cập được >< thao tác ghi theo lô tạm thời xếp hàng chờ) → chọn liên từ tương phản 'whereas' (trong khi đó). 'therefore' là trạng từ liên kết không nối hai mệnh đề bằng dấu phẩy; 'in spite of' là giới từ; 'provided' sai nghĩa điều kiện.",
+          "skill_tags": ["part6_conjunction"]
+        },
+        {
+          "question_number": 133,
+          "content": "Choose the best word, phrase, or sentence to complete blank [133].",
+          "options": {
+            "A": "All legacy hardware in Hamburg was permanently decommissioned last autumn.",
+            "B": "Consequently, monthly subscription fees for enterprise clients will rise by twelve percent.",
+            "C": "NorthGrid Cloud plans to open a separate training center in Singapore next quarter.",
+            "D": "Any queued transactions will automatically process in sequence once full write access is restored, though connections without timeout handling may drop."
+          },
+          "correct_option": "D",
+          "explanation": "Câu (D) tạo cầu nối mạch lạc hai chiều: cụm 'Any queued transactions' liên kết trực tiếp với 'batch write operations will be temporarily queued' ở câu trước, đồng thời vế 'though connections without timeout handling may drop' giải thích lý do câu sau yêu cầu kiểm tra logic thử lại (retry logic) trong script ETL. (A) mâu thuẫn với đoạn 1 vì hệ thống cũ vẫn đang chuyển đổi vào 29/3; (B) và (C) lạc mạch.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 134,
+          "content": "Choose the best word, phrase, or sentence to complete blank [134].",
+          "options": {
+            "A": "measure",
+            "B": "measurable",
+            "C": "measurably",
+            "D": "measurement"
+          },
+          "correct_option": "B",
+          "explanation": "Giữa mạo từ 'a' và danh từ 'reduction' cần một tính từ bổ nghĩa → 'a measurable reduction' (mức sụt giảm rõ rệt, có thể đo lường được về độ trễ truy vấn).",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memo — Automated Torque Verification Rollout",
+          "content": "<div class=\"doc-header\"><strong>MEMORANDUM</strong><br><strong>TO:</strong> Plant Operations &amp; Quality Assurance Managers (Seattle &amp; Busan)<br><strong>FROM:</strong> Kenzo Sato, Vice President of Industrial Engineering<br><strong>DATE:</strong> April 6<br><strong>SUBJECT:</strong> Mandatory Rollout of Automated Torque Verification</div><p>Following last month's root-cause review of warranty claims on Series-9 robotic joints, Kova Robotics is introducing automated optical and torque verification sensors across all final-assembly stations. Under the revised workflow, every actuator assembly must pass inline calibration checks [[135]] moving to thermal stress testing.</p><p>[[136]] Equipment installation at the Seattle facility will begin on April 20, while the Busan line will undergo retrofitting during the first week of May. Plant supervisors should coordinate shift schedules carefully to prevent unplanned bottlenecks along adjacent sub-assembly bays.</p><p>Although the new sensors initially add ninety seconds per unit to cycle time, our pilot trials demonstrated that eliminating manual post-assembly rework yields a net twelve-percent gain in daily [[137]]. Detailed wiring schematics and operator checklists have been uploaded to the internal engineering portal for your immediate [[138]].</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Choose the best word, phrase, or sentence to complete blank [135].",
+          "options": {
+            "A": "before",
+            "B": "unless",
+            "C": "despite",
+            "D": "during"
+          },
+          "correct_option": "A",
+          "explanation": "Trước danh động từ 'moving to thermal stress testing' cần từ chỉ trình tự thời gian hợp quy trình kiểm định → chọn 'before' (trước khi chuyển sang kiểm tra ứng suất nhiệt). 'during' không đi trực tiếp với V-ing và sai trình tự; 'unless' và 'despite' sai logic.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 136,
+          "content": "Choose the best word, phrase, or sentence to complete blank [136].",
+          "options": {
+            "A": "Both facilities have already completed the retrofit and resumed full-capacity output.",
+            "B": "Warranty claims on Series-9 joints are no longer covered under standard service agreements.",
+            "C": "To minimize disruption to active customer orders, the upgrade will be deployed in two staggered phases.",
+            "D": "Nevertheless, manual torque wrenches remain preferred for high-speed robotic assembly lines."
+          },
+          "correct_option": "C",
+          "explanation": "Câu (C) mở đoạn 2 bằng thông tin triển khai nâng cấp theo 'hai giai đoạn xen kẽ' ('two staggered phases'), dẫn trực tiếp sang lịch lắp đặt cụ thể cho nhà máy Seattle (20/4) rồi tới Busan (tuần đầu tháng 5) ở câu liền kề. (A) sai thì/mâu thuẫn vì việc lắp đặt chưa bắt đầu; (D) đi ngược mục tiêu tự động hóa của bản ghi nhớ; (B) sai chủ đề.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Choose the best word, phrase, or sentence to complete blank [137].",
+          "options": {
+            "A": "overhead",
+            "B": "inventory",
+            "C": "attrition",
+            "D": "throughput"
+          },
+          "correct_option": "D",
+          "explanation": "Thuật ngữ kỹ thuật công nghiệp: 'daily throughput' = sản lượng thông qua / công suất đầu ra hằng ngày. Mệnh đề đối lập với việc tăng 90 giây chu kỳ ban đầu là lợi ích loại bỏ công đoạn sửa lỗi thủ công, giúp tăng 12% sản lượng thực tế. 'overhead' (chi phí chung), 'inventory' (tồn kho), và 'attrition' (tỷ lệ hao hụt/nghỉ việc) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 138,
+          "content": "Choose the best word, phrase, or sentence to complete blank [138].",
+          "options": {
+            "A": "refer",
+            "B": "reference",
+            "C": "referred",
+            "D": "referring"
+          },
+          "correct_option": "B",
+          "explanation": "Cụm từ cố định trong văn bản doanh nghiệp: 'for your immediate reference' (để bạn tham khảo ngay). Sau tính từ sở hữu 'your' và tính từ 'immediate' bắt buộc là danh từ 'reference'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Official Notice — EU ICS2 Advance Cargo Declarations",
+          "content": "<div class=\"notice-box\"><h3>PORT COMPLIANCE NOTICE — ADVANCE CARGO DECLARATIONS</h3><p><strong>Issued by:</strong> Claire Vance, Head of Maritime Customs Compliance, HarborLink Logistics<br><strong>Effective Date:</strong> June 1 | <strong>Affected Ports:</strong> Rotterdam &amp; Hamburg</p><p>In accordance with Phase 3 of the European Union Import Control System (ICS2), all maritime carriers and freight forwarders must transmit itemized six-digit Harmonized System (HS) codes and complete consignee identification numbers at least twenty-four hours before vessel loading at the port of origin. Generic cargo descriptions such as \"industrial machinery\" or \"consolidated parts\" will no longer be [[139]] by port customs gateways.</p><p>Shippers booking containerized freight through HarborLink Logistics are required to upload verified commercial invoices via the Client Compliance Portal no later than forty-eight hours before the vessel cutoff. [[140]], their containers will be withheld from the loading manifest to prevent regulatory penalties at destination ports. [[141]]</p><p>To assist export coordinators during this transition, our Rotterdam compliance specialists are hosting live tariff-mapping webinars every Tuesday throughout May. Participation is complimentary for contracted accounts, and recorded walkthroughs remain [[142]] in the portal resource library.</p></div>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Choose the best word, phrase, or sentence to complete blank [139].",
+          "options": {
+            "A": "accepting",
+            "B": "accepted",
+            "C": "acceptable",
+            "D": "acceptance"
+          },
+          "correct_option": "B",
+          "explanation": "Bẫy bị động vs. tính từ: phía sau chỗ trống có tác nhân 'by port customs gateways' nên bắt buộc dùng cấu trúc bị động 'will no longer be accepted by...' (sẽ không còn được chấp nhận bởi cổng hải quan). Tính từ 'acceptable' đi với giới từ 'to' ('acceptable to'), không đi với 'by'.",
+          "skill_tags": ["part6_verb_form"]
+        },
+        {
+          "question_number": 140,
+          "content": "Choose the best word, phrase, or sentence to complete blank [140].",
+          "options": {
+            "A": "Similarly",
+            "B": "Nevertheless",
+            "C": "Otherwise",
+            "D": "Moreover"
+          },
+          "correct_option": "C",
+          "explanation": "Câu trước nêu yêu cầu bắt buộc (phải tải hóa đơn xác thực trước giờ cắt máng 48 tiếng), câu sau nêu hậu quả nếu không thực hiện (container sẽ bị giữ lại khỏi bản kê khai xếp hàng) → chọn trạng từ liên kết điều kiện 'Otherwise' (nếu không thì).",
+          "skill_tags": ["part6_transition"]
+        },
+        {
+          "question_number": 141,
+          "content": "Choose the best word, phrase, or sentence to complete blank [141].",
+          "options": {
+            "A": "Any resulting storage or rebooking fees incurred due to missed cutoffs will remain the responsibility of the shipper.",
+            "B": "The webinars were discontinued last winter owing to limited attendance.",
+            "C": "Consequently, HarborLink Logistics will waive all European port handling charges until August.",
+            "D": "Vessels departing from Busan are exempt from European import security filings."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) nối tiếp trực tiếp hậu quả khi container bị giữ lại do lỡ hạn cắt máng ('missed cutoffs') ở câu ngay trước, làm rõ trách nhiệm chi trả phí lưu bãi/đặt lại chỗ thuộc về chủ hàng. (B) mâu thuẫn với đoạn 3 (hội thảo đang được tổ chức suốt tháng 5); (C) và (D) mâu thuẫn với quy định siết chặt tuân thủ EU ICS2.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 142,
+          "content": "Choose the best word, phrase, or sentence to complete blank [142].",
+          "options": {
+            "A": "confidential",
+            "B": "negligible",
+            "C": "provisional",
+            "D": "accessible"
+          },
+          "correct_option": "D",
+          "explanation": "Ngữ cảnh các video hướng dẫn ghi hình lại vẫn sẵn sàng để khách hàng xem trong thư viện tài nguyên của cổng trực tuyến → 'remain accessible in the portal resource library' (vẫn có thể truy cập được). 'confidential' (bảo mật), 'negligible' (không đáng kể), và 'provisional' (tạm thời) sai nghĩa.",
+          "skill_tags": ["part6_vocabulary"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "article",
+          "title": "Trade Article — Automated Busan-Singapore Transshipment Corridor",
+          "content": "<h3>Veltro Freight and Crestline Marine Debut Automated Transshipment Corridor</h3><p class=\"lead\"><em>SINGAPORE — Maritime Trade Weekly</em></p><p>Veltro Freight and Crestline Marine announced on Thursday the launch of an integrated digital corridor linking container terminals in Busan and Singapore. The joint initiative pairs Crestline Marine's berth-scheduling platform with Veltro Freight's predictive customs engine, allowing port dispatchers to [[143]] container transfer routes hours before feeder vessels reach anchorage.</p><p>During a six-month trial involving forty-two vessels, average quay-to-yard dwell times fell by nearly twenty-eight percent. \"Terminal congestion rarely stems from crane speed alone,\" said Farah Mansour, Vice President of Maritime Operations at Crestline Marine. \"By synchronizing customs pre-clearance with automated gate appointments, we eliminate the information gaps that [[144]] stalled high-volume transfers.\" [[145]]</p><p>Industry analysts note that the partnership arrives as Asian export hubs face intensifying pressure to lower vessel idle emissions. Veltro Freight confirmed that the architecture will expand to its Rotterdam and Seattle gateways in the fourth quarter, [[146]] that regulatory integrations with local port authorities proceed on schedule.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Choose the best word, phrase, or sentence to complete blank [143].",
+          "options": {
+            "A": "coordinate",
+            "B": "reimburse",
+            "C": "withstand",
+            "D": "speculate"
+          },
+          "correct_option": "A",
+          "explanation": "Ngữ cảnh điều phối viên cảng sắp xếp trước lộ trình trung chuyển container trước khi tàu gom hàng cập khu neo đậu → chọn 'coordinate' ('coordinate container transfer routes' = điều phối tuyến luân chuyển container). 'reimburse' (hoàn tiền), 'withstand' (chịu đựng), 'speculate' (suy đoán) không phù hợp.",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 144,
+          "content": "Choose the best word, phrase, or sentence to complete blank [144].",
+          "options": {
+            "A": "history",
+            "B": "historic",
+            "C": "historically",
+            "D": "historian"
+          },
+          "correct_option": "C",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'stalled' trong mệnh đề quan hệ ('that historically stalled...' = vốn từ trước tới nay vẫn làm đình trệ). 'history' và 'historian' là danh từ; 'historic' là tính từ.",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 145,
+          "content": "Choose the best word, phrase, or sentence to complete blank [145].",
+          "options": {
+            "A": "Crestline Marine has since sold its container fleet to focus exclusively on passenger ferries.",
+            "B": "Faster yard handoffs also cut auxiliary engine idling at berth, generating measurable fuel savings for partner carriers.",
+            "C": "However, neither company intends to extend the system beyond the initial forty-two trial ships.",
+            "D": "The Busan terminal remained closed for dredging repairs throughout the six-month pilot."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) vừa mở rộng lợi ích của việc rút ngắn thời gian trung chuyển tại bãi ở đoạn 2 ('Faster yard handoffs'), vừa dẫn chuyển tự nhiên sang chủ đề giảm phát thải khi tàu neo chờ ('vessel idle emissions') ở câu đầu đoạn 3. (A), (C), và (D) đều trực tiếp mâu thuẫn với thông tin trong bài báo.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Choose the best word, phrase, or sentence to complete blank [146].",
+          "options": {
+            "A": "regardless",
+            "B": "according",
+            "C": "regarding",
+            "D": "assuming"
+          },
+          "correct_option": "D",
+          "explanation": "Theo sau chỗ trống là liên từ 'that' mở đầu mệnh đề điều kiện ('that regulatory integrations ... proceed on schedule') → chọn phân từ liên kết 'assuming' ('assuming that' = với giả định rằng / miễn là). 'regardless' đi với 'of + N', 'according' đi với 'to + N', và 'regarding' là giới từ đi trực tiếp với cụm danh từ chứ không đi với 'that + mệnh đề'.",
+          "skill_tags": ["part6_conjunction"]
+        }
+      ]
+    }
+  ]
+}

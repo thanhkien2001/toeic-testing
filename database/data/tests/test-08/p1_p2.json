@@ -1,0 +1,291 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "/images/part1/test-08-q01.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) He is cutting a wooden board with a hand saw.\n(B) He is measuring a piece of wood with a tape measure.\n(C) He is wiping sawdust off a metal workbench.\n(D) Wooden planks are being loaded onto a delivery cart.",
+      "explanation": "Trong ảnh, người thợ mộc đeo kính bảo hộ đang dùng thước dây màu vàng đo một tấm gỗ đặt trên bàn làm việc bằng gỗ ('measuring a piece of wood with a tape measure') → chọn (B). (A) sai vì anh ấy không cầm cưa cắt gỗ, (C) sai vì bàn làm việc bằng gỗ và anh ấy không lau mùn cưa, (D) dùng bẫy bị động tiếp diễn 'are being loaded' và không có xe đẩy hàng.",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "/images/part1/test-08-q02.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) He is pushing a lawn mower across the grass.\n(B) He is sweeping cut branches off a paved driveway.\n(C) Garden tools are lying unattended beside a stone wall.\n(D) He is using shears to trim a hedge along a stone path.",
+      "explanation": "Trong ảnh, người đàn ông đeo găng tay bảo hộ đứng trên lối đi lát đá và dùng kéo lớn tỉa hàng rào cây xanh ('using shears to trim a hedge along a stone path') → chọn (D). (A) sai vì không có máy cắt cỏ, (B) sai vì anh ấy không cầm chổi quét lối đi xe ô tô, (C) sai vì dụng cụ đang được cầm trên tay chứ không nằm bỏ không cạnh tường đá.",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "/images/part1/test-08-q03.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Metal scaffolding has been erected beneath an elevated bridge.\n(B) Construction workers are painting the side of an overpass.\n(C) Heavy steel beams are being lifted by a crane.\n(D) Vehicles are parked inside a multi-level concrete garage.",
+      "explanation": "Ảnh chụp một cây cầu vượt với hệ thống giàn giáo kim loại dựng dày đặc bên dưới dầm cầu và quanh các trụ bê tông ('Metal scaffolding has been erected beneath an elevated bridge') → chọn (A). (B) sai vì không có công nhân nào đang sơn cầu trong ảnh, (C) dùng bẫy bị động tiếp diễn 'are being lifted' và không có cần cẩu, (D) sai vì xe cộ đang ở trên đường ngoài trời cạnh cầu chứ không phải trong nhà xe nhiều tầng.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "/images/part1/test-08-q04.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) Pedestrians are walking across a narrow footbridge.\n(B) Wooden boats are being moored along the riverbank.\n(C) A bridge supported by stone piers spans a river near a rocky hillside.\n(D) Heavy machinery is parked at the entrance of a mountain tunnel.",
+      "explanation": "Trong ảnh là một cây cầu giàn thép đặt trên các trụ đá bắc qua sông hướng về phía vách núi đá ('A bridge supported by stone piers spans a river near a rocky hillside') → chọn (C). (A) sai vì không có người đi bộ trên cầu, (B) dùng bẫy bị động tiếp diễn 'are being moored' và không có thuyền gỗ trên sông, (D) sai vì không có máy móc hạng nặng trước cửa hầm.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "/images/part1/test-08-q05.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Rows of solar panels are mounted on poles in an open field.\n(B) Technicians are inspecting solar equipment on a rooftop.\n(C) Solar panels are being unloaded from a flatbed truck.\n(D) Wind turbines stand along a paved mountain road.",
+      "explanation": "Ảnh toàn cảnh cho thấy nhiều hàng tấm pin mặt trời được gắn trên các cột kim loại giữa một khu đất trống có hàng rào bao quanh ('Rows of solar panels are mounted on poles in an open field') → chọn (A). (B) sai vì không có kỹ thuật viên hay mái nhà, (C) dùng bẫy bị động tiếp diễn 'are being unloaded' và không có xe tải, (D) sai vì trong ảnh là pin mặt trời chứ không phải tua-bin gió.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "/images/part1/test-08-q06.jpg",
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) Several visitors are sitting on benches in the shade.\n(B) A park walkway is being repaved with fresh asphalt.\n(C) Bicycles are parked in a row beside a wooden fence.\n(D) An empty red bench sits beside a paved path in a park.",
+      "explanation": "Trong ảnh, một chiếc ghế băng công viên màu đỏ không có người ngồi được đặt trên nền bê tông cạnh lối đi trải nhựa rợp bóng cây ('An empty red bench sits beside a paved path in a park') → chọn (D). (A) sai vì không có người nào trong công viên, (B) dùng bẫy bị động tiếp diễn 'is being repaved' dù không có hoạt động thi công, (C) sai vì không có xe đạp hay hàng rào gỗ.",
+      "skill_tags": ["part1_objects_state"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who is leading the municipal transit station redesign in Gothenburg?\n(A) CivicArch Studio was awarded the contract.\n(B) By the middle of next month.\n(C) Yes, the platform lights were upgraded.",
+      "explanation": "Câu hỏi 'Who' hỏi đơn vị hoặc người phụ trách thiết kế lại nhà ga giao thông công cộng ở Gothenburg → chọn (A) nêu rõ công ty được trao hợp đồng 'CivicArch Studio was awarded the contract'. (B) trả lời về thời hạn, (C) là bẫy Yes/No kết hợp lặp từ 'platform'.",
+      "skill_tags": ["part2_wh_who", "trap_word_repeat"]
+    },
+    {
+      "question_number": 8,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Where did TimberCraft Builders store the custom oak cabinetry for the hotel lobby?\n(A) They stained the wood yesterday afternoon.\n(B) Around forty-five linear feet.\n(C) In the climate-controlled warehouse on Fifth Street.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi TimberCraft Builders cất giữ hệ tủ gỗ sồi đặt đóng cho sảnh khách sạn → chọn (C) chỉ địa điểm cụ thể 'In the climate-controlled warehouse on Fifth Street'. (A) nêu thời điểm xử lý gỗ, (B) nêu kích thước không trả lời câu hỏi nơi chốn.",
+      "skill_tags": ["part2_wh_where"]
+    },
+    {
+      "question_number": 9,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: When will Solis Energy Systems finish installing the rooftop solar panels?\n(A) On the south side of the roof.\n(B) Our electrical crew still needs to connect the inverters first.\n(C) No, the utility company approved the permit.",
+      "explanation": "Câu hỏi 'When' hỏi khi nào Solis Energy Systems lắp xong pin mặt trời trên mái → chọn (B) trả lời gián tiếp rằng đội điện vẫn cần đấu nối bộ biến tần trước (ám chỉ chưa xong ngay được). (A) chỉ vị trí và lặp từ 'roof', (C) là bẫy Yes/No.",
+      "skill_tags": ["part2_wh_when", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 10,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Did GreenPath Landscaping submit the revised irrigation plan for Central Park?\n(A) Mostly native shrubs and ornamental grasses.\n(B) Brianna Hayes told me she uploaded the PDF this morning.\n(C) Yes, the park closes at dusk.",
+      "explanation": "Câu hỏi Yes/No hỏi GreenPath Landscaping đã nộp bản kế hoạch tưới tiêu sửa đổi cho công viên chưa → chọn (B) trả lời gián tiếp xác nhận việc đã nộp qua lời Brianna Hayes 'she uploaded the PDF this morning'. (A) liệt kê loại cây, (C) lặp từ 'park' nhưng sai ngữ cảnh.",
+      "skill_tags": ["part2_yes_no", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 11,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why is the eastbound MetroLine Transit platform closed this weekend?\n(A) Every fifteen minutes during rush hour.\n(B) The transit pass costs slightly more now.\n(C) Crews are replacing the worn concrete tiles.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do sân ga hướng đông của MetroLine Transit đóng cửa cuối tuần này → chọn (C) nêu nguyên nhân các tổ đội đang thay gạch bê tông bị mòn. (A) chỉ tần suất tàu chạy, (B) nói về giá vé và lặp từ 'transit'.",
+      "skill_tags": ["part2_wh_why", "trap_word_repeat"]
+    },
+    {
+      "question_number": 12,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Should we use reclaimed cedar or white pine for the café's reception counter?\n(A) Cedar holds up much better against moisture.\n(B) Let's order three more barstools.\n(C) No, the carpenter already left for the day.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi nên dùng gỗ tuyết tùng tái chế hay gỗ thông trắng cho quầy lễ tân quán cà phê → chọn (A) trả lời gián tiếp nghiêng về gỗ tuyết tùng vì chống ẩm tốt hơn nhiều. (B) nói sang ghế quầy bar, (C) là bẫy trả lời No.",
+      "skill_tags": ["part2_choice_question", "part2_indirect_response"]
+    },
+    {
+      "question_number": 13,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: How much did the city allocate for the bicycle lane expansion in Copenhagen?\n(A) Along the canal behind the museum.\n(B) Rebecca Shaw commutes by bike every day.\n(C) Roughly two million euros, according to the budget brief.",
+      "explanation": "Câu hỏi 'How much' hỏi mức ngân sách thành phố phân bổ cho việc mở rộng làn xe đạp ở Copenhagen → chọn (C) nêu số tiền khoảng hai triệu euro theo báo cáo ngân sách. (A) chỉ địa điểm, (B) lặp ý 'bike' không liên quan đến chi phí.",
+      "skill_tags": ["part2_wh_how", "trap_word_repeat"]
+    },
+    {
+      "question_number": 14,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Didn't Anders Lind inspect the steel framing at the Austin construction site?\n(A) At the corner of Congress Avenue.\n(B) His flight from Calgary was delayed until noon.\n(C) A hard hat and safety vest are required.",
+      "explanation": "Câu hỏi phủ định hỏi liệu Anders Lind đã kiểm tra khung thép tại công trường ở Austin chưa → chọn (B) trả lời gián tiếp cho biết chuyến bay của anh ấy từ Calgary bị hoãn đến trưa (tức là chưa kịp kiểm tra). (A) chỉ địa chỉ, (C) nêu quy định đồ bảo hộ.",
+      "skill_tags": ["part2_negative_question", "part2_indirect_response"]
+    },
+    {
+      "question_number": 15,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The humidity in the woodworking shop has been unusually high lately.\n(A) That woodshop makes wonderful dining chairs.\n(B) I'll ask maintenance to check the dehumidifier right away.\n(C) Yes, the shelf is about six feet high.",
+      "explanation": "Câu trần thuật phàn nàn độ ẩm trong xưởng mộc dạo này cao bất thường → chọn (B) đưa ra phản hồi phù hợp là sẽ nhờ bộ phận bảo trì kiểm tra máy hút ẩm ngay. (A) khen sản phẩm của xưởng, (C) lặp từ 'high' và bẫy 'Yes'.",
+      "skill_tags": ["part2_statement", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 16,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Which structural engineer reviewed the load calculations for the solar array?\n(A) Tariq Haddad signed off on the report.\n(B) A slight delay in the shipping schedule.\n(C) Right above the main loading dock.",
+      "explanation": "Câu hỏi 'Which' hỏi kỹ sư kết cấu nào đã rà soát tính toán tải trọng cho giàn pin mặt trời → chọn (A) nêu rõ tên 'Tariq Haddad signed off on the report'. (B) nói về việc giao hàng chậm, (C) bẫy từ đồng âm/tương tự 'load' – 'loading dock'.",
+      "skill_tags": ["part2_wh_which", "trap_similar_sound"]
+    },
+    {
+      "question_number": 17,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Could you send Diego Navarro the updated blueprints for the Manchester office tower?\n(A) The office opens at eight-thirty sharp.\n(B) He works in the accounting department.\n(C) Sure, I'll email him the files right after this call.",
+      "explanation": "Câu yêu cầu nhờ gửi bản vẽ cập nhật của tòa nhà văn phòng ở Manchester cho Diego Navarro → chọn (C) đồng ý thực hiện ngay sau cuộc gọi. (A) lặp từ 'office' để nêu giờ mở cửa, (B) nói về phòng ban làm việc.",
+      "skill_tags": ["part2_request", "trap_word_repeat"]
+    },
+    {
+      "question_number": 18,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: What caused the delay in delivering the prefabricated wall panels?\n(A) A lane closure on the highway slowed down the freight truck.\n(B) They measure three meters by four meters.\n(C) Yes, we received the invoice on Tuesday.",
+      "explanation": "Câu hỏi 'What' hỏi nguyên nhân gây chậm trễ giao các tấm tường đúc sẵn → chọn (A) giải thích việc đóng làn trên cao tốc khiến xe tải chở hàng bị chậm. (B) nêu kích thước tấm tường, (C) là bẫy Yes/No.",
+      "skill_tags": ["part2_wh_what"]
+    },
+    {
+      "question_number": 19,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: The zoning board approved the mixed-use building height, didn't it?\n(A) From the top floor, you can see the harbor.\n(B) No, the building is mostly brick and glass.\n(C) Yes, though they asked us to widen the sidewalk setback.",
+      "explanation": "Câu hỏi đuôi xác nhận việc hội đồng quy hoạch đã phê duyệt chiều cao tòa nhà phức hợp → chọn (C) xác nhận 'Yes' kèm điều kiện họ yêu cầu nới rộng khoảng lùi vỉa hè. (A) tả tầm nhìn tầng trên cùng, (B) nói về vật liệu và lặp từ 'building'.",
+      "skill_tags": ["part2_tag_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 20,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Where can I pick up a replacement key for the TimberCraft Builders tool shed?\n(A) A cordless drill and two circular saws.\n(B) Fiona Cho keeps all the spare keys in her desk drawer.\n(C) It takes about twenty minutes to sand the edges.",
+      "explanation": "Câu hỏi 'Where' hỏi nơi lấy chìa khóa dự phòng cho kho dụng cụ của TimberCraft Builders → chọn (B) trả lời gián tiếp bằng việc chỉ rõ Fiona Cho cất toàn bộ chìa khóa dự phòng trong ngăn kéo bàn làm việc. (A) liệt kê dụng cụ, (C) nói thời gian chà nhám.",
+      "skill_tags": ["part2_wh_where", "part2_indirect_response"]
+    },
+    {
+      "question_number": 21,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Would you like me to measure the courtyard before we order the stone pavers?\n(A) The courtyard fountain was repaired last spring.\n(B) No, I prefer the darker granite pattern.\n(C) That would be great, thanks—I want to make sure our estimate is accurate.",
+      "explanation": "Câu đề nghị giúp đo đạc sân trong trước khi đặt gạch đá lát nền → chọn (C) cảm ơn và đồng ý để đảm bảo dự toán chính xác. (A) lặp từ 'courtyard' nói chuyện đài phun nước, (B) nói về họa tiết đá hoa cương không trả lời lời đề nghị.",
+      "skill_tags": ["part2_offer", "trap_word_repeat"]
+    },
+    {
+      "question_number": 22,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Are the solar battery storage units compatible with our older grid tie-in?\n(A) No, we'll need to install an adapter module first.\n(B) Behind the municipal power substation.\n(C) Jonas Berg is attending a workshop in Austin.",
+      "explanation": "Câu hỏi Yes/No hỏi các bộ lưu trữ pin mặt trời có tương thích với hệ thống hòa lưới cũ không → chọn (A) trả lời 'No' và nêu giải pháp cần lắp thêm mô-đun chuyển đổi trước. (B) chỉ vị trí, (C) nói về lịch trình của Jonas Berg.",
+      "skill_tags": ["part2_yes_no"]
+    },
+    {
+      "question_number": 23,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: What time does the safety briefing for the MetroLine Transit bridge crew start?\n(A) Everyone needs to wear steel-toed boots.\n(B) Check the clipboard by the time clock—Keiko Mori posted the schedule there.\n(C) At the north entrance of the depot.",
+      "explanation": "Câu hỏi 'What time' hỏi giờ bắt đầu buổi phổ biến an toàn cho đội thi công cầu của MetroLine Transit → chọn (B) trả lời gián tiếp bằng cách hướng dẫn xem bảng kẹp gần máy chấm công nơi Keiko Mori đã dán lịch. (A) nói về giày bảo hộ, (C) chỉ địa điểm thay vì thời gian.",
+      "skill_tags": ["part2_wh_what", "part2_indirect_response"]
+    },
+    {
+      "question_number": 24,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Should the park pathways be paved with crushed limestone or permeable concrete?\n(A) GreenPath Landscaping hired three new arborists.\n(B) Permeable concrete, since it drains rainwater much faster.\n(C) Yes, the walking trail is two kilometers long.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi nên lát lối đi công viên bằng đá vôi nghiền hay bê tông thấm nước → chọn (B) chọn bê tông thấm nước kèm lý do thoát nước mưa nhanh hơn nhiều. (A) nói về tuyển nhân sự, (C) là bẫy Yes/No.",
+      "skill_tags": ["part2_choice_question", "trap_word_repeat"]
+    },
+    {
+      "question_number": 25,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: We're running low on wood glue and sanding belts in the finishing room.\n(A) I already placed a supply order for delivery tomorrow morning.\n(B) The conference room is booked until three.\n(C) Actually, the finish looks very smooth.",
+      "explanation": "Câu trần thuật thông báo sắp hết keo dán gỗ và dây nhám trong phòng hoàn thiện → chọn (A) đáp lại tự nhiên là đã đặt đơn vật tư giao vào sáng mai. (B) bẫy lặp từ 'room', (C) bẫy từ gần âm/cùng gốc 'finish' – 'finishing'.",
+      "skill_tags": ["part2_statement", "trap_word_repeat", "trap_similar_sound"]
+    },
+    {
+      "question_number": 26,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Who authorized the overtime hours for the CivicArch Studio drafting team?\n(A) Usually about forty-five hours a week.\n(B) Yes, the architectural model looks impressive.\n(C) Only the project director can sign off on extra hours, so it must have been Rebecca Shaw.",
+      "explanation": "Câu hỏi 'Who' hỏi ai đã phê duyệt giờ làm thêm cho nhóm họa viên của CivicArch Studio → chọn (C) suy luận gián tiếp theo thẩm quyền rằng chỉ giám đốc dự án mới được ký duyệt nên chắc chắn là Rebecca Shaw. (A) nói số giờ mỗi tuần, (B) là bẫy Yes/No.",
+      "skill_tags": ["part2_wh_who", "part2_indirect_response"]
+    },
+    {
+      "question_number": 27,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Isn't the Calgary municipal auditorium getting a green roof this summer?\n(A) Yes, installation begins right after the rainy season ends.\n(B) Because the concert sold out quickly.\n(C) On the second level of the parking structure.",
+      "explanation": "Câu hỏi phủ định xác nhận nhà hát thành phố Calgary có lắp đặt mái xanh vào mùa hè này không → chọn (A) xác nhận 'Yes' và cho biết việc thi công bắt đầu ngay sau khi mùa mưa kết thúc. (B) trả lời câu hỏi Why, (C) chỉ vị trí bãi đỗ xe.",
+      "skill_tags": ["part2_negative_question"]
+    },
+    {
+      "question_number": 28,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: When did Solis Energy Systems conduct the energy audit for the Manchester depot?\n(A) To lower annual electricity expenses.\n(B) At the main transit maintenance facility.\n(C) Early last month, before the heating system was replaced.",
+      "explanation": "Câu hỏi 'When' hỏi thời điểm Solis Energy Systems thực hiện kiểm toán năng lượng cho nhà ga Manchester → chọn (C) nêu rõ thời gian 'Early last month, before the heating system was replaced'. (A) nêu mục đích, (B) nêu địa điểm.",
+      "skill_tags": ["part2_wh_when"]
+    },
+    {
+      "question_number": 29,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Why don't we move the outdoor sculpture closer to the main park entrance?\n(A) The entrance gate is locked after midnight.\n(B) A crane would be required to lift a base that heavy.\n(C) It's made of brushed stainless steel.",
+      "explanation": "Câu đề xuất 'Why don't we...' gợi ý dời tác phẩm điêu khắc ngoài trời ra gần cổng chính công viên → chọn (B) từ chối gián tiếp bằng cách nêu trở ngại thực tế là cần đến cần cẩu mới nhấc nổi phần đế nặng như vậy. (A) lặp từ 'entrance', (C) tả chất liệu.",
+      "skill_tags": ["part2_offer", "part2_indirect_response", "trap_word_repeat"]
+    },
+    {
+      "question_number": 30,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Did you ask Anders Lind to join the site walk-through on Thursday or Friday?\n(A) Friday morning, so the concrete has time to cure.\n(B) Along the perimeter fence of the lot.\n(C) Yes, he brought his camera along.",
+      "explanation": "Câu hỏi lựa chọn 'or' hỏi đã mời Anders Lind tham gia khảo sát công trường vào thứ Năm hay thứ Sáu → chọn (A) nêu rõ sáng thứ Sáu để bê tông kịp đông cứng. (B) chỉ địa điểm, (C) là bẫy Yes/No.",
+      "skill_tags": ["part2_choice_question"]
+    },
+    {
+      "question_number": 31,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why hasn't the custom walnut shelving been mounted in the reception area yet?\n(A) A rich walnut stain was applied.\n(B) Next to the elevator bank.\n(C) The plaster on that wall is still drying.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do hệ kệ gỗ óc chó đặt đóng vẫn chưa được gắn lên tường ở khu lễ tân → chọn (C) giải thích gián tiếp rằng lớp vữa trên bức tường đó vẫn đang khô. (A) lặp từ 'walnut', (B) chỉ vị trí.",
+      "skill_tags": ["part2_wh_why", "part2_indirect_response", "trap_word_repeat"]
+    }
+  ]
+}
