@@ -1,0 +1,142 @@
+use app::models::{Question, UserAttempt};
+use app::seeders::seed_demo_test;
+use app::support::html_sanitizer::sanitize_passage_html;
+use app::support::scoring::calculate_toeic_scores;
+use laravel::testing::prelude::*;
+use serde_json::json;
+
+#[laravel::test]
+fn toeic_scoring_curve_matches_ets_bounds() {
+    let (l0, r0, t0, acc0) = calculate_toeic_scores(true, 0, 0, 200);
+    assert_eq!((l0, r0, t0, acc0), (Some(5), Some(5), Some(10), 0.0));
+
+    let (l96, r99, t_max, _) = calculate_toeic_scores(true, 96, 99, 200);
+    assert_eq!((l96, r99, t_max), (Some(495), Some(495), Some(990)));
+
+    let (pl, pr, pt, pacc) = calculate_toeic_scores(false, 0, 24, 30);
+    assert_eq!((pl, pr, pt, pacc), (None, None, None, 80.0));
+}
+
+#[laravel::test]
+fn html_sanitizer_strips_scripts_and_keeps_tables() {
+    let dirty = r#"<p>Hello</p><script>alert(1)</script><table class="toeic-table"><tr><td onclick="evil()">A</td></tr></table>"#;
+    let clean = sanitize_passage_html(dirty);
+    assert!(!clean.contains("<script>"));
+    assert!(!clean.contains("onclick"));
+    assert!(clean.contains("<table class=\"toeic-table\">"));
+    assert!(clean.contains("<td>A</td>"));
+}
+
+#[laravel::test]
+async fn home_and_seo_endpoints_respond(app: Application) -> laravel::Result<()> {
+    app.get("/")
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Home");
+
+    app.get("/robots.txt").await.assert_ok().assert_see("Sitemap:");
+    app.get("/sitemap.xml").await.assert_ok().assert_see("<urlset");
+    app.get("/huong-dan/cach-tinh-diem-toeic")
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Guide/ScoreCalculator");
+
+    Ok(())
+}
+
+#[laravel::test]
+async fn guest_can_complete_practice_exam_without_leaking_answer_keys(
+    app: Application,
+) -> laravel::Result<()> {
+    seed_demo_test().await?;
+
+    // 1. Start a Practice Mode attempt on Part 5 as a guest
+    let start_res = app
+        .post("/de-thi-toeic/de-thi-thu-toeic-2026-test-01/start")
+        .json(json!({
+            "mode": "practice",
+            "selected_parts": [5],
+            "time_limit_minutes": 15
+        }))
+        .await;
+
+    start_res.assert_redirect();
+
+    let attempt = UserAttempt::query()
+        .order_by(UserAttempt::id.desc())
+        .first_or_fail()
+        .await?;
+
+    let part5_questions = Question::query()
+        .filter(Question::test_id.eq(attempt.test_id) & Question::part.eq(5u8))
+        .order_by(Question::question_number.asc())
+        .get()
+        .await?;
+    assert_eq!(part5_questions.len(), 30);
+
+    let total_test_questions = Question::query()
+        .filter(Question::test_id.eq(attempt.test_id))
+        .count()
+        .await?;
+    assert_eq!(total_test_questions, 200);
+
+    // 2. Open exam room with guest cookie — verify answer key, transcript, explanation are NOT leaked
+    let take_res = app
+        .get(&format!("/attempts/{}", attempt.id))
+        .with_cookies_from(&start_res)
+        .await;
+
+    take_res
+        .assert_ok()
+        .assert_inertia()
+        .component("Exam/Take")
+        .has("questions")
+        .each("questions", |q| {
+            q.missing("correct_option")
+                .missing("transcript")
+                .missing("explanation")
+                .etc()
+        });
+
+    // 3. Auto-save answers via PATCH
+    let first_q = &part5_questions[0];
+    app.patch(&format!("/attempts/{}/progress", attempt.id))
+        .with_cookies_from(&start_res)
+        .json(json!({
+            "answers": [{
+                "question_id": first_q.id,
+                "selected_option": first_q.correct_option,
+                "is_flagged": true
+            }],
+            "audio_position_ms": 12000
+        }))
+        .await
+        .assert_ok()
+        .assert_json_path("ok", true);
+
+    // 4. Submit exam & verify result page reveals answers and explanations
+    let submit_res = app
+        .post(&format!("/attempts/{}/submit", attempt.id))
+        .with_cookies_from(&start_res)
+        .json(json!({ "answers": [] }))
+        .await;
+    submit_res.assert_ok();
+
+    let result_res = app
+        .get(&format!("/ket-qua/{}", attempt.id))
+        .with_cookies_from(&start_res)
+        .await;
+
+    result_res
+        .assert_ok()
+        .assert_inertia()
+        .component("Exam/Result")
+        .has("skillWeaknesses")
+        .first("questions", |q| {
+            q.has("correct_option").has("explanation").etc()
+        });
+
+    Ok(())
+}

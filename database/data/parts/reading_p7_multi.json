@@ -1,0 +1,405 @@
+[
+  {
+    "order_index": 11,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Order #KP-8841 Delivery Notice",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> dispatch@kestrelpaper.com<br><strong>To:</strong> minhthu@atelierprint.vn<br><strong>Date:</strong> October 14<br><strong>Subject:</strong> Shipment Delay — Order #KP-8841</div><p>Dear Ms. Thu,</p><p>We are writing to inform you that your shipment of 40 reams of archival cotton stock (Order #KP-8841) has been delayed at the port customs facility. The courier now estimates arrival on Thursday, October 17, rather than Tuesday, October 15.</p><p>Because this delay affects your press schedule, we have applied a 15% courtesy credit to your account automatically. Please reply by 2:00 P.M. today if you would like us to split the consignment and air-ship 10 reams tomorrow morning at no extra charge.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Internal Team Chat — Atelier Print",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Minh Thu (10:12 A.M.):</span> Kestrel Paper just emailed—our cotton stock won't arrive until Thursday.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Quoc Bao (10:14 A.M.):</span> That's tight! The Museum Catalog proof run starts Wednesday morning and needs at least 8 reams. The rest of the full print job isn't until Friday.</div><div class=\"chat-msg\"><span class=\"sender\">Minh Thu (10:15 A.M.):</span> Good news: they offered to air-ship 10 reams tomorrow for free. I'll reply right now to accept that option.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 176,
+        "content": "What is the main purpose of the email?",
+        "options": {
+          "A": "To announce a new line of cotton paper",
+          "B": "To notify a client about a shipment delay and offer a solution",
+          "C": "To confirm payment for an upcoming exhibition",
+          "D": "To request revised customs paperwork"
+        },
+        "correct_option": "B",
+        "explanation": "Email thông báo lô hàng bị trễ hải quan và đưa ra phương án giảm 15% + giao gấp 10 ram đường hàng không miễn phí.",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 177,
+        "content": "When was Order #KP-8841 originally expected to arrive?",
+        "options": { "A": "October 14", "B": "October 15", "C": "October 16", "D": "October 17" },
+        "correct_option": "B",
+        "explanation": "Email viết: 'estimates arrival on Thursday, October 17, rather than Tuesday, October 15'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 178,
+        "content": "What compensation has Kestrel Paper already provided?",
+        "options": {
+          "A": "Five extra reams of paper",
+          "B": "A 15% account credit",
+          "C": "Free warehouse storage",
+          "D": "A full cash refund"
+        },
+        "correct_option": "B",
+        "explanation": "'we have applied a 15% courtesy credit to your account automatically.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 179,
+        "content": "Why does Atelier Print need at least 8 reams before Thursday?",
+        "options": {
+          "A": "To send paper samples to a client",
+          "B": "To begin the Museum Catalog proof run on Wednesday",
+          "C": "To replace damaged paper in storage",
+          "D": "To finish printing Friday's magazines early"
+        },
+        "correct_option": "B",
+        "explanation": "Quoc Bao nói: 'The Museum Catalog proof run starts Wednesday morning and needs at least 8 reams.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 180,
+        "content": "Based on both texts, how many reams will arrive on Thursday, October 17?",
+        "options": { "A": "10 reams", "B": "30 reams", "C": "32 reams", "D": "40 reams" },
+        "correct_option": "B",
+        "explanation": "Câu hỏi nối 2 văn bản: Tổng đơn 40 ram, Minh Thu chấp nhận tách 10 ram bay gấp ngày mai → còn lại 30 ram giao vào thứ Năm 17/10.",
+        "skill_tags": ["part7_cross_passage"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Nordic UX Summit Registration",
+        "content": "<p><strong>NORDIC UX SUMMIT — COPENHAGEN · JUNE 18–19</strong></p><table class=\"toeic-table\"><thead><tr><th>Pass Type</th><th>Early Bird (Until May 1)</th><th>Standard Rate</th><th>Includes</th></tr></thead><tbody><tr><td>Single-Day Pass</td><td>€240</td><td>€310</td><td>Main stage talks + lunch</td></tr><tr><td>Full Two-Day Pass</td><td>€420</td><td>€540</td><td>All talks + networking mixer</td></tr><tr><td>Workshop Bundle</td><td>€590</td><td>€720</td><td>Full Pass + 1 hands-on lab</td></tr></tbody></table><p><strong>Hands-on Labs (June 19 Afternoon):</strong> Lab A — Design Systems at Scale (SOLD OUT); Lab B — Accessibility Auditing; Lab C — Voice Interface Prototyping. Pass transfers to a colleague are free up to 72 hours before the event.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Registration Transfer & Lab Request",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> soren.holm@fjordapp.dk<br><strong>To:</strong> support@nordicuxsummit.org<br><strong>Date:</strong> June 10<br><strong>Subject:</strong> Transfer Request — Order #NUX-774</div><p>Hello Summit Team,</p><p>I purchased a Workshop Bundle on April 22 and selected Lab B. Unfortunately, an urgent client rollout prevents me from attending next week. I would like to transfer my pass to my colleague, Astrid Lind, who specializes in voice interfaces and would prefer switching to Lab C if seats remain available.</p><p>Please confirm whether any extra fee applies to the transfer or lab switch. Thank you!</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 181,
+        "content": "How much did Mr. Holm pay for his registration?",
+        "options": { "A": "€420", "B": "€540", "C": "€590", "D": "€720" },
+        "correct_option": "C",
+        "explanation": "Nối 2 văn bản: Ông Holm mua Workshop Bundle vào ngày 22/4 (trước hạn Early Bird 1/5) → giá trong bảng là €590.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 182,
+        "content": "Why is Mr. Holm unable to attend the summit?",
+        "options": {
+          "A": "His flight to Copenhagen was canceled",
+          "B": "He must handle an urgent client launch",
+          "C": "Lab A sold out before he could enroll",
+          "D": "He is taking annual vacation leave"
+        },
+        "correct_option": "B",
+        "explanation": "Email ghi: 'an urgent client rollout prevents me from attending next week'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 183,
+        "content": "Which hands-on workshop does Ms. Lind want to attend?",
+        "options": {
+          "A": "Design Systems at Scale",
+          "B": "Accessibility Auditing",
+          "C": "Voice Interface Prototyping",
+          "D": "Main Stage Keynote only"
+        },
+        "correct_option": "C",
+        "explanation": "Astrid muốn đổi sang Lab C → tra trang web Lab C là 'Voice Interface Prototyping'.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 184,
+        "content": "What is true about Mr. Holm's transfer request?",
+        "options": {
+          "A": "It qualifies for a free transfer",
+          "B": "It was submitted after the 72-hour cutoff",
+          "C": "It requires paying the standard rate difference",
+          "D": "Workshop Bundles cannot be transferred"
+        },
+        "correct_option": "A",
+        "explanation": "Gửi ngày 10/6, sự kiện diễn ra 18/6 (trước hơn 72 giờ) → theo chính sách được chuyển nhượng miễn phí.",
+        "skill_tags": ["part7_cross_passage"]
+      },
+      {
+        "question_number": 185,
+        "content": "Which lab is no longer accepting participants?",
+        "options": { "A": "Lab A", "B": "Lab B", "C": "Lab C", "D": "All labs are open" },
+        "correct_option": "A",
+        "explanation": "Trang web ghi rõ: 'Lab A — Design Systems at Scale (SOLD OUT)'.",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Job Posting — Senior Supply Chain Analyst",
+        "content": "<p><strong>BLUECREST MEDICAL DEVICES — CAREER OPPORTUNITY</strong><br><strong>Position:</strong> Senior Supply Chain Analyst (Hybrid — Austin, TX)<br><strong>Requirements:</strong> Bachelor's degree in Supply Chain, Industrial Engineering, or Economics; 5+ years of inventory forecasting experience; fluency in SQL and ERP platforms (SAP preferred). Healthcare manufacturing experience is a strong plus.</p><p><strong>To Apply:</strong> Email your résumé and a brief cover note to careers@bluecrestmed.com with subject line <em>SC-2026</em> by July 18. Finalists will complete a 45-minute data case interview.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Application Email — Carlos Mendez",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> cmendez@postmail.com<br><strong>To:</strong> careers@bluecrestmed.com<br><strong>Date:</strong> July 14<br><strong>Subject:</strong> SC-2026 — Carlos Mendez</div><p>Dear Hiring Team,</p><p>I am excited to apply for the Senior Supply Chain Analyst opening. Over the past six years at VitalCare Diagnostics, I led demand forecasting across twelve hospital product lines using SAP and SQL, cutting stockouts by 22%. I recently relocated to Austin and am available for interviews any day except Tuesday mornings.</p><p>Best regards,<br>Carlos Mendez</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "HR Internal Interview Schedule — Week of July 27",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Candidate</th><th>Day &amp; Time</th><th>Stage</th><th>Interviewer</th></tr></thead><tbody><tr><td>Priya Nair</td><td>Mon, July 27 · 10:00 A.M.</td><td>45-min Data Case</td><td>H. Chen (VP Ops)</td></tr><tr><td>Carlos Mendez</td><td>Tue, July 28 · 9:30 A.M.</td><td>45-min Data Case</td><td>H. Chen (VP Ops)</td></tr><tr><td>Derek Wallace</td><td>Wed, July 29 · 2:00 P.M.</td><td>45-min Data Case</td><td>M. Ross (Director)</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 186,
+        "content": "What qualification is listed as a bonus rather than strictly required?",
+        "options": {
+          "A": "SQL proficiency",
+          "B": "Five years of forecasting experience",
+          "C": "Background in healthcare manufacturing",
+          "D": "A bachelor's degree"
+        },
+        "correct_option": "C",
+        "explanation": "Tin tuyển dụng ghi: 'Healthcare manufacturing experience is a strong plus.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 187,
+        "content": "What achievement does Mr. Mendez highlight in his email?",
+        "options": {
+          "A": "Building a new SAP software module",
+          "B": "Reducing inventory stockouts by 22%",
+          "C": "Managing twelve overseas warehouses",
+          "D": "Hiring a forecasting team in Austin"
+        },
+        "correct_option": "B",
+        "explanation": "Carlos viết: 'cutting stockouts by 22%' tại VitalCare Diagnostics.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 188,
+        "content": "What scheduling conflict appears in the third document?",
+        "options": {
+          "A": "Two candidates are booked at the exact same time",
+          "B": "Mr. Mendez was scheduled on a Tuesday morning despite his unavailability",
+          "C": "Ms. Nair applied after the July 18 deadline",
+          "D": "H. Chen is out of office on July 27"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 2 và 3: Carlos báo rảnh mọi ngày TRỪ sáng thứ Ba ('except Tuesday mornings'), nhưng bảng HR lại xếp anh vào sáng thứ Ba 28/7 lúc 9:30 A.M.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 189,
+        "content": "What stage of hiring are the three listed candidates in?",
+        "options": {
+          "A": "Initial phone screening",
+          "B": "Finalist data case interview",
+          "C": "Salary negotiation",
+          "D": "Onboarding orientation"
+        },
+        "correct_option": "B",
+        "explanation": "Văn bản 1 ghi 'Finalists will complete a 45-minute data case interview' khớp với cột Stage ở bảng 3.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 190,
+        "content": "Who is assigned to interview Derek Wallace?",
+        "options": { "A": "H. Chen", "B": "M. Ross", "C": "Priya Nair", "D": "Carlos Mendez" },
+        "correct_option": "B",
+        "explanation": "Tra bảng lịch phỏng vấn: Derek Wallace do M. Ross (Director) phỏng vấn.",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 14,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "invoice",
+        "title": "Invoice #BV-3902 — Brevity Kitchen Supply",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>SKU</th><th>Item Description</th><th>Qty</th><th>Unit Price</th><th>Total</th></tr></thead><tbody><tr><td>ES-900</td><td>Barista Compact Espresso Maker</td><td>1</td><td>$420.00</td><td>$420.00</td></tr><tr><td>GR-210</td><td>Stainless Milk Frothing Pitcher</td><td>2</td><td>$22.00</td><td>$44.00</td></tr><tr><td>FL-05</td><td>Charcoal Water Filter Pack (6 pcs)</td><td>1</td><td>$18.00</td><td>$18.00</td></tr></tbody></table><p><strong>Order Date:</strong> March 2 · <strong>Delivered:</strong> March 5 · <strong>Shipping:</strong> Free · <strong>Total Paid:</strong> $482.00</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Return & Warranty Policy — Brevity Kitchen Supply",
+        "content": "<p><strong>RETURNS &amp; REPLACEMENTS</strong></p><p>Unopened items may be returned within 30 days of delivery for a full refund (customer covers return shipping). Opened appliances that arrive <strong>defective or damaged</strong> qualify for a free prepaid return label and either an immediate replacement or full refund within 60 days of delivery. Consumable filters are final sale once opened.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Customer Support Email — March 18",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> keiko.watanabe@studioeast.jp<br><strong>To:</strong> care@brevitykitchen.com<br><strong>Date:</strong> March 18<br><strong>Subject:</strong> Issue with Order #BV-3902</div><p>Hello,</p><p>We unpacked our new Barista Compact Espresso Maker yesterday, and although the water tank heats up, the steam wand leaks continuously from the base seal. Everything else in the box—both pitchers and the sealed filter pack—is in perfect shape. Since we open our design studio café next week, could you send a replacement machine right away and email us the return label?</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 191,
+        "content": "What is the price of one Stainless Milk Frothing Pitcher?",
+        "options": { "A": "$18.00", "B": "$22.00", "C": "$44.00", "D": "$420.00" },
+        "correct_option": "B",
+        "explanation": "Tra hóa đơn: Unit Price của GR-210 là $22.00 (2 chiếc tổng $44.00).",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 192,
+        "content": "What defect did Ms. Watanabe report?",
+        "options": {
+          "A": "The water tank fails to heat",
+          "B": "One frothing pitcher was missing",
+          "C": "The steam wand leaks at the base",
+          "D": "The water filters arrived opened"
+        },
+        "correct_option": "C",
+        "explanation": "Email ghi: 'the steam wand leaks continuously from the base seal'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 193,
+        "content": "According to the policy, who will pay for shipping the faulty espresso maker back?",
+        "options": {
+          "A": "Ms. Watanabe",
+          "B": "Brevity Kitchen Supply",
+          "C": "The local courier company",
+          "D": "Cost is split fifty-fifty"
+        },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 2 & 3: Thiết bị lỗi trong vòng 60 ngày (giao 5/3, báo 18/3) được cấp nhãn hoàn trả trả trước miễn phí ('free prepaid return label') bởi cửa hàng.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 194,
+        "content": "What does Ms. Watanabe want Brevity Kitchen Supply to do?",
+        "options": {
+          "A": "Refund the entire $482.00 order",
+          "B": "Send a replacement espresso machine and a return label",
+          "C": "Dispatch a repair technician to her studio",
+          "D": "Exchange the water filters for a different model"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối email: 'send a replacement machine right away and email us the return label'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 195,
+        "content": "What is implied about the Charcoal Water Filter Pack?",
+        "options": {
+          "A": "It is still eligible for return because it remains unopened",
+          "B": "It caused the steam wand leak",
+          "C": "It was damaged in transit",
+          "D": "It costs more than the milk pitchers"
+        },
+        "correct_option": "A",
+        "explanation": "Nối văn bản 2 & 3: Chính sách nói lọc nước chỉ không được trả lại khi đã mở ('once opened'), mà Keiko báo 'the sealed filter pack is in perfect shape' (vẫn nguyên niêm phong).",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  },
+  {
+    "order_index": 15,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Local News — Waterfront Green Market Celebrates Opening Weekend",
+        "content": "<p><strong>WATERFRONT GREEN MARKET DRAWS 4,500 VISITORS</strong></p><p>BURLINGTON — More than 4,500 residents visited the inaugural weekend of the Waterfront Green Market at Pier 3. Featuring 38 local farms, artisan bakers, and zero-waste home goods vendors, the market operates every Saturday from May through October. City organizers partnered with Regional Transit to run free electric shuttles from the central rail station every fifteen minutes.</p>"
+      },
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Vendor Directory Excerpt — Pier 3 Zones",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Zone</th><th>Category</th><th>Featured Booths</th></tr></thead><tbody><tr><td>Zone A (North Deck)</td><td>Organic Produce</td><td>Cedar Creek Farm, Valley Orchard</td></tr><tr><td>Zone B (Covered Hall)</td><td>Baked Goods &amp; Coffee</td><td>Hearth &amp; Crumb, Solstice Roasters</td></tr><tr><td>Zone C (South Lawn)</td><td>Zero-Waste &amp; Crafts</td><td>ReLoop Soaps, Loom Studio</td></tr><tr><td>Zone D (Pier Pavilion)</td><td>Live Demos &amp; Seating</td><td>Chef Stage, Info Desk</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Vendor Feedback Email — May 11",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> owen@hearthandcrumb.com<br><strong>To:</strong> coordinator@waterfrontmarket.org<br><strong>Date:</strong> May 11<br><strong>Subject:</strong> Great First Saturday + Small Request</div><p>Hi Nadia,</p><p>Thank you for organizing such a lively opening day! Foot traffic was steady all morning—the free station shuttles clearly brought in lots of families—and we sold out of cinnamon brioche by 11:30 A.M. One small suggestion for next Saturday: our booth sits right beside the loading gate in the Covered Hall, where a chilly breeze kept blowing our paper bags off the counter. Could we shift one stall inward away from the gate?</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 196,
+        "content": "How often is the Waterfront Green Market open?",
+        "options": {
+          "A": "Every day during summer",
+          "B": "Every Saturday from May to October",
+          "C": "On the first Sunday of each month",
+          "D": "Year-round on weekends"
+        },
+        "correct_option": "B",
+        "explanation": "Bài báo nêu: 'operates every Saturday from May through October'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 197,
+        "content": "In which zone is Owen's booth located?",
+        "options": { "A": "Zone A", "B": "Zone B", "C": "Zone C", "D": "Zone D" },
+        "correct_option": "B",
+        "explanation": "Nối văn bản 2 & 3: Owen từ Hearth & Crumb (email domain hearthandcrumb.com) và nhắc 'Covered Hall' → Zone B.",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 198,
+        "content": "What helped drive high attendance on opening day, according to Owen?",
+        "options": {
+          "A": "Newspaper coupon discounts",
+          "B": "A live celebrity chef demo",
+          "C": "The free electric shuttles from the rail station",
+          "D": "Extended evening hours"
+        },
+        "correct_option": "C",
+        "explanation": "Owen viết: 'the free station shuttles clearly brought in lots of families' (khớp bài báo về tuyến shuttle miễn phí).",
+        "skill_tags": ["part7_triple_cross"]
+      },
+      {
+        "question_number": 199,
+        "content": "Why does Owen request moving his stall slightly?",
+        "options": {
+          "A": "To be closer to the organic produce farms",
+          "B": "To avoid wind blowing through the loading gate",
+          "C": "To get access to an electrical outlet",
+          "D": "To have extra room for café tables"
+        },
+        "correct_option": "B",
+        "explanation": "Gian hàng nằm cạnh cổng bốc hàng nên gió lạnh làm bay túi giấy ('a chilly breeze kept blowing our paper bags off the counter').",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 200,
+        "content": "Which other vendor shares the same zone as Owen's bakery?",
+        "options": {
+          "A": "Cedar Creek Farm",
+          "B": "Solstice Roasters",
+          "C": "ReLoop Soaps",
+          "D": "Loom Studio"
+        },
+        "correct_option": "B",
+        "explanation": "Tra bảng Zone B (Covered Hall): gồm Hearth & Crumb và Solstice Roasters.",
+        "skill_tags": ["part7_triple_cross"]
+      }
+    ]
+  }
+]

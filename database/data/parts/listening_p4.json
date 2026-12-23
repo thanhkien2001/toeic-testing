@@ -1,0 +1,508 @@
+[
+  {
+    "order_index": 1,
+    "audio_start_ms": 1660000,
+    "audio_end_ms": 1742000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (US): Good morning, everyone. This is Clara from Human Resources calling with a quick reminder for all newly hired sales representatives. Our benefits enrollment portal closes this Friday at five o'clock sharp. If you haven't selected your health insurance tier yet, please log into the intranet today. Also, remember that HR is hosting a drop-in Q&A desk in the cafeteria from noon to two on Thursday in case you have any questions about dental coverage or retirement matching.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 71,
+        "content": "Who is this message primarily intended for?",
+        "options": {
+          "A": "Retired company executives",
+          "B": "Newly hired sales staff",
+          "C": "Cafeteria kitchen workers",
+          "D": "External insurance brokers"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói mở đầu: 'a quick reminder for all newly hired sales representatives.'",
+        "skill_tags": ["part4_audience"]
+      },
+      {
+        "question_number": 72,
+        "content": "What deadline does the speaker emphasize?",
+        "options": {
+          "A": "Thursday at noon",
+          "B": "Thursday at 2:00 P.M.",
+          "C": "Friday at 5:00 P.M.",
+          "D": "Monday at 9:00 A.M."
+        },
+        "correct_option": "C",
+        "explanation": "Cổng đăng ký phúc lợi đóng vào 'this Friday at five o'clock sharp'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 73,
+        "content": "What will take place in the cafeteria on Thursday?",
+        "options": {
+          "A": "A welcome luncheon",
+          "B": "A benefits Q&A help desk",
+          "C": "A sales award ceremony",
+          "D": "A fire safety briefing"
+        },
+        "correct_option": "B",
+        "explanation": "Phòng HR tổ chức 'a drop-in Q&A desk in the cafeteria from noon to two on Thursday'.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "audio_start_ms": 1745000,
+    "audio_end_ms": 1828000,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (UK): Attention passengers awaiting the 11:15 express train to Bristol. Due to signal repairs near the west junction, your departure has been moved from its originally listed platform to Platform 6. Passengers heading to Manchester and York are unaffected and should proceed to their regular tracks. Complimentary hot drinks are available at the concourse café upon presenting your Bristol ticket.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Central Rail — Morning Departures",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Destination</th><th>Platform</th><th>Status</th></tr></thead><tbody><tr><td>11:05</td><td>Manchester</td><td>2</td><td>On Time</td></tr><tr><td>11:15</td><td>Bristol</td><td>4</td><td>Platform Change</td></tr><tr><td>11:25</td><td>York</td><td>5</td><td>On Time</td></tr><tr><td>11:40</td><td>Cardiff</td><td>6</td><td>Boarding Soon</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 74,
+        "content": "Why has a schedule adjustment been made?",
+        "options": {
+          "A": "Severe winter weather",
+          "B": "A shortage of conductors",
+          "C": "Signal repairs near a junction",
+          "D": "An overcrowded train car"
+        },
+        "correct_option": "C",
+        "explanation": "Thông báo nêu rõ lý do: 'Due to signal repairs near the west junction'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 75,
+        "content": "Look at the graphic. Which platform was originally assigned to the Bristol train?",
+        "options": { "A": "Platform 2", "B": "Platform 4", "C": "Platform 5", "D": "Platform 6" },
+        "correct_option": "B",
+        "explanation": "Đối chiếu bảng: chuyến 11:15 đi Bristol ban đầu ở Platform 4 (nay đổi sang Platform 6).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 76,
+        "content": "What are affected passengers offered?",
+        "options": {
+          "A": "A full ticket refund",
+          "B": "A free hot beverage",
+          "C": "First-class seat upgrades",
+          "D": "A shuttle bus voucher"
+        },
+        "correct_option": "B",
+        "explanation": "Hành khách đi Bristol được tặng đồ uống nóng miễn phí ('Complimentary hot drinks') khi xuất trình vé.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "audio_start_ms": 1831000,
+    "audio_end_ms": 1912000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (AU): Welcome aboard the Harbor Heritage Botanical Tour! Before we stroll into the Glass Conservatory, let me point out a few highlights. This pavilion was built in 1924 and houses over three hundred rare tropical orchids. Photography without flash is welcome throughout the building. Please stay on the stone pathways, as our gardening team is repotting delicate ferns along the borders this morning. At eleven-thirty, we'll regroup by the fountain outside the gift shop.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 77,
+        "content": "Who most likely is the speaker?",
+        "options": {
+          "A": "A museum security guard",
+          "B": "A botanical tour guide",
+          "C": "A landscape architect",
+          "D": "A flower shop owner"
+        },
+        "correct_option": "B",
+        "explanation": "Lời dẫn 'Welcome aboard the Harbor Heritage Botanical Tour!' và giới thiệu nhà kính là của hướng dẫn viên.",
+        "skill_tags": ["part4_speaker_role"]
+      },
+      {
+        "question_number": 78,
+        "content": "Why are visitors asked to stay on the stone pathways?",
+        "options": {
+          "A": "The grass was recently watered",
+          "B": "Gardeners are repotting plants along the edges",
+          "C": "Some tiles are loose and slippery",
+          "D": "A film crew is recording nearby"
+        },
+        "correct_option": "B",
+        "explanation": "Lý do được nêu: 'as our gardening team is repotting delicate ferns along the borders'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 79,
+        "content": "Where will the group meet at 11:30?",
+        "options": {
+          "A": "Inside the orchid greenhouse",
+          "B": "At the bus parking lot",
+          "C": "By the fountain near the gift shop",
+          "D": "At the main ticket booth"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối: 'we'll regroup by the fountain outside the gift shop.'",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "audio_start_ms": 1915000,
+    "audio_end_ms": 1998000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (CA): Hi, this is Andre from Apex Auto Service leaving a message for Ms. Morales regarding her silver hatchback. Our mechanic finished the brake inspection and confirmed that your front brake pads are worn down and should be replaced before your highway trip. The parts are already in stock, and the total including labor comes to two hundred and ten dollars. Give us a call back before one o'clock if you'd like us to complete the job today so your car is ready by five.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 80,
+        "content": "What kind of business does the speaker work for?",
+        "options": {
+          "A": "A car rental agency",
+          "B": "An auto repair shop",
+          "C": "A vehicle insurance firm",
+          "D": "A tire manufacturing plant"
+        },
+        "correct_option": "B",
+        "explanation": "Apex Auto Service có thợ máy kiểm tra và thay má phanh ('brake inspection', 'brake pads').",
+        "skill_tags": ["part4_location"]
+      },
+      {
+        "question_number": 81,
+        "content": "What did the inspection reveal?",
+        "options": {
+          "A": "The battery needs recharging",
+          "B": "The front brake pads need replacement",
+          "C": "An oil leak was found",
+          "D": "A headlight bulb burned out"
+        },
+        "correct_option": "B",
+        "explanation": "Thợ xác nhận 'your front brake pads are worn down and should be replaced'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 82,
+        "content": "What is Ms. Morales asked to do before 1:00 P.M.?",
+        "options": {
+          "A": "Pick up her car keys",
+          "B": "Approve the repair by phone",
+          "C": "Drop off spare parts",
+          "D": "Pay an upfront deposit online"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối: 'Give us a call back before one o'clock if you'd like us to complete the job today.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "audio_start_ms": 2001000,
+    "audio_end_ms": 2085000,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "W (US): Good afternoon, team. Let's look at our Q2 regional sales chart before we set targets for next quarter. As you can see, the Midwest region exceeded expectations thanks to two major hospital contracts. Meanwhile, our lowest-performing territory actually experienced supply delays for three weeks in May, so we're assigning an extra logistics coordinator there starting Monday. Let's make sure every manager downloads the revised territory workbook from our shared drive after this call.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "chart",
+        "title": "Q2 Regional Sales Performance (in $ Thousands)",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Region</th><th>Target</th><th>Actual Sales</th><th>Variance</th></tr></thead><tbody><tr><td>Northeast</td><td>$450K</td><td>$468K</td><td>+4.0%</td></tr><tr><td>Midwest</td><td>$400K</td><td>$482K</td><td>+20.5%</td></tr><tr><td>Southeast</td><td>$380K</td><td>$315K</td><td>-17.1%</td></tr><tr><td>Pacific</td><td>$500K</td><td>$510K</td><td>+2.0%</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 83,
+        "content": "Why did the Midwest region perform strongly in Q2?",
+        "options": {
+          "A": "It lowered product prices",
+          "B": "It secured two large hospital contracts",
+          "C": "It hired four new managers",
+          "D": "It opened a flagship showroom"
+        },
+        "correct_option": "B",
+        "explanation": "Người nói giải thích Midwest vượt mục tiêu 'thanks to two major hospital contracts'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 84,
+        "content": "Look at the graphic. Which region will receive an additional logistics coordinator?",
+        "options": { "A": "Northeast", "B": "Midwest", "C": "Southeast", "D": "Pacific" },
+        "correct_option": "C",
+        "explanation": "Người nói giao thêm điều phối vận tải cho 'our lowest-performing territory' → tra bảng là Southeast (-17.1%, $315K).",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 85,
+        "content": "What are managers asked to do after the meeting?",
+        "options": {
+          "A": "Submit travel expense receipts",
+          "B": "Download an updated workbook",
+          "C": "Visit regional warehouses",
+          "D": "Interview logistics candidates"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối: 'downloads the revised territory workbook from our shared drive after this call.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "audio_start_ms": 2088000,
+    "audio_end_ms": 2170000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (US): You're listening to Metro Business Radio. Coming up after the traffic report, we'll speak with chef and entrepreneur Mei-Ling Zhou, whose chain of zero-waste noodle bars just opened its twelfth location in Seattle. She'll share how switching to compostable takeout bowls cut packaging costs by eighteen percent while attracting younger diners. Plus, stay tuned for a chance to win a signed copy of her upcoming cookbook.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 86,
+        "content": "What is the purpose of this broadcast?",
+        "options": {
+          "A": "To review a newly released cookbook",
+          "B": "To preview an upcoming radio interview",
+          "C": "To advertise a cooking class",
+          "D": "To announce a city recycling ordinance"
+        },
+        "correct_option": "B",
+        "explanation": "Phát thanh viên giới thiệu cuộc phỏng vấn sắp phát sóng sau bản tin giao thông ('Coming up... we'll speak with...').",
+        "skill_tags": ["part4_purpose"]
+      },
+      {
+        "question_number": 87,
+        "content": "What result did Ms. Zhou achieve by changing her takeout packaging?",
+        "options": {
+          "A": "Faster kitchen preparation times",
+          "B": "Lower packaging expenses",
+          "C": "Longer food shelf life",
+          "D": "A city sustainability grant"
+        },
+        "correct_option": "B",
+        "explanation": "Chuyển sang bát phân hủy sinh học giúp 'cut packaging costs by eighteen percent'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 88,
+        "content": "What can listeners win by staying tuned?",
+        "options": {
+          "A": "Free restaurant vouchers",
+          "B": "A set of kitchen knives",
+          "C": "An autographed cookbook",
+          "D": "Tickets to a food festival"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối: 'a signed copy of her upcoming cookbook' = bản sách nấu ăn có chữ ký.",
+        "skill_tags": ["part4_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "audio_start_ms": 2173000,
+    "audio_end_ms": 2255000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (UK): Attention shoppers at Greenleaf Supermarket. Our fresh bakery counter has just brought out warm sourdough loaves, now twenty percent off until six o'clock this evening. Also, if you drove today, please note that the east exit gate of our underground garage is temporarily closed for sensor maintenance—kindly use the south exit onto Elm Street instead. Thank you for shopping with us.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 89,
+        "content": "What item is currently discounted?",
+        "options": {
+          "A": "Organic apples",
+          "B": "Sourdough bread",
+          "C": "Roasted coffee beans",
+          "D": "Bottled olive oil"
+        },
+        "correct_option": "B",
+        "explanation": "Quầy bánh vừa ra lò 'warm sourdough loaves, now twenty percent off'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 90,
+        "content": "Why is the east garage exit closed?",
+        "options": {
+          "A": "A delivery truck is blocking the lane",
+          "B": "Concrete paving is drying",
+          "C": "Gate sensors are undergoing maintenance",
+          "D": "It closes every day at 6:00 P.M."
+        },
+        "correct_option": "C",
+        "explanation": "Lối ra phía đông tạm đóng 'for sensor maintenance'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 91,
+        "content": "What are drivers instructed to do?",
+        "options": {
+          "A": "Validate their parking stubs at checkout",
+          "B": "Leave via the south exit onto Elm Street",
+          "C": "Park on the street level",
+          "D": "Wait ten minutes before exiting"
+        },
+        "correct_option": "B",
+        "explanation": "Hướng dẫn: 'kindly use the south exit onto Elm Street instead.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "audio_start_ms": 2258000,
+    "audio_end_ms": 2340000,
+    "speaker_count": 1,
+    "has_graphic": true,
+    "transcript": "M (AU): Thanks for joining the Design Sprint Kickoff at Horizon Tech. Please glance at the afternoon schedule on your screen. Because our keynote speaker's flight from Singapore arrived late, we've swapped the UX Testing Lab with the Prototyping Showcase, meaning the showcase will now take place right after lunch. Remember to pick up your access wristbands at the registration desk during the midday break.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Horizon Tech — Design Sprint Afternoon Schedule",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Time</th><th>Original Session</th><th>Location</th></tr></thead><tbody><tr><td>12:00 – 1:00</td><td>Networking Lunch</td><td>Atrium</td></tr><tr><td>1:00 – 2:30</td><td>UX Testing Lab</td><td>Studio A</td></tr><tr><td>2:45 – 4:00</td><td>Prototyping Showcase</td><td>Main Stage</td></tr><tr><td>4:15 – 5:00</td><td>Closing Panel</td><td>Main Stage</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 92,
+        "content": "Why was the afternoon schedule changed?",
+        "options": {
+          "A": "Studio A lost electrical power",
+          "B": "A speaker's flight was delayed",
+          "C": "More attendees registered than expected",
+          "D": "Lunch catering arrived late"
+        },
+        "correct_option": "B",
+        "explanation": "Lý do: 'Because our keynote speaker's flight from Singapore arrived late'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 93,
+        "content": "Look at the graphic. When will the UX Testing Lab now begin?",
+        "options": { "A": "12:00 P.M.", "B": "1:00 P.M.", "C": "2:45 P.M.", "D": "4:15 P.M." },
+        "correct_option": "C",
+        "explanation": "UX Testing Lab đổi chỗ với Prototyping Showcase → giờ mới của UX Testing Lab là 2:45 P.M.",
+        "skill_tags": ["part4_graphic_lookup"]
+      },
+      {
+        "question_number": 94,
+        "content": "What should attendees collect during lunch?",
+        "options": {
+          "A": "Printed slide packets",
+          "B": "Access wristbands",
+          "C": "Parking validation coupons",
+          "D": "Conference tote bags"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối: 'pick up your access wristbands at the registration desk during the midday break.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "audio_start_ms": 2343000,
+    "audio_end_ms": 2425000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "W (CA): Thank you for calling Silverline Dental Studio. Our office is currently closed for our monthly staff training day and will reopen tomorrow at eight A.M. If you are an existing patient needing to reschedule a routine cleaning, you can manage your appointment anytime through our patient portal at silverlinedental.com. For urgent dental emergencies, please press nine to be connected directly to our on-call dentist.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 95,
+        "content": "Why is the office closed today?",
+        "options": {
+          "A": "It is a national holiday",
+          "B": "Staff are attending a monthly training session",
+          "C": "The building is undergoing renovation",
+          "D": "The dentist is at an international conference"
+        },
+        "correct_option": "B",
+        "explanation": "Lời nhắn tự động nêu: 'closed for our monthly staff training day'.",
+        "skill_tags": ["part4_reason"]
+      },
+      {
+        "question_number": 96,
+        "content": "How can existing patients reschedule a routine visit?",
+        "options": {
+          "A": "By sending a text message",
+          "B": "Through the online patient portal",
+          "C": "By pressing zero for reception",
+          "D": "By stopping by tomorrow morning"
+        },
+        "correct_option": "B",
+        "explanation": "Bệnh nhân cũ tự đổi lịch 'through our patient portal at silverlinedental.com'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 97,
+        "content": "What should callers with an urgent issue do?",
+        "options": {
+          "A": "Leave a voicemail",
+          "B": "Visit the nearest hospital",
+          "C": "Press nine to reach the on-call dentist",
+          "D": "Email the clinic administrator"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối: 'please press nine to be connected directly to our on-call dentist.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "audio_start_ms": 2428000,
+    "audio_end_ms": 2515000,
+    "speaker_count": 1,
+    "has_graphic": false,
+    "transcript": "M (US): Before we close our factory shift briefing, I want to recognize our packaging line team for going ninety consecutive days without a single workplace safety incident. That's a company record! To celebrate, management is bringing in catered barbecue lunches for both the morning and evening shifts this Friday. Also, next Monday a quality inspector from our Osaka partner will tour Assembly Hall B, so please ensure all tool racks are clearly labeled before the end of your shift.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 98,
+        "content": "What achievement does the speaker praise?",
+        "options": {
+          "A": "Doubling daily packaging output",
+          "B": "Ninety straight days without a safety incident",
+          "C": "Reducing electricity usage by twenty percent",
+          "D": "Completing an order for Osaka early"
+        },
+        "correct_option": "B",
+        "explanation": "Đội đóng gói đạt kỷ lục 'ninety consecutive days without a single workplace safety incident'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 99,
+        "content": "How will management reward employees on Friday?",
+        "options": {
+          "A": "With an extra paid afternoon off",
+          "B": "With catered barbecue lunches",
+          "C": "With cash safety bonuses",
+          "D": "With new company jackets"
+        },
+        "correct_option": "B",
+        "explanation": "Ban quản lý đãi 'catered barbecue lunches for both the morning and evening shifts this Friday'.",
+        "skill_tags": ["part4_detail"]
+      },
+      {
+        "question_number": 100,
+        "content": "What are workers asked to do before leaving today?",
+        "options": {
+          "A": "Sign a safety pledge",
+          "B": "Label all tool racks clearly",
+          "C": "Attend a meeting with Osaka visitors",
+          "D": "Submit weekend overtime requests"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối: 'please ensure all tool racks are clearly labeled before the end of your shift.'",
+        "skill_tags": ["part4_next_action"]
+      }
+    ]
+  }
+]

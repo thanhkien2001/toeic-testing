@@ -1,0 +1,658 @@
+[
+  {
+    "order_index": 1,
+    "audio_start_ms": 670000,
+    "audio_end_ms": 742000,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "W (US): Daniel, have you confirmed which hall will host tomorrow's Product Design Workshop?\nM (UK): Yes, Facilities moved us out of the mezzanine because we hit forty-five registrations this morning.\nW (US): Great, that means we'll be in the room with the dual screens on the fourth floor. I'll update the signage near the elevators.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Summit Center — Room Capacities",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Floor</th><th>Room</th><th>Capacity</th><th>Equipment</th></tr></thead><tbody><tr><td>2nd</td><td>Cedar Hall</td><td>30</td><td>Single Projector</td></tr><tr><td>3rd</td><td>Harbor Room</td><td>40</td><td>Whiteboard</td></tr><tr><td>4th</td><td>Meridian Hall</td><td>60</td><td>Dual Screens</td></tr><tr><td>5th</td><td>Skyline Suite</td><td>20</td><td>Video Conf.</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 32,
+        "content": "Why was the workshop relocated?",
+        "options": {
+          "A": "A projector stopped functioning",
+          "B": "Registration numbers exceeded the original room limit",
+          "C": "A keynote speaker requested a higher floor",
+          "D": "Painting was scheduled on the second floor"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nói 'we hit forty-five registrations' nên phải chuyển phòng lớn hơn.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 33,
+        "content": "Look at the graphic. Where will the Product Design Workshop take place?",
+        "options": { "A": "Cedar Hall", "B": "Harbor Room", "C": "Meridian Hall", "D": "Skyline Suite" },
+        "correct_option": "C",
+        "explanation": "Người nữ nhắc đến 'dual screens on the fourth floor' → tra bảng tầng 4 là Meridian Hall.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 34,
+        "content": "What will the woman do next?",
+        "options": {
+          "A": "Cancel extra catering trays",
+          "B": "Test the microphones",
+          "C": "Update directional signs by the elevators",
+          "D": "Email the facility director"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối người nữ nói: 'I'll update the signage near the elevators.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "audio_start_ms": 745000,
+    "audio_end_ms": 815000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (AU): Hi, I ordered an ergonomic office chair online from your store last Monday, order number 4820, and it still hasn't arrived.\nW (US): Let me check our dispatch system, Mr. Brooks. It looks like the carrier attempted delivery yesterday, but the lobby doors were locked.\nM (AU): Oh, our building closes at six. Can they drop it off before four o'clock tomorrow?\nW (US): Certainly. I'll add a morning delivery window note right now.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 35,
+        "content": "Why is the man calling?",
+        "options": {
+          "A": "To return a damaged chair",
+          "B": "To inquire about a missing delivery",
+          "C": "To change his billing address",
+          "D": "To request a bulk furniture discount"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam gọi hỏi vì ghế đặt thứ Hai tuần trước vẫn chưa được giao ('still hasn't arrived').",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 36,
+        "content": "According to the woman, why was the delivery unsuccessful?",
+        "options": {
+          "A": "The item was temporarily out of stock",
+          "B": "The shipping label was unreadable",
+          "C": "The building entrance was locked",
+          "D": "Heavy traffic delayed the truck"
+        },
+        "correct_option": "C",
+        "explanation": "Nhân viên kiểm tra hệ thống thấy 'the lobby doors were locked'.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 37,
+        "content": "What does the woman agree to do?",
+        "options": {
+          "A": "Waive the shipping fee",
+          "B": "Hold the item at the store",
+          "C": "Send a replacement unit",
+          "D": "Specify a morning delivery time"
+        },
+        "correct_option": "D",
+        "explanation": "Câu cuối người nữ nói: 'I'll add a morning delivery window note right now.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "audio_start_ms": 818000,
+    "audio_end_ms": 890000,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (US): Thanks for meeting, Liam and Priya. We need to finalize our booth layout for the Green Energy Expo next month.\nM (CA): I got quotes from two display contractors. NorthStar can build the modular wall for four thousand dollars, including lighting.\nW2 (UK): That's well under our six-thousand-dollar limit. Plus, their panels are reusable for our Tokyo trade show in November.\nW1 (US): Sold! Liam, please send them the signed contract before five today so they can reserve the fabrication slot.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 38,
+        "content": "What are the speakers mainly discussing?",
+        "options": {
+          "A": "Booking hotel rooms in Tokyo",
+          "B": "Selecting a contractor for an exhibition booth",
+          "C": "Designing a new company logo",
+          "D": "Hiring additional sales staff"
+        },
+        "correct_option": "B",
+        "explanation": "Cả 3 người đang chốt nhà thầu dựng gian hàng cho Green Energy Expo.",
+        "skill_tags": ["part3_three_speakers", "part3_main_topic"]
+      },
+      {
+        "question_number": 39,
+        "content": "What advantage of NorthStar's panels does Priya mention?",
+        "options": {
+          "A": "They are lighter to ship by air",
+          "B": "They come with a five-year warranty",
+          "C": "They can be reused at another event",
+          "D": "They require no electrical wiring"
+        },
+        "correct_option": "C",
+        "explanation": "Priya (W2) nói: 'their panels are reusable for our Tokyo trade show in November.'",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 40,
+        "content": "What is Liam asked to do today?",
+        "options": {
+          "A": "Send a signed agreement to the vendor",
+          "B": "Submit a revised travel budget",
+          "C": "Inspect the expo venue",
+          "D": "Print product catalogs"
+        },
+        "correct_option": "A",
+        "explanation": "W1 yêu cầu Liam: 'please send them the signed contract before five today'.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "audio_start_ms": 893000,
+    "audio_end_ms": 963000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (CA): Excuse me, I'm trying to print the quarterly slides on the fifth-floor copier, but it keeps flashing an error code.\nM (US): Oh, that machine has been jamming all week. A service technician is coming at two o'clock to replace the roller.\nW (CA): My client presentation starts in twenty minutes! What should I do?\nM (US): Don't worry—you can route your print job to the color laser printer in the marketing wing. I'll walk over and grab the pages for you.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 41,
+        "content": "What problem is the woman experiencing?",
+        "options": {
+          "A": "She forgot her presentation file",
+          "B": "A printer is displaying an error",
+          "C": "Her client arrived late",
+          "D": "The Wi-Fi network is down"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ báo máy in tầng 5 liên tục nhấp nháy mã lỗi ('flashing an error code').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 42,
+        "content": "What is scheduled to happen at 2:00 P.M.?",
+        "options": {
+          "A": "A marketing review meeting",
+          "B": "A software update",
+          "C": "A copier repair visit",
+          "D": "A fire drill"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nói: 'A service technician is coming at two o'clock to replace the roller.'",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 43,
+        "content": "What does the man offer to do?",
+        "options": {
+          "A": "Delay the client presentation",
+          "B": "Fix the roller himself",
+          "C": "Collect the woman's printouts from another department",
+          "D": "Email slides directly to the client"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam đề nghị: 'I'll walk over and grab the pages for you' từ khu Marketing.",
+        "skill_tags": ["part3_offer"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "audio_start_ms": 966000,
+    "audio_end_ms": 1038000,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (UK): Welcome to Oakridge Hotel. How may I assist you?\nW (US): Hi, I'm checking in under Hannah Lin. I'd also like to book one of your guided city excursions for Saturday morning.\nM (UK): Certainly. The architecture walk is completely booked, and the river cruise departs in the afternoon. So if you want Saturday morning, your best option is the tour that includes tastings.\nW (US): Perfect! Please reserve one spot and charge it to my room.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Oakridge Hotel — Saturday Excursions",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Tour Name</th><th>Time</th><th>Highlight</th><th>Price</th></tr></thead><tbody><tr><td>Old Town Architecture Walk</td><td>9:00 A.M.</td><td>Historic landmarks</td><td>$35</td></tr><tr><td>Harbor Culinary Trail</td><td>10:00 A.M.</td><td>Local food tastings</td><td>$48</td></tr><tr><td>Sunset River Cruise</td><td>4:30 P.M.</td><td>Live acoustic music</td><td>$55</td></tr><tr><td>Botanical Gardens Bus</td><td>1:30 P.M.</td><td>Greenhouse access</td><td>$30</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 44,
+        "content": "Where does the conversation most likely take place?",
+        "options": {
+          "A": "At a travel agency",
+          "B": "At a hotel front desk",
+          "C": "At a train ticket window",
+          "D": "At a restaurant host stand"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam chào 'Welcome to Oakridge Hotel' và khách đang làm thủ tục check-in.",
+        "skill_tags": ["part3_location"]
+      },
+      {
+        "question_number": 45,
+        "content": "Look at the graphic. How much will the woman pay for her excursion?",
+        "options": { "A": "$30", "B": "$35", "C": "$48", "D": "$55" },
+        "correct_option": "C",
+        "explanation": "Tour sáng thứ Bảy có 'tastings' trong bảng là Harbor Culinary Trail với giá $48.",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 46,
+        "content": "How will the woman pay for the tour?",
+        "options": {
+          "A": "With a promotional voucher",
+          "B": "In cash on the bus",
+          "C": "By adding it to her hotel bill",
+          "D": "Through a mobile banking transfer"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối người nữ nói: 'charge it to my room' = cộng vào hóa đơn phòng.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "audio_start_ms": 1041000,
+    "audio_end_ms": 1110000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (AU): Have you looked at the customer feedback survey for our bakery's new gluten-free bread?\nM (US): Yes! Almost ninety percent rated the texture positively, though quite a few people felt the loaves were too small for the price.\nW (AU): Good point. If we increase the loaf weight by twenty percent, would our oven schedule be affected?\nM (US): Not at all. We'd only add about four minutes to each baking cycle.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 47,
+        "content": "What product are the speakers evaluating?",
+        "options": {
+          "A": "A commercial oven",
+          "B": "A gluten-free bread",
+          "C": "A pastry display case",
+          "D": "A loyalty mobile app"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ hỏi về khảo sát cho 'our bakery's new gluten-free bread'.",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 48,
+        "content": "What criticism did customers mention in the survey?",
+        "options": {
+          "A": "The flavor was too salty",
+          "B": "The crust burned easily",
+          "C": "The portion size was small relative to the cost",
+          "D": "The bread sold out before noon"
+        },
+        "correct_option": "C",
+        "explanation": "Người nam nói: 'the loaves were too small for the price'.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 49,
+        "content": "What does the man say about increasing the loaf weight?",
+        "options": {
+          "A": "It requires buying larger baking pans",
+          "B": "It adds only a few minutes per baking cycle",
+          "C": "It will double the ingredient expenses",
+          "D": "It cannot be done until next month"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam xác nhận: 'We'd only add about four minutes to each baking cycle.'",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "audio_start_ms": 1113000,
+    "audio_end_ms": 1185000,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "M1 (US): Elena, Marco—our podcast episode on remote leadership just passed fifty thousand downloads!\nW (UK): That's fantastic news. I think inviting Dr. Sato as a guest really boosted engagement.\nM2 (AU): Definitely. Several listeners wrote in asking for a follow-up episode on managing cross-timezone engineering teams.\nM1 (US): Love it. Elena, could you reach out to Dr. Sato's assistant to see if she's free to record next Thursday?\nW (UK): Already on it. Marco, meanwhile, can you pull the top five listener questions from our inbox?",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 50,
+        "content": "What milestone are the speakers celebrating?",
+        "options": {
+          "A": "Winning an industry broadcast award",
+          "B": "Reaching fifty thousand podcast downloads",
+          "C": "Signing a major sponsor",
+          "D": "Opening a new recording studio"
+        },
+        "correct_option": "B",
+        "explanation": "M1 mở đầu: 'our podcast episode on remote leadership just passed fifty thousand downloads!'",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 51,
+        "content": "What topic did listeners request for a future episode?",
+        "options": {
+          "A": "Hiring freelance designers",
+          "B": "Negotiating software licenses",
+          "C": "Coordinating teams across time zones",
+          "D": "Reducing office energy bills"
+        },
+        "correct_option": "C",
+        "explanation": "Marco (M2) nói thính giả muốn tập tiếp theo về 'managing cross-timezone engineering teams'.",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 52,
+        "content": "What will Marco do next?",
+        "options": {
+          "A": "Contact Dr. Sato's assistant",
+          "B": "Select listener questions from the inbox",
+          "C": "Edit the audio intro",
+          "D": "Reserve recording equipment"
+        },
+        "correct_option": "B",
+        "explanation": "Elena hỏi Marco: 'can you pull the top five listener questions from our inbox?'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "audio_start_ms": 1188000,
+    "audio_end_ms": 1258000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (CA): Ms. Park, our freight invoice from Pacific Rim Shipping looks twelve hundred dollars higher than usual.\nW (US): Let me see that. Ah, look at line four—they applied an expedited air surcharge by mistake. We booked standard ocean freight.\nM (CA): Good catch. Should I hold payment until they issue a corrected invoice?\nW (US): Yes. I'll call their billing supervisor right now so it doesn't delay our customs release.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 53,
+        "content": "What did the man notice about the invoice?",
+        "options": {
+          "A": "The due date was incorrect",
+          "B": "The total charge was higher than expected",
+          "C": "Several items were missing from the list",
+          "D": "The tax rate had doubled"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam thấy hóa đơn cao hơn bình thường 1.200 USD ('twelve hundred dollars higher than usual').",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 54,
+        "content": "What caused the billing discrepancy?",
+        "options": {
+          "A": "A currency conversion error",
+          "B": "Extra warehouse storage days",
+          "C": "An unintended air-freight surcharge",
+          "D": "A duplicate order submission"
+        },
+        "correct_option": "C",
+        "explanation": "Người nữ phát hiện dòng 4 tính nhầm phụ phí vận chuyển hàng không nhanh ('expedited air surcharge by mistake').",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 55,
+        "content": "Why does the woman want to contact the billing supervisor immediately?",
+        "options": {
+          "A": "To avoid delaying customs clearance",
+          "B": "To cancel the entire contract",
+          "C": "To request an early-payment discount",
+          "D": "To upgrade future shipments"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối: 'so it doesn't delay our customs release' = tránh chậm thông quan.",
+        "skill_tags": ["part3_purpose"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "audio_start_ms": 1261000,
+    "audio_end_ms": 1332000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (US): Dr. Patel, the waiting room is almost full, and Mrs. Holloway called to say she'll be fifteen minutes late for her dental cleaning.\nM (UK): Thanks for letting me know. Actually, Mr. Gomez is already here early for his two-thirty checkup.\nW (US): You mean we should swap their slots?\nM (UK): Exactly. Bring Mr. Gomez into Exam Room 2 now, and I'll see Mrs. Holloway right after.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 56,
+        "content": "Where do the speakers work?",
+        "options": {
+          "A": "At an optical store",
+          "B": "At a dental clinic",
+          "C": "At a pharmacy",
+          "D": "At a fitness center"
+        },
+        "correct_option": "B",
+        "explanation": "Từ khóa 'Dr. Patel', 'waiting room', 'dental cleaning', 'Exam Room 2' → phòng khám nha khoa.",
+        "skill_tags": ["part3_location"]
+      },
+      {
+        "question_number": 57,
+        "content": "What does the woman mean when she asks, 'You mean we should swap their slots?'",
+        "options": {
+          "A": "She wants to cancel Mrs. Holloway's appointment",
+          "B": "She is confirming a plan to exchange two patients' appointment times",
+          "C": "She thinks the clinic needs more exam rooms",
+          "D": "She is worried Mr. Gomez will wait too long"
+        },
+        "correct_option": "B",
+        "explanation": "Câu hỏi ý định người nói: cô ấy xác nhận việc đổi khung giờ giữa bà Holloway (đến trễ) và ông Gomez (đến sớm).",
+        "skill_tags": ["part3_speaker_intent"]
+      },
+      {
+        "question_number": 58,
+        "content": "What will happen next?",
+        "options": {
+          "A": "Mr. Gomez will be escorted to Exam Room 2",
+          "B": "The doctor will take an early lunch",
+          "C": "Mrs. Holloway will reschedule for Friday",
+          "D": "Another hygienist will be called in"
+        },
+        "correct_option": "A",
+        "explanation": "Bác sĩ nói: 'Bring Mr. Gomez into Exam Room 2 now.'",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "audio_start_ms": 1335000,
+    "audio_end_ms": 1408000,
+    "speaker_count": 2,
+    "has_graphic": true,
+    "transcript": "M (US): Hi, I'd like to upgrade my gym membership so I can use the heated lap pool on weekday evenings.\nW (CA): Sure! You're currently on our Basic tier. Our Plus tier covers group yoga and spin classes, but pool access starts at the next level up.\nM (US): Does that tier also include guest passes?\nW (CA): Yes, two free guest passes every month. If you sign up today, we waive the thirty-dollar activation fee.",
+    "passages": [
+      {
+        "type": "table",
+        "doc_type": "schedule",
+        "title": "Kinetic Club — Monthly Membership Tiers",
+        "content": "<table class=\"toeic-table\"><thead><tr><th>Tier</th><th>Monthly Fee</th><th>Key Benefits</th></tr></thead><tbody><tr><td>Basic</td><td>$39</td><td>Cardio &amp; weights floor</td></tr><tr><td>Plus</td><td>$59</td><td>Basic + Group studio classes</td></tr><tr><td>Premier</td><td>$79</td><td>Plus + Heated pool &amp; 2 guest passes</td></tr><tr><td>Executive</td><td>$110</td><td>Premier + Personal locker &amp; sauna</td></tr></tbody></table>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 59,
+        "content": "Why does the man want to change his membership?",
+        "options": {
+          "A": "He wants a dedicated personal locker",
+          "B": "He wants access to the swimming pool",
+          "C": "He wants to lower his monthly payment",
+          "D": "He is relocating to another neighborhood"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nói: 'so I can use the heated lap pool on weekday evenings'.",
+        "skill_tags": ["part3_purpose"]
+      },
+      {
+        "question_number": 60,
+        "content": "Look at the graphic. Which tier will the man most likely choose?",
+        "options": { "A": "Basic ($39)", "B": "Plus ($59)", "C": "Premier ($79)", "D": "Executive ($110)" },
+        "correct_option": "C",
+        "explanation": "Bậc ngay trên Plus bắt đầu có hồ bơi và 2 vé khách mỗi tháng trong bảng là Premier ($79).",
+        "skill_tags": ["part3_graphic_lookup"]
+      },
+      {
+        "question_number": 61,
+        "content": "What incentive does the woman mention for signing up today?",
+        "options": {
+          "A": "One free month of membership",
+          "B": "A complimentary gym bag",
+          "C": "Waiving the activation fee",
+          "D": "A free personal training session"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối: 'we waive the thirty-dollar activation fee' = miễn phí kích hoạt.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 11,
+    "audio_start_ms": 1411000,
+    "audio_end_ms": 1480000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "W (UK): David, have the solar panels for the municipal library roof passed the structural inspection?\nM (AU): Almost. The city engineer approved the mounting brackets, but she asked us to relocate the inverter box inside the utility room to shield it from salt air.\nW (UK): Makes sense, since the library is only two blocks from the bay. Will that push back our Friday handover?\nM (AU): No, my crew can move the wiring tomorrow morning in under three hours.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 62,
+        "content": "What project are the speakers working on?",
+        "options": {
+          "A": "Renovating a library reading room",
+          "B": "Installing rooftop solar panels",
+          "C": "Expanding a city parking garage",
+          "D": "Repairing coastal seawalls"
+        },
+        "correct_option": "B",
+        "explanation": "Người nữ hỏi về 'the solar panels for the municipal library roof'.",
+        "skill_tags": ["part3_main_topic"]
+      },
+      {
+        "question_number": 63,
+        "content": "Why did the city engineer ask to move the inverter box?",
+        "options": {
+          "A": "To reduce electrical noise",
+          "B": "To protect it from salty coastal air",
+          "C": "To make room for air-conditioning ducts",
+          "D": "To comply with fire-exit width rules"
+        },
+        "correct_option": "B",
+        "explanation": "Kỹ sư yêu cầu dời vào phòng kỹ thuật 'to shield it from salt air'.",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 64,
+        "content": "What does the man say about the Friday deadline?",
+        "options": {
+          "A": "It will be delayed by two days",
+          "B": "It remains on schedule",
+          "C": "It depends on an extra permit",
+          "D": "It was already moved to Monday"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam khẳng định 'No' (không bị trễ) vì đội có thể đi lại dây trong dưới 3 giờ sáng mai.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 12,
+    "audio_start_ms": 1483000,
+    "audio_end_ms": 1554000,
+    "speaker_count": 3,
+    "has_graphic": false,
+    "transcript": "W1 (CA): Before we wrap up our retail review, how did the pop-up kiosk at Union Station perform this week?\nM (US): Foot traffic was huge during the evening commute, and we sold out of travel mugs by Wednesday.\nW2 (AU): True, though our payment terminal kept dropping Wi-Fi near the north concourse, which slowed down checkout lines.\nW1 (CA): Good to know. Let's bring a cellular hotspot backup next week, and double our travel mug inventory.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 65,
+        "content": "What item sold out quickly at the pop-up kiosk?",
+        "options": {
+          "A": "Canvas tote bags",
+          "B": "Travel mugs",
+          "C": "Coffee beans",
+          "D": "Gift cards"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nói: 'we sold out of travel mugs by Wednesday.'",
+        "skill_tags": ["part3_three_speakers", "part3_detail"]
+      },
+      {
+        "question_number": 66,
+        "content": "What issue does the second woman report?",
+        "options": {
+          "A": "The kiosk lighting was too dim",
+          "B": "The payment device lost its internet connection",
+          "C": "Station staff changed their opening hours",
+          "D": "Display shelves arrived damaged"
+        },
+        "correct_option": "B",
+        "explanation": "W2 báo máy thanh toán 'kept dropping Wi-Fi near the north concourse'.",
+        "skill_tags": ["part3_problem"]
+      },
+      {
+        "question_number": 67,
+        "content": "What solution does the first woman propose for next week?",
+        "options": {
+          "A": "Accepting cash payments only",
+          "B": "Moving the kiosk to the south exit",
+          "C": "Using a backup cellular hotspot and doubling mug stock",
+          "D": "Hiring two additional cashiers"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối W1 đề xuất mang theo bộ phát 4G dự phòng và nhân đôi lượng bình giữ nhiệt.",
+        "skill_tags": ["part3_next_action"]
+      }
+    ]
+  },
+  {
+    "order_index": 13,
+    "audio_start_ms": 1557000,
+    "audio_end_ms": 1628000,
+    "speaker_count": 2,
+    "has_graphic": false,
+    "transcript": "M (UK): Excuse me, is the photography exhibition in the West Wing open to the public today?\nW (US): It opens to general visitors tomorrow at ten. Today is a preview for museum members and press.\nM (UK): Oh, I actually renewed my annual membership online last night, though I don't have the physical card yet.\nW (US): No problem at all! Just show me your confirmation email and a photo ID, and I'll print a temporary pass for you.",
+    "passages": [],
+    "questions": [
+      {
+        "question_number": 68,
+        "content": "Why is the exhibition restricted today?",
+        "options": {
+          "A": "Curators are still hanging framed prints",
+          "B": "It is reserved for members and journalists",
+          "C": "A private school group booked the gallery",
+          "D": "The lighting system is being calibrated"
+        },
+        "correct_option": "B",
+        "explanation": "Nhân viên nói: 'Today is a preview for museum members and press.'",
+        "skill_tags": ["part3_reason"]
+      },
+      {
+        "question_number": 69,
+        "content": "What did the man do last night?",
+        "options": {
+          "A": "Bought a gallery catalog",
+          "B": "Renewed his museum membership",
+          "C": "Applied for a press badge",
+          "D": "Lost his wallet on the subway"
+        },
+        "correct_option": "B",
+        "explanation": "Người nam nói: 'I actually renewed my annual membership online last night.'",
+        "skill_tags": ["part3_detail"]
+      },
+      {
+        "question_number": 70,
+        "content": "What must the man show to get a temporary pass?",
+        "options": {
+          "A": "A confirmation email and photo ID",
+          "B": "A bank statement and utility bill",
+          "C": "His expired membership card",
+          "D": "A printed ticket barcode"
+        },
+        "correct_option": "A",
+        "explanation": "Nhân viên yêu cầu: 'show me your confirmation email and a photo ID'.",
+        "skill_tags": ["part3_detail"]
+      }
+    ]
+  }
+]

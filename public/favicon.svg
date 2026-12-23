@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <!-- Archival Deep Ink Emblem Base -->
+    <rect x="2" y="2" width="44" height="44" rx="11" fill="#111E1A" />
+    <rect x="4.5" y="4.5" width="39" height="39" rx="8.5" stroke="#F7F4EE" stroke-opacity="0.16" stroke-width="1.2" />
+
+    <!-- Stylized 'L' Spine & Base (Editorial Booklet) -->
+    <path
+        d="M14 13.5V31.5C14 33.1569 15.3431 34.5 17 34.5H34.5"
+        stroke="#F7F4EE"
+        stroke-width="3.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+
+    <!-- Three Ascending Acoustic / Score Progression Bars -->
+    <rect x="19.5" y="24" width="3.6" height="6.5" rx="1.8" fill="#24A98B" />
+    <rect x="25.2" y="19.5" width="3.6" height="11" rx="1.8" fill="#E5A93B" />
+    <rect x="30.9" y="14.5" width="3.6" height="16" rx="1.8" fill="#E0532C" />
+
+    <!-- OMR Target Apex Dot (990 Seal) -->
+    <circle cx="32.7" cy="10.8" r="2.2" fill="#F7F4EE" />
+</svg>

@@ -1,0 +1,167 @@
+<script setup lang="ts">
+import { Link } from '@inertiajs/vue3';
+import { ArrowRight, Award, Headphones, BookOpen } from 'lucide-vue-next';
+import { computed, ref } from 'vue';
+import PublicLayout from '@/layouts/PublicLayout.vue';
+
+const props = defineProps<{
+    listeningTable: number[];
+    readingTable: number[];
+}>();
+
+const listeningCorrect = ref(78);
+const readingCorrect = ref(74);
+
+const listeningScore = computed(() => props.listeningTable[listeningCorrect.value] ?? 5);
+const readingScore = computed(() => props.readingTable[readingCorrect.value] ?? 5);
+const totalScore = computed(() => listeningScore.value + readingScore.value);
+
+const cefrBand = computed(() => {
+    const t = totalScore.value;
+    if (t >= 945) return { code: 'C1', label: 'Thông thạo chuyên sâu (Advanced)' };
+    if (t >= 785) return { code: 'B2', label: 'Sử dụng độc lập tốt (Upper-Intermediate)' };
+    if (t >= 550) return { code: 'B1', label: 'Giao tiếp công việc cơ bản (Intermediate)' };
+    if (t >= 225) return { code: 'A2', label: 'Sơ cấp (Elementary)' };
+    return { code: 'A1', label: 'Mới bắt đầu (Beginner)' };
+});
+</script>
+
+<template>
+    <PublicLayout>
+        <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
+            <div class="mx-auto max-w-5xl px-4 sm:px-6 py-12">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C84B28]">
+                    CÔNG CỤ QUY ĐỔI CHUẨN ETS
+                </span>
+                <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-2">
+                    Bảng Quy Đổi Điểm TOEIC (10–990)
+                </h1>
+                <p class="text-[#34443E] mt-2 max-w-2xl">
+                    Kéo thanh trượt số câu đúng Listening &amp; Reading để xem ngay điểm quy đổi thực tế theo đường cong
+                    chuẩn hóa (không nhân tuyến tính 5 điểm/câu).
+                </p>
+
+                <!-- Interactive Score Instrument -->
+                <div
+                    class="mt-8 grid grid-cols-1 lg:grid-cols-12 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] shadow-[6px_6px_0_#14231F] overflow-hidden"
+                >
+                    <div class="lg:col-span-7 p-6 sm:p-8 space-y-6">
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <label class="flex items-center gap-2 font-semibold text-sm">
+                                    <Headphones class="w-4 h-4 text-[#156153]" />
+                                    Listening đúng (0–100 câu)
+                                </label>
+                                <span class="font-mono text-lg font-bold text-[#156153]">
+                                    {{ listeningCorrect }} câu → {{ listeningScore }} điểm
+                                </span>
+                            </div>
+                            <input
+                                v-model.number="listeningCorrect"
+                                type="range"
+                                min="0"
+                                max="100"
+                                class="w-full accent-[#156153] cursor-pointer"
+                            />
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <label class="flex items-center gap-2 font-semibold text-sm">
+                                    <BookOpen class="w-4 h-4 text-[#C84B28]" />
+                                    Reading đúng (0–100 câu)
+                                </label>
+                                <span class="font-mono text-lg font-bold text-[#C84B28]">
+                                    {{ readingCorrect }} câu → {{ readingScore }} điểm
+                                </span>
+                            </div>
+                            <input
+                                v-model.number="readingCorrect"
+                                type="range"
+                                min="0"
+                                max="100"
+                                class="w-full accent-[#C84B28] cursor-pointer"
+                            />
+                        </div>
+
+                        <div class="pt-4 border-t border-[#DBD3C5] flex flex-wrap items-center justify-between gap-3">
+                            <div class="text-xs text-[#34443E]">
+                                Tổng số câu đúng: <strong class="font-mono text-[#14231F]">{{ listeningCorrect + readingCorrect }} / 200</strong>
+                            </div>
+                            <Link href="/de-thi-toeic" class="btn-stamp btn-stamp-primary px-4 py-2 text-xs font-mono uppercase">
+                                Thi thử đo điểm thật
+                                <ArrowRight class="w-3.5 h-3.5" />
+                            </Link>
+                        </div>
+                    </div>
+
+                    <div
+                        class="lg:col-span-5 bg-[#14231F] text-[#F7F4EE] p-6 sm:p-8 flex flex-col justify-between gap-6"
+                    >
+                        <div class="flex items-center justify-between font-mono text-xs text-[#C9C1B2]">
+                            <span>TỔNG ĐIỂM DỰ KIẾN</span>
+                            <Award class="w-4 h-4 text-[#C98A1A]" />
+                        </div>
+
+                        <div>
+                            <div class="font-mono text-6xl font-bold tracking-tight text-[#FFFDF9] tabular-nums">
+                                {{ totalScore }}
+                            </div>
+                            <div class="font-mono text-xs text-[#C9C1B2] mt-1">TRÊN THANG TỐI ĐA 990 ĐIỂM</div>
+                        </div>
+
+                        <div class="p-3.5 rounded-[4px] bg-white/8 border border-white/15 space-y-1">
+                            <div class="font-mono text-xs font-bold text-[#FBF2DE]">
+                                TƯƠNG ĐƯƠNG CEFR {{ cefrBand.code }}
+                            </div>
+                            <div class="text-xs text-[#D8D1C4]">{{ cefrBand.label }}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Lookup Ledger -->
+        <section class="mx-auto max-w-5xl px-4 sm:px-6 pt-12">
+            <h2 class="font-serif text-2xl font-bold mb-4">Bảng tra cứu chi tiết từng mốc câu đúng</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] overflow-hidden">
+                    <table class="w-full text-xs font-mono">
+                        <thead class="bg-[#14231F] text-[#FFFDF9]">
+                            <tr>
+                                <th class="py-2.5 px-3 text-left">Số câu đúng</th>
+                                <th class="py-2.5 px-3 text-right">Listening</th>
+                                <th class="py-2.5 px-3 text-right">Reading</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[#DBD3C5]">
+                            <tr v-for="i in 51" :key="i - 1" class="even:bg-[#F7F4EE]">
+                                <td class="py-1.5 px-3 font-semibold">{{ i - 1 }} câu</td>
+                                <td class="py-1.5 px-3 text-right text-[#156153] font-bold">{{ listeningTable[i - 1] }}</td>
+                                <td class="py-1.5 px-3 text-right text-[#C84B28] font-bold">{{ readingTable[i - 1] }}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[4px] overflow-hidden">
+                    <table class="w-full text-xs font-mono">
+                        <thead class="bg-[#14231F] text-[#FFFDF9]">
+                            <tr>
+                                <th class="py-2.5 px-3 text-left">Số câu đúng</th>
+                                <th class="py-2.5 px-3 text-right">Listening</th>
+                                <th class="py-2.5 px-3 text-right">Reading</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[#DBD3C5]">
+                            <tr v-for="i in 50" :key="i + 50" class="even:bg-[#F7F4EE]">
+                                <td class="py-1.5 px-3 font-semibold">{{ i + 50 }} câu</td>
+                                <td class="py-1.5 px-3 text-right text-[#156153] font-bold">{{ listeningTable[i + 50] }}</td>
+                                <td class="py-1.5 px-3 text-right text-[#C84B28] font-bold">{{ readingTable[i + 50] }}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </PublicLayout>
+</template>

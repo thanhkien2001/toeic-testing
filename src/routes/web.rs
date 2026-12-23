@@ -1,0 +1,56 @@
+use laravel::auth::Authenticate;
+use laravel::head::{Head, Robots};
+use laravel::prelude::*;
+
+use crate::http::handlers::{admin_tests, attempts, auth, home, practice, results, seo, tests};
+
+pub fn routes(route: &mut Router) {
+    // Public SEO routes
+    route.get("/", home::show);
+    route.get("/de-thi-toeic", tests::index);
+    route.get("/de-thi-toeic/{test}", tests::show);
+    route.get("/luyen-tap/part-{part}", practice::show_part);
+    route.get("/huong-dan/cach-tinh-diem-toeic", practice::score_calculator);
+
+    // Technical SEO endpoints
+    route.get("/robots.txt", seo::robots);
+    route.get("/sitemap.xml", seo::sitemap);
+
+    // Auth routes
+    route.get("/login", auth::show_login);
+    route.post("/login", auth::login);
+    route.get("/register", auth::show_register);
+    route.post("/register", auth::register);
+    route.post("/logout", auth::logout);
+
+    // Exam & Attempt flows (supports both authenticated users & signed guest cookies)
+    route.post("/de-thi-toeic/{test}/start", attempts::store);
+    route.get("/attempts/{user_attempt}", attempts::show);
+    route.patch("/attempts/{user_attempt}/progress", attempts::update_progress);
+    route.post("/attempts/{user_attempt}/submit", attempts::submit);
+    route.get("/ket-qua/{user_attempt}", results::show);
+
+    // Authenticated user area
+    route
+        .middleware(Authenticate)
+        .with_head(Head::new().robots([Robots::NoIndex, Robots::NoFollow]))
+        .group(|route| {
+            route.get("/tai-khoan/lich-su", auth::history);
+        });
+
+    // Admin & AI Review studio
+    route
+        .middleware(Authenticate)
+        .with_head(Head::new().robots([Robots::NoIndex, Robots::NoFollow]))
+        .prefix("/admin")
+        .group(|route| {
+            route.get("/tests", admin_tests::index);
+            route.post("/tests/generate", admin_tests::generate);
+            route.post("/tests/import", admin_tests::import);
+            route.get("/tests/{test}/review", admin_tests::review);
+            route.post("/tests/{test}/publish", admin_tests::publish_test);
+            route.get("/ai-runs/{ai_generation_run}/status", admin_tests::run_status);
+        });
+
+    route.fallback(async || laravel::abort(404));
+}

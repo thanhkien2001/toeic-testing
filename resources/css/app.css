@@ -1,0 +1,360 @@
+@import "tailwindcss";
+
+@theme {
+    --font-serif: "Bricolage Grotesque", "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --color-paper: #f7f4ee;
+    --color-sheet: #fffdf9;
+    --color-ledger: #efeae0;
+    --color-ink: #111e1a;
+    --color-ink-muted: #34443e;
+    --color-rule: #cfc6b6;
+    --color-stamp: #c84b28;
+    --color-stamp-dark: #a63a1b;
+    --color-teal: #11574a;
+    --color-teal-soft: #e0f0eb;
+    --color-ochre: #b87a10;
+    --color-ochre-soft: #fbf0d6;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--color-paper);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        font-weight: 500;
+        -webkit-font-smoothing: auto;
+        -moz-osx-font-smoothing: auto;
+        text-rendering: optimizeLegibility;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--color-ink);
+    }
+
+    p,
+    li,
+    span,
+    label,
+    input,
+    select,
+    button {
+        font-weight: inherit;
+    }
+
+    code,
+    pre,
+    .font-mono {
+        font-weight: 600;
+    }
+}
+
+/* Architectural paper grid background */
+.bg-paper-grid {
+    background-color: var(--color-paper);
+    background-image:
+        linear-gradient(to right, rgba(17, 30, 26, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 30, 26, 0.05) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+/* Signature tactile ink-stamp buttons */
+.btn-stamp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 4px;
+    border: 1.5px solid var(--color-ink);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    transition:
+        transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        background-color 140ms ease,
+        color 140ms ease;
+    box-shadow: 3px 3px 0 var(--color-ink);
+    cursor: pointer;
+}
+
+.btn-stamp:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 var(--color-ink);
+}
+
+.btn-stamp:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.btn-stamp:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.btn-stamp-primary {
+    background-color: var(--color-stamp);
+    color: #fffdf9;
+}
+
+.btn-stamp-primary:hover:not(:disabled) {
+    background-color: var(--color-stamp-dark);
+}
+
+.btn-stamp-ink {
+    background-color: var(--color-ink);
+    color: #fffdf9;
+}
+
+.btn-stamp-ink:hover:not(:disabled) {
+    background-color: #1e342e;
+}
+
+.btn-stamp-teal {
+    background-color: var(--color-teal);
+    color: #fffdf9;
+}
+
+.btn-stamp-teal:hover:not(:disabled) {
+    background-color: #0c453a;
+}
+
+.btn-stamp-paper {
+    background-color: var(--color-sheet);
+    color: var(--color-ink);
+}
+
+.btn-stamp-paper:hover:not(:disabled) {
+    background-color: var(--color-ledger);
+}
+
+/* Archival exam dossier card */
+.dossier-card {
+    position: relative;
+    background-color: var(--color-sheet);
+    border: 1.5px solid var(--color-ink);
+    border-radius: 5px;
+    box-shadow: 4px 4px 0 rgba(17, 30, 26, 0.14);
+    transition:
+        transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.dossier-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--color-ink);
+}
+
+/* Paper seal tag */
+.seal-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border: 1.5px solid currentColor;
+    border-radius: 3px;
+}
+
+/* OMR optical bubble button */
+.omr-bubble {
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 9999px;
+    border: 2px solid var(--color-ink);
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 120ms ease;
+    background-color: var(--color-sheet);
+    color: var(--color-ink);
+}
+
+.omr-bubble-selected {
+    background-color: var(--color-teal);
+    border-color: var(--color-teal);
+    color: #fffdf9;
+    box-shadow: inset 0 0 0 2px #fffdf9;
+}
+
+.omr-bubble-correct {
+    background-color: var(--color-teal);
+    border-color: var(--color-teal);
+    color: #fffdf9;
+}
+
+.omr-bubble-wrong {
+    background-color: var(--color-stamp);
+    border-color: var(--color-stamp);
+    color: #fffdf9;
+}
+
+/* Editorial reading passages (Part 3/4/6/7) */
+.toeic-prose {
+    font-size: 0.98rem;
+    font-weight: 500;
+    line-height: 1.78;
+    color: var(--color-ink);
+}
+
+.toeic-prose p {
+    margin-bottom: 0.9rem;
+}
+
+.toeic-prose p:last-child {
+    margin-bottom: 0;
+}
+
+.toeic-prose strong,
+.toeic-prose b {
+    font-weight: 700;
+}
+
+.toeic-prose .doc-header {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.68;
+    padding: 0.9rem 1.05rem;
+    margin-bottom: 1rem;
+    background-color: var(--color-paper);
+    border: 1.5px solid var(--color-rule);
+    border-left: 3.5px solid var(--color-ink);
+}
+
+.toeic-prose .chat-msg,
+.toeic-prose .chat-msg-alt {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.7rem;
+    border: 1.5px solid var(--color-rule);
+    border-radius: 4px;
+    background-color: var(--color-paper);
+    font-weight: 500;
+}
+
+.toeic-prose .chat-msg-alt {
+    background-color: var(--color-teal-soft);
+    border-color: rgba(17, 87, 74, 0.32);
+    margin-left: 1.25rem;
+}
+
+.toeic-prose .sender {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--color-teal);
+    margin-bottom: 0.2rem;
+}
+
+.toeic-prose table.toeic-table,
+.toeic-prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin: 0.5rem 0;
+}
+
+.toeic-prose th {
+    background-color: var(--color-ink);
+    color: #fffdf9;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    border: 1.5px solid var(--color-ink);
+}
+
+.toeic-prose td {
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--color-rule);
+}
+
+.toeic-prose tbody tr:nth-child(even) {
+    background-color: var(--color-paper);
+}
+
+/* Passage interactive blank marker & highlight */
+.part6-blank-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.08rem 0.5rem;
+    margin: 0 0.15rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 1.5px solid var(--color-ochre);
+    background-color: var(--color-ochre-soft);
+    color: var(--color-ink);
+    border-radius: 3px;
+    cursor: pointer;
+    vertical-align: baseline;
+}
+
+.part6-blank-pill.answered {
+    border-color: var(--color-teal);
+    background-color: var(--color-teal-soft);
+    color: var(--color-teal);
+}
+
+.part7-insert-tag {
+    display: inline-block;
+    padding: 0 0.38rem;
+    margin: 0 0.15rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    border: 1.5px dashed var(--color-stamp);
+    color: var(--color-stamp);
+    background-color: rgba(200, 75, 40, 0.1);
+    border-radius: 2px;
+}
+
+mark.exam-highlight {
+    background-color: #fde68a;
+    color: var(--color-ink);
+    padding: 0 2px;
+    border-radius: 2px;
+}
+
+/* Thin bespoke scrollbars for split-screen exam panes */
+.exam-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.exam-scroll::-webkit-scrollbar-track {
+    background: var(--color-paper);
+}
+
+.exam-scroll::-webkit-scrollbar-thumb {
+    background: #b9af9d;
+    border-radius: 3px;
+}
+
+.exam-scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--color-ink-muted);
+}

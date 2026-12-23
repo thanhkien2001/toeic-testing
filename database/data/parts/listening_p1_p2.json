@@ -1,0 +1,353 @@
+{
+  "part1": [
+    {
+      "question_number": 1,
+      "image_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 45000,
+      "audio_end_ms": 67000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) They are stacking chairs against the wall.\n(B) Several colleagues are reviewing materials around a table.\n(C) A presenter is adjusting a ceiling projector.\n(D) The conference room is completely empty.",
+      "explanation": "Trong ảnh, nhiều đồng nghiệp đang ngồi quanh bàn trao đổi và xem tài liệu ('reviewing materials around a table').",
+      "skill_tags": ["part1_group_action"]
+    },
+    {
+      "question_number": 2,
+      "image_url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 68000,
+      "audio_end_ms": 90000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) People are seated near a whiteboard during a discussion.\n(B) A man is wiping down a glass window.\n(C) Notebooks are being loaded into a cardboard box.\n(D) Everyone is standing in line by the entrance.",
+      "explanation": "Mọi người đang ngồi họp gần bảng trắng ('seated near a whiteboard during a discussion'). (C) bẫy thì bị động 'being loaded'.",
+      "skill_tags": ["part1_office_meeting"]
+    },
+    {
+      "question_number": 3,
+      "image_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 91000,
+      "audio_end_ms": 113000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "D",
+      "transcript": "(A) A driver is parking a delivery van outdoors.\n(B) Workers are sweeping the loading dock floor.\n(C) Boxes have been scattered across the walkway.\n(D) Cartons are neatly stacked on high storage racks.",
+      "explanation": "Tranh chỉ có vật thể trong kho hàng: các thùng carton được xếp gọn trên kệ cao ('neatly stacked on high storage racks').",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 4,
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 114000,
+      "audio_end_ms": 136000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "C",
+      "transcript": "(A) A customer is paying at a cash register.\n(B) Menus are taped to a brick wall.\n(C) Cups of coffee have been arranged on a wooden table.\n(D) A server is clearing empty dishes from a counter.",
+      "explanation": "Các tách cà phê được bày trên mặt bàn gỗ ('arranged on a wooden table'). Các phương án khác nhắc đến người không xuất hiện.",
+      "skill_tags": ["part1_objects_state"]
+    },
+    {
+      "question_number": 5,
+      "image_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 137000,
+      "audio_end_ms": 159000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "B",
+      "transcript": "(A) A technician is replacing a light bulb overhead.\n(B) Employees are working at computers in an open office.\n(C) Files are falling off a narrow shelf.\n(D) Potted plants are lined up along a sidewalk.",
+      "explanation": "Các nhân viên đang làm việc trên máy tính trong không gian văn phòng mở ('working at computers in an open office').",
+      "skill_tags": ["part1_person_action"]
+    },
+    {
+      "question_number": 6,
+      "image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=960&q=80",
+      "audio_start_ms": 160000,
+      "audio_end_ms": 182000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "", "D": "" },
+      "correct_option": "A",
+      "transcript": "(A) Chairs are positioned around a long table in a bright room.\n(B) Blinds have been pulled completely shut.\n(C) Rugs are being rolled up for cleaning.\n(D) A chandelier hangs directly over a reception desk.",
+      "explanation": "Ghế được sắp xung quanh bàn dài trong phòng họp nhiều ánh sáng ('positioned around a long table in a bright room').",
+      "skill_tags": ["part1_interior_scene"]
+    }
+  ],
+  "part2": [
+    {
+      "question_number": 7,
+      "audio_start_ms": 215000,
+      "audio_end_ms": 231000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Where should I store the extra brochure boxes?\n(A) On the top shelf in the supply closet.\n(B) About two hundred copies.\n(C) Yes, the designer sent the final proof.",
+      "explanation": "Câu hỏi 'Where' hỏi vị trí → chọn (A) 'On the top shelf in the supply closet'.",
+      "skill_tags": ["part2_wh_where"]
+    },
+    {
+      "question_number": 8,
+      "audio_start_ms": 232000,
+      "audio_end_ms": 248000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Has the regional director approved the Q3 travel budget?\n(A) A direct flight to Osaka.\n(B) In the accounting office.\n(C) She asked to review the revised figures first.",
+      "explanation": "Câu trả lời gián tiếp: thay vì Yes/No, người nói cho biết giám đốc muốn xem lại số liệu sửa đổi trước.",
+      "skill_tags": ["part2_indirect_response"]
+    },
+    {
+      "question_number": 9,
+      "audio_start_ms": 249000,
+      "audio_end_ms": 265000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: When does the shuttle bus to the airport leave?\n(A) At Terminal 2.\n(B) Every twenty minutes from the north entrance.\n(C) No, I took a taxi instead.",
+      "explanation": "Câu hỏi 'When' về tần suất/thời gian khởi hành → chọn (B) 'Every twenty minutes'.",
+      "skill_tags": ["part2_wh_when"]
+    },
+    {
+      "question_number": 10,
+      "audio_start_ms": 266000,
+      "audio_end_ms": 282000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who is leading the software onboarding session tomorrow?\n(A) Kenji from the IT department.\n(B) Yes, I signed up online.\n(C) In Conference Room B.",
+      "explanation": "Câu hỏi 'Who' hỏi người phụ trách → chọn (A) chỉ tên và phòng ban.",
+      "skill_tags": ["part2_wh_who"]
+    },
+    {
+      "question_number": 11,
+      "audio_start_ms": 283000,
+      "audio_end_ms": 299000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Would you prefer to meet before lunch or around three?\n(A) The cafeteria serves soup today.\n(B) Yes, I met him last week.\n(C) Three o'clock works much better for me.",
+      "explanation": "Câu hỏi lựa chọn 'A or B' → chọn (C) chốt phương án 3 giờ.",
+      "skill_tags": ["part2_choice_question"]
+    },
+    {
+      "question_number": 12,
+      "audio_start_ms": 300000,
+      "audio_end_ms": 316000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Why was the morning shipment delayed at the warehouse?\n(A) By overnight courier.\n(B) One of the forklifts broke down.\n(C) That's a fair shipping rate.",
+      "explanation": "Câu hỏi 'Why' hỏi lý do chậm trễ → chọn (B) nêu nguyên nhân xe nâng bị hỏng.",
+      "skill_tags": ["part2_wh_why"]
+    },
+    {
+      "question_number": 13,
+      "audio_start_ms": 317000,
+      "audio_end_ms": 333000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Could you send me the updated client roster?\n(A) Sure, I'll attach it right now.\n(B) The client's office is downtown.\n(C) It cost forty dollars.",
+      "explanation": "Lời nhờ vả lịch sự 'Could you...' → đáp lại đồng ý (A) 'Sure, I'll attach it right now'.",
+      "skill_tags": ["part2_request"]
+    },
+    {
+      "question_number": 14,
+      "audio_start_ms": 334000,
+      "audio_end_ms": 350000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: How long will the lobby renovation take?\n(A) About twelve meters wide.\n(B) On the ground floor.\n(C) Roughly three weeks, if supplies arrive on time.",
+      "explanation": "'How long' hỏi khoảng thời gian → chọn (C) 'Roughly three weeks'. (A) là bẫy độ dài không gian.",
+      "skill_tags": ["part2_how_long"]
+    },
+    {
+      "question_number": 15,
+      "audio_start_ms": 351000,
+      "audio_end_ms": 367000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The air conditioning in the studio still feels warm.\n(A) A warm cup of tea, please.\n(B) Let me call building maintenance right away.\n(C) They filmed the ad yesterday.",
+      "explanation": "Câu trần thuật phàn nàn → phản hồi đưa ra hành động giải quyết (B). (A) bẫy lặp từ 'warm'.",
+      "skill_tags": ["part2_statement", "trap_word_repeat"]
+    },
+    {
+      "question_number": 16,
+      "audio_start_ms": 368000,
+      "audio_end_ms": 384000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: You checked the projector cables, didn't you?\n(A) Yes, both HDMI ports are working fine.\n(B) A paycheck arrives on Friday.\n(C) No, the project was postponed.",
+      "explanation": "Câu hỏi đuôi 'didn't you?' → xác nhận (A). (B) bẫy đồng âm 'checked/paycheck', (C) 'projector/project'.",
+      "skill_tags": ["part2_tag_question", "trap_similar_sound"]
+    },
+    {
+      "question_number": 17,
+      "audio_start_ms": 385000,
+      "audio_end_ms": 401000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: How did you hear about our architectural internship?\n(A) In the downtown branch.\n(B) Yes, I can hear you clearly.\n(C) My university career advisor recommended it.",
+      "explanation": "'How did you hear about...' hỏi nguồn thông tin → (C). (B) là bẫy lặp từ 'hear'.",
+      "skill_tags": ["part2_wh_how", "trap_word_repeat"]
+    },
+    {
+      "question_number": 18,
+      "audio_start_ms": 402000,
+      "audio_end_ms": 418000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Isn't the legal team reviewing the lease agreement today?\n(A) Every Tuesday morning.\n(B) Actually, they finished it yesterday afternoon.\n(C) A two-year rental contract.",
+      "explanation": "Câu hỏi phủ định 'Isn't...' → (B) đính chính bằng thông tin thực tế đã hoàn thành hôm qua.",
+      "skill_tags": ["part2_negative_question"]
+    },
+    {
+      "question_number": 19,
+      "audio_start_ms": 419000,
+      "audio_end_ms": 435000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Where can I pick up my visitor security badge?\n(A) The receptionist at the main desk has it.\n(B) I'll pack my bag tonight.\n(C) Between nine and five.",
+      "explanation": "Hỏi nơi nhận thẻ khách → (A). (B) bẫy âm gần giống 'badge/bag'.",
+      "skill_tags": ["part2_wh_where", "trap_similar_sound"]
+    },
+    {
+      "question_number": 20,
+      "audio_start_ms": 436000,
+      "audio_end_ms": 452000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Do we have enough toner cartridges for the color printer?\n(A) In bright blue and yellow.\n(B) Please print ten handouts.\n(C) I saw three unopened boxes in the cabinet.",
+      "explanation": "Câu trả lời gián tiếp cho câu hỏi Yes/No: thấy còn 3 hộp nguyên trong tủ nghĩa là đủ.",
+      "skill_tags": ["part2_indirect_response"]
+    },
+    {
+      "question_number": 21,
+      "audio_start_ms": 453000,
+      "audio_end_ms": 469000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Should we reserve a larger banquet hall for the awards dinner?\n(A) She won first prize.\n(B) Let's wait until Friday's RSVP count comes in.\n(C) Near the harbor.",
+      "explanation": "Câu hỏi đề xuất 'Should we...' → (B) phản hồi gián tiếp: chờ số lượng xác nhận tham dự thứ Sáu.",
+      "skill_tags": ["part2_indirect_response"]
+    },
+    {
+      "question_number": 22,
+      "audio_start_ms": 470000,
+      "audio_end_ms": 486000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: What time does Ms. Alvarez's train arrive from Madrid?\n(A) Her itinerary says 6:15 P.M.\n(B) She trained the new hires.\n(C) By platform four.",
+      "explanation": "Hỏi giờ tàu đến → (A). (B) bẫy đa nghĩa 'train' (tàu hỏa vs đào tạo).",
+      "skill_tags": ["part2_wh_when", "trap_homonym"]
+    },
+    {
+      "question_number": 23,
+      "audio_start_ms": 487000,
+      "audio_end_ms": 503000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Why don't we test the new packaging material on a small batch first?\n(A) A batch of fresh muffins.\n(B) Because the store closed early.\n(C) That sounds like a smart way to lower risk.",
+      "explanation": "'Why don't we...' là lời đề nghị (không phải hỏi lý do) → chọn (C) đồng tình với ý tưởng.",
+      "skill_tags": ["part2_suggestion"]
+    },
+    {
+      "question_number": 24,
+      "audio_start_ms": 504000,
+      "audio_end_ms": 520000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: How many technicians are attending the safety workshop?\n(A) For two full days.\n(B) Twelve have confirmed so far.\n(C) In the training annex.",
+      "explanation": "'How many' hỏi số lượng → chọn (B) 'Twelve have confirmed so far'.",
+      "skill_tags": ["part2_how_many"]
+    },
+    {
+      "question_number": 25,
+      "audio_start_ms": 521000,
+      "audio_end_ms": 537000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Who authorized the overtime hours for the weekend shift?\n(A) You'll need to ask the plant supervisor.\n(B) Yes, the shift starts at seven.\n(C) Over two hundred units.",
+      "explanation": "Câu trả lời gián tiếp 'Who...' bằng cách chuyển sang người biết thông tin ('ask the plant supervisor').",
+      "skill_tags": ["part2_indirect_response"]
+    },
+    {
+      "question_number": 26,
+      "audio_start_ms": 538000,
+      "audio_end_ms": 554000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: I can't get this barcode scanner to connect to the tablet.\n(A) A glass of water, thanks.\n(B) The pharmacy is down the street.\n(C) Have you tried restarting the Bluetooth settings?",
+      "explanation": "Câu trần thuật gặp sự cố kỹ thuật → (C) đưa ra cách khắc phục hợp lý.",
+      "skill_tags": ["part2_statement"]
+    },
+    {
+      "question_number": 27,
+      "audio_start_ms": 555000,
+      "audio_end_ms": 571000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: Which vendor offered the lowest quote for catering?\n(A) On the third floor patio.\n(B) Cedar Bistro beat everyone by ten percent.\n(C) Yes, vegetarian meals are included.",
+      "explanation": "'Which vendor' hỏi tên nhà cung cấp → chọn (B) nêu tên Cedar Bistro.",
+      "skill_tags": ["part2_wh_which"]
+    },
+    {
+      "question_number": 28,
+      "audio_start_ms": 572000,
+      "audio_end_ms": 588000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Are we still planning to launch the mobile app in October?\n(A) Unless quality testing uncovers major bugs.\n(B) I'll have lunch at noon.\n(C) Download it from our website.",
+      "explanation": "Trả lời gián tiếp bằng mệnh đề điều kiện 'Unless...' (trừ khi kiểm thử phát hiện lỗi lớn). (B) bẫy âm 'launch/lunch'.",
+      "skill_tags": ["part2_indirect_response", "trap_similar_sound"]
+    },
+    {
+      "question_number": 29,
+      "audio_start_ms": 589000,
+      "audio_end_ms": 605000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "C",
+      "transcript": "Q: Do you want a printed receipt or an emailed copy?\n(A) I received it yesterday.\n(B) At the customer service counter.\n(C) Paperless is fine, thanks.",
+      "explanation": "Câu hỏi lựa chọn bản in hay email → (C) 'Paperless is fine' = chọn bản email không cần giấy.",
+      "skill_tags": ["part2_choice_question"]
+    },
+    {
+      "question_number": 30,
+      "audio_start_ms": 606000,
+      "audio_end_ms": 622000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "B",
+      "transcript": "Q: The keynote speaker's flight just landed thirty minutes early.\n(A) Turn up the speaker volume.\n(B) Great, I'll let the driver know right away.\n(C) In the main exhibition hall.",
+      "explanation": "Thông báo diễn giả đến sớm → phản hồi hợp lý (B) báo cho tài xế đón ngay. (A) bẫy đa nghĩa 'speaker'.",
+      "skill_tags": ["part2_statement", "trap_homonym"]
+    },
+    {
+      "question_number": 31,
+      "audio_start_ms": 623000,
+      "audio_end_ms": 639000,
+      "content": null,
+      "options": { "A": "", "B": "", "C": "" },
+      "correct_option": "A",
+      "transcript": "Q: Shouldn't we notify subscribers before the scheduled server maintenance?\n(A) Marketing drafted a notice this morning.\n(B) The subscription lasts twelve months.\n(C) No, the server is in the basement.",
+      "explanation": "Câu hỏi 'Shouldn't we...' → đáp gián tiếp (A) rằng bộ phận Marketing đã soạn thông báo sáng nay.",
+      "skill_tags": ["part2_indirect_response"]
+    }
+  ]
+}

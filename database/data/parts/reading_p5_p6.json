@@ -1,0 +1,446 @@
+{
+  "part5": [
+    {
+      "question_number": 101,
+      "content": "All regional managers must submit their quarterly staffing forecasts _______ Friday at 5:00 P.M.",
+      "options": { "A": "by", "B": "until", "C": "since", "D": "between" },
+      "correct_option": "A",
+      "explanation": "'by + mốc thời gian' diễn tả hạn chót (trước hoặc muộn nhất là). 'until' dùng cho hành động kéo dài liên tục.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 102,
+      "content": "Following a thorough audit, the board praised the logistics division for its _______ improvement in on-time deliveries.",
+      "options": { "A": "remark", "B": "remarkably", "C": "remarkable", "D": "remarks" },
+      "correct_option": "C",
+      "explanation": "Trước danh từ 'improvement' cần một tính từ bổ nghĩa → chọn 'remarkable' (đáng chú ý).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 103,
+      "content": "Ms. Ortiz checked the exhibition hall twice _______ make sure every display monitor had power.",
+      "options": { "A": "so that", "B": "in order to", "C": "because of", "D": "even if" },
+      "correct_option": "B",
+      "explanation": "Sau chỗ trống là động từ nguyên mẫu 'make' chỉ mục đích → dùng 'in order to + V-inf'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 104,
+      "content": "Because the primary supplier raised resin prices, our procurement team is _______ alternative vendors in Malaysia.",
+      "options": { "A": "evaluating", "B": "evaluation", "C": "evaluative", "D": "evaluated" },
+      "correct_option": "A",
+      "explanation": "Cấu trúc thì hiện tại tiếp diễn chủ động 'is + V-ing' có tân ngữ 'alternative vendors' theo sau → 'evaluating'.",
+      "skill_tags": ["part5_verb_form"]
+    },
+    {
+      "question_number": 105,
+      "content": "Employees who complete the cybersecurity certification will receive a bonus on _______ next paycheck.",
+      "options": { "A": "they", "B": "them", "C": "their", "D": "theirs" },
+      "correct_option": "C",
+      "explanation": "Trước cụm danh từ 'next paycheck' cần tính từ sở hữu thay cho 'Employees' → chọn 'their'.",
+      "skill_tags": ["part5_pronoun"]
+    },
+    {
+      "question_number": 106,
+      "content": "_______ the heavy snowfall last night, all commuter trains on the North Line are operating on schedule.",
+      "options": { "A": "Although", "B": "Despite", "C": "Whereas", "D": "Unless" },
+      "correct_option": "B",
+      "explanation": "Theo sau là cụm danh từ 'the heavy snowfall last night' mang nghĩa nhượng bộ → chọn giới từ 'Despite'.",
+      "skill_tags": ["part5_preposition"]
+    },
+    {
+      "question_number": 107,
+      "content": "The redesigned battery pack is _______ lighter than the previous generation while holding twenty percent more charge.",
+      "options": { "A": "signify", "B": "significant", "C": "significantly", "D": "significance" },
+      "correct_option": "C",
+      "explanation": "Cần trạng từ bổ nghĩa cho tính từ so sánh hơn 'lighter' → chọn 'significantly' (đáng kể).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 108,
+      "content": "Please review the attached draft contract _______ and notify legal counsel of any discrepancies.",
+      "options": { "A": "caution", "B": "cautious", "C": "carefully", "D": "carefulness" },
+      "correct_option": "C",
+      "explanation": "Bổ nghĩa cho động từ 'review' cần trạng từ chỉ cách thức → chọn 'carefully'.",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 109,
+      "content": "The municipal museum _______ its historic east gallery after an eighteen-month restoration project.",
+      "options": { "A": "has reopened", "B": "reopening", "C": "to reopen", "D": "is reopen" },
+      "correct_option": "A",
+      "explanation": "Câu thiếu động từ chính chia thì phù hợp với chủ ngữ số ít 'The municipal museum' → chọn 'has reopened'.",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 110,
+      "content": "To reduce packaging waste, shoppers are encouraged to bring _______ bags when visiting our downtown market.",
+      "options": { "A": "reusable", "B": "reversible", "C": "removable", "D": "reachable" },
+      "correct_option": "A",
+      "explanation": "Nghĩa từ vựng phù hợp với ngữ cảnh giảm rác bao bì: 'reusable bags' (túi tái sử dụng).",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 111,
+      "content": "Mr. Takahashi will oversee the Osaka warehouse _______ a permanent operations director is appointed.",
+      "options": { "A": "until", "B": "during", "C": "within", "D": "across" },
+      "correct_option": "A",
+      "explanation": "Theo sau là mệnh đề đầy đủ 'a permanent operations director is appointed' → chọn liên từ 'until' (cho đến khi).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 112,
+      "content": "Any expense claim exceeding five hundred dollars requires written _______ from a department vice president.",
+      "options": { "A": "approve", "B": "approved", "C": "approval", "D": "approvingly" },
+      "correct_option": "C",
+      "explanation": "Sau tính từ 'written' cần danh từ làm tân ngữ cho 'requires' → 'written approval' (sự phê duyệt bằng văn bản).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 113,
+      "content": "The software patch resolved the syncing bug _______ affected mobile devices running older operating systems.",
+      "options": { "A": "who", "B": "which", "C": "where", "D": "whose" },
+      "correct_option": "B",
+      "explanation": "Đại từ quan hệ thay cho danh từ chỉ vật 'the syncing bug' làm chủ ngữ mệnh đề quan hệ → chọn 'which'.",
+      "skill_tags": ["part5_relative_clause"]
+    },
+    {
+      "question_number": 114,
+      "content": "Customers may exchange unworn apparel within thirty days, _______ they present the original sales receipt.",
+      "options": { "A": "provided that", "B": "instead of", "C": "prior to", "D": "owing to" },
+      "correct_option": "A",
+      "explanation": "'provided that' = với điều kiện là (theo sau là mệnh đề 'they present...').",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 115,
+      "content": "A recent survey indicates that nearly eighty percent of commuters favor _______ evening bus service.",
+      "options": { "A": "extended", "B": "extendingly", "C": "extension", "D": "extend" },
+      "correct_option": "A",
+      "explanation": "Cần phân từ đóng vai trò tính từ bổ nghĩa cho 'evening bus service' → 'extended' (được kéo dài thêm giờ).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 116,
+      "content": "Should you require technical _______ while setting up your smart thermostat, our support desk is open 24 hours a day.",
+      "options": { "A": "assistant", "B": "assistance", "C": "assist", "D": "assisted" },
+      "correct_option": "B",
+      "explanation": "Cụm từ cố định 'technical assistance' (hỗ trợ kỹ thuật). 'assistant' là danh từ chỉ người (trợ lý).",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 117,
+      "content": "The keynote presentation was moved to Auditorium C because the original hall could not _______ all 400 guests.",
+      "options": { "A": "accommodate", "B": "accumulate", "C": "accomplish", "D": "accompany" },
+      "correct_option": "A",
+      "explanation": "'accommodate' = chứa được / đáp ứng đủ chỗ cho 400 khách.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 118,
+      "content": "By the time the courier arrived at the print shop, the staff _______ all twenty cartons of catalogs.",
+      "options": { "A": "had sealed", "B": "seal", "C": "will seal", "D": "have sealed" },
+      "correct_option": "A",
+      "explanation": "'By the time + quá khứ đơn' → mệnh đề chính chia quá khứ hoàn thành 'had sealed' (hành động xong trước).",
+      "skill_tags": ["part5_verb_tense"]
+    },
+    {
+      "question_number": 119,
+      "content": "Neither the marketing manager _______ the graphic designer anticipated how popular the summer campaign would become.",
+      "options": { "A": "or", "B": "nor", "C": "and", "D": "but" },
+      "correct_option": "B",
+      "explanation": "Cấu trúc liên từ tương quan chuẩn: 'Neither A nor B'.",
+      "skill_tags": ["part5_correlative"]
+    },
+    {
+      "question_number": 120,
+      "content": "All laboratory visitors must wear protective eyewear _______ inside the clean-room testing zone.",
+      "options": { "A": "while", "B": "during", "C": "among", "D": "beyond" },
+      "correct_option": "A",
+      "explanation": "Cấu trúc rút gọn mệnh đề trạng ngữ: 'while (they are) inside the clean-room testing zone'.",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 121,
+      "content": "The merger is expected to _______ Silverton Bank's presence across Southeast Asian commercial markets.",
+      "options": { "A": "strong", "B": "strength", "C": "strengthen", "D": "strongly" },
+      "correct_option": "C",
+      "explanation": "Sau 'expected to' cần động từ nguyên mẫu → chọn 'strengthen' (củng cố, tăng cường).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 122,
+      "content": "Tickets for the charity gala sold out within two hours, far _______ than the organizing committee predicted.",
+      "options": { "A": "fast", "B": "faster", "C": "fastest", "D": "fastness" },
+      "correct_option": "B",
+      "explanation": "Có từ nhấn mạnh 'far' và 'than' → dùng trạng từ so sánh hơn 'faster'.",
+      "skill_tags": ["part5_comparison"]
+    },
+    {
+      "question_number": 123,
+      "content": "Please ensure that confidential client records are stored _______ in locked filing cabinets at the end of each day.",
+      "options": { "A": "secure", "B": "security", "C": "securely", "D": "secured" },
+      "correct_option": "C",
+      "explanation": "Bổ nghĩa cho động từ 'stored' cần trạng từ → 'securely' (một cách an toàn).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 124,
+      "content": "Dr. Bennett will give a lecture on sustainable agriculture at the summit, _______ his colleague will host a soil workshop.",
+      "options": { "A": "whereas", "B": "besides", "C": "except", "D": "despite" },
+      "correct_option": "A",
+      "explanation": "Nối hai mệnh đề đối chiếu hai hoạt động song song → dùng liên từ 'whereas' (trong khi).",
+      "skill_tags": ["part5_conjunction"]
+    },
+    {
+      "question_number": 125,
+      "content": "The hotel's rooftop restaurant is famous for its _______ views of the skyline and harbor bridge.",
+      "options": { "A": "panoramic", "B": "mandatory", "C": "preliminary", "D": "repetitive" },
+      "correct_option": "A",
+      "explanation": "'panoramic views' = tầm nhìn toàn cảnh (collocation kinh điển trong TOEIC du lịch/khách sạn).",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 126,
+      "content": "Only authorized maintenance personnel are permitted _______ the high-voltage generator enclosure.",
+      "options": { "A": "enter", "B": "to enter", "C": "entering", "D": "entered" },
+      "correct_option": "B",
+      "explanation": "Cấu trúc bị động 'be permitted + to V-inf' (được phép làm gì) → chọn 'to enter'.",
+      "skill_tags": ["part5_verb_form"]
+    },
+    {
+      "question_number": 127,
+      "content": "The finance committee reviewed every proposal carefully before reaching a _______ decision to fund the solar plant.",
+      "options": { "A": "unanimous", "B": "fragile", "C": "vacant", "D": "redundant" },
+      "correct_option": "A",
+      "explanation": "'unanimous decision' = quyết định nhất trí hoàn toàn.",
+      "skill_tags": ["part5_vocabulary"]
+    },
+    {
+      "question_number": 128,
+      "content": "If the replacement motor _______ before noon tomorrow, the technicians can resume production by three o'clock.",
+      "options": { "A": "arrives", "B": "arrived", "C": "will arrive", "D": "had arrived" },
+      "correct_option": "A",
+      "explanation": "Câu điều kiện loại 1 diễn tả khả năng thực tế ở tương lai: mệnh đề If chia hiện tại đơn → 'arrives'.",
+      "skill_tags": ["part5_conditional"]
+    },
+    {
+      "question_number": 129,
+      "content": "The director thanked each volunteer _______ for contributing more than forty hours to the community book drive.",
+      "options": { "A": "person", "B": "personal", "C": "personally", "D": "personality" },
+      "correct_option": "C",
+      "explanation": "Cần trạng từ bổ nghĩa cho động từ 'thanked' → 'personally' (đích thân cảm ơn).",
+      "skill_tags": ["part5_word_form"]
+    },
+    {
+      "question_number": 130,
+      "content": "Construction crews erected temporary fencing _______ the perimeter of the plaza to keep pedestrians safe.",
+      "options": { "A": "around", "B": "upon", "C": "onto", "D": "until" },
+      "correct_option": "A",
+      "explanation": "'around the perimeter' = bao quanh chu vi quảng trường.",
+      "skill_tags": ["part5_preposition"]
+    }
+  ],
+  "part6": [
+    {
+      "order_index": 1,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "memo",
+          "title": "Internal Memorandum — Smart Lighting Transition",
+          "content": "<div class=\"doc-header\"><strong>TO:</strong> All Operations Personnel<br><strong>FROM:</strong> Facilities Management<br><strong>DATE:</strong> November 12<br><strong>SUBJECT:</strong> Automated Energy Controls</div><p>Beginning next Monday, our downtown headquarters will transition to automated smart lighting [[131]] reduce electricity consumption during off-peak hours. [[132]]</p><p>Employees working past 8:00 P.M. can tap the wall panel near each stairwell to [[133]] floor illumination for two additional hours. We appreciate your [[134]] as we work toward our annual sustainability goals.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 131,
+          "content": "Select the best option for blank [131].",
+          "options": { "A": "in order to", "B": "because of", "C": "even though", "D": "regardless of" },
+          "correct_option": "A",
+          "explanation": "Sau chỗ trống là động từ nguyên mẫu 'reduce' chỉ mục đích → chọn 'in order to'.",
+          "skill_tags": ["part6_purpose_connector"]
+        },
+        {
+          "question_number": 132,
+          "content": "Select the best sentence for blank [132].",
+          "options": {
+            "A": "The cafeteria menu will also feature seasonal pastries.",
+            "B": "Motion sensors will dim unoccupied corridors automatically after fifteen minutes.",
+            "C": "Parking permits must be renewed before January.",
+            "D": "Our annual picnic was postponed due to rain."
+          },
+          "correct_option": "B",
+          "explanation": "Câu (B) giải thích cơ chế hoạt động của đèn thông minh (cảm biến tự giảm sáng sau 15 phút), nối thẳng sang cách bật lại đèn ở đoạn 2.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 133,
+          "content": "Select the best option for blank [133].",
+          "options": { "A": "extend", "B": "extended", "C": "extending", "D": "extension" },
+          "correct_option": "A",
+          "explanation": "Sau 'to' chỉ mục đích cần động từ nguyên mẫu → 'extend' (gia hạn thời gian chiếu sáng).",
+          "skill_tags": ["part6_word_form"]
+        },
+        {
+          "question_number": 134,
+          "content": "Select the best option for blank [134].",
+          "options": { "A": "cooperate", "B": "cooperative", "C": "cooperation", "D": "cooperatively" },
+          "correct_option": "C",
+          "explanation": "Sau tính từ sở hữu 'your' cần danh từ → 'cooperation' (sự hợp tác).",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 2,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Annual Client Appreciation Reception",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> events@verveconsulting.com<br><strong>To:</strong> valuedclients@verveconsulting.com<br><strong>Subject:</strong> You Are Invited — Annual Harbor Reception</div><p>Dear Valued Partner,</p><p>We are delighted to invite you to Verve Consulting's tenth annual appreciation reception on Thursday, May 14, at the Harbor Glass Pavilion. Guests will enjoy live jazz music and a menu [[135]] by chef Daniel Kwon.</p><p>[[136]] To ensure we reserve your seat, please confirm your attendance [[137]] our online portal no later than May 5. Complimentary valet parking will be [[138]] at the north entrance starting at 6:00 P.M.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 135,
+          "content": "Select the best option for blank [135].",
+          "options": { "A": "prepare", "B": "preparing", "C": "prepared", "D": "preparation" },
+          "correct_option": "C",
+          "explanation": "Rút gọn mệnh đề quan hệ bị động ('a menu which is prepared by chef...') → dùng quá khứ phân từ 'prepared'.",
+          "skill_tags": ["part6_participle"]
+        },
+        {
+          "question_number": 136,
+          "content": "Select the best sentence for blank [136].",
+          "options": {
+            "A": "Space is limited to 150 guests so that everyone can mingle comfortably.",
+            "B": "Our accounting software will undergo maintenance this Sunday.",
+            "C": "Please return any borrowed office laptops before Friday.",
+            "D": "The pavilion was closed throughout last winter."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) giải thích lý do phải xác nhận chỗ trước ngày 5/5 ở câu tiếp theo ('To ensure we reserve your seat...').",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 137,
+          "content": "Select the best option for blank [137].",
+          "options": { "A": "through", "B": "among", "C": "above", "D": "until" },
+          "correct_option": "A",
+          "explanation": "'through our online portal' = thông qua cổng trực tuyến của chúng tôi.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 138,
+          "content": "Select the best option for blank [138].",
+          "options": { "A": "avail", "B": "available", "C": "availability", "D": "availably" },
+          "correct_option": "B",
+          "explanation": "Sau 'will be' cần tính từ mô tả dịch vụ đỗ xe luôn sẵn sàng → 'available'.",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 3,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "notice",
+          "title": "Public Notice — Riverfront Bike Share Expansion",
+          "content": "<p><strong>CITY TRANSIT AUTHORITY ANNOUNCEMENT</strong></p><p>Starting July 1, the Riverfront Bike Share network will add twelve new docking stations [[139]] the eastern waterfront district. Riders have long requested better connections between the ferry terminal and the tech campus.</p><p>As part of this rollout, 200 pedal-assist electric bicycles will join the fleet. [[140]] Monthly pass holders will be able to unlock these e-bikes at no [[141]] charge for trips under thirty minutes. Full station maps are [[142]] on the City Transit mobile app.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 139,
+          "content": "Select the best option for blank [139].",
+          "options": { "A": "throughout", "B": "beside", "C": "toward", "D": "against" },
+          "correct_option": "A",
+          "explanation": "'throughout the eastern waterfront district' = khắp khu vực bờ sông phía đông.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 140,
+          "content": "Select the best sentence for blank [140].",
+          "options": {
+            "A": "The bikes are equipped with built-in baskets and automatic night headlights.",
+            "B": "Ferry ticket prices increased slightly in April.",
+            "C": "Most commuters prefer driving during rainy weeks.",
+            "D": "Several bridges will be repainted next autumn."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) bổ sung thông tin trực tiếp về 200 chiếc xe đạp trợ lực vừa được nhắc ở câu ngay trước.",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 141,
+          "content": "Select the best option for blank [141].",
+          "options": { "A": "additional", "B": "additionally", "C": "addition", "D": "added" },
+          "correct_option": "A",
+          "explanation": "Cụm từ cố định 'at no additional charge' (không tính thêm phụ phí).",
+          "skill_tags": ["part6_vocabulary"]
+        },
+        {
+          "question_number": 142,
+          "content": "Select the best option for blank [142].",
+          "options": { "A": "post", "B": "posted", "C": "posting", "D": "poster" },
+          "correct_option": "B",
+          "explanation": "Cấu trúc bị động 'are posted' (được đăng tải trên ứng dụng di động).",
+          "skill_tags": ["part6_verb_form"]
+        }
+      ]
+    },
+    {
+      "order_index": 4,
+      "passages": [
+        {
+          "type": "html",
+          "doc_type": "email",
+          "title": "Email — Software Subscription Renewal",
+          "content": "<div class=\"doc-header\"><strong>From:</strong> billing@cloudledger.io<br><strong>To:</strong> finance@northbridge.co<br><strong>Subject:</strong> Upcoming Annual Renewal Notice</div><p>Hello Northbridge Accounting Team,</p><p>Your annual Business Pro subscription with CloudLedger is scheduled to renew automatically on December 1. During the past year, your team [[143]] over 14,000 invoices with 99.98% uptime.</p><p>If you wish to add extra user seats or switch to our Enterprise analytics tier, please update your plan settings [[144]] November 25. [[145]] Should you have questions about tax documentation, our dedicated account specialist will respond [[146]] within one business day.</p>"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 143,
+          "content": "Select the best option for blank [143].",
+          "options": { "A": "processes", "B": "processed", "C": "will process", "D": "is processing" },
+          "correct_option": "B",
+          "explanation": "Cụm 'During the past year' chỉ khoảng thời gian đã qua trong năm vừa rồi → chia quá khứ đơn 'processed'.",
+          "skill_tags": ["part6_verb_tense"]
+        },
+        {
+          "question_number": 144,
+          "content": "Select the best option for blank [144].",
+          "options": { "A": "before", "B": "since", "C": "between", "D": "along" },
+          "correct_option": "A",
+          "explanation": "Cập nhật gói trước hạn gia hạn tự động 1/12 → chọn 'before November 25'.",
+          "skill_tags": ["part6_preposition"]
+        },
+        {
+          "question_number": 145,
+          "content": "Select the best sentence for blank [145].",
+          "options": {
+            "A": "Otherwise, your current rate and user limit will remain unchanged.",
+            "B": "Please print this email and mail it to our Chicago warehouse.",
+            "C": "We no longer support desktop web browsers.",
+            "D": "Your free trial expired six months ago."
+          },
+          "correct_option": "A",
+          "explanation": "Câu (A) nối logic trực tiếp với mệnh đề 'If you wish to add...' ở câu trước (Nếu không thay đổi thì giữ nguyên mức giá và số user hiện tại).",
+          "skill_tags": ["part6_sentence_insertion"]
+        },
+        {
+          "question_number": 146,
+          "content": "Select the best option for blank [146].",
+          "options": { "A": "prompt", "B": "promptly", "C": "promptness", "D": "prompted" },
+          "correct_option": "B",
+          "explanation": "Bổ nghĩa cho động từ 'respond' cần trạng từ → 'promptly' (nhanh chóng, kịp thời).",
+          "skill_tags": ["part6_word_form"]
+        }
+      ]
+    }
+  ]
+}

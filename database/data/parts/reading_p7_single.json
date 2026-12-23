@@ -1,0 +1,484 @@
+[
+  {
+    "order_index": 1,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Notice — Rooftop Terrace Maintenance",
+        "content": "<div class=\"notice-box\"><p><strong>BAYVIEW TOWER — TENANT NOTICE</strong></p><p>The 12th-floor rooftop terrace will be closed on <strong>Wednesday, April 9, from 7:00 A.M. to 3:00 P.M.</strong> for pressure washing and planter inspection. All indoor lounge seating on the 11th floor will remain open throughout the day. Please remove any personal items left on patio benches before Tuesday evening.</p></div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 147,
+        "content": "Why will the rooftop terrace be closed on April 9?",
+        "options": {
+          "A": "A private reception is being hosted",
+          "B": "Cleaning and planter inspections are scheduled",
+          "C": "New outdoor furniture is being delivered",
+          "D": "High winds are forecasted"
+        },
+        "correct_option": "B",
+        "explanation": "Thông báo ghi rõ: 'for pressure washing and planter inspection'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 148,
+        "content": "Where can tenants relax during the closure?",
+        "options": {
+          "A": "In the ground-floor courtyard",
+          "B": "In the 11th-floor indoor lounge",
+          "C": "At the neighboring hotel patio",
+          "D": "In the basement fitness center"
+        },
+        "correct_option": "B",
+        "explanation": "Câu 2 nêu rõ: 'All indoor lounge seating on the 11th floor will remain open throughout the day.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 2,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "notice",
+        "title": "Advertisement — Maplewood Roasters Office Coffee",
+        "content": "<p><strong>UPGRADE YOUR WORKPLACE COFFEE — MAPLEWOOD ROASTERS</strong></p><p>Tired of stale break-room coffee? Maplewood Roasters delivers freshly roasted single-origin beans directly to offices within 48 hours of roasting. Subscribe to a monthly plan of 10 kg or more and receive a <strong>commercial espresso grinder on free loan</strong>, plus bi-weekly machine descaling by our certified technicians. Visit maplewoodbeans.com/office to request a free tasting kit.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 149,
+        "content": "What is included with a monthly order of at least 10 kilograms?",
+        "options": {
+          "A": "Free ceramic mugs for all staff",
+          "B": "A complimentary espresso grinder loan and maintenance",
+          "C": "A fifty percent discount on tea bags",
+          "D": "Same-day evening courier delivery"
+        },
+        "correct_option": "B",
+        "explanation": "Gói từ 10 kg trở lên được cho mượn miễn phí máy xay espresso thương mại ('on free loan') và vệ sinh máy 2 tuần/lần.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 150,
+        "content": "How can interested businesses sample the coffee?",
+        "options": {
+          "A": "By calling a toll-free hotline",
+          "B": "By visiting the downtown roastery on Saturdays",
+          "C": "By requesting a tasting kit on the company's website",
+          "D": "By attending a local trade fair"
+        },
+        "correct_option": "C",
+        "explanation": "Câu cuối: 'Visit maplewoodbeans.com/office to request a free tasting kit.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 3,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Text Message Chain — Catering Delivery",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Tuan Nguyen (9:18 A.M.):</span> Hi Rachel, I'm pulling up to the Westgate Building with the 40 lunch boxes, but the service lane is blocked by a utility truck.</div><div class=\"chat-msg-alt\"><span class=\"sender\">Rachel Cho (9:20 A.M.):</span> Thanks for the heads-up! Pull around to the Pine Street side entrance instead—security will let you use the freight elevator there.</div><div class=\"chat-msg\"><span class=\"sender\">Tuan Nguyen (9:21 A.M.):</span> On my way around now. Give me five minutes.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 151,
+        "content": "Why did Mr. Nguyen message Ms. Cho?",
+        "options": {
+          "A": "He misplaced the delivery address",
+          "B": "The regular delivery lane is obstructed",
+          "C": "Several lunch boxes were left at the kitchen",
+          "D": "He needs payment before unloading"
+        },
+        "correct_option": "B",
+        "explanation": "Tuan báo 'the service lane is blocked by a utility truck'.",
+        "skill_tags": ["part7_chat_purpose"]
+      },
+      {
+        "question_number": 152,
+        "content": "At 9:21 A.M., what does Mr. Nguyen mean when he writes, 'On my way around now'?",
+        "options": {
+          "A": "He is returning to the restaurant",
+          "B": "He is driving to the Pine Street entrance",
+          "C": "He is waiting for the utility truck to leave",
+          "D": "He is walking up the front stairs"
+        },
+        "correct_option": "B",
+        "explanation": "Ngay sau khi Rachel chỉ lối vào đường Pine Street, Tuan trả lời đang vòng xe sang cổng đó.",
+        "skill_tags": ["part7_implied_meaning"]
+      }
+    ]
+  },
+  {
+    "order_index": 4,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "email",
+        "title": "Email — Revised Travel Reimbursement Policy",
+        "content": "<div class=\"doc-header\"><strong>From:</strong> Finance Department<br><strong>To:</strong> All Staff<br><strong>Date:</strong> February 3<br><strong>Subject:</strong> Updated Meal &amp; Lodging Guidelines</div><p>Effective March 1, our daily meal allowance for domestic business travel will increase from $55 to $70 per day to reflect higher restaurant costs in major cities. International travel allowances remain unchanged.</p><p>Please note one procedural update: paper receipts will no longer be accepted by mail. Employees must photograph and upload all itemized receipts through the ExpenseHub mobile app within ten business days of returning from a trip. Reimbursements are processed every other Friday via direct deposit.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 153,
+        "content": "What change takes effect on March 1?",
+        "options": {
+          "A": "International hotel limits will be lowered",
+          "B": "The domestic daily meal allowance will increase",
+          "C": "Travel reimbursements will be paid in cash",
+          "D": "Staff will no longer need itemized receipts"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1: mức phụ cấp ăn uống công tác nội địa tăng từ $55 lên $70/ngày từ 1/3.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 154,
+        "content": "How must employees submit travel receipts under the new policy?",
+        "options": {
+          "A": "By mailing originals to the finance office",
+          "B": "By emailing scanned PDFs to their manager",
+          "C": "By uploading photos via the ExpenseHub app",
+          "D": "By placing envelopes in a drop box"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2: 'photograph and upload all itemized receipts through the ExpenseHub mobile app'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 155,
+        "content": "What is the deadline for submitting receipts after a trip?",
+        "options": {
+          "A": "Within 48 hours",
+          "B": "Within 10 business days",
+          "C": "By the end of the calendar year",
+          "D": "Before booking the next flight"
+        },
+        "correct_option": "B",
+        "explanation": "Trong vòng 10 ngày làm việc sau khi trở về ('within ten business days of returning from a trip').",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 5,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "schedule",
+        "title": "Web Page — Civic Tech Workshop Series",
+        "content": "<p><strong>PORTLAND PUBLIC LIBRARY — FREE DIGITAL SKILLS SERIES</strong></p><table class=\"toeic-table\"><thead><tr><th>Date</th><th>Workshop Title</th><th>Instructor</th><th>Room</th></tr></thead><tbody><tr><td>May 6</td><td>Spreadsheet Automation Basics</td><td>L. Ramirez</td><td>Lab 201</td></tr><tr><td>May 13</td><td>Building Accessible Websites</td><td>D. Okafor</td><td>Lab 204</td></tr><tr><td>May 20</td><td>Small Business Social Video</td><td>S. Patel</td><td>Media Room</td></tr><tr><td>May 27</td><td>Data Privacy for Freelancers</td><td>K. Lindqvist</td><td>Lab 201</td></tr></tbody></table><p>All sessions run from 6:00 P.M. to 7:45 P.M. Laptops are provided on-site, though participants attending the May 20 video workshop are encouraged to bring their own smartphones. Registration opens one week prior to each session.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 156,
+        "content": "Who is leading the session on website accessibility?",
+        "options": { "A": "L. Ramirez", "B": "D. Okafor", "C": "S. Patel", "D": "K. Lindqvist" },
+        "correct_option": "B",
+        "explanation": "Tra bảng: 'Building Accessible Websites' ngày May 13 do D. Okafor hướng dẫn.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 157,
+        "content": "What are attendees of the May 20 workshop advised to bring?",
+        "options": {
+          "A": "A personal laptop",
+          "B": "A library membership fee",
+          "C": "Their own smartphones",
+          "D": "Printed business flyers"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn dưới bảng: 'participants attending the May 20 video workshop are encouraged to bring their own smartphones.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 158,
+        "content": "When can someone register for the May 27 workshop?",
+        "options": { "A": "May 6", "B": "May 13", "C": "May 20", "D": "May 27" },
+        "correct_option": "C",
+        "explanation": "Mở đăng ký trước 1 tuần ('one week prior to each session') → trước ngày 27/5 một tuần là ngày 20/5.",
+        "skill_tags": ["part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 6,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "review",
+        "title": "Customer Review — AeroQuiet Wireless Headphones",
+        "content": "<p><strong>★★★★★ 4.5 / 5 — Ideal for Long-Haul Flights</strong><br><em>Posted by Martin Keller · Verified Buyer · August 19</em></p><p>I travel twice a month for client audits and bought the AeroQuiet Pro primarily for airplane engine noise. The active noise cancellation is genuinely impressive—cabin hum fades to a faint whisper, and the battery easily lasted my 14-hour flight from Frankfurt to Seoul with 30% remaining.</p><p>My only minor complaint is the carrying case, which feels slightly bulky inside a slim backpack. Still, the plush ear cushions never hurt my ears even while wearing glasses, making these well worth the price.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 159,
+        "content": "Why did Mr. Keller purchase the headphones?",
+        "options": {
+          "A": "For mixing music in a studio",
+          "B": "For reducing noise during frequent flights",
+          "C": "For outdoor running in winter",
+          "D": "For video gaming at home"
+        },
+        "correct_option": "B",
+        "explanation": "Tác giả viết: 'I travel twice a month... and bought the AeroQuiet Pro primarily for airplane engine noise.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 160,
+        "content": "What drawback does Mr. Keller mention?",
+        "options": {
+          "A": "Short battery life",
+          "B": "Uncomfortable pressure on eyeglasses",
+          "C": "A somewhat bulky storage case",
+          "D": "Weak Bluetooth connectivity"
+        },
+        "correct_option": "C",
+        "explanation": "Đoạn 2: 'My only minor complaint is the carrying case, which feels slightly bulky inside a slim backpack.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 161,
+        "content": "What is implied about Mr. Keller?",
+        "options": {
+          "A": "He wears eyeglasses",
+          "B": "He works as a commercial pilot",
+          "C": "He plans to return the headphones",
+          "D": "He lives in Seoul permanently"
+        },
+        "correct_option": "A",
+        "explanation": "Câu cuối ông nói: 'never hurt my ears even while wearing glasses' → suy ra ông có đeo kính.",
+        "skill_tags": ["part7_inference"]
+      }
+    ]
+  },
+  {
+    "order_index": 7,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Press Release — Solara Logistics Opens Cold-Chain Hub",
+        "content": "<p><strong>SOLARA LOGISTICS EXPANDS INTO TEMPERATURE-CONTROLLED FREIGHT</strong></p><p>ROTTERDAM — Solara Logistics announced today the opening of a 12,000-square-meter cold-chain distribution hub adjacent to Rotterdam Europort. Designed specifically for pharmaceuticals and fresh produce, the facility uses real-time IoT temperature sensors and rooftop solar arrays that supply 65% of its cooling energy.</p><p>\"Clients can now verify exact crate temperatures from factory floor to hospital pharmacy,\" said CEO Ingrid Vermeer. The hub creates 85 local jobs and cuts transit times to northern European cities by up to twelve hours.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 162,
+        "content": "What products is the new Rotterdam facility built to handle?",
+        "options": {
+          "A": "Heavy automotive parts",
+          "B": "Medicines and fresh produce",
+          "C": "Consumer electronics",
+          "D": "Construction lumber"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 1: 'Designed specifically for pharmaceuticals and fresh produce'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 163,
+        "content": "How does the hub reduce its reliance on grid electricity?",
+        "options": {
+          "A": "By operating only at night",
+          "B": "Through rooftop solar panels",
+          "C": "By using underground geothermal pipes",
+          "D": "By turning off lights in storage aisles"
+        },
+        "correct_option": "B",
+        "explanation": "'rooftop solar arrays that supply 65% of its cooling energy'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 164,
+        "content": "What benefit does Ms. Vermeer highlight?",
+        "options": {
+          "A": "Lower port customs fees",
+          "B": "End-to-end temperature visibility for clients",
+          "C": "Automated drone deliveries",
+          "D": "Elimination of cold-storage packaging"
+        },
+        "correct_option": "B",
+        "explanation": "Trích dẫn CEO: 'Clients can now verify exact crate temperatures from factory floor to hospital pharmacy.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 8,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "chat",
+        "title": "Online Team Chat — Website Launch Readiness",
+        "content": "<div class=\"chat-msg\"><span class=\"sender\">Amina (2:05 P.M.):</span> Quick check before our 4:00 P.M. site launch—did everyone finish QA on the checkout page?</div><div class=\"chat-msg-alt\"><span class=\"sender\">Ben (2:07 P.M.):</span> Desktop looks spotless, and Stripe test payments went through. One snag on Safari mobile: the promo code button overlaps the subtotal on narrow screens.</div><div class=\"chat-msg\"><span class=\"sender\">Huy (2:09 P.M.):</span> I see why—fixed width on the input container. Give me 15 minutes to push a responsive CSS fix.</div><div class=\"chat-msg\"><span class=\"sender\">Amina (2:10 P.M.):</span> Awesome, thanks Huy! Let's re-test at 2:45 P.M. before flipping DNS.</div>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 165,
+        "content": "What issue did Ben discover during testing?",
+        "options": {
+          "A": "Test payments failed on desktop",
+          "B": "A button overlaps text on narrow mobile screens",
+          "C": "Product images loaded too slowly",
+          "D": "DNS records had expired"
+        },
+        "correct_option": "B",
+        "explanation": "Ben báo lỗi trên Safari mobile: 'the promo code button overlaps the subtotal on narrow screens'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 166,
+        "content": "What is Huy's role on the team most likely?",
+        "options": {
+          "A": "Frontend developer",
+          "B": "Accountant",
+          "C": "Copywriter",
+          "D": "Customer support agent"
+        },
+        "correct_option": "A",
+        "explanation": "Huy phát hiện nguyên nhân 'fixed width on the input container' và viết bản sửa responsive CSS.",
+        "skill_tags": ["part7_inference"]
+      },
+      {
+        "question_number": 167,
+        "content": "When will the team verify the fix?",
+        "options": { "A": "At 2:15 P.M.", "B": "At 2:45 P.M.", "C": "At 4:00 P.M.", "D": "Tomorrow morning" },
+        "correct_option": "B",
+        "explanation": "Amina chốt: 'Let's re-test at 2:45 P.M. before flipping DNS.'",
+        "skill_tags": ["part7_detail"]
+      }
+    ]
+  },
+  {
+    "order_index": 9,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "article",
+        "title": "Business Article — Adaptive Reuse of Historic Mills",
+        "content": "<p><strong>TEXTILE MILLS REBORN AS CREATIVE WORKSPACES</strong></p><p>Across former manufacturing hubs in New England, century-old brick textile mills are experiencing a surprising revival. [1] Rather than demolishing these vast structures, urban developers are converting them into sunlit coworking studios, design labs, and independent coffee roasters. [2]</p><p>Architects note that original industrial features—four-meter ceilings, oversized arched windows, and solid timber beams—naturally support modern collaborative layouts while reducing the carbon footprint compared to new steel construction. [3] Local chambers of commerce report that renovated mill districts have attracted over 140 small technology firms in the past three years alone. [4] However, upgrading outdated plumbing and meeting modern seismic codes still requires careful budgeting before leases are signed.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 168,
+        "content": "What is the article mainly about?",
+        "options": {
+          "A": "The decline of coffee shops in New England",
+          "B": "Converting old factory buildings into modern workspaces",
+          "C": "Stricter housing zoning laws for historic towns",
+          "D": "Rising timber prices in commercial construction"
+        },
+        "correct_option": "B",
+        "explanation": "Toàn bài nói về xu hướng cải tạo các nhà máy dệt gạch cổ thành studio làm việc chung và phòng lab sáng tạo.",
+        "skill_tags": ["part7_main_idea"]
+      },
+      {
+        "question_number": 169,
+        "content": "Which architectural feature of the old mills is NOT mentioned?",
+        "options": {
+          "A": "High ceilings",
+          "B": "Large arched windows",
+          "C": "Solid wood beams",
+          "D": "Underground parking garages"
+        },
+        "correct_option": "D",
+        "explanation": "Bài nhắc trần cao 4m, cửa sổ vòm lớn và dầm gỗ đặc — không đề cập hầm đỗ xe ngầm.",
+        "skill_tags": ["part7_not_true"]
+      },
+      {
+        "question_number": 170,
+        "content": "What challenge of renovating historic mills is noted at the end?",
+        "options": {
+          "A": "Difficulty finding commercial tenants",
+          "B": "Costly plumbing and seismic code upgrades",
+          "C": "Lack of nearby public transit",
+          "D": "Opposition from local chambers of commerce"
+        },
+        "correct_option": "B",
+        "explanation": "Câu cuối nêu thách thức: 'upgrading outdated plumbing and meeting modern seismic codes still requires careful budgeting'.",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 171,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"In fact, reusing an existing brick shell can save up to forty percent of embodied construction emissions.\"",
+        "options": { "A": "[1]", "B": "[2]", "C": "[3]", "D": "[4]" },
+        "correct_option": "C",
+        "explanation": "Câu ngay trước [3] nhắc 'reducing the carbon footprint compared to new steel construction' → câu 'In fact, reusing... save up to 40% emissions' bổ sung số liệu ngay tại [3].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  },
+  {
+    "order_index": 10,
+    "passages": [
+      {
+        "type": "html",
+        "doc_type": "letter",
+        "title": "Letter — Harborview Symphony Season Subscription",
+        "content": "<p><strong>HARBORVIEW SYMPHONY ORCHESTRA</strong><br>September 4</p><p>Dear Ms. Al-Mansoor,</p><p>Thank you for supporting Harborview Symphony as a Gold Circle subscriber for the past five seasons! [1] Your loyalty makes our youth music scholarships and free summer park concerts possible. [2]</p><p>This autumn marks the debut of our new principal conductor, Maestro Tomas Rivera, who has curated six masterwork evenings combining classical symphonies with contemporary film scores. As a returning Gold Circle member, your preferred balcony seats (Row B, Seats 12–13) are held exclusively for you until <strong>September 25</strong>. [3] Renewing online also grants two complimentary guest passes for any October matinee performance. [4] Simply visit harborviewsymphony.org/renew and enter member code <strong>GOLD-509</strong>.</p>"
+      }
+    ],
+    "questions": [
+      {
+        "question_number": 172,
+        "content": "What is the purpose of this letter?",
+        "options": {
+          "A": "To announce the cancellation of an autumn concert",
+          "B": "To invite a returning subscriber to renew season seats",
+          "C": "To recruit youth scholarship applicants",
+          "D": "To request donations for a new concert hall"
+        },
+        "correct_option": "B",
+        "explanation": "Thư gửi hội viên Gold Circle lâu năm để giữ chỗ quen thuộc và mời gia hạn vé mùa mới trước 25/9.",
+        "skill_tags": ["part7_main_purpose"]
+      },
+      {
+        "question_number": 173,
+        "content": "What is new about the upcoming autumn season?",
+        "options": {
+          "A": "Concerts will move to an outdoor park",
+          "B": "A new principal conductor is leading the orchestra",
+          "C": "Balcony seating has been expanded",
+          "D": "All performances will be livestreamed only"
+        },
+        "correct_option": "B",
+        "explanation": "Đoạn 2: 'This autumn marks the debut of our new principal conductor, Maestro Tomas Rivera.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 174,
+        "content": "What bonus do members receive for renewing online?",
+        "options": {
+          "A": "A signed concert program",
+          "B": "Free valet parking all season",
+          "C": "Two free guest tickets to an October matinee",
+          "D": "A twenty percent discount on merchandise"
+        },
+        "correct_option": "C",
+        "explanation": "'Renewing online also grants two complimentary guest passes for any October matinee performance.'",
+        "skill_tags": ["part7_detail"]
+      },
+      {
+        "question_number": 175,
+        "content": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"After that date, unclaimed seats will be released to the general waiting list.\"",
+        "options": { "A": "[1]", "B": "[2]", "C": "[3]", "D": "[4]" },
+        "correct_option": "C",
+        "explanation": "'After that date' tham chiếu trực tiếp tới mốc 'until September 25' nằm ngay trước vị trí [3].",
+        "skill_tags": ["part7_sentence_insertion"]
+      }
+    ]
+  }
+]
