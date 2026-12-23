@@ -1,0 +1,19 @@
+/* ============================================================
+   Landing Page — Base CSS
+   ============================================================ */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.landing-page-wrapper {
+  overflow-x: hidden;
+}
+.landing-page-wrapper *,
+.landing-page-wrapper *::before,
+.landing-page-wrapper *::after {
+  box-sizing: border-box;
+}
