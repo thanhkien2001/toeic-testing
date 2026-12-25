@@ -1,13 +1,14 @@
 <script setup lang="ts">
-import { router } from '@inertiajs/vue3';
-import { Filter, Search, X } from 'lucide-vue-next';
+import { Link, router } from '@inertiajs/vue3';
+import { Filter, Play, Search, X } from 'lucide-vue-next';
 import { ref } from 'vue';
 import TestDossierCard from '@/components/TestDossierCard.vue';
 import PublicLayout from '@/layouts/PublicLayout.vue';
-import type { ToeicTest } from '@/types/toeic';
+import type { AttemptRecord, ToeicTest } from '@/types/toeic';
 
 const props = defineProps<{
     tests: ToeicTest[];
+    activeAttempt?: AttemptRecord | null;
     filters: {
         q: string | null;
         category: string | null;
@@ -50,6 +51,22 @@ function resetFilters() {
 
 <template>
     <PublicLayout>
+        <div v-if="activeAttempt" class="border-b-[1.5px] border-[#111E1A] bg-[#FBF0D6]">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 text-sm font-bold text-[#111E1A]">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#C84B28] shrink-0 animate-pulse" />
+                    <span>
+                        Đang làm dở: <strong class="text-[#C84B28]">{{ activeAttempt.test?.title }}</strong>
+                        (<span class="tabular-nums">{{ activeAttempt.answered_count }}/{{ activeAttempt.total_questions_assigned }}</span> câu)
+                    </span>
+                </div>
+                <Link :href="`/attempts/${activeAttempt.id}`" class="btn-stamp btn-stamp-primary px-4 py-1.5 text-xs shrink-0">
+                    <Play class="w-3.5 h-3.5 fill-current" />
+                    Quay lại phòng thi
+                </Link>
+            </div>
+        </div>
+
         <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-12">
                 <span class="text-xs font-extrabold text-[#C84B28]">

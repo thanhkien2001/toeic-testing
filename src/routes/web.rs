@@ -36,6 +36,7 @@ pub fn routes(route: &mut Router) {
         .with_head(Head::new().robots([Robots::NoIndex, Robots::NoFollow]))
         .group(|route| {
             route.get("/tai-khoan/lich-su", auth::history);
+            route.patch("/tai-khoan/muc-tieu", auth::update_target_score);
         });
 
     // Admin & AI Review studio

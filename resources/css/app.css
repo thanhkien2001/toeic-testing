@@ -327,10 +327,20 @@
     font-variant-numeric: tabular-nums;
     font-size: 0.78rem;
     font-weight: 800;
-    border: 1.5px dashed var(--color-stamp);
+    border: 1.5px solid var(--color-stamp);
     color: var(--color-stamp);
     background-color: rgba(200, 75, 40, 0.1);
-    border-radius: 2px;
+    border-radius: 3px;
+}
+
+/* Continuous solid fill-in-the-blank underline (replaces broken ASCII underscores) */
+.exam-blank {
+    display: inline-block;
+    width: 5.25rem;
+    height: 0.9em;
+    margin: 0 0.2rem;
+    border-bottom: 2px solid var(--color-ink);
+    vertical-align: baseline;
 }
 
 mark.exam-highlight {

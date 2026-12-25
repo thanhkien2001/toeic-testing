@@ -25,6 +25,13 @@ const publishForm = useForm({
     strict_200_mode: false,
 });
 
+function splitBlanks(text: string): Array<{ isBlank: boolean; text: string }> {
+    return text.split(/(_{3,})/).map((part) => ({
+        isBlank: /^_{3,}$/.test(part),
+        text: part,
+    }));
+}
+
 function publishNow(strict: boolean) {
     publishForm.strict_200_mode = strict;
     publishForm.post(`/admin/tests/${props.test.slug}/publish`);
@@ -122,7 +129,12 @@ function publishNow(strict: boolean) {
                                 Đáp án: {{ q.correct_option }}
                             </span>
                         </div>
-                        <p v-if="q.content" class="font-medium">{{ q.content }}</p>
+                        <p v-if="q.content" class="font-medium leading-relaxed">
+                            <template v-for="(seg, idx) in splitBlanks(q.content)" :key="idx">
+                                <span v-if="seg.isBlank" class="exam-blank" aria-label="chỗ trống" />
+                                <template v-else>{{ seg.text }}</template>
+                            </template>
+                        </p>
                         <p v-if="q.explanation" class="text-xs text-[#34443E]">Giải thích: {{ q.explanation }}</p>
                     </div>
                 </div>

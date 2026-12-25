@@ -1,11 +1,15 @@
+use laravel::auth::Auth;
 use laravel::head::schema::{Organization, WebSite};
 use laravel::head::{self, Head};
 use laravel::inertia::{self, Page, props};
+use laravel::prelude::*;
 use serde_json::json;
 
-use crate::models::{Test, TestStatus};
+use crate::actions::attempts::latest_active_attempt;
+use crate::models::{Test, TestStatus, User};
+use crate::support::guest::guest_hash_from_request;
 
-pub async fn show() -> laravel::Result<Page> {
+pub async fn show(auth: Auth<User>, request: Request) -> laravel::Result<Page> {
     let app_url = laravel::config().app.url.clone();
 
     head::merge(
@@ -17,27 +21,26 @@ pub async fn show() -> laravel::Result<Page> {
             .schema(Organization::new().name("Lexis TOEIC").url(&app_url)),
     );
 
-    let featured_tests = Test::query()
+    let all_published = Test::query()
         .filter(Test::status.eq(TestStatus::Published))
         .order_by(Test::published_at.desc())
-        .limit(6)
+        .order_by(Test::id.desc())
         .get()
         .await?;
 
-    let total_tests = Test::query()
-        .filter(Test::status.eq(TestStatus::Published))
-        .count()
-        .await?;
+    let total_tests = all_published.len() as u64;
+    let total_attempts: u64 = all_published.iter().map(|t| u64::from(t.attempt_count)).sum();
+    let featured_tests: Vec<Test> = all_published.into_iter().take(6).collect();
 
-    let total_attempts: u64 = featured_tests
-        .iter()
-        .map(|t| u64::from(t.attempt_count))
-        .sum();
+    let user = auth.user().await?;
+    let guest_hash = guest_hash_from_request(&request);
+    let active_attempt = latest_active_attempt(user.as_ref(), guest_hash.as_deref()).await?;
 
     Ok(inertia::render(
         "Home",
         props! {
             featuredTests => featured_tests,
+            activeAttempt => active_attempt,
             stats => json!({
                 "total_tests": total_tests,
                 "total_attempts": total_attempts,

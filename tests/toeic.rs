@@ -84,7 +84,7 @@ async fn guest_can_complete_practice_exam_without_leaking_answer_keys(
 
     // 2. Open exam room with guest cookie — verify answer key, transcript, explanation are NOT leaked
     let take_res = app
-        .get(&format!("/attempts/{}", attempt.id))
+        .get(format!("/attempts/{}", attempt.id))
         .with_cookies_from(&start_res)
         .await;
 
@@ -102,7 +102,7 @@ async fn guest_can_complete_practice_exam_without_leaking_answer_keys(
 
     // 3. Auto-save answers via PATCH
     let first_q = &part5_questions[0];
-    app.patch(&format!("/attempts/{}/progress", attempt.id))
+    app.patch(format!("/attempts/{}/progress", attempt.id))
         .with_cookies_from(&start_res)
         .json(json!({
             "answers": [{
@@ -118,14 +118,14 @@ async fn guest_can_complete_practice_exam_without_leaking_answer_keys(
 
     // 4. Submit exam & verify result page reveals answers and explanations
     let submit_res = app
-        .post(&format!("/attempts/{}/submit", attempt.id))
+        .post(format!("/attempts/{}/submit", attempt.id))
         .with_cookies_from(&start_res)
         .json(json!({ "answers": [] }))
         .await;
     submit_res.assert_ok();
 
     let result_res = app
-        .get(&format!("/ket-qua/{}", attempt.id))
+        .get(format!("/ket-qua/{}", attempt.id))
         .with_cookies_from(&start_res)
         .await;
 
@@ -137,6 +137,77 @@ async fn guest_can_complete_practice_exam_without_leaking_answer_keys(
         .first("questions", |q| {
             q.has("correct_option").has("explanation").etc()
         });
+
+    Ok(())
+}
+
+#[laravel::test]
+async fn guest_resume_claim_target_score_and_admin_authorization(
+    app: Application,
+) -> laravel::Result<()> {
+    seed_demo_test().await?;
+
+    // 1. Guest starts an exam -> Home exposes activeAttempt for resume banner
+    let start_res = app
+        .post("/de-thi-toeic/de-thi-thu-toeic-2026-test-01/start")
+        .json(json!({
+            "mode": "practice",
+            "selected_parts": [5],
+            "time_limit_minutes": 20
+        }))
+        .await;
+    start_res.assert_redirect();
+
+    app.get("/")
+        .with_cookies_from(&start_res)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Home")
+        .has("activeAttempt");
+
+    // 2. Guest registers -> claims attempt, visits History, updates target score via PATCH
+    let reg_res = app
+        .post("/register")
+        .with_cookies_from(&start_res)
+        .json(json!({
+            "name": "Tester Retention",
+            "email": "retention@example.com",
+            "password": "Password123!",
+            "target_score": 700
+        }))
+        .await;
+    reg_res.assert_redirect();
+
+    app.get("/tai-khoan/lich-su")
+        .with_cookies_from(&reg_res)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Account/History")
+        .has("attempts")
+        .has("recommendedTests")
+        .has("activeAttempt");
+
+    let patch_res = app
+        .patch("/tai-khoan/muc-tieu")
+        .with_cookies_from(&reg_res)
+        .json(json!({ "target_score": 860 }))
+        .await;
+    patch_res.assert_redirect();
+
+    app.get("/tai-khoan/lich-su")
+        .with_cookies_from(&reg_res)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .equals("targetScore", 860);
+
+    // 3. Regular user cannot access /admin/tests (403 Forbidden)
+    app.get("/admin/tests")
+        .with_cookies_from(&reg_res)
+        .await
+        .assert_status(403);
 
     Ok(())
 }

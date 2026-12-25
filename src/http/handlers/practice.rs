@@ -1,4 +1,4 @@
-use laravel::head::schema::Breadcrumbs;
+use laravel::head::schema::{Breadcrumbs, Faq};
 use laravel::head::{self, Head};
 use laravel::inertia::{self, Page, props};
 use laravel::prelude::*;
@@ -134,11 +134,37 @@ pub async fn show_part(Params(part): Params<u8>) -> laravel::Result<Page> {
 }
 
 pub async fn score_calculator() -> Page {
+    let app_url = laravel::config().app.url.clone();
+    let calc_url = format!(
+        "{}/huong-dan/cach-tinh-diem-toeic",
+        app_url.trim_end_matches('/')
+    );
+
     head::merge(
         Head::new()
-            .title("Bảng Quy Đổi Điểm TOEIC 2026 (Thang 10–990) & Công Cụ Tính Điểm")
-            .description("Tra cứu bảng quy đổi điểm TOEIC Listening & Reading chuẩn ETS và tính ngay tổng điểm dự kiến theo số câu đúng.")
-            .canonical(),
+            .exact_title("Bảng Quy Đổi Điểm TOEIC 2026 (10–990) & Cách Tính Điểm | Lexis TOEIC")
+            .description("Tra cứu bảng quy đổi điểm TOEIC Listening & Reading chuẩn ETS và tính ngay tổng điểm dự kiến cùng trình độ CEFR theo số câu đúng.")
+            .canonical()
+            .schema(
+                Breadcrumbs::new()
+                    .item("Trang chủ", &app_url)
+                    .item("Bảng quy đổi điểm TOEIC", &calc_url),
+            )
+            .schema(
+                Faq::new()
+                    .question(
+                        "Điểm TOEIC Listening & Reading được tính như thế nào?",
+                        "Bài thi gồm 100 câu Listening và 100 câu Reading. Mỗi kỹ năng được quy đổi theo đường cong độ khó chuẩn hóa từ 5 đến 495 điểm, tổng điểm tối đa là 990 điểm (không nhân đều 5 điểm mỗi câu).",
+                    )
+                    .question(
+                        "Đúng 100 câu TOEIC tổng cộng được bao nhiêu điểm?",
+                        "Tùy phân bổ giữa Listening và Reading. Ví dụ nếu bạn đúng 50 câu Listening (245 điểm) và 50 câu Reading (225 điểm), tổng điểm tương đương khoảng 470/990 điểm.",
+                    )
+                    .question(
+                        "Mức điểm TOEIC 650, 750, 850 tương đương trình độ CEFR nào?",
+                        "Theo chuẩn quy đổi ETS: từ 550 điểm tương đương B1 (Trung cấp), từ 785 điểm tương đương B2 (Trung cao cấp), và từ 945 điểm tương đương C1 (Cao cấp).",
+                    ),
+            ),
     );
 
     inertia::render(

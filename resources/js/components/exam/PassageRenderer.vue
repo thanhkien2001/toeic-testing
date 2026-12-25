@@ -39,6 +39,9 @@ function decorateHtml(raw: string): string {
 
     // Transform Part 7 sentence insertion markers [1]..[4]
     html = html.replace(/\[([1-4])\]/g, '<span class="part7-insert-tag">[$1]</span>');
+
+    // Replace repeated ASCII underscores with a continuous solid underline
+    html = html.replace(/_{3,}/g, '<span class="exam-blank" aria-label="chỗ trống"></span>');
     return html;
 }
 

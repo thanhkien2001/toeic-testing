@@ -271,3 +271,33 @@ pub async fn claim_guest_attempts(user_id: u64, guest_hash: &str) -> laravel::Re
 
     Ok(affected)
 }
+
+pub async fn latest_active_attempt(
+    user: Option<&User>,
+    guest_hash: Option<&str>,
+) -> laravel::Result<Option<UserAttempt>> {
+    let attempt = if let Some(u) = user {
+        UserAttempt::query()
+            .filter(
+                UserAttempt::user_id.eq(u.id) & UserAttempt::status.eq(AttemptStatus::InProgress),
+            )
+            .with(UserAttempt::test)
+            .order_by(UserAttempt::started_at.desc())
+            .first()
+            .await?
+    } else if let Some(gh) = guest_hash {
+        UserAttempt::query()
+            .filter(
+                UserAttempt::guest_token.eq(gh) & UserAttempt::status.eq(AttemptStatus::InProgress),
+            )
+            .with(UserAttempt::test)
+            .order_by(UserAttempt::started_at.desc())
+            .first()
+            .await?
+    } else {
+        None
+    };
+
+    let now = laravel::now().timestamp();
+    Ok(attempt.filter(|a| a.expires_at.is_none_or(|exp| exp > now)))
+}

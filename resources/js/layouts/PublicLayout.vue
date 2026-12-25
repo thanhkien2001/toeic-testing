@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Link, usePage } from '@inertiajs/vue3';
-import { BookOpen, Calculator, Compass, History, LogOut, ShieldCheck, Menu, X } from 'lucide-vue-next';
-import { computed, ref } from 'vue';
+import { BookOpen, Calculator, CheckCircle2, Compass, History, LogOut, ShieldCheck, Menu, X, AlertCircle } from 'lucide-vue-next';
+import { computed, ref, watch } from 'vue';
 import BrandLogo from '@/components/BrandLogo.vue';
 import type { SharedPageProps } from '@/types/toeic';
 
@@ -9,6 +9,19 @@ const page = usePage<SharedPageProps>();
 const user = computed(() => page.props.auth?.user ?? null);
 const currentUrl = computed(() => page.url);
 const mobileOpen = ref(false);
+const dismissedFlash = ref(false);
+
+const flashNotice = computed(() => {
+    const flash = (page as unknown as { flash?: { toast?: string; error?: string } }).flash;
+    if (flash?.error) return { type: 'error' as const, message: String(flash.error) };
+    if (flash?.toast) return { type: 'success' as const, message: String(flash.toast) };
+    if (page.props.status) return { type: 'success' as const, message: String(page.props.status) };
+    return null;
+});
+
+watch(flashNotice, () => {
+    dismissedFlash.value = false;
+});
 
 const navLinks = [
     { href: '/de-thi-toeic', label: 'Kho đề thi', icon: BookOpen },
@@ -138,6 +151,29 @@ const isActive = (href: string) =>
                 </div>
             </div>
         </header>
+
+        <!-- Flash / Status Notification Banner -->
+        <div
+            v-if="flashNotice && !dismissedFlash"
+            class="border-b-[1.5px] border-[#111E1A]"
+            :class="flashNotice.type === 'error' ? 'bg-[#FBF0D6] text-[#8F5D0A]' : 'bg-[#E0F0EB] text-[#11574A]'"
+        >
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3 text-xs sm:text-sm font-bold">
+                <span class="flex items-center gap-2">
+                    <AlertCircle v-if="flashNotice.type === 'error'" class="w-4 h-4 shrink-0 text-[#C84B28]" />
+                    <CheckCircle2 v-else class="w-4 h-4 shrink-0 text-[#11574A]" />
+                    {{ flashNotice.message }}
+                </span>
+                <button
+                    type="button"
+                    class="p-1 rounded-[3px] hover:bg-black/5 cursor-pointer"
+                    aria-label="Đóng thông báo"
+                    @click="dismissedFlash = true"
+                >
+                    <X class="w-4 h-4" />
+                </button>
+            </div>
+        </div>
 
         <!-- Main Page Content -->
         <main class="flex-1">

@@ -1,5 +1,5 @@
 use laravel::foundation::ApplicationBuilder;
-use laravel::head::{Head, OgType, Robots, TwitterCard};
+use laravel::head::{Head, OgImage, OgType, Robots, TwitterCard};
 use laravel::http::middleware::TokenMismatch;
 use laravel::prelude::*;
 use laravel::{Application, inertia, model};
@@ -18,13 +18,23 @@ pub fn configure() -> ApplicationBuilder {
             auth.session::<model::Users<User>>();
         })
         .with_head(|head, config| {
+            let og_default = format!(
+                "{}/brand/og-default.png",
+                config.app.url.trim_end_matches('/')
+            );
+
             head.defaults(
                 Head::new()
                     .title_template("%s | Lexis TOEIC")
-                    .description("Nền tảng thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng 2026, chấm điểm 10–990 và giải thích chi tiết tiếng Việt.")
+                    .description("Nền tảng thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng mới, chấm điểm 10–990 và giải thích chi tiết tiếng Việt.")
                     .canonical()
                     .og_type(OgType::Website)
                     .og_site_name(&config.app.name)
+                    .og_image(
+                        OgImage::new(&og_default)
+                            .alt("Lexis TOEIC — Thi thử TOEIC 200 câu chuẩn ETS mới nhất")
+                            .size(1200, 630),
+                    )
                     .twitter_card(TwitterCard::SummaryLargeImage)
                     .theme_color("#F7F4EE"),
             );

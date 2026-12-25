@@ -102,7 +102,7 @@ const titleSizeClass = computed(() => {
                 class="font-serif font-extrabold tracking-tight"
                 :class="[titleSizeClass, variant === 'dark' ? 'text-[#FFFDF9]' : 'text-[#111E1A]']"
             >
-                Lexis<span class="text-[#C84B28]">.</span>
+                Lexis
             </span>
             <span
                 class="font-sans text-[11px] font-extrabold tracking-normal px-2 py-0.5 rounded-[4px] border-[1.5px]"

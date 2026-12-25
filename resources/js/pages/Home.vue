@@ -7,14 +7,16 @@ import {
     FileSpreadsheet,
     Headphones,
     Layers,
+    Play,
 } from 'lucide-vue-next';
 import { ref } from 'vue';
 import TestDossierCard from '@/components/TestDossierCard.vue';
 import PublicLayout from '@/layouts/PublicLayout.vue';
-import type { ToeicTest } from '@/types/toeic';
+import type { AttemptRecord, ToeicTest } from '@/types/toeic';
 
 defineProps<{
     featuredTests: ToeicTest[];
+    activeAttempt?: AttemptRecord | null;
     stats: {
         total_tests: number;
         total_attempts: number;
@@ -44,6 +46,31 @@ const partsMatrix = [
 
 <template>
     <PublicLayout>
+        <!-- Resume In-Progress Attempt Banner (Guests & Logged-in Learners) -->
+        <div
+            v-if="activeAttempt"
+            class="border-b-[1.5px] border-[#111E1A] bg-[#FBF0D6]"
+        >
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 text-sm font-bold text-[#111E1A]">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#C84B28] shrink-0 animate-pulse" />
+                    <span>
+                        Bạn đang làm dở
+                        <strong class="text-[#C84B28]">{{ activeAttempt.test?.title || `Đề #${activeAttempt.test_id}` }}</strong>
+                        ({{ activeAttempt.mode === 'full' ? 'Full Test' : 'Luyện tập' }} ·
+                        <span class="tabular-nums">{{ activeAttempt.answered_count }}/{{ activeAttempt.total_questions_assigned }}</span> câu)
+                    </span>
+                </div>
+                <Link
+                    :href="`/attempts/${activeAttempt.id}`"
+                    class="btn-stamp btn-stamp-primary px-4 py-1.5 text-xs shrink-0 self-start sm:self-auto"
+                >
+                    <Play class="w-3.5 h-3.5 fill-current" />
+                    Làm tiếp ngay
+                </Link>
+            </div>
+        </div>
+
         <!-- Crisp Editorial Hero -->
         <section class="bg-paper-grid border-b-[1.5px] border-[#111E1A] overflow-hidden">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-12 lg:py-16">
@@ -138,8 +165,10 @@ const partsMatrix = [
                             <div class="p-5 space-y-4">
                                 <p class="text-[15px] font-semibold leading-relaxed text-[#111E1A]">
                                     All regional managers must submit their quarterly staffing forecasts
-                                    <span class="inline-block border-b-2 border-[#C84B28] px-2 font-bold text-[#C84B28]">
-                                        {{ demoSelected === 'B' ? 'by' : '_____' }}
+                                    <span
+                                        class="inline-block min-w-[3.75rem] text-center border-b-2 border-[#C84B28] px-2 mx-1 font-bold text-[#C84B28] align-baseline"
+                                    >
+                                        {{ demoSelected === 'B' ? 'by' : '\u00A0' }}
                                     </span>
                                     Friday at 5:00 P.M.
                                 </p>

@@ -1,14 +1,17 @@
 <script setup lang="ts">
-import { Link } from '@inertiajs/vue3';
+import { Link, router } from '@inertiajs/vue3';
 import {
     Award,
     BookOpen,
+    Check,
     CheckCircle2,
     ChevronDown,
     ChevronUp,
     Clock,
+    Copy,
     Flag,
     Headphones,
+    Play,
     RotateCcw,
     Sparkles,
     Volume2,
@@ -41,9 +44,22 @@ const props = defineProps<{
 }>();
 
 const filterMode = ref<'all' | 'wrong' | 'unanswered' | 'flagged'>('all');
-const openTranscripts = ref<Record<number, boolean>>({});
+const selectedPartFilter = ref<number | null>(null);
+const collapsedTranscripts = ref<Record<number, boolean>>({});
+const copiedSummary = ref(false);
 const reviewAudioEl = ref<HTMLAudioElement | null>(null);
 const segmentStopSec = ref<number | null>(null);
+
+const availableParts = computed(() => {
+    const set = new Set<number>(props.questions.map((q) => q.part));
+    return [1, 2, 3, 4, 5, 6, 7].filter((p) => set.has(p));
+});
+
+const weakParts = computed(() =>
+    (props.attempt.part_breakdown ?? [])
+        .filter((pb) => pb.accuracy_percent < 75)
+        .map((pb) => pb.part),
+);
 
 const groupsById = computed(() => {
     const map: Record<number, ReviewGroupDto> = {};
@@ -53,6 +69,7 @@ const groupsById = computed(() => {
 
 const filteredQuestions = computed(() =>
     props.questions.filter((q) => {
+        if (selectedPartFilter.value !== null && q.part !== selectedPartFilter.value) return false;
         const ans = props.answers[String(q.id)];
         if (filterMode.value === 'wrong') return Boolean(ans?.selected_option) && !ans?.is_correct;
         if (filterMode.value === 'unanswered') return !ans?.selected_option;
@@ -61,10 +78,70 @@ const filteredQuestions = computed(() =>
     }),
 );
 
+function startWeakPartsDrill() {
+    if (!weakParts.value.length) return;
+    router.post(`/de-thi-toeic/${props.test.slug}/start`, {
+        mode: 'practice',
+        selected_parts: weakParts.value,
+        time_limit_minutes: null,
+    });
+}
+
+async function copyScoreSummary() {
+    const scoreLine =
+        props.attempt.total_score !== null
+            ? `Tổng điểm: ${props.attempt.total_score}/990 (Listening ${props.attempt.listening_score} · Reading ${props.attempt.reading_score})`
+            : `Độ chính xác: ${props.attempt.accuracy_percent ?? 0}% (${(props.attempt.listening_correct ?? 0) + (props.attempt.reading_correct ?? 0)}/${props.attempt.total_questions_assigned} câu đúng)`;
+    const url = typeof window !== 'undefined' ? `${window.location.origin}/de-thi-toeic/${props.test.slug}` : '';
+    const text = `Vừa hoàn thành ${props.test.title} trên Lexis TOEIC!\n${scoreLine}\nThi thử miễn phí tại: ${url}`;
+    try {
+        await navigator.clipboard.writeText(text);
+        copiedSummary.value = true;
+        setTimeout(() => {
+            copiedSummary.value = false;
+        }, 2500);
+    } catch {
+        // Ignore clipboard errors on non-HTTPS origins
+    }
+}
+
+function splitBlanks(text: string): Array<{ isBlank: boolean; text: string }> {
+    return text.split(/(_{3,})/).map((part) => ({
+        isBlank: /^_{3,}$/.test(part),
+        text: part,
+    }));
+}
+
 function formatSpent(sec: number): string {
     const m = Math.floor(sec / 60);
     const s = sec % 60;
     return `${m} phút ${s} giây`;
+}
+
+const DISTRACTOR_SPLIT_RE =
+    /(?:(?<=[.;])|(?<=,))\s+(?=(?:\([A-D]\)(?:\s*(?:,|và)\s*\([A-D]\))*\s+(?:sai|bẫy|lặp|nhắc|trả lời|không|chưa|chỉ|nói|nêu|mô tả|mâu thuẫn|lệch|nhầm|dùng|bị|là|có|đổi|đang|ngược|khác|trùng|tự|gần âm|vì|đưa ra|đề cập|mang nghĩa)))/i;
+
+function parseExplanation(raw: string): { main: string; distractors: Array<{ tag: string; detail: string }> } {
+    const parts = raw
+        .trim()
+        .split(DISTRACTOR_SPLIT_RE)
+        .map((p) => p.trim().replace(/[,;]+$/, '').trim())
+        .filter(Boolean);
+
+    if (parts.length <= 1) {
+        return { main: raw.trim(), distractors: [] };
+    }
+
+    const [main, ...rest] = parts;
+    const distractors = rest.map((line) => {
+        const m = line.match(/^(\([A-D]\)(?:\s*(?:,|và)\s*\([A-D]\))*)\s+(.+)$/i);
+        if (m) {
+            return { tag: m[1], detail: m[2] };
+        }
+        return { tag: '', detail: line };
+    });
+
+    return { main, distractors };
 }
 
 function playCue(q: ReviewQuestionDto) {
@@ -161,14 +238,25 @@ function handleAudioTick() {
                             </p>
                         </div>
 
-                        <div class="flex items-center justify-between pt-3 border-t border-white/15 text-xs font-bold tabular-nums text-[#C9C1B2]">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-white/15 text-xs font-bold tabular-nums text-[#C9C1B2]">
                             <span class="flex items-center gap-1.5">
                                 <Clock class="w-3.5 h-3.5" />
                                 {{ formatSpent(attempt.time_spent_seconds) }}
                             </span>
-                            <Link :href="`/de-thi-toeic/${test.slug}`" class="text-[#FBF2DE] underline flex items-center gap-1">
-                                <RotateCcw class="w-3.5 h-3.5" /> Làm lại
-                            </Link>
+                            <div class="flex items-center gap-3">
+                                <button
+                                    type="button"
+                                    class="text-[#FBF2DE] hover:text-white flex items-center gap-1 cursor-pointer"
+                                    @click="copyScoreSummary"
+                                >
+                                    <Check v-if="copiedSummary" class="w-3.5 h-3.5 text-[#4ADE80]" />
+                                    <Copy v-else class="w-3.5 h-3.5" />
+                                    {{ copiedSummary ? 'Đã sao chép' : 'Chia sẻ điểm' }}
+                                </button>
+                                <Link :href="`/de-thi-toeic/${test.slug}`" class="text-[#FBF2DE] underline flex items-center gap-1">
+                                    <RotateCcw class="w-3.5 h-3.5" /> Làm lại
+                                </Link>
+                            </div>
                         </div>
                     </div>
 
@@ -205,24 +293,47 @@ function handleAudioTick() {
                             </div>
                         </div>
 
-                        <!-- Weakness Diagnosis -->
-                        <div v-if="skillWeaknesses.length" class="pt-4 border-t border-[#DBD3C5] space-y-2.5">
-                            <h2 class="text-xs font-extrabold tracking-normal text-[#C84B28]">
-                                Dạng câu cần ưu tiên ôn lại
-                            </h2>
-                            <div class="flex flex-wrap gap-2">
-                                <span
-                                    v-for="sw in skillWeaknesses"
-                                    :key="sw.tag"
-                                    class="px-2.5 py-1 rounded-[3px] border text-xs font-semibold tabular-nums"
-                                    :class="
-                                        sw.accuracy_percent < 60
-                                            ? 'bg-[#C84B28]/10 border-[#C84B28]/40 text-[#A63A1B]'
-                                            : 'bg-[#F7F4EE] border-[#DBD3C5] text-[#34443E]'
-                                    "
+                        <!-- Weakness Diagnosis & Targeted Re-Practice CTA -->
+                        <div v-if="skillWeaknesses.length || weakParts.length" class="pt-4 border-t border-[#DBD3C5] space-y-3">
+                            <div v-if="skillWeaknesses.length" class="space-y-2">
+                                <h2 class="text-xs font-extrabold tracking-normal text-[#C84B28]">
+                                    Dạng câu cần ưu tiên ôn lại
+                                </h2>
+                                <div class="flex flex-wrap gap-2">
+                                    <span
+                                        v-for="sw in skillWeaknesses"
+                                        :key="sw.tag"
+                                        class="px-2.5 py-1 rounded-[3px] border text-xs font-semibold tabular-nums"
+                                        :class="
+                                            sw.accuracy_percent < 60
+                                                ? 'bg-[#C84B28]/10 border-[#C84B28]/40 text-[#A63A1B]'
+                                                : 'bg-[#F7F4EE] border-[#DBD3C5] text-[#34443E]'
+                                        "
+                                    >
+                                        {{ sw.tag.replaceAll('_', ' ') }}: <strong>{{ sw.correct }}/{{ sw.total }}</strong>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div
+                                v-if="weakParts.length"
+                                class="p-3.5 rounded-[4px] bg-[#E0F0EB] border border-[#11574A]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                            >
+                                <div class="text-xs sm:text-sm font-semibold text-[#111E1A]">
+                                    Ôn tập trung vào
+                                    <strong class="text-[#11574A]">
+                                        {{ weakParts.map((p) => `Part ${p}`).join(', ') }}
+                                    </strong>
+                                    (đang dưới 75%) để kéo điểm nhanh nhất.
+                                </div>
+                                <button
+                                    type="button"
+                                    class="btn-stamp btn-stamp-teal px-3.5 py-1.5 text-xs shrink-0 self-start sm:self-auto"
+                                    @click="startWeakPartsDrill"
                                 >
-                                    {{ sw.tag.replaceAll('_', ' ') }}: <strong>{{ sw.correct }}/{{ sw.total }}</strong>
-                                </span>
+                                    <Play class="w-3.5 h-3.5 fill-current" />
+                                    Luyện ngay Part yếu
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -232,29 +343,68 @@ function handleAudioTick() {
 
         <!-- Detailed Review Workbench -->
         <section class="mx-auto max-w-5xl px-4 sm:px-6 pt-10 space-y-6">
-            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b-[1.5px] border-[#14231F]">
-                <h2 class="font-serif text-2xl font-bold">Xem chi tiết đáp án, Transcript &amp; Giải thích</h2>
-                <div class="flex flex-wrap gap-1.5">
+            <div class="space-y-3 pb-4 border-b-[1.5px] border-[#14231F]">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="font-serif text-2xl font-bold">Xem chi tiết đáp án, Transcript &amp; Giải thích</h2>
+                    <div class="flex flex-wrap gap-1.5">
+                        <button
+                            v-for="tab in [
+                                { id: 'all', label: `Tất cả (${questions.length})` },
+                                { id: 'wrong', label: 'Làm sai' },
+                                { id: 'unanswered', label: 'Bỏ trống' },
+                                { id: 'flagged', label: 'Đã cắm cờ' },
+                            ]"
+                            :key="tab.id"
+                            type="button"
+                            class="px-3 py-1.5 rounded-[3px] text-xs font-bold border cursor-pointer"
+                            :class="
+                                filterMode === tab.id
+                                    ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
+                                    : 'bg-[#FFFDF9] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
+                            "
+                            @click="filterMode = tab.id as typeof filterMode"
+                        >
+                            {{ tab.label }}
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Per-Part Quick Filter Strip -->
+                <div v-if="availableParts.length > 1" class="flex flex-wrap items-center gap-1.5">
                     <button
-                        v-for="tab in [
-                            { id: 'all', label: `Tất cả (${questions.length})` },
-                            { id: 'wrong', label: 'Làm sai' },
-                            { id: 'unanswered', label: 'Bỏ trống' },
-                            { id: 'flagged', label: 'Đã cắm cờ' },
-                        ]"
-                        :key="tab.id"
                         type="button"
-                        class="px-3 py-1.5 rounded-[3px] text-xs font-bold border cursor-pointer"
+                        class="px-2.5 py-1 rounded-[3px] text-xs font-bold border cursor-pointer"
                         :class="
-                            filterMode === tab.id
-                                ? 'bg-[#14231F] text-[#FFFDF9] border-[#14231F]'
-                                : 'bg-[#FFFDF9] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
+                            selectedPartFilter === null
+                                ? 'bg-[#11574A] text-[#FFFDF9] border-[#11574A]'
+                                : 'bg-[#F7F4EE] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
                         "
-                        @click="filterMode = tab.id as typeof filterMode"
+                        @click="selectedPartFilter = null"
                     >
-                        {{ tab.label }}
+                        Tất cả Part
+                    </button>
+                    <button
+                        v-for="p in availableParts"
+                        :key="p"
+                        type="button"
+                        class="px-2.5 py-1 rounded-[3px] text-xs font-bold tabular-nums border cursor-pointer"
+                        :class="
+                            selectedPartFilter === p
+                                ? 'bg-[#11574A] text-[#FFFDF9] border-[#11574A]'
+                                : 'bg-[#F7F4EE] text-[#34443E] border-[#DBD3C5] hover:border-[#14231F]'
+                        "
+                        @click="selectedPartFilter = p"
+                    >
+                        Part {{ p }}
                     </button>
                 </div>
+            </div>
+
+            <div
+                v-if="!filteredQuestions.length"
+                class="p-8 bg-[#FFFDF9] border border-dashed border-[#14231F] rounded-[5px] text-center text-sm font-semibold text-[#34443E]"
+            >
+                Không có câu nào khớp bộ lọc hiện tại.
             </div>
 
             <div class="space-y-5">
@@ -314,7 +464,12 @@ function handleAudioTick() {
                         class="max-h-64 rounded-[4px] border border-[#DBD3C5]"
                     />
 
-                    <p v-if="q.content" class="font-semibold text-[15px]">{{ q.content }}</p>
+                    <p v-if="q.content" class="font-semibold text-[15px] leading-relaxed">
+                        <template v-for="(seg, idx) in splitBlanks(q.content)" :key="idx">
+                            <span v-if="seg.isBlank" class="exam-blank" aria-label="chỗ trống" />
+                            <template v-else>{{ seg.text }}</template>
+                        </template>
+                    </p>
 
                     <!-- Options Diff -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -354,17 +509,17 @@ function handleAudioTick() {
                         <button
                             type="button"
                             class="w-full px-3.5 py-2 bg-[#EFEAE0] text-left text-xs font-extrabold flex items-center justify-between cursor-pointer"
-                            @click="openTranscripts[q.id] = !openTranscripts[q.id]"
+                            @click="collapsedTranscripts[q.id] = !collapsedTranscripts[q.id]"
                         >
                             <span class="flex items-center gap-1.5">
                                 <Headphones class="w-3.5 h-3.5 text-[#156153]" />
                                 Transcript (Lời thoại tiếng Anh)
                             </span>
-                            <ChevronUp v-if="openTranscripts[q.id]" class="w-4 h-4" />
+                            <ChevronUp v-if="!collapsedTranscripts[q.id]" class="w-4 h-4" />
                             <ChevronDown v-else class="w-4 h-4" />
                         </button>
                         <pre
-                            v-if="openTranscripts[q.id]"
+                            v-if="!collapsedTranscripts[q.id]"
                             class="p-4 text-xs sm:text-sm font-sans font-medium whitespace-pre-wrap leading-relaxed bg-[#FFFDF9] text-[#14231F]"
                         >{{ q.transcript || groupsById[q.group_id!]?.transcript }}</pre>
                     </div>
@@ -372,12 +527,30 @@ function handleAudioTick() {
                     <!-- Vietnamese Explanation -->
                     <div
                         v-if="q.explanation"
-                        class="p-4 rounded-[4px] bg-[#F7F4EE] border-l-4 border-[#156153] text-sm leading-relaxed space-y-1"
+                        class="p-4 rounded-[4px] bg-[#F7F4EE] border-l-4 border-[#156153] text-sm leading-relaxed space-y-2"
                     >
                         <div class="text-xs font-extrabold text-[#156153] flex items-center gap-1.5">
                             <BookOpen class="w-3.5 h-3.5" /> Giải thích chi tiết
                         </div>
-                        <p>{{ q.explanation }}</p>
+                        <p class="font-medium text-[#111E1A]">{{ parseExplanation(q.explanation).main }}</p>
+                        <ul
+                            v-if="parseExplanation(q.explanation).distractors.length"
+                            class="space-y-1.5 pt-1 border-t border-[#DBD3C5]/80"
+                        >
+                            <li
+                                v-for="(item, idx) in parseExplanation(q.explanation).distractors"
+                                :key="idx"
+                                class="flex items-start gap-2 text-xs sm:text-sm text-[#34443E]"
+                            >
+                                <span
+                                    v-if="item.tag"
+                                    class="shrink-0 mt-0.5 px-1.5 py-0.5 rounded-[3px] bg-[#C84B28]/10 border border-[#C84B28]/35 text-[#A63A1B] text-xs font-extrabold leading-none"
+                                >
+                                    {{ item.tag }}
+                                </span>
+                                <span>{{ item.detail }}</span>
+                            </li>
+                        </ul>
                     </div>
                 </article>
             </div>

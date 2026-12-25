@@ -2,6 +2,8 @@
 import { Link, router } from '@inertiajs/vue3';
 import {
     AlertTriangle,
+    ArrowLeft,
+    ArrowRight,
     Check,
     Clock,
     Cloud,
@@ -43,6 +45,7 @@ const props = defineProps<{
 }>();
 
 const audioRef = ref<InstanceType<typeof AudioPlayerBar> | null>(null);
+const canvasRef = ref<HTMLElement | null>(null);
 const activePart = ref<number>(props.attempt.selected_parts[0] ?? props.questions[0]?.part ?? 1);
 const showStartGate = ref<boolean>(props.attempt.mode === 'full' && Boolean(props.test.full_audio_url));
 const showSubmitModal = ref(false);
@@ -80,6 +83,21 @@ const availableParts = computed(() => {
     const set = new Set<number>(props.questions.map((q) => q.part));
     return [1, 2, 3, 4, 5, 6, 7].filter((p) => set.has(p));
 });
+
+const currentPartIdx = computed(() => availableParts.value.indexOf(activePart.value));
+const prevPart = computed(() =>
+    currentPartIdx.value > 0 ? availableParts.value[currentPartIdx.value - 1] : null,
+);
+const nextPart = computed(() =>
+    currentPartIdx.value >= 0 && currentPartIdx.value < availableParts.value.length - 1
+        ? availableParts.value[currentPartIdx.value + 1]
+        : null,
+);
+
+function switchPart(part: number) {
+    activePart.value = part;
+    canvasRef.value?.scrollTo({ top: 0, behavior: 'smooth' });
+}
 
 const questionsByPart = computed(() => {
     const map: Record<number, ExamQuestionDto[]> = {};
@@ -280,6 +298,13 @@ function handlePageHide() {
     }
 }
 
+function handleBeforeUnload(event: BeforeUnloadEvent) {
+    if (!isSubmitting.value && dirtyIds.size > 0) {
+        event.preventDefault();
+        event.returnValue = '';
+    }
+}
+
 onMounted(() => {
     // Restore any fresher offline localStorage draft
     try {
@@ -317,12 +342,14 @@ onMounted(() => {
     }
 
     window.addEventListener('pagehide', handlePageHide);
+    window.addEventListener('beforeunload', handleBeforeUnload);
 });
 
 onBeforeUnmount(() => {
     if (timerInterval) clearInterval(timerInterval);
     if (autosaveTimeout) clearTimeout(autosaveTimeout);
     window.removeEventListener('pagehide', handlePageHide);
+    window.removeEventListener('beforeunload', handleBeforeUnload);
 });
 </script>
 
@@ -454,7 +481,7 @@ onBeforeUnmount(() => {
         <!-- Main Workspace + Right OMR Navigator -->
         <div class="flex-1 flex min-h-0 overflow-hidden">
             <!-- Question Canvas -->
-            <div class="flex-1 min-w-0 overflow-y-auto exam-scroll p-4 sm:p-6">
+            <div ref="canvasRef" class="flex-1 min-w-0 overflow-y-auto exam-scroll p-4 sm:p-6">
                 <!-- Split-Screen Groups (Part 3/4 with passages, Part 6, Part 7) -->
                 <div v-if="isSplitPart" class="space-y-8 max-w-6xl mx-auto">
                     <section
@@ -517,6 +544,46 @@ onBeforeUnmount(() => {
                         @toggle-flag="handleToggleFlag"
                         @play-audio="handlePlayQuestionAudio"
                     />
+                </div>
+
+                <!-- Bottom Part-to-Part Progression Bar -->
+                <div
+                    class="mt-8 pt-5 border-t-[1.5px] border-[#DBD3C5] flex items-center justify-between gap-3"
+                    :class="isSplitPart ? 'max-w-6xl mx-auto' : 'max-w-3xl mx-auto'"
+                >
+                    <button
+                        v-if="prevPart !== null"
+                        type="button"
+                        class="btn-stamp btn-stamp-paper px-4 py-2 text-xs sm:text-sm"
+                        @click="switchPart(prevPart)"
+                    >
+                        <ArrowLeft class="w-4 h-4" />
+                        Part {{ prevPart }}
+                    </button>
+                    <div v-else />
+
+                    <span class="text-xs font-bold tabular-nums text-[#34443E]">
+                        Part {{ activePart }} · {{ partAnsweredCount(activePart) }}/{{ currentPartQuestions.length }} câu
+                    </span>
+
+                    <button
+                        v-if="nextPart !== null"
+                        type="button"
+                        class="btn-stamp btn-stamp-ink px-4 py-2 text-xs sm:text-sm"
+                        @click="switchPart(nextPart)"
+                    >
+                        Sang Part {{ nextPart }}
+                        <ArrowRight class="w-4 h-4" />
+                    </button>
+                    <button
+                        v-else
+                        type="button"
+                        class="btn-stamp btn-stamp-primary px-4 py-2 text-xs sm:text-sm"
+                        @click="showSubmitModal = true"
+                    >
+                        <Send class="w-4 h-4" />
+                        Hoàn tất &amp; Nộp bài
+                    </button>
                 </div>
             </div>
 

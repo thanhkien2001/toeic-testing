@@ -26,6 +26,14 @@ const optionEntries = computed(() => {
     }));
 });
 
+const contentSegments = computed(() => {
+    if (!props.question.content) return [];
+    return props.question.content.split(/(_{3,})/).map((part) => ({
+        isBlank: /^_{3,}$/.test(part),
+        text: part,
+    }));
+});
+
 function toggleEliminate(key: string) {
     eliminated.value[key] = !eliminated.value[key];
 }
@@ -97,7 +105,10 @@ function toggleEliminate(key: string) {
 
         <!-- Question Stem -->
         <p v-if="question.content" class="text-[15px] font-semibold leading-relaxed text-[#14231F]">
-            {{ question.content }}
+            <template v-for="(seg, idx) in contentSegments" :key="idx">
+                <span v-if="seg.isBlank" class="exam-blank" aria-label="chỗ trống" />
+                <template v-else>{{ seg.text }}</template>
+            </template>
         </p>
         <p v-else class="text-sm font-medium text-[#34443E]">
             Nghe audio và chọn đáp án đúng bên dưới.

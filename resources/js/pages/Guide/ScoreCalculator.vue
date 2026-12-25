@@ -163,5 +163,40 @@ const cefrBand = computed(() => {
                 </div>
             </div>
         </section>
+
+        <!-- SEO FAQ matching FAQPage JSON-LD -->
+        <section class="mx-auto max-w-5xl px-4 sm:px-6 pt-12">
+            <h2 class="font-serif text-2xl font-bold mb-5">Câu hỏi thường gặp về cách tính điểm TOEIC</h2>
+            <div class="space-y-3">
+                <div class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] space-y-1.5">
+                    <h3 class="font-serif text-base font-extrabold text-[#111E1A]">
+                        Điểm TOEIC Listening &amp; Reading được tính như thế nào?
+                    </h3>
+                    <p class="text-sm text-[#34443E] leading-relaxed">
+                        Bài thi gồm 100 câu Listening và 100 câu Reading. Mỗi kỹ năng được quy đổi theo đường cong độ khó
+                        chuẩn hóa từ 5 đến 495 điểm, tổng điểm tối đa là 990 điểm (không nhân đều 5 điểm mỗi câu).
+                    </p>
+                </div>
+                <div class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] space-y-1.5">
+                    <h3 class="font-serif text-base font-extrabold text-[#111E1A]">
+                        Đúng 100 câu TOEIC tổng cộng được bao nhiêu điểm?
+                    </h3>
+                    <p class="text-sm text-[#34443E] leading-relaxed">
+                        Tùy phân bổ giữa Listening và Reading. Ví dụ nếu bạn đúng 50 câu Listening (245 điểm) và 50 câu
+                        Reading (225 điểm), tổng điểm tương đương khoảng 470/990 điểm.
+                    </p>
+                </div>
+                <div class="p-5 bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] space-y-1.5">
+                    <h3 class="font-serif text-base font-extrabold text-[#111E1A]">
+                        Mức điểm TOEIC 650, 750, 850 tương đương trình độ CEFR nào?
+                    </h3>
+                    <p class="text-sm text-[#34443E] leading-relaxed">
+                        Theo chuẩn quy đổi ETS: từ 550 điểm tương đương <strong>B1</strong> (Trung cấp), từ 785 điểm
+                        tương đương <strong>B2</strong> (Trung cao cấp), và từ 945 điểm tương đương <strong>C1</strong>
+                        (Cao cấp).
+                    </p>
+                </div>
+            </div>
+        </section>
     </PublicLayout>
 </template>

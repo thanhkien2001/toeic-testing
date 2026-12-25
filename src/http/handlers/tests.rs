@@ -7,6 +7,7 @@ use laravel::inertia::{self, Page, props};
 use laravel::prelude::*;
 use serde_json::json;
 
+use crate::actions::attempts::latest_active_attempt;
 use crate::models::{Question, Test, TestDifficulty, TestStatus, User, UserAttempt};
 use crate::support::guest::guest_hash_from_request;
 
@@ -20,14 +21,32 @@ pub struct TestFilters {
     pub page: u32,
 }
 
-pub async fn index(Query(filters): Query<TestFilters>) -> laravel::Result<Page> {
+pub async fn index(
+    auth: Auth<User>,
+    Query(filters): Query<TestFilters>,
+    request: Request,
+) -> laravel::Result<Page> {
     let has_active_filter = filters.q.is_some()
         || filters.category.is_some()
         || filters.difficulty.is_some();
 
+    let app_url = laravel::config().app.url.clone();
+    let list_url = format!("{}/de-thi-toeic", app_url.trim_end_matches('/'));
+
     let mut head = Head::new()
-        .title("Kho Đề Thi Thử TOEIC Online 2026 Có Đáp Án & File Nghe")
-        .description("Tổng hợp bộ đề thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng mới, hỗ trợ Full Test 120 phút và luyện tập từng Part.");
+        .title("Kho Đề Thi Thử TOEIC 2026 Có Đáp Án & File Nghe")
+        .description("Tổng hợp bộ đề thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng mới, hỗ trợ Full Test 120 phút và luyện tập từng Part.")
+        .schema(
+            Breadcrumbs::new()
+                .item("Trang chủ", &app_url)
+                .item("Kho đề thi TOEIC", &list_url),
+        )
+        .schema(
+            Thing::new("CollectionPage")
+                .set("name", "Kho Đề Thi Thử TOEIC Online 2026")
+                .set("url", list_url.as_str())
+                .set("inLanguage", "vi"),
+        );
 
     if has_active_filter {
         head = head
@@ -79,10 +98,15 @@ pub async fn index(Query(filters): Query<TestFilters>) -> laravel::Result<Page> 
         tests
     };
 
+    let user = auth.user().await?;
+    let guest_hash = guest_hash_from_request(&request);
+    let active_attempt = latest_active_attempt(user.as_ref(), guest_hash.as_deref()).await?;
+
     Ok(inertia::render(
         "Tests/Index",
         props! {
             tests => filtered,
+            activeAttempt => active_attempt,
             filters => json!({
                 "q": filters.q,
                 "category": filters.category,
@@ -152,7 +176,7 @@ pub async fn show(
     }
 
     let mut top_skills: Vec<(String, u16)> = tag_counts.into_iter().collect();
-    top_skills.sort_by(|a, b| b.1.cmp(&a.1));
+    top_skills.sort_by_key(|a| std::cmp::Reverse(a.1));
     top_skills.truncate(10);
 
     let guest_hash = guest_hash_from_request(&request);

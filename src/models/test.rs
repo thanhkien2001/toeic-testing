@@ -77,11 +77,14 @@ impl From<&Test> for Head {
             .or(test.summary.as_deref())
             .unwrap_or("Thi thử TOEIC chuẩn định dạng mới 200 câu trong 120 phút, chấm điểm 10–990 và giải thích chi tiết tiếng Việt.");
 
-        let mut head = Head::new()
-            .title(title)
-            .description(description)
-            .canonical()
-            .og_type(OgType::Article);
+        let mut head = if title.chars().count() > 55 {
+            Head::new().exact_title(title)
+        } else {
+            Head::new().title(title)
+        }
+        .description(description)
+        .canonical()
+        .og_type(OgType::Article);
 
         if let Some(thumb) = &test.thumbnail_url {
             head = head.og_image(OgImage::new(thumb).alt(&test.title).size(1200, 630));
