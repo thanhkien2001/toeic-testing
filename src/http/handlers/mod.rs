@@ -1,4 +1,7 @@
+pub mod admin_dashboard;
+pub mod admin_reports;
 pub mod admin_tests;
+pub mod admin_users;
 pub mod attempts;
 pub mod auth;
 pub mod home;

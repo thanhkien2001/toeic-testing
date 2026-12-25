@@ -11,6 +11,9 @@ export interface SharedPageProps {
     name: string;
     appUrl: string;
     status?: string | null;
+    adminMeta?: {
+        open_reports_count: number;
+    };
     auth: {
         user: AuthUser | null;
         is_guest: boolean;

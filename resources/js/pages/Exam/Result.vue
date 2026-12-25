@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Link, router } from '@inertiajs/vue3';
 import {
+    AlertTriangle,
     Award,
     BookOpen,
     Check,
@@ -13,6 +14,7 @@ import {
     Headphones,
     Play,
     RotateCcw,
+    Send,
     Sparkles,
     Volume2,
     XCircle,
@@ -47,8 +49,54 @@ const filterMode = ref<'all' | 'wrong' | 'unanswered' | 'flagged'>('all');
 const selectedPartFilter = ref<number | null>(null);
 const collapsedTranscripts = ref<Record<number, boolean>>({});
 const copiedSummary = ref(false);
+const reportingQuestionId = ref<number | null>(null);
+const reportReason = ref('wrong_answer');
+const reportMessage = ref('');
+const reportSubmitting = ref(false);
+const reportedQuestions = ref<Record<number, boolean>>({});
 const reviewAudioEl = ref<HTMLAudioElement | null>(null);
 const segmentStopSec = ref<number | null>(null);
+
+function readCsrfToken(): string {
+    if (typeof document === 'undefined') return '';
+    return document.querySelector<HTMLMetaElement>('meta[name="csrf-token"]')?.content ?? '';
+}
+
+function openReportBox(qId: number) {
+    if (reportingQuestionId.value === qId) {
+        reportingQuestionId.value = null;
+        return;
+    }
+    reportingQuestionId.value = qId;
+    reportReason.value = 'wrong_answer';
+    reportMessage.value = '';
+}
+
+async function submitQuestionReport(qId: number) {
+    if (reportSubmitting.value) return;
+    reportSubmitting.value = true;
+    try {
+        const res = await fetch(`/questions/${qId}/report`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                Accept: 'application/json',
+                'X-CSRF-TOKEN': readCsrfToken(),
+            },
+            body: JSON.stringify({
+                reason: reportReason.value,
+                message: reportMessage.value.trim() || null,
+            }),
+        });
+        if (res.ok) {
+            reportedQuestions.value[qId] = true;
+            reportingQuestionId.value = null;
+            reportMessage.value = '';
+        }
+    } finally {
+        reportSubmitting.value = false;
+    }
+}
 
 const availableParts = computed(() => {
     const set = new Set<number>(props.questions.map((q) => q.part));
@@ -441,15 +489,78 @@ function handleAudioTick() {
                             />
                         </div>
 
-                        <button
-                            v-if="q.part <= 4 && (q.audio_url || test.full_audio_url)"
-                            type="button"
-                            class="px-2.5 py-1 rounded-[3px] border border-[#156153] bg-[#E3F1ED] text-[#156153] text-xs font-bold flex items-center gap-1 cursor-pointer"
-                            @click="playCue(q)"
-                        >
-                            <Volume2 class="w-3.5 h-3.5" /> Nghe lại câu này
-                        </button>
+                        <div class="flex items-center gap-2">
+                            <button
+                                v-if="q.part <= 4 && (q.audio_url || test.full_audio_url)"
+                                type="button"
+                                class="px-2.5 py-1 rounded-[3px] border border-[#156153] bg-[#E3F1ED] text-[#156153] text-xs font-bold flex items-center gap-1 cursor-pointer"
+                                @click="playCue(q)"
+                            >
+                                <Volume2 class="w-3.5 h-3.5" /> Nghe lại câu này
+                            </button>
+                            <span
+                                v-if="reportedQuestions[q.id]"
+                                class="inline-flex items-center gap-1 px-2.5 py-1 rounded-[3px] bg-[#E0F0EB] text-[#11574A] text-xs font-bold"
+                            >
+                                <Check class="w-3.5 h-3.5" /> Đã gửi báo lỗi
+                            </span>
+                            <button
+                                v-else
+                                type="button"
+                                class="px-2.5 py-1 rounded-[3px] border border-[#DBD3C5] bg-[#F7F4EE] hover:border-[#C84B28] text-[#34443E] hover:text-[#C84B28] text-xs font-bold flex items-center gap-1 cursor-pointer transition-colors"
+                                @click="openReportBox(q.id)"
+                            >
+                                <AlertTriangle class="w-3.5 h-3.5" /> Báo lỗi
+                            </button>
+                        </div>
                     </div>
+
+                    <!-- Inline Question Report Form -->
+                    <form
+                        v-if="reportingQuestionId === q.id"
+                        class="p-3.5 rounded-[4px] bg-[#FBF0D6] border border-[#C84B28]/60 space-y-2.5"
+                        @submit.prevent="submitQuestionReport(q.id)"
+                    >
+                        <div class="text-xs font-extrabold text-[#111E1A]">
+                            Góp ý / Báo lỗi Câu {{ q.question_number }}
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                            <select
+                                v-model="reportReason"
+                                class="px-2.5 py-1.5 text-xs font-bold bg-[#FFFDF9] border border-[#111E1A] rounded-[4px]"
+                            >
+                                <option value="wrong_answer">Sai đáp án</option>
+                                <option value="audio_issue">Lỗi file nghe / transcript</option>
+                                <option value="typo">Lỗi chính tả / hiển thị</option>
+                                <option value="explanation">Giải thích chưa rõ</option>
+                                <option value="other">Góp ý khác</option>
+                            </select>
+                            <input
+                                v-model="reportMessage"
+                                type="text"
+                                maxlength="500"
+                                placeholder="Mô tả ngắn vấn đề bạn thấy (tùy chọn)..."
+                                class="sm:col-span-2 px-3 py-1.5 text-xs bg-[#FFFDF9] border border-[#CFC6B6] rounded-[4px]"
+                            />
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button
+                                type="submit"
+                                :disabled="reportSubmitting"
+                                class="btn-stamp btn-stamp-primary px-3 py-1 text-xs"
+                            >
+                                <Send class="w-3 h-3" />
+                                {{ reportSubmitting ? 'Đang gửi...' : 'Gửi báo lỗi' }}
+                            </button>
+                            <button
+                                type="button"
+                                class="px-2.5 py-1 text-xs font-bold text-[#34443E] cursor-pointer"
+                                @click="reportingQuestionId = null"
+                            >
+                                Hủy
+                            </button>
+                        </div>
+                    </form>
 
                     <!-- Group Passage Preview if present -->
                     <PassageRenderer

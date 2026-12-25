@@ -66,11 +66,17 @@ const isActive = (href: string) =>
                     <template v-if="user">
                         <Link
                             v-if="user.role === 'admin' || user.role === 'reviewer'"
-                            href="/admin/tests"
+                            href="/admin"
                             class="px-3 py-1.5 rounded-[4px] border-[1.5px] border-[#11574A] bg-[#E0F0EB] text-[#11574A] text-xs font-bold flex items-center gap-1.5 hover:bg-[#11574A] hover:text-white transition-colors"
                         >
                             <ShieldCheck class="w-3.5 h-3.5" />
-                            Quản trị đề
+                            <span>Quản trị</span>
+                            <span
+                                v-if="(page.props.adminMeta?.open_reports_count ?? 0) > 0"
+                                class="px-1.5 py-0.2 rounded-full bg-[#C84B28] text-white text-[11px] font-extrabold tabular-nums"
+                            >
+                                {{ page.props.adminMeta?.open_reports_count }}
+                            </span>
                         </Link>
                         <Link
                             href="/tai-khoan/lich-su"

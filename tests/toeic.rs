@@ -211,3 +211,133 @@ async fn guest_resume_claim_target_score_and_admin_authorization(
 
     Ok(())
 }
+
+#[laravel::test]
+async fn admin_control_center_manages_dashboard_users_tests_questions_and_reports(
+    app: Application,
+) -> laravel::Result<()> {
+    use app::models::{QuestionReport, ReportStatus, User, UserRole};
+
+    seed_demo_test().await?;
+
+    let admin = User::factory().admin().create().await?;
+    let member = User::factory().create().await?;
+
+    let q101 = Question::query()
+        .filter(Question::question_number.eq(101u16))
+        .first_or_fail()
+        .await?;
+
+    // 1. Regular user is blocked from all admin control center routes
+    app.get("/admin").acting_as(&member).await.assert_status(403);
+    app.get("/admin/users")
+        .acting_as(&member)
+        .await
+        .assert_status(403);
+    app.get("/admin/reports")
+        .acting_as(&member)
+        .await
+        .assert_status(403);
+
+    // 2. Member submits a question report
+    app.post(format!("/questions/{}/report", q101.id))
+        .acting_as(&member)
+        .json(json!({
+            "reason": "explanation",
+            "message": "Nên bổ sung thêm ví dụ cho giới từ by."
+        }))
+        .await
+        .assert_ok()
+        .assert_json_path("ok", true);
+
+    let report = QuestionReport::query()
+        .order_by(QuestionReport::id.desc())
+        .first_or_fail()
+        .await?;
+    assert_eq!(report.status, ReportStatus::Open);
+
+    // 3. Admin views dashboard, users, reports
+    app.get("/admin")
+        .acting_as(&admin)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Admin/Dashboard")
+        .has("kpis")
+        .has("dailyActivity");
+
+    app.get("/admin/users")
+        .acting_as(&admin)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Admin/Users/Index")
+        .has("users");
+
+    app.get("/admin/reports")
+        .acting_as(&admin)
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Admin/Reports/Index")
+        .has("reports");
+
+    // 4. Admin updates member role -> Reviewer
+    app.patch(format!("/admin/users/{}/role", member.id))
+        .acting_as(&admin)
+        .json(json!({ "role": "reviewer" }))
+        .await
+        .assert_redirect();
+
+    let updated_member = User::find_or_fail(member.id).await?;
+    assert_eq!(updated_member.role, UserRole::Reviewer);
+
+    // 5. Admin edits a test metadata & hot-edits Q101 explanation
+    app.patch("/admin/tests/de-thi-thu-toeic-2026-test-01")
+        .acting_as(&admin)
+        .json(json!({
+            "title": "Đề Thi Thử TOEIC 2026 — Bản Full 200 Câu Số 01",
+            "difficulty": "standard",
+            "category": "ets-style-2026",
+            "status": "published",
+            "duration_minutes": 120,
+            "summary": "Cập nhật tóm tắt chuẩn SEO."
+        }))
+        .await
+        .assert_redirect();
+
+    app.patch(format!("/admin/questions/{}", q101.id))
+        .acting_as(&admin)
+        .json(json!({
+            "content": q101.content,
+            "option_a": q101.options.0.get("A"),
+            "option_b": q101.options.0.get("B"),
+            "option_c": q101.options.0.get("C"),
+            "option_d": q101.options.0.get("D"),
+            "correct_option": q101.correct_option,
+            "explanation": "Giải thích đã được Admin cập nhật rõ hơn."
+        }))
+        .await
+        .assert_redirect();
+
+    let updated_q101 = Question::find_or_fail(q101.id).await?;
+    assert_eq!(
+        updated_q101.explanation.as_deref(),
+        Some("Giải thích đã được Admin cập nhật rõ hơn.")
+    );
+
+    // 6. Admin resolves the question report
+    app.patch(format!("/admin/reports/{}", report.id))
+        .acting_as(&admin)
+        .json(json!({
+            "status": "resolved",
+            "admin_note": "Đã bổ sung giải thích chi tiết."
+        }))
+        .await
+        .assert_redirect();
+
+    let resolved = QuestionReport::find_or_fail(report.id).await?;
+    assert_eq!(resolved.status, ReportStatus::Resolved);
+
+    Ok(())
+}

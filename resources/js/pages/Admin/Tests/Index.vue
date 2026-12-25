@@ -1,13 +1,18 @@
 <script setup lang="ts">
-import { Link, useForm } from '@inertiajs/vue3';
-import { Bot, CheckCircle2, Eye, Sparkles } from 'lucide-vue-next';
-import PublicLayout from '@/layouts/PublicLayout.vue';
-import type { AiGenerationRun, ToeicTest } from '@/types/toeic';
+import { Link, router, useForm, usePage } from '@inertiajs/vue3';
+import { Bot, CheckCircle2, ExternalLink, Eye, Sparkles, Trash2 } from 'lucide-vue-next';
+import { computed, ref } from 'vue';
+import AdminLayout from '@/layouts/AdminLayout.vue';
+import type { AiGenerationRun, SharedPageProps, ToeicTest } from '@/types/toeic';
 
 defineProps<{
     tests: ToeicTest[];
     aiRuns: AiGenerationRun[];
 }>();
+
+const page = usePage<SharedPageProps>();
+const isAdmin = computed(() => page.props.auth?.user?.role === 'admin');
+const deletingTest = ref<ToeicTest | null>(null);
 
 const generateForm = useForm({
     theme: 'Thương mại điện tử, logistics & hội nghị quốc tế',
@@ -18,20 +23,27 @@ const generateForm = useForm({
 function triggerAiGeneration() {
     generateForm.post('/admin/tests/generate');
 }
+
+function confirmDeleteTest() {
+    if (!deletingTest.value) return;
+    const slug = deletingTest.value.slug;
+    deletingTest.value = null;
+    router.delete(`/admin/tests/${slug}`, { preserveScroll: true });
+}
 </script>
 
 <template>
-    <PublicLayout>
+    <AdminLayout>
         <section class="bg-paper-grid border-b-[1.5px] border-[#14231F]">
-            <div class="mx-auto max-w-7xl px-4 sm:px-6 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 <div class="lg:col-span-7 space-y-2">
                     <span class="seal-tag text-[#156153] bg-[#E3F1ED]">
                         <Bot class="w-3.5 h-3.5" /> AI Test Studio
                     </span>
                     <h1 class="font-serif text-3xl sm:text-4xl font-bold">Quản trị Đề thi &amp; Pipeline AI</h1>
                     <p class="text-sm text-[#34443E]">
-                        Khởi chạy Laravel Rust Durable Workflow sinh đề TOEIC mới 100%, kiểm duyệt AI Critic và xuất bản
-                        kèm cập nhật <code>sitemap.xml</code> tự động.
+                        Quản lý toàn bộ bộ đề, sửa thông tin/SEO, sửa nóng từng câu hỏi, xuất bản hoặc khởi chạy AI Workflow
+                        sinh bộ đề TOEIC mới kèm tự động cập nhật <code>sitemap.xml</code>.
                     </p>
                 </div>
 
@@ -84,24 +96,26 @@ function triggerAiGeneration() {
             </div>
         </section>
 
-        <section class="mx-auto max-w-7xl px-4 sm:px-6 pt-10 space-y-8">
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 pt-8 space-y-8">
             <div class="bg-[#FFFDF9] border-[1.5px] border-[#14231F] rounded-[5px] overflow-x-auto">
                 <table class="w-full text-sm">
                     <thead class="bg-[#14231F] text-[#FFFDF9] text-xs font-bold">
                         <tr>
                             <th class="py-3 px-4 text-left">Bộ đề</th>
+                            <th class="py-3 px-4 text-left">Độ khó</th>
                             <th class="py-3 px-4 text-left">Trạng thái</th>
                             <th class="py-3 px-4 text-right">Số câu</th>
                             <th class="py-3 px-4 text-right">Lượt thi</th>
-                            <th class="py-3 px-4 text-right">Kiểm duyệt</th>
+                            <th class="py-3 px-4 text-right">Thao tác</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-[#DBD3C5]">
                         <tr v-for="t in tests" :key="t.id" class="hover:bg-[#F7F4EE]">
                             <td class="py-3 px-4">
-                                <div class="font-semibold">{{ t.title }}</div>
+                                <div class="font-bold">{{ t.title }}</div>
                                 <div class="text-xs font-semibold text-[#34443E]">/{{ t.slug }}</div>
                             </td>
+                            <td class="py-3 px-4 text-xs font-bold text-[#34443E]">{{ t.difficulty }}</td>
                             <td class="py-3 px-4">
                                 <span
                                     class="seal-tag"
@@ -118,12 +132,30 @@ function triggerAiGeneration() {
                             <td class="py-3 px-4 text-right font-bold tabular-nums">{{ t.total_questions }}</td>
                             <td class="py-3 px-4 text-right font-bold tabular-nums">{{ t.attempt_count }}</td>
                             <td class="py-3 px-4 text-right">
-                                <Link
-                                    :href="`/admin/tests/${t.slug}/review`"
-                                    class="inline-flex items-center gap-1 text-xs font-extrabold text-[#14231F] hover:text-[#C84B28]"
-                                >
-                                    <Eye class="w-3.5 h-3.5" /> Review
-                                </Link>
+                                <div class="inline-flex items-center gap-2.5">
+                                    <Link
+                                        v-if="t.status === 'published'"
+                                        :href="`/de-thi-toeic/${t.slug}`"
+                                        class="inline-flex items-center gap-1 text-xs font-bold text-[#11574A] hover:underline"
+                                        title="Xem ngoài web"
+                                    >
+                                        <ExternalLink class="w-3.5 h-3.5" /> Xem
+                                    </Link>
+                                    <Link
+                                        :href="`/admin/tests/${t.slug}/review`"
+                                        class="inline-flex items-center gap-1 text-xs font-extrabold text-[#14231F] hover:text-[#C84B28]"
+                                    >
+                                        <Eye class="w-3.5 h-3.5" /> Sửa / Duyệt
+                                    </Link>
+                                    <button
+                                        v-if="isAdmin"
+                                        type="button"
+                                        class="inline-flex items-center gap-1 text-xs font-bold text-[#C84B28] hover:underline cursor-pointer"
+                                        @click="deletingTest = t"
+                                    >
+                                        <Trash2 class="w-3.5 h-3.5" /> Xóa
+                                    </button>
+                                </div>
                             </td>
                         </tr>
                     </tbody>
@@ -147,5 +179,28 @@ function triggerAiGeneration() {
                 </div>
             </div>
         </section>
-    </PublicLayout>
+
+        <!-- Delete Test Modal -->
+        <div
+            v-if="deletingTest"
+            class="fixed inset-0 z-50 bg-[#111E1A]/70 flex items-center justify-center p-4"
+            @click.self="deletingTest = null"
+        >
+            <div class="max-w-md w-full bg-[#FFFDF9] border-2 border-[#111E1A] rounded-[5px] shadow-[8px_8px_0_#111E1A] p-6 space-y-4">
+                <h2 class="font-serif text-xl font-bold text-[#C84B28]">Xác nhận xóa bộ đề?</h2>
+                <p class="text-sm text-[#34443E]">
+                    Bộ đề <strong>{{ deletingTest.title }}</strong> cùng toàn bộ câu hỏi và lịch sử thi liên quan sẽ bị
+                    xóa vĩnh viễn.
+                </p>
+                <div class="flex gap-3 pt-2">
+                    <button type="button" class="btn-stamp btn-stamp-paper flex-1 py-2 text-sm" @click="deletingTest = null">
+                        Hủy
+                    </button>
+                    <button type="button" class="btn-stamp btn-stamp-primary flex-1 py-2 text-sm" @click="confirmDeleteTest">
+                        Xóa bộ đề
+                    </button>
+                </div>
+            </div>
+        </div>
+    </AdminLayout>
 </template>

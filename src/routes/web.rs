@@ -2,7 +2,10 @@ use laravel::auth::Authenticate;
 use laravel::head::{Head, Robots};
 use laravel::prelude::*;
 
-use crate::http::handlers::{admin_tests, attempts, auth, home, practice, results, seo, tests};
+use crate::http::handlers::{
+    admin_dashboard, admin_reports, admin_tests, admin_users, attempts, auth, home, practice,
+    results, seo, tests,
+};
 
 pub fn routes(route: &mut Router) {
     // Public SEO routes
@@ -29,6 +32,7 @@ pub fn routes(route: &mut Router) {
     route.patch("/attempts/{user_attempt}/progress", attempts::update_progress);
     route.post("/attempts/{user_attempt}/submit", attempts::submit);
     route.get("/ket-qua/{user_attempt}", results::show);
+    route.post("/questions/{question}/report", admin_reports::store);
 
     // Authenticated user area
     route
@@ -39,18 +43,30 @@ pub fn routes(route: &mut Router) {
             route.patch("/tai-khoan/muc-tieu", auth::update_target_score);
         });
 
-    // Admin & AI Review studio
+    // Admin Control Center & AI Review Studio
     route
         .middleware(Authenticate)
         .with_head(Head::new().robots([Robots::NoIndex, Robots::NoFollow]))
         .prefix("/admin")
         .group(|route| {
+            route.get("/", admin_dashboard::index);
+
+            route.get("/users", admin_users::index);
+            route.patch("/users/{user}/role", admin_users::update_role);
+            route.delete("/users/{user}", admin_users::destroy);
+
             route.get("/tests", admin_tests::index);
             route.post("/tests/generate", admin_tests::generate);
             route.post("/tests/import", admin_tests::import);
             route.get("/tests/{test}/review", admin_tests::review);
+            route.patch("/tests/{test}", admin_tests::update_test);
+            route.delete("/tests/{test}", admin_tests::destroy);
             route.post("/tests/{test}/publish", admin_tests::publish_test);
+            route.patch("/questions/{question}", admin_tests::update_question);
             route.get("/ai-runs/{ai_generation_run}/status", admin_tests::run_status);
+
+            route.get("/reports", admin_reports::index);
+            route.patch("/reports/{question_report}", admin_reports::update_status);
         });
 
     route.fallback(async || laravel::abort(404));
