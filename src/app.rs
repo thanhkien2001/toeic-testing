@@ -4,6 +4,7 @@ use laravel::http::middleware::TokenMismatch;
 use laravel::prelude::*;
 use laravel::{Application, inertia, model};
 
+use crate::config::services::SeoAnalytics;
 use crate::http::middleware::HandleInertiaRequests;
 use crate::models::User;
 use crate::routes;
@@ -23,21 +24,29 @@ pub fn configure() -> ApplicationBuilder {
                 config.app.url.trim_end_matches('/')
             );
 
-            head.defaults(
-                Head::new()
-                    .title_template("%s | Lexis TOEIC")
-                    .description("Nền tảng thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng mới, chấm điểm 10–990 và giải thích chi tiết tiếng Việt.")
-                    .canonical()
-                    .og_type(OgType::Website)
-                    .og_site_name(&config.app.name)
-                    .og_image(
-                        OgImage::new(&og_default)
-                            .alt("Lexis TOEIC — Thi thử TOEIC 200 câu chuẩn ETS mới nhất")
-                            .size(1200, 630),
-                    )
-                    .twitter_card(TwitterCard::SummaryLargeImage)
-                    .theme_color("#F7F4EE"),
-            );
+            let mut defaults = Head::new()
+                .title_template("%s | Lexis TOEIC")
+                .description("Nền tảng thi thử TOEIC Listening & Reading 200 câu chuẩn định dạng mới, chấm điểm 10–990 và giải thích chi tiết tiếng Việt.")
+                .canonical()
+                .og_type(OgType::Website)
+                .og_site_name(&config.app.name)
+                .og_image(
+                    OgImage::new(&og_default)
+                        .alt("Lexis TOEIC — Thi thử TOEIC 200 câu chuẩn ETS mới nhất")
+                        .size(1200, 630),
+                )
+                .twitter_card(TwitterCard::SummaryLargeImage)
+                .theme_color("#F7F4EE");
+
+            let analytics = config.section::<SeoAnalytics>();
+            if let Some(google_token) = analytics.google_verification() {
+                defaults = defaults.meta("google-site-verification", google_token);
+            }
+            if let Some(bing_token) = analytics.bing_verification() {
+                defaults = defaults.meta("msvalidate.01", bing_token);
+            }
+
+            head.defaults(defaults);
 
             head.errors(Head::new().robots([Robots::NoIndex, Robots::Follow]));
             head.error(

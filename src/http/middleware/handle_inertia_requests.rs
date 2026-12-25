@@ -2,6 +2,7 @@ use laravel::inertia::{self, Props, props};
 use laravel::prelude::*;
 use serde_json::json;
 
+use crate::config::services::SeoAnalytics;
 use crate::models::{QuestionReport, ReportStatus, User};
 
 pub struct HandleInertiaRequests;
@@ -24,10 +25,17 @@ impl inertia::Middleware for HandleInertiaRequests {
             0
         };
 
+        let config = laravel::config();
+        let seo_analytics = config.section::<SeoAnalytics>();
+
         Ok(props! {
-            name => laravel::config().app.name.clone(),
-            appUrl => laravel::config().app.url.clone(),
+            name => config.app.name.clone(),
+            appUrl => config.app.url.clone(),
             status,
+            analytics => json!({
+                "ga4_id": seo_analytics.ga4_id(),
+                "clarity_id": seo_analytics.clarity_id(),
+            }),
             adminMeta => json!({
                 "open_reports_count": open_reports_count,
             }),

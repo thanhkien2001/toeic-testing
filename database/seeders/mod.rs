@@ -5,6 +5,8 @@ use laravel::model::create;
 use crate::actions::tests::{ImportTestPayload, import_test_json, publish};
 use crate::models::{Test, TestStatus, User, UserRole};
 
+pub mod posts;
+
 const FULL_TEST_01_JSON: &str = include_str!("../data/toeic_2026_full_test_01.json");
 
 pub async fn run() -> laravel::Result<()> {
@@ -26,6 +28,7 @@ pub async fn run() -> laravel::Result<()> {
     }
 
     seed_all_tests_from_disk().await?;
+    posts::seed_seo_posts().await?;
     Ok(())
 }
 

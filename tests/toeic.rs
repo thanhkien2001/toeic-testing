@@ -341,3 +341,136 @@ async fn admin_control_center_manages_dashboard_users_tests_questions_and_report
 
     Ok(())
 }
+
+#[laravel::test]
+fn article_renderer_builds_vietnamese_slugs_toc_and_sanitizes_xss() {
+    use app::support::article_renderer::{render_article, slugify_vi};
+
+    assert_eq!(
+        slugify_vi("Mẹo Làm Part 5 TOEIC — Tránh Bẫy Đối Chiếu!"),
+        "meo-lam-part-5-toeic-tranh-bay-doi-chieu"
+    );
+
+    let md = "## Mẹo đọc nhanh\n\nNội dung **quan trọng** có [link](/luyen-tap/part-5).\n\n### Bẫy giới từ\n\n<script>alert(1)</script>";
+    let rendered = render_article(md);
+    assert_eq!(rendered.toc.len(), 2);
+    assert_eq!(rendered.toc[0].id, "meo-doc-nhanh");
+    assert_eq!(rendered.toc[1].level, 3);
+    assert!(rendered.html.contains("<h2 id=\"meo-doc-nhanh\">"));
+    assert!(rendered.html.contains("<strong>quan trọng</strong>"));
+    assert!(rendered.html.contains("href=\"/luyen-tap/part-5\""));
+    assert!(!rendered.html.contains("<script>"));
+}
+
+fn app_with_seo_env() -> Application {
+    app::testing::configure()
+        .with_envs([
+            ("GA4_MEASUREMENT_ID", "G-LEXISTEST99"),
+            ("GOOGLE_SITE_VERIFICATION", "gsc-verify-token-xyz"),
+            ("BING_SITE_VERIFICATION", "bing-verify-token-abc"),
+        ])
+        .create()
+}
+
+#[laravel::test(app = app_with_seo_env)]
+async fn seo_blog_and_analytics_verification_tags_work_end_to_end(
+    app: Application,
+) -> laravel::Result<()> {
+    use app::models::{Post, PostStatus, User};
+
+    let admin = User::factory().admin().create().await?;
+    let member = User::factory().create().await?;
+
+    // 1. Verification meta tags & GA4 shared props render from env
+    app.get("/")
+        .await
+        .assert_ok()
+        .assert_head()
+        .meta("google-site-verification", "gsc-verify-token-xyz")
+        .meta("msvalidate.01", "bing-verify-token-abc");
+
+    app.get("/")
+        .await
+        .assert_ok()
+        .assert_see("https://www.googletagmanager.com/gtag/js?id=G-LEXISTEST99")
+        .assert_inertia()
+        .equals("analytics.ga4_id", "G-LEXISTEST99");
+
+    // 2. Regular member cannot access /admin/posts
+    app.get("/admin/posts")
+        .acting_as(&member)
+        .await
+        .assert_status(403);
+
+    // 3. Admin creates a published SEO article with Vietnamese title -> auto slug + sitemap
+    app.post("/admin/posts")
+        .acting_as(&admin)
+        .json(json!({
+            "title": "Kinh nghiệm thi TOEIC trên máy tính IIG 2026",
+            "category": "meo-thi",
+            "excerpt": "Hướng dẫn chi tiết thao tác thi TOEIC trên máy tính.",
+            "body": "## Quy trình phòng thi\n\nKiểm tra tai nghe trước khi làm bài.\n\n### Lưu ý phần đọc\n\nDùng chức năng đánh dấu câu khó.",
+            "cta_label": "Thi thử Full Test ngay",
+            "cta_url": "/de-thi-toeic",
+            "status": "published"
+        }))
+        .await
+        .assert_redirect();
+
+    let post = Post::query()
+        .filter(Post::slug.eq("kinh-nghiem-thi-toeic-tren-may-tinh-iig-2026"))
+        .first_or_fail()
+        .await?;
+    assert_eq!(post.status, PostStatus::Published);
+
+    // 4. Public hub, article detail (Article + BreadcrumbList schema), and sitemap.xml
+    app.get("/cam-nang")
+        .await
+        .assert_ok()
+        .assert_inertia()
+        .component("Blog/Index")
+        .has("posts");
+
+    app.get(format!("/cam-nang/{}", post.slug))
+        .await
+        .assert_ok()
+        .assert_head()
+        .schema("Article")
+        .schema("BreadcrumbList");
+
+    app.get("/sitemap.xml")
+        .await
+        .assert_ok()
+        .assert_see("/cam-nang/kinh-nghiem-thi-toeic-tren-may-tinh-iig-2026");
+
+    // 5. Updating to Draft hides article from public (404), Admin can still preview & delete
+    app.patch(format!("/admin/posts/{}", post.slug))
+        .acting_as(&admin)
+        .json(json!({
+            "title": post.title,
+            "slug": post.slug,
+            "category": "meo-thi",
+            "body": post.body,
+            "status": "draft"
+        }))
+        .await
+        .assert_redirect();
+
+    app.get(format!("/cam-nang/{}", post.slug))
+        .await
+        .assert_status(404);
+
+    app.get(format!("/cam-nang/{}", post.slug))
+        .acting_as(&admin)
+        .await
+        .assert_ok();
+
+    app.delete(format!("/admin/posts/{}", post.slug))
+        .acting_as(&admin)
+        .await
+        .assert_redirect();
+
+    assert!(Post::find(post.id).await?.is_none());
+
+    Ok(())
+}

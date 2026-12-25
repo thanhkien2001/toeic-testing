@@ -3,8 +3,8 @@ use laravel::head::{Head, Robots};
 use laravel::prelude::*;
 
 use crate::http::handlers::{
-    admin_dashboard, admin_reports, admin_tests, admin_users, attempts, auth, home, practice,
-    results, seo, tests,
+    admin_dashboard, admin_posts, admin_reports, admin_tests, admin_users, attempts, auth, home,
+    posts, practice, results, seo, tests,
 };
 
 pub fn routes(route: &mut Router) {
@@ -14,6 +14,8 @@ pub fn routes(route: &mut Router) {
     route.get("/de-thi-toeic/{test}", tests::show);
     route.get("/luyen-tap/part-{part}", practice::show_part);
     route.get("/huong-dan/cach-tinh-diem-toeic", practice::score_calculator);
+    route.get("/cam-nang", posts::index);
+    route.get("/cam-nang/{post}", posts::show);
 
     // Technical SEO endpoints
     route.get("/robots.txt", seo::robots);
@@ -64,6 +66,13 @@ pub fn routes(route: &mut Router) {
             route.post("/tests/{test}/publish", admin_tests::publish_test);
             route.patch("/questions/{question}", admin_tests::update_question);
             route.get("/ai-runs/{ai_generation_run}/status", admin_tests::run_status);
+
+            route.get("/posts", admin_posts::index);
+            route.get("/posts/create", admin_posts::create);
+            route.post("/posts", admin_posts::store);
+            route.get("/posts/{post}/edit", admin_posts::edit);
+            route.patch("/posts/{post}", admin_posts::update);
+            route.delete("/posts/{post}", admin_posts::destroy);
 
             route.get("/reports", admin_reports::index);
             route.patch("/reports/{question_report}", admin_reports::update_status);

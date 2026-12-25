@@ -10,6 +10,25 @@
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap">
 
         {{ inertia_head }}
+        {% if page.props.analytics and page.props.analytics.ga4_id %}
+        <script async src="https://www.googletagmanager.com/gtag/js?id={{ page.props.analytics.ga4_id }}"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', '{{ page.props.analytics.ga4_id }}', { send_page_view: true });
+        </script>
+        {% endif %}
+        {% if page.props.analytics and page.props.analytics.clarity_id %}
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "{{ page.props.analytics.clarity_id }}");
+        </script>
+        {% endif %}
         {{ vite("resources/js/app.ts", "resources/js/pages/" ~ page.component ~ ".vue") }}
     </head>
     <body class="bg-[#F7F4EE] text-[#111E1A] font-medium selection:bg-[#C84B28]/20 selection:text-[#111E1A]">

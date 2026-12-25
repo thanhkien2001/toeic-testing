@@ -11,6 +11,10 @@ export interface SharedPageProps {
     name: string;
     appUrl: string;
     status?: string | null;
+    analytics?: {
+        ga4_id: string | null;
+        clarity_id: string | null;
+    };
     adminMeta?: {
         open_reports_count: number;
     };
@@ -18,6 +22,26 @@ export interface SharedPageProps {
         user: AuthUser | null;
         is_guest: boolean;
     };
+}
+
+export interface TocItem {
+    id: string;
+    text: string;
+    level: number;
+}
+
+export interface SeoPostCard {
+    id: number;
+    title: string;
+    slug: string;
+    category: string;
+    category_label: string;
+    excerpt: string | null;
+    cover_image_url: string | null;
+    reading_minutes: number;
+    view_count: number;
+    author_name: string;
+    published_date: string;
 }
 
 export interface ToeicTest {

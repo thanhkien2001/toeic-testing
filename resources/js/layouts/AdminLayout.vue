@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link, usePage } from '@inertiajs/vue3';
-import { BarChart3, BookOpen, Flag, ShieldCheck, Users } from 'lucide-vue-next';
+import { BarChart3, BookOpen, FileText, Flag, ShieldCheck, Users } from 'lucide-vue-next';
 import { computed } from 'vue';
 import PublicLayout from '@/layouts/PublicLayout.vue';
 import type { SharedPageProps } from '@/types/toeic';
@@ -14,10 +14,11 @@ const adminTabs = computed(() => {
     const items = [
         { href: '/admin', label: 'Tổng quan', icon: BarChart3, exact: true },
         { href: '/admin/tests', label: 'Đề thi & AI', icon: BookOpen, exact: false },
+        { href: '/admin/posts', label: 'Bài viết SEO', icon: FileText, exact: false },
         { href: '/admin/reports', label: 'Báo lỗi câu hỏi', icon: Flag, exact: false, badge: openReports.value },
     ];
     if (user.value?.role === 'admin') {
-        items.splice(2, 0, { href: '/admin/users', label: 'Người dùng', icon: Users, exact: false });
+        items.splice(3, 0, { href: '/admin/users', label: 'Người dùng', icon: Users, exact: false });
     }
     return items;
 });

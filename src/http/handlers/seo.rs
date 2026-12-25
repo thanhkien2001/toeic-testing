@@ -1,7 +1,7 @@
 use laravel::cache;
 use laravel::prelude::*;
 
-use crate::models::{Test, TestStatus};
+use crate::models::{Post, PostStatus, Test, TestStatus};
 
 pub async fn robots() -> Response {
     let base = laravel::config().app.url.trim_end_matches('/').to_owned();
@@ -24,6 +24,12 @@ pub async fn sitemap() -> laravel::Result<Response> {
             .get()
             .await?;
 
+        let posts = Post::query()
+            .filter(Post::status.eq(PostStatus::Published))
+            .order_by(Post::updated_at.desc())
+            .get()
+            .await?;
+
         let mut out = String::from(
             r#"<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -33,6 +39,7 @@ pub async fn sitemap() -> laravel::Result<Response> {
         let static_urls = [
             ("/", "1.0", "daily"),
             ("/de-thi-toeic", "0.9", "daily"),
+            ("/cam-nang", "0.85", "daily"),
             ("/huong-dan/cach-tinh-diem-toeic", "0.7", "monthly"),
         ];
 
@@ -53,6 +60,14 @@ pub async fn sitemap() -> laravel::Result<Response> {
             out.push_str(&format!(
                 "  <url><loc>{base}/de-thi-toeic/{}</loc><lastmod>{lastmod}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n",
                 t.slug
+            ));
+        }
+
+        for p in posts {
+            let lastmod = p.updated_at.format("%Y-%m-%d");
+            out.push_str(&format!(
+                "  <url><loc>{base}/cam-nang/{}</loc><lastmod>{lastmod}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n",
+                p.slug
             ));
         }
 

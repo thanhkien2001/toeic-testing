@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link, usePage } from '@inertiajs/vue3';
-import { BookOpen, Calculator, CheckCircle2, Compass, History, LogOut, ShieldCheck, Menu, X, AlertCircle } from 'lucide-vue-next';
+import { BookOpen, Calculator, CheckCircle2, Compass, FileText, History, LogOut, ShieldCheck, Menu, X, AlertCircle } from 'lucide-vue-next';
 import { computed, ref, watch } from 'vue';
 import BrandLogo from '@/components/BrandLogo.vue';
 import type { SharedPageProps } from '@/types/toeic';
@@ -26,6 +26,7 @@ watch(flashNotice, () => {
 const navLinks = [
     { href: '/de-thi-toeic', label: 'Kho đề thi', icon: BookOpen },
     { href: '/luyen-tap/part-5', label: 'Luyện từng Part', icon: Compass },
+    { href: '/cam-nang', label: 'Cẩm nang', icon: FileText },
     { href: '/huong-dan/cach-tinh-diem-toeic', label: 'Tính điểm 10–990', icon: Calculator },
 ];
 
@@ -214,6 +215,9 @@ const isActive = (href: string) =>
                     <ul class="space-y-1.5 text-sm font-semibold text-[#34443E]">
                         <li>
                             <Link href="/de-thi-toeic" class="hover:text-[#C84B28]">Kho đề thi Full Test</Link>
+                        </li>
+                        <li>
+                            <Link href="/cam-nang" class="hover:text-[#C84B28]">Cẩm nang &amp; Mẹo thi TOEIC</Link>
                         </li>
                         <li>
                             <Link href="/huong-dan/cach-tinh-diem-toeic" class="hover:text-[#C84B28]">

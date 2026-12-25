@@ -1,10 +1,12 @@
 pub mod admin_dashboard;
+pub mod admin_posts;
 pub mod admin_reports;
 pub mod admin_tests;
 pub mod admin_users;
 pub mod attempts;
 pub mod auth;
 pub mod home;
+pub mod posts;
 pub mod practice;
 pub mod results;
 pub mod seo;
